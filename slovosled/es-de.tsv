@@ -1,0 +1,140 @@
+id	tvar	de	es	doslovne
+g001	Präsens – Verben auf -ar	Ich spreche mit meinen Freunden Spanisch.	Hablo español con mis amigos.	(Ich)-spreche Spanisch mit meinen.pl Freunden.
+g002	Präsens – keine Verlaufsform	Ich arbeite gerade.	Trabajo en este momento.	(Ich)-arbeite in diesem Moment.
+g003	Präsens – Verben auf -er	Wir essen um zwei Uhr.	Comemos a las dos.	(Wir)-essen zu den.f.pl zwei.
+g004	Präsens – Verben auf -ir	Er wohnt in Madrid.	Vive en Madrid.	(Er)-wohnt in Madrid.
+g005	Präsens – Stammwechsel e → ie	Ich möchte einen Kaffee.	Quiero un café.	(Ich)-will.ie einen.m Kaffee.
+g006	Präsens – Stammwechsel o → ue	Ich kann nicht schlafen.	No puedo dormir.	Nicht (ich)-kann.ue schlafen.
+g007	Präsens – Stammwechsel e → i	Ich bitte um die Rechnung.	Pido la cuenta.	(Ich)-bitte.i die Rechnung.
+g008	Präsens – unregelmäßige yo-Form	Ich kenne die Antwort und mache die Hausaufgaben.	Sé la respuesta y hago los deberes.	(Ich)-weiß die Antwort und (ich)-mache die.pl Pflichten.
+g009	Präsens – ir	Wir gehen zum Markt.	Vamos al mercado.	(Wir)-gehen zum Markt.
+g010	Präsens – hacer	Was machst du heute Abend?	¿Qué haces esta noche?	Was (du)-machst diese Nacht?
+g011	Ausgelassenes Subjektpronomen	Sie wohnt in Sevilla und arbeitet in einer Bank.	Vive en Sevilla y trabaja en un banco.	(Sie)-wohnt in Sevilla und (sie)-arbeitet in einer.m Bank.
+g012	Subjektpronomen zur Betonung	Ich bezahle, nicht du.	Yo pago, no tú.	Ich bezahle, nicht du.
+g013	Tú × usted	Entschuldigen Sie, mein Herr, sprechen Sie Englisch?	Perdone, señor, ¿habla usted inglés?	Entschuldige.formal, Herr, ¿spricht.formal Sie.formal Englisch?
+g014	Ser – Identität	Ich bin Lehrer.	Soy profesor.	(Ich)-bin.ser Lehrer.
+g015	Ser – Herkunft	Ich komme aus Mexiko.	Soy de México.	(Ich)-bin.ser aus Mexiko.
+g016	Ser – Uhrzeit	Es ist drei Uhr.	Son las tres.	(Sie)-sind.ser die.f.pl drei.
+g017	Ser – Eigenschaft	Marta ist intelligent.	Marta es inteligente.	Marta ist.ser intelligent.
+g018	Estar – Ort	Die Schlüssel liegen auf dem Tisch.	Las llaves están en la mesa.	Die.f.pl Schlüssel sind.estar auf der.f Tisch.
+g019	Estar – Zustand	Ich bin müde und die Suppe ist kalt.	Estoy cansado y la sopa está fría.	(Ich)-bin.estar müde.m und die Suppe ist.estar kalt.f.
+g020	Ser × estar – Bedeutungsunterschied	Er langweilt sich, weil er langweilig ist.	Está aburrido porque es aburrido.	(Er)-ist.estar gelangweilt.m weil (er)-ist.ser langweilig.
+g021	Estar + Gerundium	Ich lese gerade ein Buch.	Estoy leyendo un libro.	(Ich)-bin.estar lesend ein.m Buch.
+g022	Bestimmter Artikel – Verallgemeinerung	Ich liebe Musik.	Me encanta la música.	Mir (es)-verzaubert die Musik.
+g023	Bestimmter Artikel – Wochentage	Ich arbeite montags.	Trabajo los lunes.	(Ich)-arbeite die.pl Montage.
+g024	Kein Artikel bei Berufen	Mein Vater ist Arzt.	Mi padre es médico.	Mein Vater ist.ser Arzt.
+g025	Kontraktion a + el = al	Ich gehe ins Kino.	Voy al cine.	(Ich)-gehe zum Kino.
+g026	Kontraktion de + el = del	Das ist das Buch des Lehrers.	Este es el libro del profesor.	Dieser ist das Buch vom Lehrer.
+g027	Adjektiv – Angleichung im Geschlecht	Meine Schwester ist groß und mein Bruder ist groß.	Mi hermana es alta y mi hermano es alto.	Meine Schwester ist.ser groß.f und mein Bruder ist.ser groß.m.
+g028	Adjektiv – Angleichung im Plural	Das sind große, alte Häuser.	Son casas grandes y viejas.	(Sie)-sind.ser Häuser große.pl und alte.f.pl.
+g029	Adjektivstellung – nach dem Substantiv	Ich suche ein schwarzes Auto.	Busco un coche negro.	(Ich)-suche ein.m Auto schwarz.m.
+g030	Adjektiv – verkürzte Form (buen, gran)	Es ist ein gutes Buch und eine große Stadt.	Es un buen libro y una gran ciudad.	(Es)-ist.ser ein.m gut.m Buch und eine.f groß Stadt.
+g031	Plural der Substantive	Die Stunden sind freitags.	Las lecciones son los viernes.	Die.f.pl Lektionen sind.ser die.pl Freitage.
+g032	Possessivpronomen – vor dem Substantiv	Mein Haus ist klein.	Mi casa es pequeña.	Mein Haus ist.ser klein.f.
+g033	Possessivpronomen – nur Anpassung an die Zahl	Marta und Pablo lieben ihren Sohn und ihre Töchter.	Marta y Pablo quieren a su hijo y a sus hijas.	Marta und Pablo lieben zu ihr Sohn und zu ihre.pl Töchter.
+g034	Possessivpronomen – de él / de ella	Ist das sein Buch oder ihr Buch?	¿Es el libro de él o de ella?	Ist.ser das Buch von ihm oder von ihr?
+g035	Genitiv – Konstruktion mit de	Das ist Marias Buch.	Este es el libro de María.	Dieser ist das Buch von Maria.
+g036	Demonstrativpronomen – este, ese	Mir gefällt dieser, nicht jener.	Me gusta este, no ese.	Mir gefällt dieser, nicht jener.
+g037	Hay	Es gibt ein Problem und es gibt zwei Lösungen.	Hay un problema y hay dos soluciones.	Da-hat ein.m Problem und da-hat zwei Lösungen.
+g038	Verneinung – no	Ich spreche kein Deutsch.	No hablo alemán.	Nicht (ich)-spreche Deutsch.
+g039	Verneinung – doppelte Verneinung	Ich sehe nichts.	No veo nada.	Nicht (ich)-sehe nichts.
+g040	Verneinung – no … nunca	Er trinkt nie Wein.	No bebe nunca vino.	Nicht (er)-trinkt nie Wein.
+g041	Verneinung – no … nadie	Ich kenne hier niemanden.	No conozco a nadie aquí.	Nicht (ich)-kenne zu niemandem hier.
+g042	Verneinung – nadie vor dem Verb	Niemand weiß es.	Nadie sabe.	Niemand weiß.
+g043	Persönliches a	Ich sehe María und ich sehe das Haus.	Veo a María y veo la casa.	(Ich)-sehe zu Maria und (ich)-sehe das Haus.
+g044	Persönliches a – kein Objekt Person	Ich suche meinen Freund und ich suche eine Arbeit.	Busco a mi amigo y busco un trabajo.	(Ich)-suche zu meinen Freund und (ich)-suche eine.m Arbeit.
+g045	Frage – Intonation	Wohnst du in Madrid?	¿Vives en Madrid?	¿(Du)-wohnst in Madrid?
+g046	Frage – Verb vor dem Subjekt	Spricht Marta Deutsch?	¿Habla Marta alemán?	¿Spricht Marta Deutsch?
+g047	Frage – Fragewort	Warum lachst du?	¿Por qué te ríes?	¿Für was dich (du)-lachst?
+g048	Frage – cuánto	Wie viel kostet das?	¿Cuánto cuesta?	¿Wie-viel (es)-kostet?
+g049	Reflexives Verb	Ich stehe um sieben Uhr auf.	Me levanto a las siete.	Mich (ich)-erhebe zu den.f.pl sieben.
+g050	Reflexives Verb – llamarse	Ich heiße Pablo.	Me llamo Pablo.	Mich (ich)-nenne Pablo.
+g051	Reflexives Verb – Körperteile	Ich wasche mir die Hände.	Me lavo las manos.	Mir (ich)-wasche die.f.pl Hände.
+g052	Pretérito perfecto	Heute habe ich schon gegessen.	Hoy he comido ya.	Heute (ich)-habe gegessen.pp schon.
+g053	Pretérito perfecto – unregelmäßiges Partizip	Ich habe diesen Film gesehen.	He visto esa película.	(Ich)-habe gesehen.pp jenen.f Film.
+g054	Pretérito indefinido – regelmäßig	Gestern habe ich Brot gekauft.	Ayer compré pan.	Gestern (ich)-kaufte.pret Brot.
+g055	Pretérito indefinido – -er / -ir	Wir haben zu Hause gegessen und er ist früh gegangen.	Comimos en casa y él salió temprano.	(Wir)-aßen.pret zu Hause und er ging.pret früh.
+g056	Pretérito indefinido – unregelmäßig (ser, ir)	Letztes Jahr bin ich nach Peru gefahren.	El año pasado fui a Perú.	Das Jahr vergangen (ich)-ging.pret nach Peru.
+g057	Pretérito indefinido – unregelmäßig (hacer, tener)	Ich habe alles gemacht und sie hatte keine Zeit.	Hice todo y ella no tuvo tiempo.	(Ich)-machte.pret alles und sie nicht hatte.pret Zeit.
+g058	Pretérito indefinido – Stammwechsel	Er bestellte Wasser und schlief schlecht.	Pidió agua y durmió mal.	(Er)-bat.i.pret Wasser und (er)-schlief.u.pret schlecht.
+g059	Imperfecto – Gewohnheit in der Vergangenheit	Als Kind spielte ich jeden Tag draußen.	De pequeño jugaba fuera todos los días.	Von klein.m (ich)-spielte.impf draußen alle die.pl Tage.
+g060	Imperfecto – Beschreibung	Es regnete und es war kalt.	Llovía y hacía frío.	(Es)-regnete.impf und (es)-machte.impf kalt.
+g061	Imperfecto – ser, ir	Ich war klein und ging zur Schule.	Era pequeño e iba a la escuela.	(Ich)-war.impf klein.m und (ich)-ging.impf zu der.f Schule.
+g062	Imperfecto × indefinido	Ich schlief, als du angerufen hast.	Dormía cuando llamaste.	(Ich)-schlief.impf als (du)-riefst.pret.
+g063	Pluscuamperfecto	Ich hatte schon gegessen, als sie ankam.	Ya había comido cuando ella llegó.	Schon (ich)-hatte.impf gegessen.pp als sie kam.pret.
+g064	Futuro simple	Morgen werde ich zu Hause arbeiten.	Mañana trabajaré en casa.	Morgen (ich)-arbeite.fut zu Hause.
+g065	Futuro simple – unregelmäßig	Am Montag werden wir Zeit haben.	Tendremos tiempo el lunes.	(Wir)-haben.fut Zeit den Montag.
+g066	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	¿Dónde está Marco? Estará en casa.	¿Wo ist.estar Marco? (Er)-sein.fut.estar zu Hause.
+g067	Ir a + Infinitiv	Ich werde ihn morgen anrufen.	Voy a llamarlo mañana.	(Ich)-gehe zu anrufen-ihn morgen.
+g068	Präsens für die Zukunft	Ich fahre morgen ab.	Salgo mañana.	(Ich)-fahre-ab morgen.
+g069	Acabar de + Infinitiv	Ich bin gerade angekommen.	Acabo de llegar.	(Ich)-beende von ankommen.
+g070	Estar a punto de	Ich bin im Begriff zu gehen.	Estoy a punto de salir.	(Ich)-bin.estar zu Punkt von hinausgehen.
+g071	Seguir + Gerundium	Ich arbeite weiter.	Sigo trabajando.	(Ich)-fahre-fort arbeitend.
+g072	Condicional	Ich hätte gern einen Kaffee.	Querría un café.	(Ich)-wollte.cond einen.m Kaffee.
+g073	Condicional – höfliche Bitte	Könnten Sie mir bitte helfen?	¿Podría ayudarme, por favor?	¿(Sie.formal)-könnten.cond helfen-mir, für Gefallen?
+g074	Bedingung – si + Präsens	Wenn es regnet, bleiben wir zu Hause.	Si llueve, nos quedaremos en casa.	Wenn (es)-regnet, uns (wir)-bleiben.fut zu Hause.
+g075	Bedingung – si + imperfecto de subjuntivo	Wenn ich Zeit hätte, würde ich reisen.	Si tuviera tiempo, viajaría.	Wenn (ich)-hätte.subj Zeit, (ich)-reisen.cond.
+g076	Condicional perfecto	Wenn ich es gewusst hätte, wäre ich gekommen.	Si lo hubiera sabido, habría venido.	Wenn es (ich)-hätte.subj gewusst.pp, (ich)-haben.cond gekommen.pp.
+g077	Imperativ – tú	Komm her!	¡Ven aquí!	Komm hier!
+g078	Imperativ – tú, regelmäßig	Sprich langsam!	¡Habla despacio!	Sprich langsam!
+g079	Imperativ – usted	Setzen Sie sich bitte.	Siéntese, por favor.	Setze.formal-dich, für Gefallen.
+g080	Imperativ – Verneinung	Mach dir keine Sorgen!	¡No te preocupes!	Nicht dich sorge.subj!
+g081	Imperativ – mit Pronomen	Gib es mir!	¡Dámelo!	Gib-mir-es!
+g082	Objektpronomen – lo, la, los, las	Ich sehe ihn. Ich sehe sie. Ich sehe sie.	Lo veo. La veo. Los veo.	Ihn (ich)-sehe. Sie (ich)-sehe. Sie.pl (ich)-sehe.
+g083	Objektpronomen – vor dem Verb	Ich weiß es.	Lo sé.	Es (ich)-weiß.
+g084	Objektpronomen – le, les	Ich gebe ihr ein Geschenk.	Le doy un regalo.	Ihr (ich)-gebe ein.m Geschenk.
+g085	Objektpronomen – verdoppeltes le	Ich sage Maria die Wahrheit.	Le digo la verdad a María.	Ihr (ich)-sage die Wahrheit zu Maria.
+g086	Objektpronomen – le → se	Ich gebe es ihm.	Se lo doy.	Ihm es (ich)-gebe.
+g087	Objektpronomen – nach dem Infinitiv	Ich will ihn sehen.	Quiero verlo.	(Ich)-will sehen-ihn.
+g088	Präpositionen – por × para (Zweck)	Dieses Geschenk ist für dich.	Este regalo es para ti.	Dieses Geschenk ist.ser für dich.
+g089	Präpositionen – por (Grund)	Ich komme wegen des Verkehrs zu spät.	Llego tarde por el tráfico.	(Ich)-komme spät für den Verkehr.
+g090	Präpositionen – por × para (Frist)	Ich brauche es bis Montag.	Lo necesito para el lunes.	Es (ich)-brauche für den Montag.
+g091	Präpositionen – por (durch, Dauer)	Wir gehen eine Stunde lang durch den Park.	Caminamos por el parque por una hora.	(Wir)-gehen durch den Park für eine.f Stunde.
+g092	Präpositionen – a (Richtung)	Ich fahre nach Madrid.	Voy a Madrid.	(Ich)-gehe zu Madrid.
+g093	Präpositionen – en	Ich wohne in Spanien.	Vivo en España.	(Ich)-wohne in Spanien.
+g094	Präpositionen – con + mí/ti	Willst du mit mir kommen?	¿Quieres venir conmigo?	¿(Du)-willst.ie kommen mit-mir?
+g095	Verb + Infinitiv	Ich lese gern.	Me gusta leer.	Mir gefällt lesen.
+g096	Verb + a + Infinitiv	Ich lerne schwimmen.	Aprendo a nadar.	(Ich)-lerne zu schwimmen.
+g097	Verb + de + Infinitiv	Ich habe aufgehört zu rauchen.	He dejado de fumar.	(Ich)-habe gelassen.pp von rauchen.
+g098	Tener que × hay que	Ich muss gehen und man muss arbeiten.	Tengo que irme y hay que trabajar.	(Ich)-habe dass gehen-mich und da-hat dass arbeiten.
+g099	Poder	Darf ich hereinkommen?	¿Puedo entrar?	¿(Ich)-kann.ue eintreten?
+g100	Saber × conocer	Ich kenne Madrid, aber ich weiß nicht, wo er wohnt.	Conozco Madrid, pero no sé dónde vive.	(Ich)-kenne Madrid, aber nicht (ich)-weiß wo (er)-wohnt.
+g101	Gustar – Singular	Die Pizza schmeckt mir.	Me gusta la pizza.	Mir gefällt die Pizza.
+g102	Gustar – Plural	Ich mag Katzen.	Me gustan los gatos.	Mir gefallen die.pl Katzen.
+g103	Gustar – mit Namen	Marco trinkt gern Kaffee.	A Marco le gusta el café.	Zu Marco ihm gefällt der Kaffee.
+g104	Gustar – Betonung	Mir gefällt es, aber dir nicht.	A mí me gusta, pero a ti no.	Zu mir mir gefällt, aber zu dir nicht.
+g105	Doler	Mir tut der Kopf weh.	Me duele la cabeza.	Mir schmerzt.ue der Kopf.
+g106	Encantar, interesar	Dieser Film begeistert mich und interessiert mich.	Me encanta esta película y me interesa.	Mir (es)-verzaubert diese.f Film und mir (es)-interessiert.
+g107	Echar de menos	Ich vermisse dich.	Te echo de menos.	Dich (ich)-werfe von weniger.
+g108	Desde hace – Präsens	Ich wohne seit fünf Jahren hier.	Vivo aquí desde hace cinco años.	(Ich)-wohne hier seit macht fünf Jahre.
+g109	Hace … que	Ich lerne seit zwei Jahren Spanisch.	Hace dos años que estudio español.	Macht zwei Jahre dass (ich)-lerne Spanisch.
+g110	Llevar + Gerundium	Ich warte schon seit einer Stunde.	Llevo una hora esperando.	(Ich)-trage eine.f Stunde wartend.
+g111	Hace – vor (zeitlich)	Ich bin vor zwei Tagen angekommen.	Llegué hace dos días.	(Ich)-kam.pret macht zwei Tage.
+g112	Tener – Alter	Ich bin zwanzig Jahre alt.	Tengo veinte años.	(Ich)-habe zwanzig Jahre.
+g113	Tener – Empfindungen	Ich habe Hunger und mir ist kalt.	Tengo hambre y tengo frío.	(Ich)-habe Hunger und (ich)-habe Kälte.
+g114	Wetter (hacer)	Heute ist das Wetter schön.	Hoy hace buen tiempo.	Heute (es)-macht gut.m Wetter.
+g115	Wetter – unpersönliche Verben	Es regnet und schneit.	Llueve y nieva.	(Es)-regnet.ue und (es)-schneit.
+g116	Uhrzeit	Es ist halb vier.	Son las tres y media.	(Sie)-sind.ser die.f.pl drei und halb.
+g117	Datum	Heute ist der erste Mai.	Hoy es el uno de mayo.	Heute ist.ser der eins von Mai.
+g118	Komparativ – más … que	Sie ist größer als ich.	Ella es más alta que yo.	Sie ist.ser mehr groß.f als ich.
+g119	Komparativ – unregelmäßig	Dieser Wein ist besser und er singt besser.	Este vino es mejor y él canta mejor.	Dieser Wein ist.ser besser und er singt besser.
+g120	Superlativ	Es ist die schönste Stadt Spaniens.	Es la ciudad más bonita de España.	(Es)-ist.ser die.f Stadt mehr schön.f von Spanien.
+g121	Absoluter Superlativ (-ísimo)	Der Film ist wunderschön.	La película es hermosísima.	Der Film ist.ser schönst-ísima.
+g122	Gleichheit – tan … como	Er ist so groß wie sein Vater.	Es tan alto como su padre.	(Er)-ist.ser so groß wie sein Vater.
+g123	Adverbien auf -mente (nur das letzte)	Er spricht langsam und deutlich.	Habla lenta y claramente.	(Er)-spricht langsam und deutlich-mente.
+g124	Relativsatz – que	Der Mann, der hier wohnt, ist Arzt.	El hombre que vive aquí es médico.	Der Mann der wohnt hier ist.ser Arzt.
+g125	Relativsatz – de quien	Der Freund, von dem ich spreche, ist Spanier.	El amigo de quien hablo es español.	Der Freund von wem (ich)-spreche ist.ser spanisch.
+g126	Subjuntivo – querer que	Ich will, dass du kommst.	Quiero que vengas.	(Ich)-will dass (du)-kommst.subj.
+g127	Subjuntivo – es necesario que	Ich muss nach Hause zurückkehren.	Es necesario que vuelva a casa.	(Es)-ist.ser nötig dass (ich)-zurückkehre.subj zu Hause.
+g128	Subjuntivo – espero que	Ich hoffe, dass es dir gut geht.	Espero que estés bien.	(Ich)-hoffe dass (du)-seist.subj.estar gut.
+g129	Subjuntivo – ojalá	Hoffentlich regnet es nicht!	¡Ojalá no llueva!	Hoffentlich nicht (es)-regne.subj!
+g130	Subjuntivo – cuando (Zukunft)	Wenn ich ankomme, rufe ich dich an.	Cuando llegue, te llamaré.	Wenn (ich)-ankomme.subj, dich (ich)-rufe-an.fut.
+g131	Subjuntivo – aunque	Auch wenn es regnet, gehen wir aus.	Aunque llueva, saldremos.	Obwohl (es)-regne.subj, (wir)-gehen-aus.fut.
+g132	Subjuntivo – antes de que	Ich gehe, bevor er ankommt.	Me voy antes de que llegue.	Mich (ich)-gehe vor von dass (er)-ankomme.subj.
+g133	Passiv – ser + Partizip	Das Haus wurde 1900 gebaut.	La casa fue construida en 1900.	Das Haus wurde.ser.pret gebaut.pp.f in 1900.
+g134	Passiv – se	Hier spricht man Spanisch.	Aquí se habla español.	Hier sich spricht Spanisch.
+g135	Unpersönliches se	In Spanien isst man gut.	En España se come bien.	In Spanien sich isst gut.
+g136	Zufälliges se	Mir sind die Schlüssel heruntergefallen.	Se me cayeron las llaves.	Sich mir fielen.pret die.f.pl Schlüssel.
+g137	Konjunktion – porque	Ich bleibe, weil ich müde bin.	Me quedo porque estoy cansado.	Mich (ich)-bleibe weil (ich)-bin.estar müde.m.
+g138	Indirekte Rede	Er sagt, dass er kommt.	Dice que viene.	(Er)-sagt dass (er)-kommt.
+g139	Gerundium	Ich höre Musik beim Arbeiten.	Escucho música trabajando.	(Ich)-höre Musik arbeitend.

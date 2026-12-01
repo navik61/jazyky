@@ -243,7 +243,7 @@ sentence in the target language.
 | `neznama/<yours>-<target>.txt` | saved unknown words (generated, not in git); for word order `<yours>-<target>-sl.txt` |
 | `prehledy/<code>.md` | grammar overview of a language by chapter (`gr`; in Czech: `de`, `en`, `fr`, `it`, `es`, `ru`) |
 | `slovicka-gramatika.sh` | starts the overview reader (`gr`) |
-| `slovosled/<target>-<source>.tsv` | word-order sentences (`--sl`): sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
+| `slovosled/<target>-<source>.tsv` | word-order sentences (`--sl`): sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`) |
 | `generuj-claude.py` | fills in words and sentences via the Claude Batch API |
 | `nainstaluj-spoustece.sh` | creates application-menu entries (`.desktop`, translated) |
 | `nastroje/texty-rozhrani.py` | source of the interface texts in all languages |
@@ -291,6 +291,7 @@ and in `nastroje/texty-rozhrani.py` (a new column of texts).
 
 ```bash
 jaz sl              # target chosen from your language (cs → English)
+jaz sl --z de       # native German → Czech, English, French, Italian, Spanish or Russian
 jaz sl --z en       # native English → Czech, German, French, Italian, Spanish or Russian
 jaz sl --neznama    # only saved unknown forms
 ```
@@ -340,9 +341,12 @@ position, separable/reflexive verbs, subordinate clauses, Perfekt/Präteritum,
 modals, cases and case-governing prepositions, adjective endings, Konjunktiv
 I/II, passive…), `en-cs.tsv` has 100 English sentences (tenses, passive, modals,
 conditionals, reported speech, questions, gerund vs. infinitive, comparison,
-relative clauses…), `cs-en.tsv` has 68 Czech ones (tenses, aspect, conditional,
+relative clauses…), `cs-en.tsv` has 106 Czech ones (tenses, aspect, conditional,
 imperative, reflexives, verbs of motion, **all seven cases**, numerals,
-agreement, subordinate clauses…). To add another language create
+agreement, subordinate clauses…). For German speakers there are
+`en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv` and
+`cs-de.tsv` (103–146 sentences each, German labels and word-by-word German
+gloss). To add another language create
 `slovosled/<target>-<source>.tsv` with the same columns – `--sl` finds it
 automatically.
 

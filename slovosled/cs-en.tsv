@@ -67,3 +67,41 @@ c065	Čas na hodinách	It is half past three.	Je půl čtvrté.	(It)-is half fou
 c066	Věk – dativ	I am thirty years old.	Je mi třicet let.	Is me.dat thirty years.gen.pl.
 c067	Datum – genitiv	Today is the fifth of May.	Dnes je pátého května.	Today is fifth.gen May.gen.
 c068	Dny v týdnu – v + akuzativ	On Monday I work.	V pondělí pracuju.	On Monday.acc (I)-work.
+c069	Nepravidelné sloveso – být (my)	We are in Brno.	Jsme v Brně.	(We)-are in Brno.loc.
+c070	Nepravidelné sloveso – být (oni), zápor	They are not at home.	Nejsou doma.	(They)-not-are at-home.
+c071	Nepravidelné sloveso – mít	She has a sister.	Má sestru.	(She)-has sister.acc.
+c072	Nepravidelné sloveso – jít (oni)	They are going home.	Jdou domů.	(They)-go homewards.
+c073	Nepravidelné sloveso – jíst	What are you eating?	Co jíš?	What.acc (you)-eat?
+c074	Nepravidelné sloveso – moct (zápor)	He cannot come.	Nemůže přijít.	(He)-not-can come.pf.
+c075	Slovesa pohybu – jet (dopravním prostředkem)	We are going to Prague by car.	Jedeme do Prahy autem.	(We)-ride into Prague.gen car.ins.
+c076	Slovesa pohybu – předpona při-	When will you arrive?	Kdy přijdeš?	When (you)-will-come.pf?
+c077	Slovesa pohybu – předpona ode-, před + instrumentál	She left an hour ago.	Odešla před hodinou.	Away-went.pf.f before hour.ins.
+c078	Číslovky 2–4 – ženský rod	Two cats are sleeping.	Dvě kočky spí.	Two.f cat.nom.pl sleep.
+c079	Číslovky – instrumentál	I live with three friends.	Bydlím se třemi kamarády.	(I)-live with three.ins friend.ins.pl.
+c080	Číslovky 20 a více – genitiv množný (cena)	It costs twenty crowns.	Stojí to dvacet korun.	Costs it twenty crown.gen.pl.
+c081	Datum – pořadová číslovka v genitivu	My birthday is on the third of June.	Mám narozeniny třetího června.	(I)-have birthday third.gen June.gen.
+c082	Čas – v + hodina	The film starts at eight o'clock.	Film začíná v osm hodin.	Film.nom begins at eight hours.gen.pl.
+c083	Trpný rod – příčestí středního rodu	The window was opened.	Okno bylo otevřeno.	Window.nom was opened.n.
+c084	Trpný rod – původce v instrumentálu	The book was written by a friend.	Kniha byla napsána přítelem.	Book.nom was written.f friend.ins.
+c085	Přídavné jméno z příčestí – přítomné (-cí)	A sleeping child.	Spící dítě.	Sleeping.n child.
+c086	Přídavné jméno z příčestí – trpné (-ný)	The shop is closed.	Obchod je zavřený.	Shop.nom is closed.m.
+c087	Vztažná věta – který (nominativ)	The man who lives here is my uncle.	Muž, který tady bydlí, je můj strýc.	Man.nom, who.nom here lives, is my uncle.nom.
+c088	Vztažná věta – který (akuzativ)	The book that I am reading is good.	Kniha, kterou čtu, je dobrá.	Book.nom, which.f.acc (I)-read, is good.f.
+c089	Vztažná věta – co	Tell me what you know.	Řekni mi, co víš.	Tell.imp me.dat, what.acc (you)-know.
+c090	Vztažná věta – kde	The town where I live is small.	Město, kde bydlím, je malé.	Town.nom, where (I)-live, is small.n.
+c091	Nepravidelný komparativ – starý	My brother is older than me.	Můj bratr je starší než já.	My brother.nom is older than I.nom.
+c092	Nepravidelný komparativ – hodně	He has more money than I.	Má víc peněz než já.	(He)-has more money.gen.pl than I.nom.
+c093	Nepravidelný komparativ – špatný	The weather is worse today.	Dnes je počasí horší.	Today is weather.nom worse.
+c094	Nepravidelný superlativ – dobrý	This is the best restaurant.	To je nejlepší restaurace.	This is best restaurant.nom.
+c095	Předložka u + genitiv	I am at my grandmother's.	Jsem u babičky.	(I)-am at grandmother.gen.
+c096	Předložka od + genitiv	This is a letter from my father.	To je dopis od otce.	This is letter.nom from father.gen.
+c097	Předložka za + akuzativ – čas	I will come in an hour.	Přijdu za hodinu.	(I)-will-come.pf behind hour.acc.
+c098	Předložka na + lokál	The book is on the table.	Kniha je na stole.	Book.nom is on table.loc.
+c099	Zvratné si – části těla	I am washing my hands.	Myju si ruce.	(I)-wash self.dat hands.acc.
+c100	Zvratné se – oblékání	I am getting dressed.	Oblékám se.	(I)-dress self.acc.
+c101	Zápor – žádný	I have no time.	Nemám žádný čas.	(I)-not-have no time.acc.
+c102	Zápor – nikdy, nikam	I never go anywhere.	Nikdy nikam nechodím.	Never nowhere (I)-not-go.habitually.
+c103	Modální sloveso – umět	I can swim.	Umím plavat.	(I)-know-how swim.
+c104	Modální sloveso – mít (doporučení)	You should rest.	Měl bys odpočívat.	Had.m (you)-would rest.
+c105	Vedlejší věta – protože	I am staying at home because I am ill.	Zůstávám doma, protože jsem nemocný.	(I)-stay at-home, because (I)-am ill.m.
+c106	Vedlejší věta – když	When it rains, I stay at home.	Když prší, zůstávám doma.	When (it)-rains, (I)-stay at-home.

@@ -1,0 +1,113 @@
+id	tvar	de	cs	doslovne
+g001	Präsens – 1. Person	Ich arbeite in einer Bank.	Pracuju v bance.	(ich)-arbeite in Bank.loc.
+g002	Präsens – 3. Person	Sie wohnt in Prag.	Bydlí v Praze.	(sie)-wohnt in Prag.loc.
+g003	Präsens – Verneinung ne-	Ich verstehe nicht.	Nerozumím.	(ich)-nicht-verstehe.
+g004	Präsens – Frage durch Intonation	Sprichst du Tschechisch?	Mluvíš česky?	(du)-sprichst tschechisch?
+g005	Präsens – Verben auf -ovat	Wir kaufen Brot.	Kupujeme chleba.	(wir)-kaufen Brot.acc.
+g006	Vergangenheit (minulý čas) – männlich	Gestern war ich zu Hause. (Mann)	Včera jsem byl doma.	Gestern (ich)-bin war.m zu-Hause.
+g007	Vergangenheit – weiblich	Gestern war ich zu Hause. (Frau)	Včera jsem byla doma.	Gestern (ich)-bin war.f zu-Hause.
+g008	Vergangenheit – Plural	Wir haben ein Auto gekauft.	Koupili jsme auto.	Gekauft.pl (wir)-sind Auto.acc.
+g009	Vergangenheit – 3. Person ohne Hilfsverb	Er hat das Buch gelesen.	Přečetl tu knihu.	(er)-las.pf jenes Buch.acc.
+g010	Vergangenheit – Frage	Hast du das gewusst?	Věděl jsi to?	Wusste.m (du)-bist das.acc?
+g011	Futur – unvollendeter Aspekt	Morgen werde ich zu Hause arbeiten.	Zítra budu pracovat doma.	Morgen (ich)-werde arbeiten zu-Hause.
+g012	Futur – vollendeter Aspekt (Präsensform = Zukunft)	Ich rufe dich morgen an.	Zavolám ti zítra.	(ich)-werde-anrufen.pf dir.dat morgen.
+g013	Futur – Dauer	Wir werden lange warten.	Budeme dlouho čekat.	(wir)-werden lange warten.impf.
+g014	Konditional (podmiňovací způsob)	Ich hätte gern einen Kaffee.	Dal bych si kávu.	(ich)-würde geben.pf mir.dat Kaffee.acc.
+g015	Konditional – kdyby	Wenn ich Zeit hätte, würde ich kommen.	Kdybych měl čas, přišel bych.	Wenn-(ich)-würde hatte Zeit.acc, kam.pf (ich)-würde.
+g016	Konditional – Wunsch	Ich würde gern schlafen.	Rád bych spal.	Gern (ich)-würde schliefe.
+g017	Vergangenheitskonditional (minulý kondicionál)	Wenn ich es gewusst hätte, hätte ich angerufen.	Kdybych to byl věděl, byl bych zavolal.	Wenn-(ich)-würde es.acc gewesen gewusst, gewesen (ich)-würde angerufen.
+g018	Imperativ – Du-Form	Warte hier!	Počkej tady!	Warte.imp.pf hier!
+g019	Imperativ – Sie-Form und Plural	Kommen Sie bitte herein.	Pojďte dál, prosím.	Geht.imp.pl weiter, bitte.
+g020	Imperativ – Verneinung	Mach dir keine Sorgen!	Neboj se!	Nicht-fürchte.imp dich.acc!
+g021	Imperativ – 1. Person Plural	Gehen wir nach Hause!	Pojďme domů!	Gehen.imp.pl-wir nach-Hause!
+g022	Reflexive Verben – se	Ich lerne heute Tschechisch.	Dnes se učím česky.	Heute sich.acc (ich)-lehre tschechisch.
+g023	Reflexive Verben – si (Dativ)	Ich kaufe mir ein neues Handy.	Kupuju si nový telefon.	(ich)-kaufe mir.dat neues Handy.acc.
+g024	Reflexive Verben – Begrüßung	Wie geht es dir?	Jak se máš?	Wie sich.acc (du)-hast?
+g025	Reflexive Verben – 3. Person	Er wäscht sich jeden Morgen.	Každé ráno se myje.	Jeder.acc Morgen.acc sich.acc (er)-wäscht.
+g026	Aspekt unvollendet – Verlauf	Ich habe einen Brief geschrieben. (war am Schreiben)	Psal jsem dopis.	Schrieb.impf (ich)-bin Brief.acc.
+g027	Aspekt vollendet – abgeschlossen	Ich habe den Brief geschrieben. (fertig)	Napsal jsem ten dopis.	Schrieb.pf (ich)-bin diesen Brief.acc.
+g028	Aspekt – Wiederholung (unvollendet)	Ich habe oft Briefe geschrieben.	Často jsem psal dopisy.	Oft (ich)-bin schrieb.impf Briefe.acc.pl.
+g029	Aspekt – Imperativ (vollendet)	Schreib mir bald!	Napiš mi brzy!	Schreib.pf.imp mir.dat bald!
+g030	Aspekt – Verneinung (unvollendet)	Rauch nicht so viel!	Nekuř tolik!	Nicht-rauche.impf.imp so-viel!
+g031	Bewegungsverben – bestimmt (jdu)	Ich gehe gerade zur Schule.	Jdu do školy.	(ich)-gehe.det in Schule.gen.
+g032	Bewegungsverben – unbestimmt (chodím)	Ich gehe jeden Tag zur Schule.	Chodím do školy každý den.	(ich)-gehe.indet in Schule.gen jeder.acc Tag.acc.
+g033	Bewegungsverben – Fahrzeug (jedu)	Ich fahre mit dem Zug nach Brünn.	Jedu vlakem do Brna.	(ich)-fahre.det Zug.ins in Brünn.gen.
+g034	Bewegungsverben – Vergangenheit (byl × šel)	Ich war im Kino.	Byl jsem v kině.	War.m (ich)-bin in Kino.loc.
+g035	Bewegungsverben – Präfix (přijít)	Er ist um acht Uhr gekommen.	Přišel v osm hodin.	(er)-kam.pf in acht Stunde.gen.pl.
+g036	Modalverb – müssen	Ich muss gehen.	Musím jít.	(ich)-muss gehen.
+g037	Modalverb – können	Darf ich hereinkommen?	Můžu vstoupit?	(ich)-kann eintreten.pf?
+g038	Modalverb – wollen	Ich will schlafen.	Chci spát.	(ich)-will schlafen.
+g039	Modalverb – dürfen (Verbot)	Hier darfst du nicht rauchen.	Tady nesmíš kouřit.	Hier (du)-nicht-darfst rauchen.
+g040	Modalverb – sollen	Du solltest mehr schlafen.	Měl bys víc spát.	Hatte.m (du)-würdest mehr schlafen.
+g041	Dativ der Gefühle – je mi	Mir ist kalt.	Je mi zima.	Ist mir.dat kalt.
+g042	Dativ – gefallen	Dieser Film gefällt mir.	Ten film se mi líbí.	Dieser Film.nom sich mir.dat gefällt.
+g043	Dativ – fehlen	Du fehlst mir.	Chybíš mi.	(du)-fehlst mir.dat.
+g044	Dativ – Wunsch (chce se mi)	Ich habe Lust zu schlafen.	Chce se mi spát.	Will sich mir.dat schlafen.
+g045	Unpersönlich – Wetter	Es regnet.	Prší.	(es)-regnet.
+g046	Unpersönlich – es ist möglich	Man kann hier parken.	Tady se dá parkovat.	Hier sich gibt parken.
+g047	Doppelte Verneinung	Niemand weiß etwas.	Nikdo nic neví.	Niemand nichts nicht-weiß.
+g048	Doppelte Verneinung – nikdy	Ich war nie in Italien.	Nikdy jsem nebyl v Itálii.	Nie (ich)-bin nicht-war.m in Italien.loc.
+g049	Doppelte Verneinung – nikam	Ich gehe nirgendwohin.	Nikam nejdu.	Nirgendwohin (ich)-nicht-gehe.
+g050	Passiv	Das Haus wurde 1990 gebaut.	Dům byl postaven v roce 1990.	Haus.nom war gebaut in Jahr.loc 1990.
+g051	Reflexives Passiv	Hier spricht man Tschechisch.	Tady se mluví česky.	Hier sich spricht tschechisch.
+g052	Nominativ (1. Fall)	Das ist mein Freund.	To je můj kamarád.	Das ist mein Freund.nom.
+g053	Nominativ – Prädikat	Peter ist Lehrer.	Petr je učitel.	Peter.nom ist Lehrer.nom.
+g054	Genitiv (2. Fall) – bez	Kaffee ohne Milch.	Káva bez mléka.	Kaffee ohne Milch.gen.
+g055	Genitiv – Menge	Ich hätte gern ein Glas Wasser.	Dal bych si sklenici vody.	(ich)-würde geben.pf mir.dat Glas.acc Wasser.gen.
+g056	Genitiv – Besitz	Das ist das Auto meines Bruders.	To je auto mého bratra.	Das ist Auto.nom meines.gen Bruder.gen.
+g057	Genitiv – z / do / od	Ich komme aus Prag.	Jsem z Prahy.	(ich)-bin aus Prag.gen.
+g058	Genitiv – Verneinung des Besitzes	Ich habe keine Zeit.	Nemám čas.	(ich)-nicht-habe Zeit.acc.
+g059	Genitiv – nach Zahl	Ich habe fünf Euro.	Mám pět eur.	(ich)-habe fünf Euro.gen.pl.
+g060	Dativ (3. Fall) – komu	Ich gebe meinem Bruder das Buch.	Dávám knihu bratrovi.	(ich)-gebe Buch.acc Bruder.dat.
+g061	Dativ – k	Ich gehe zum Arzt.	Jdu k doktorovi.	(ich)-gehe zu Arzt.dat.
+g062	Dativ – díky	Dank dir habe ich es geschafft.	Díky tobě jsem to zvládl.	Dank dir.dat (ich)-bin es.acc geschafft.
+g063	Akkusativ (4. Fall) – belebt	Ich sehe einen Hund.	Vidím psa.	(ich)-sehe Hund.acc.
+g064	Akkusativ – unbelebt	Ich lese ein Buch.	Čtu knihu.	(ich)-lese Buch.acc.
+g065	Akkusativ – na / pro	Ich warte auf den Bus.	Čekám na autobus.	(ich)-warte auf Bus.acc.
+g066	Akkusativ – Zeit	Er schläft den ganzen Tag.	Spí celý den.	(er)-schläft ganzen.acc Tag.acc.
+g067	Vokativ (5. Fall) – Anrede	Peter, komm her!	Petře, pojď sem!	Peter.voc, komm.imp her!
+g068	Vokativ – Herr	Guten Tag, Herr Novák.	Dobrý den, pane Nováku.	Guter Tag, Herr.voc Novák.voc.
+g069	Vokativ – Frau	Guten Tag, Frau Nováková.	Dobrý den, paní Nováková.	Guter Tag, Frau.voc Nováková.voc.
+g070	Lokativ (6. Fall) – v / na	Ich wohne in Prag.	Bydlím v Praze.	(ich)-wohne in Prag.loc.
+g071	Lokativ – o	Wir sprechen über die Arbeit.	Mluvíme o práci.	(wir)-sprechen über Arbeit.loc.
+g072	Lokativ – na	Das Buch liegt auf dem Tisch.	Kniha leží na stole.	Buch.nom liegt auf Tisch.loc.
+g073	Instrumental (7. Fall) – s	Ich gehe mit einem Freund ins Kino.	Jdu s kamarádem do kina.	(ich)-gehe mit Freund.ins in Kino.gen.
+g074	Instrumental – sein als	Er will Arzt werden.	Chce být doktorem.	(er)-will sein Arzt.ins.
+g075	Instrumental – Mittel	Ich fahre mit dem Zug.	Jezdím vlakem.	(ich)-fahre Zug.ins.
+g076	Instrumental – před / za / nad	Das Auto steht vor dem Haus.	Auto stojí před domem.	Auto.nom steht vor Haus.ins.
+g077	Zahlen 2–4	Ich habe zwei Brüder.	Mám dva bratry.	(ich)-habe zwei Bruder.acc.pl.
+g078	Zahlen ab 5 – Genitiv Plural	Im Zimmer sind fünf Leute.	V pokoji je pět lidí.	In Zimmer.loc ist fünf Leute.gen.pl.
+g079	Zahl eins – Geschlecht	Ich habe einen Bruder und eine Schwester.	Mám jednoho bratra a jednu sestru.	(ich)-habe einen.acc Bruder.acc und eine.acc Schwester.acc.
+g080	Zahlen – zwei (Geschlecht)	Ich habe zwei Schwestern und zwei Brüder.	Mám dvě sestry a dva bratry.	(ich)-habe zwei.f Schwester.acc.pl und zwei.m Bruder.acc.pl.
+g081	Adjektive – Geschlechtskongruenz	Ein guter Film, ein gutes Buch, eine gute Stadt.	Dobrý film, dobrá kniha, dobré město.	Guter.m Film, gute.f Buch, gutes.n Stadt.
+g082	Adjektive – Plural	Das sind schöne Städte.	To jsou krásná města.	Das sind schöne.n.pl Städte.pl.
+g083	Komparativ	Dieser Film ist besser als jenes Buch.	Tento film je lepší než ta kniha.	Dieser Film.nom ist besser als jenes Buch.nom.
+g084	Komparativ – unregelmäßig	Mein Bruder ist älter als ich.	Můj bratr je starší než já.	Mein Bruder.nom ist älter als ich.nom.
+g085	Superlativ	Das ist die schönste Stadt.	To je nejkrásnější město.	Das ist schönste Stadt.
+g086	Superlativ – von allen	Er ist der beste von allen.	On je nejlepší ze všech.	Er ist beste aus allen.gen.
+g087	Reflexives Possessivpronomen – svůj	Ich nehme mein Buch.	Beru svou knihu.	(ich)-nehme eigene.reflexiv Buch.acc.
+g088	Nebensatz – dass	Er hat gesagt, dass er kommt.	Řekl, že přijde.	(er)-sagte.pf, dass (er)-wird-kommen.pf.
+g089	Nebensatz – aby	Ich will, dass du kommst.	Chci, abys přišel.	(ich)-will, damit-(du)-würdest kamst.pf.
+g090	Nebensatz – ob	Ich weiß nicht, ob er zu Hause ist.	Nevím, jestli je doma.	(ich)-nicht-weiß, ob (er)-ist zu-Hause.
+g091	Nebensatz – protože	Ich bleibe zu Hause, weil ich krank bin.	Zůstanu doma, protože jsem nemocný.	(ich)-bleibe.pf zu-Hause, weil (ich)-bin krank.
+g092	Nebensatz – když	Wenn es regnet, bleiben wir zu Hause.	Když prší, zůstaneme doma.	Wenn (es)-regnet, (wir)-bleiben.pf zu-Hause.
+g093	Fragewörter und sich	Warum lachst du?	Proč se směješ?	Warum sich.acc (du)-lachst?
+g094	Unpersönlich – Zeit	Es ist schon spät.	Už je pozdě.	(es)-ist schon spät.
+g095	Gernhaben – mít rád	Ich mag Kaffee.	Mám rád kávu.	(ich)-habe gern Kaffee.acc.
+g096	Gernhaben – Person	Ich habe dich gern.	Mám tě rád.	(ich)-habe dich.acc gern.
+g097	Alter – Dativ	Ich bin dreißig Jahre alt.	Je mi třicet let.	Ist mir.dat dreißig Jahre.gen.pl.
+g098	Alter – Frage	Wie alt bist du?	Kolik je ti let?	Wie-viel ist dir.dat Jahre.gen.pl?
+g099	Uhrzeit – halb	Es ist halb vier.	Je půl čtvrté.	(es)-ist halb vierte.
+g100	Uhrzeit – Viertel	Es ist Viertel nach fünf.	Je čtvrt na šest.	(es)-ist Viertel auf sechs.
+g101	Uhrzeit – um	Der Film beginnt um acht Uhr.	Film začíná v osm hodin.	Film.nom beginnt in acht Stunde.gen.pl.
+g102	Datum – Genitiv	Heute ist der fünfte Mai.	Dnes je pátého května.	Heute ist fünfte.gen Mai.gen.
+g103	Datum – Frage	Den Wievielten haben wir heute?	Kolikátého je dnes?	Wievielten.gen ist heute?
+g104	Wochentage – v + Akkusativ	Am Montag arbeite ich.	V pondělí pracuju.	In Montag.acc (ich)-arbeite.
+g105	Monate – v + Lokativ	Im Mai fahre ich nach Italien.	V květnu jedu do Itálie.	In Mai.loc (ich)-fahre in Italien.gen.
+g106	Hilfsverb – být als Kopula	Das Wetter ist heute schön.	Počasí je dnes hezké.	Wetter.nom ist heute schön.n.
+g107	Fragesatz – kdo / co	Wer ist das? Was ist das?	Kdo je to? Co je to?	Wer.nom ist das? Was.nom ist das?
+g108	Besitz – mít	Ich habe einen Hund.	Mám psa.	(ich)-habe Hund.acc.
+g109	Besitz – u (Genitiv)	Bei mir ist alles in Ordnung.	U mě je všechno v pořádku.	Bei mir.gen ist alles in Ordnung.loc.
+g110	Verneinung – Genitiv bei Objekt	Ich sehe niemanden.	Nikoho nevidím.	Niemanden.acc (ich)-nicht-sehe.
+g111	Konjunktion – a / ale	Ich möchte kommen, aber ich habe keine Zeit.	Chtěl bych přijít, ale nemám čas.	Wollte.m (ich)-würde kommen.pf, aber (ich)-nicht-habe Zeit.acc.
+g112	Höflichkeit – prosím / děkuji	Danke, bitte schön.	Děkuji, prosím.	(ich)-danke, bitte.

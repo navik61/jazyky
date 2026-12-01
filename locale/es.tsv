@@ -81,9 +81,9 @@ pomoc.neznama	Solo las palabras desconocidas guardadas
 pomoc.bez_frazi	No mostrar ni leer las frases de ejemplo
 pomoc.bez_sumu	Sin ruido de fondo suave (mantiene despierto el altavoz BT)
 pomoc.intro	Antes de practicar, %s s de imagen con música y luego %s s de pausa
-pomoc.sl	Orden de las palabras: frases con el orden de las palabras – tu idioma, idioma de destino, traducción palabra por palabra (para hablantes nativos de checo e inglés)
+pomoc.sl	Orden de las palabras: frases con el orden de las palabras – tu idioma, idioma de destino, traducción palabra por palabra (para hablantes nativos de checo, inglés y alemán)
 sl.nazev	Orden de las palabras
-sl.neni	El orden de las palabras aún no está disponible para tu idioma (%s) – solo para hablantes nativos de checo e inglés.
+sl.neni	El orden de las palabras aún no está disponible para tu idioma (%s) – solo para hablantes nativos de checo, inglés y alemán.
 pomoc.gr	Gramática: resumen gramatical del idioma de destino por capítulos (solo hablantes nativos de checo)
 gr.nazev	Gramática
 gr.neni	Los resúmenes de gramática solo existen por ahora en checo (tu lengua materna: %s).

@@ -1,0 +1,104 @@
+id	tvar	de	en	doslovne
+g001	Present Simple – Gewohnheit	Jeden Morgen trinke ich Kaffee.	I drink coffee every morning.	Ich trinken Kaffee jeder Morgen.
+g002	Present Simple – 3. Person (-s)	Meine Schwester arbeitet in einem Krankenhaus.	My sister works in a hospital.	Mein Schwester arbeiten-s in ein Krankenhaus.
+g003	Present Simple – allgemeine Wahrheit	Wasser kocht bei hundert Grad.	Water boils at one hundred degrees.	Wasser kochen-s bei einhundert Grad.
+g004	Present Simple – Verneinung (do not)	Ich mag keinen süßen Tee.	I do not like sweet tea.	Ich [do] nicht mögen süß Tee.
+g005	Present Simple – Verneinung (does not)	Er spricht kein Italienisch.	He does not speak Italian.	Er [does] nicht sprechen Italienisch.
+g006	Present Simple – Frage (do)	Wohnst du in der Nähe des Zentrums?	Do you live near the centre?	[Do] du wohnen nahe der Zentrum?
+g007	Present Simple – Frage (does)	Wann beginnt der Film?	When does the film start?	Wann [does] der Film beginnen?
+g008	Present Continuous – gerade jetzt	Ich koche gerade das Abendessen.	I am cooking dinner right now.	Ich bin kochend Abendessen genau jetzt.
+g009	Present Continuous – vorübergehend	Diese Woche wohne ich bei einem Freund.	I am staying with a friend this week.	Ich bin bleibend mit ein Freund diese Woche.
+g010	Present Continuous – geplante Zukunft	Morgen treffe ich Peter.	I am meeting Peter tomorrow.	Ich bin treffend Peter morgen.
+g011	Present Continuous – Frage	Was schaust du dir an?	What are you looking at?	Was sind du schauend an?
+g012	Past Simple – regelmäßiges Verb	Gestern haben wir Fußball gespielt.	We played football yesterday.	Wir spielte Fußball gestern.
+g013	Past Simple – unregelmäßiges Verb	Letzte Woche habe ich ein neues Auto gekauft.	I bought a new car last week.	Ich kaufte ein neu Auto letzte Woche.
+g014	Past Simple – Verneinung (did not)	Ich habe ihn gestern nicht gesehen.	I did not see him yesterday.	Ich [did] nicht sehen ihn gestern.
+g015	Past Simple – Frage (did)	Wohin bist du in den Urlaub gefahren?	Where did you go on holiday?	Wohin [did] du gehen auf Urlaub?
+g016	Past Continuous – unterbrochene Handlung	Ich habe gekocht, als du angerufen hast.	I was cooking when you called.	Ich war kochend als du anrief.
+g017	Past Continuous – gleichzeitige Handlungen	Während ich lernte, spielte mein Bruder Spiele.	While I was studying, my brother was playing games.	Während ich war lernend, mein Bruder war spielend Spiele.
+g018	Present Perfect – Erfahrung	Ich war schon einmal in London.	I have been to London.	Ich habe gewesen zu London.
+g019	Present Perfect – Ergebnis	Ich habe meine Schlüssel verloren.	I have lost my keys.	Ich habe verloren mein Schlüssel.
+g020	Present Perfect – seit/for	Ich wohne seit fünf Jahren hier.	I have lived here for five years.	Ich habe gelebt hier für fünf Jahre.
+g021	Present Perfect – seit/since	Ich kenne sie seit 2015.	I have known her since 2015.	Ich habe gekannt sie seit 2015.
+g022	Present Perfect – just	Wir sind gerade angekommen.	We have just arrived.	Wir haben gerade angekommen.
+g023	Present Perfect – yet	Ich habe noch nicht zu Mittag gegessen.	I have not had lunch yet.	Ich habe nicht gehabt Mittagessen noch.
+g024	Present Perfect Continuous – Regen	Es regnet schon den ganzen Morgen.	It has been raining all morning.	Es hat gewesen regnend ganz Morgen.
+g025	Present Perfect Continuous – Lernen	Ich lerne seit zwei Jahren Englisch.	I have been learning English for two years.	Ich habe gewesen lernend Englisch für zwei Jahre.
+g026	Past Perfect – frühere Handlung	Als ich ankam, hatte der Film schon begonnen.	When I arrived, the film had already started.	Als ich ankam, der Film hatte schon begonnen.
+g027	Past Perfect – Ursache	Er ist durchgefallen, weil er nicht gelernt hatte.	He failed because he had not studied.	Er scheiterte weil er hatte nicht gelernt.
+g028	Past Perfect Continuous	Er war müde, weil er den ganzen Tag gearbeitet hatte.	He was tired because he had been working all day.	Er war müde weil er hatte gewesen arbeitend ganz Tag.
+g029	Future – will (spontane Entscheidung)	Warte, ich helfe dir.	Wait, I will help you.	Warte, ich werde helfen dir.
+g030	Future – will (Vorhersage)	Morgen wird es regnen.	It will rain tomorrow.	Es werden regnen morgen.
+g031	Future – will (Verneinung)	Es wird nicht lange dauern.	It will not take long.	Es werden nicht dauern lang.
+g032	Future – going to (Absicht)	Nächstes Jahr werde ich Deutsch lernen.	I am going to learn German next year.	Ich bin gehend zu lernen Deutsch nächst Jahr.
+g033	Future – going to (Anzeichen)	Schau dir die Wolken an. Es wird regnen.	Look at those clouds. It is going to rain.	Schau an jene Wolken. Es ist gehend zu regnen.
+g034	Future Continuous	Morgen um acht schlafe ich.	I will be sleeping at eight tomorrow.	Ich werden sein schlafend um acht morgen.
+g035	Future Perfect	Bis Freitag habe ich es fertig.	I will have finished it by Friday.	Ich werden haben beendet es bis Freitag.
+g036	Future Perfect Continuous	Im Juni arbeite ich seit zehn Jahren in der Firma.	In June I will have been working at the company for ten years.	In Juni ich werden haben gewesen arbeitend bei der Firma für zehn Jahre.
+g037	Passive – Present Simple	In dieser Fabrik werden Autos hergestellt.	Cars are made in that factory.	Autos sind gemacht in jene Fabrik.
+g038	Passive – Past Simple	Die Brücke wurde 1900 gebaut.	The bridge was built in 1900.	Der Brücke war gebaut in 1900.
+g039	Passive – Present Perfect	Alle Karten sind schon verkauft worden.	All the tickets have already been sold.	Alle der Karten haben schon gewesen verkauft.
+g040	Passive – Future	Die Ergebnisse werden morgen bekannt gegeben.	The results will be announced tomorrow.	Der Ergebnisse werden sein bekannt-gegeben morgen.
+g041	Passive – mit Modalverb	Das muss bis Freitag erledigt sein.	This must be done by Friday.	Dies müssen sein getan bis Freitag.
+g042	Passive – Present Continuous	Die Straße wird gerade repariert.	The road is being repaired right now.	Der Straße ist seiend repariert genau jetzt.
+g043	Passive – Urheber (by)	Dieses Buch wurde von einem berühmten Autor geschrieben.	This book was written by a famous author.	Dieses Buch war geschrieben von ein berühmt Autor.
+g044	can – Fähigkeit	Ich kann schwimmen.	I can swim.	Ich können schwimmen.
+g045	could – Fähigkeit in der Vergangenheit	Als Kind konnte ich Klavier spielen.	I could play the piano when I was a child.	Ich konnte spielen der Klavier als ich war ein Kind.
+g046	could – höfliche Bitte	Könntest du mir helfen?	Could you help me?	Könnte du helfen mir?
+g047	may – Erlaubnis	Darf ich eine Frage stellen?	May I ask a question?	Dürfen ich stellen eine Frage?
+g048	might – Möglichkeit	Vielleicht rufe ich heute Abend an.	I might call tonight.	Ich könnte anrufen heute Abend.
+g049	must – Pflicht	Heute muss ich arbeiten.	I must work today.	Ich müssen arbeiten heute.
+g050	must not – Verbot	Hier darfst du nicht parken.	You must not park here.	Du müssen nicht parken hier.
+g051	have to – Notwendigkeit	Morgen muss ich früh aufstehen.	I have to get up early tomorrow.	Ich haben zu aufstehen früh morgen.
+g052	do not have to – nicht nötig	Du musst nicht warten.	You do not have to wait.	Du [do] nicht haben zu warten.
+g053	should – Rat	Du solltest mehr schlafen.	You should sleep more.	Du sollten schlafen mehr.
+g054	would like – höflicher Wunsch	Ich hätte gern einen Tee.	I would like some tea.	Ich würden mögen etwas Tee.
+g055	used to – frühere Gewohnheit	Früher habe ich Tennis gespielt.	I used to play tennis.	Ich pflegte zu spielen Tennis.
+g056	be able to – künftige Fähigkeit	Wirst du morgen kommen können?	Will you be able to come tomorrow?	Werden du sein fähig zu kommen morgen?
+g057	must have – Schluss auf Vergangenes	Er muss müde gewesen sein.	He must have been tired.	Er müssen haben gewesen müde.
+g058	should have – Vorwurf	Du hättest früher anrufen sollen.	You should have called earlier.	Du sollten haben angerufen früher.
+g059	might have – vielleicht geschehen	Vielleicht hat er einen Fehler gemacht.	He might have made a mistake.	Er könnten haben gemacht ein Fehler.
+g060	Conditional 0 – allgemeine Wahrheit	Wenn man Eis erhitzt, schmilzt es.	If you heat ice, it melts.	Wenn du erhitzen Eis, es schmelzen-s.
+g061	Conditional 1 – reale Zukunft	Wenn es regnet, bleiben wir zu Hause.	If it rains, we will stay at home.	Wenn es regnen-s, wir werden bleiben zu Hause.
+g062	Conditional 2 – irreale Gegenwart	Wenn ich mehr Geld hätte, würde ich ein Haus kaufen.	If I had more money, I would buy a house.	Wenn ich hatte mehr Geld, ich würden kaufen ein Haus.
+g063	Conditional 3 – irreale Vergangenheit	Wenn du rechtzeitig gekommen wärst, hättest du ihn gesehen.	If you had arrived on time, you would have seen him.	Wenn du hattest angekommen auf Zeit, du würden haben gesehen ihn.
+g064	Mixed conditional	Wenn ich gestern gelernt hätte, wüsste ich es heute.	If I had studied yesterday, I would know it today.	Wenn ich hatte gelernt gestern, ich würden wissen es heute.
+g065	wish – Wunsch (Gegenwart)	Ich wünschte, ich hätte mehr Zeit.	I wish I had more time.	Ich wünschen ich hatte mehr Zeit.
+g066	wish – Bedauern (Vergangenheit)	Ich wünschte, ich hätte angerufen.	I wish I had called.	Ich wünschen ich hatte angerufen.
+g067	unless – es sei denn	Wenn du nicht sofort anfängst, schaffst du es nicht.	Unless you start now, you will not make it.	Es sei denn du anfangen jetzt, du werden nicht schaffen es.
+g068	Reported speech – Aussage	Er sagte, er sei müde.	He said that he was tired.	Er sagte dass er war müde.
+g069	Reported speech – Frage	Sie fragte, wo ich wohne.	She asked where I lived.	Sie fragte wo ich lebte.
+g070	Reported speech – Aufforderung	Sie sagte mir, ich solle warten.	She told me to wait.	Sie sagte mir zu warten.
+g071	Frage nach dem Subjekt (ohne do)	Wer hat dir das gesagt?	Who told you that?	Wer sagte dir das?
+g072	Frage nach dem Objekt (did)	Wen hast du gestern gesehen?	Who did you see yesterday?	Wer [did] du sehen gestern?
+g073	Question tag	Es ist schwierig, nicht wahr?	It is difficult, isn't it?	Es ist schwierig, ist-nicht es?
+g074	Indirekte Frage	Weißt du, wo der Bahnhof ist?	Do you know where the station is?	[Do] du wissen wo der Bahnhof ist?
+g075	Never – Present Perfect	Ich war noch nie dort.	I have never been there.	Ich habe nie gewesen dort.
+g076	Imperative – Aufforderung	Bitte schließ die Tür.	Please close the door.	Bitte schließen die Tür.
+g077	Imperative – Verneinung	Fass das nicht an!	Do not touch that!	[Do] nicht anfassen das!
+g078	Let's – Vorschlag	Lass uns ins Kino gehen.	Let us go to the cinema.	Lass uns gehen zu der Kino.
+g079	Gerund nach Verb	Ich koche gern.	I enjoy cooking.	Ich genießen kochend.
+g080	Infinitiv nach Verb	Ich will schwimmen lernen.	I want to learn to swim.	Ich wollen zu lernen zu schwimmen.
+g081	Infinitiv des Zwecks	Ich ging in den Laden, um Brot zu kaufen.	I went to the shop to buy bread.	Ich ging zu der Laden zu kaufen Brot.
+g082	Gerund nach Präposition	Er ging, ohne etwas zu sagen.	He left without saying anything.	Er verließ ohne sagend irgendetwas.
+g083	Comparative – kurze Adjektive	Dieser Koffer ist schwerer als jener.	This suitcase is heavier than that one.	Dieser Koffer ist schwer-er als jener einer.
+g084	Comparative – lange Adjektive	Der Film ist interessanter als das Buch.	The film is more interesting than the book.	Der Film ist mehr interessant als das Buch.
+g085	Superlative	Das ist das beste Restaurant der Stadt.	It is the best restaurant in town.	Es ist das best Restaurant in Stadt.
+g086	as … as – Gleichheit	Er ist so groß wie sein Vater.	He is as tall as his father.	Er ist so groß wie sein Vater.
+g087	too – zu	Es ist zu teuer.	It is too expensive.	Es ist zu teuer.
+g088	enough – genug	Ich habe nicht genug Geld.	I do not have enough money.	Ich [do] nicht haben genug Geld.
+g089	Relativsatz – who	Der Mann, der dort steht, ist mein Lehrer.	The man who is standing there is my teacher.	Der Mann der ist stehend dort ist mein Lehrer.
+g090	Relativsatz – which	Das Buch, das ich lese, ist großartig.	The book which I am reading is great.	Das Buch das ich bin lesend ist großartig.
+g091	Besitz ('s)	Das ist das Auto meines Bruders.	It is my brother's car.	Es ist mein Bruder-'s Auto.
+g092	There is / there are	Im Zimmer stehen zwei Stühle.	There are two chairs in the room.	Dort sind zwei Stühle in das Zimmer.
+g093	some / any	Wir haben keine Milch.	We do not have any milk.	Wir [do] nicht haben irgendeine Milch.
+g094	many / much – Frage nach Anzahl	Wie viele Leute waren dort?	How many people were there?	Wie viele Leute waren dort?
+g095	Kausativ – have + Partizip	Ich habe mir die Haare schneiden lassen.	I had my hair cut.	Ich hatte mein Haare geschnitten.
+g096	be used to + Gerund	Ich bin es gewohnt, früh aufzustehen.	I am used to getting up early.	Ich bin gewohnt zu aufstehend früh.
+g097	Phrasal Verb	Mach bitte das Licht aus.	Please turn off the light.	Bitte drehen aus das Licht.
+g098	Zeitpräpositionen – on / at / in	Das Treffen ist am Montag um neun Uhr morgens.	The meeting is on Monday at nine in the morning.	Das Treffen ist an Montag um neun in der Morgen.
+g099	Häufigkeitsadverbien	Normalerweise gehe ich um elf ins Bett.	I usually go to bed at eleven.	Ich normalerweise gehen zu Bett um elf.
+g100	Adverbien – Stellung nach to be	Sie ist immer pünktlich.	She is always on time.	Sie ist immer auf Zeit.
+g101	Artikel – Plural ohne Artikel	Katzen mögen Milch.	Cats like milk.	Katzen mögen Milch.
+g102	Artikel – the bei Einmaligem	Die Sonne geht im Osten auf.	The sun rises in the east.	Die Sonne aufgehen-s in der Osten.
+g103	Zählbar / unzählbar – much	Wir haben nicht viel Zeit.	We do not have much time.	Wir [do] nicht haben viel Zeit.

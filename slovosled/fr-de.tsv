@@ -1,0 +1,147 @@
+id	tvar	de	fr	doslovne
+g001	Präsens – -er-Verben	Ich spreche Französisch mit meinen Freunden.	Je parle français avec mes amis.	Ich spreche Französisch mit meine.pl Freunde.
+g002	Präsens – keine Verlaufsform	Ich arbeite gerade.	Je travaille en ce moment.	Ich arbeite in diesem Moment.
+g003	Präsens – -ir-Verben	Wir hören um sechs Uhr auf.	Nous finissons à six heures.	Wir beenden um sechs Stunden.
+g004	Präsens – -re-Verben	Ich warte auf den Bus.	J'attends le bus.	Ich-erwarte der.m Bus.
+g005	Präsens – être	Sie ist sehr müde.	Elle est très fatiguée.	Sie ist sehr müde.f.
+g006	Präsens – avoir	Ich habe zwei Brüder.	J'ai deux frères.	Ich-habe zwei Brüder.
+g007	Präsens – aller	Wir gehen zum Markt.	Nous allons au marché.	Wir gehen zu-dem Markt.
+g008	Präsens – faire	Was machst du heute Abend?	Qu'est-ce que tu fais ce soir ?	Was ist-es dass du machst dieser.m Abend?
+g009	Präsens – vouloir, pouvoir	Ich will kommen, aber ich kann nicht.	Je veux venir, mais je ne peux pas.	Ich will kommen, aber ich nicht kann nicht.
+g010	Präsens – on (= wir)	Sonntags essen wir zu Hause.	On mange à la maison le dimanche.	Man isst zu der.f Haus der.m Sonntag.
+g011	Präsens – tu × vous	Entschuldigen Sie, mein Herr, sprechen Sie Englisch?	Excusez-moi, monsieur, vous parlez anglais ?	Entschuldigt-mich, Herr, ihr.formal sprecht Englisch?
+g012	Elision vor Vokal	Ich liebe die Stadt und kenne das Hotel.	J'aime la ville et je connais l'hôtel.	Ich-liebe die.f Stadt und ich kenne der.m-Hotel.
+g013	Bestimmter Artikel – Verallgemeinerung	Ich liebe Käse.	J'aime le fromage.	Ich-liebe der.m Käse.
+g014	Bestimmter Artikel – Verallgemeinerung	Kinder brauchen die Liebe ihrer Eltern.	Les enfants ont besoin de l'amour de leurs parents.	Die.pl Kinder haben Bedarf von der.m-Liebe von ihre.pl Eltern.
+g015	Unbestimmter Artikel	Sie hat einen Hund und zwei Katzen.	Elle a un chien et deux chats.	Sie hat ein.m Hund und zwei Katzen.
+g016	Teilungsartikel	Ich trinke Wasser.	Je bois de l'eau.	Ich trinke von der.f-Wasser.
+g017	Teilungsartikel	Wir essen Brot und Käse.	Nous mangeons du pain et du fromage.	Wir essen von-dem Brot und von-dem Käse.
+g018	Teilungsartikel nach Verneinung (de)	Ich habe kein Geld.	Je n'ai pas d'argent.	Ich nicht-habe nicht von-Geld.
+g019	Kontraktion à + le = au	Ich gehe ins Kino.	Je vais au cinéma.	Ich gehe zu-dem Kino.
+g020	Kontraktion de + le = du	Er kommt vom Markt zurück.	Il revient du marché.	Er kommt-zurück von-dem Markt.
+g021	Kontraktion de + les = des	Ich spreche über die Probleme der Kinder.	Je parle des problèmes des enfants.	Ich spreche von-den Probleme von-den Kinder.
+g022	Adjektiv – Angleichung im Geschlecht	Meine Schwester ist groß und mein Bruder ist groß.	Ma sœur est grande et mon frère est grand.	Meine.f Schwester ist groß.f und mein.m Bruder ist groß.m.
+g023	Adjektiv – Angleichung im Plural	Das sind große alte Häuser.	Ce sont de grandes maisons anciennes.	Dies sind von große.f.pl Häuser alte.f.pl.
+g024	Adjektiv – nach dem Substantiv	Ich suche ein schwarzes Auto.	Je cherche une voiture noire.	Ich suche eine.f Wagen schwarz.f.
+g025	Adjektiv – vor dem Substantiv	Das ist ein schönes altes Haus.	C'est une belle vieille maison.	Es-ist eine.f schöne.f alte.f Haus.
+g026	Adjektiv – Bedeutung ändert sich mit der Stellung	Mein ehemaliger Chef wohnt in einem alten Haus.	Mon ancien patron habite dans une maison ancienne.	Mein.m ehemaliger Chef wohnt in eine.f Haus alt.f.
+g027	Geschlecht – anders als im Deutschen	Der Mond ist heute schön.	La lune est belle aujourd'hui.	Die.f Mond ist schön.f heute.
+g028	Plural der Substantive	Die Tiere sind im Garten.	Les animaux sont dans le jardin.	Die.pl Tiere sind in der.m Garten.
+g029	Possessivum – richtet sich nach dem Besitz	Marie liebt ihren Vater und ihre Mutter.	Marie aime son père et sa mère.	Marie liebt sein/ihr.m Vater und sein/ihr.f Mutter.
+g030	Possessivum – sein oder ihr?	Paul ist mit seiner Schwester da, und Anna ist mit ihrem Bruder da.	Paul est avec sa sœur, et Anna est avec son frère.	Paul ist mit sein.f Schwester, und Anna ist mit ihr.m Bruder.
+g031	Possessivum – mon vor Vokal	Meine Freundin wohnt in Lyon.	Mon amie habite à Lyon.	Mein.m Freundin.f wohnt zu Lyon.
+g032	Kein Genitiv-s	Das ist Maries Buch.	C'est le livre de Marie.	Es-ist der.m Buch von Marie.
+g033	Demonstrativa – ce / cet / cette	Dieser Junge, dieses Hotel und diese Frau sind hier.	Ce garçon, cet hôtel et cette femme sont ici.	Dieser.m Junge, dieser.m Hotel und diese.f Frau sind hier.
+g034	C'est × il est	Das ist ein Arzt. Er ist müde.	C'est un médecin. Il est fatigué.	Es-ist ein Arzt. Er ist müde.
+g035	Verneinung – ne … pas	Ich mag den Kaffee nicht.	Je n'aime pas le café.	Ich nicht-liebe nicht der.m Kaffee.
+g036	Verneinung – ne … jamais	Er trinkt nie Wein.	Il ne boit jamais de vin.	Er nicht trinkt nie von Wein.
+g037	Verneinung – ne … rien	Ich sehe nichts.	Je ne vois rien.	Ich nicht sehe nichts.
+g038	Verneinung – ne … personne	Ich kenne hier niemanden.	Je ne connais personne ici.	Ich nicht kenne niemand hier.
+g039	Verneinung – ne … plus	Sie wohnt nicht mehr hier.	Elle n'habite plus ici.	Sie nicht-wohnt nicht-mehr hier.
+g040	Verneinung – ne … que	Ich habe nur zehn Euro.	Je n'ai que dix euros.	Ich nicht-habe nur zehn Euro.
+g041	Verneinung – ohne ne in der gesprochenen Sprache	Ich weiß nicht.	Je sais pas.	Ich weiß nicht.
+g042	Frage – Intonation	Du wohnst in Paris?	Tu habites à Paris ?	Du wohnst zu Paris?
+g043	Frage – est-ce que	Mögen Sie Musik?	Est-ce que vous aimez la musique ?	Ist-es dass ihr.formal liebt die.f Musik?
+g044	Frage – Inversion	Kommen Sie morgen?	Venez-vous demain ?	Kommt-ihr.formal morgen?
+g045	Frage – Fragewort + être	Wo ist der Bahnhof?	Où est la gare ?	Wo ist die.f Bahnhof?
+g046	Frage – Fragewort + Inversion	Warum lachen Sie?	Pourquoi riez-vous ?	Warum lacht-ihr.formal?
+g047	Frage – qu'est-ce que	Was willst du?	Qu'est-ce que tu veux ?	Was ist-es dass du willst?
+g048	Frage – quel	Welches Buch ziehst du vor?	Quel livre préfères-tu ?	Welches.m Buch bevorzugst-du?
+g049	Frage – Perfekt mit Inversion	Hast du schon gegessen?	As-tu déjà mangé ?	Hast-du schon gegessen.pp?
+g050	Frage – Uhrzeit	Wie spät ist es?	Quelle heure est-il ?	Welche.f Stunde ist-es?
+g051	Reflexives Verb	Ich stehe um sieben Uhr auf.	Je me lève à sept heures.	Ich mich hebe um sieben Stunden.
+g052	Reflexives Verb – Name	Ich heiße Paul.	Je m'appelle Paul.	Ich mich-rufe Paul.
+g053	Reflexives Verb – reziprok	Sie lieben sich.	Ils s'aiment.	Sie sich-lieben.
+g054	Reflexives Verb – Körperteile	Ich wasche mir die Hände.	Je me lave les mains.	Ich mich wasche die.pl Hände.
+g055	Passé composé – avoir	Gestern habe ich Brot gekauft.	Hier, j'ai acheté du pain.	Gestern, ich-habe gekauft.pp von-dem Brot.
+g056	Passé composé – avoir, unregelmäßiges Partizip	Ich habe diesen Film gesehen.	J'ai vu ce film.	Ich-habe gesehen.pp dieser.m Film.
+g057	Passé composé – être (Bewegung)	Gestern bin ich nach Paris gefahren.	Hier, je suis allé à Paris.	Gestern, ich bin gegangen.pp.m zu Paris.
+g058	Passé composé – être, Angleichung	Sie ist gestern angekommen.	Elle est arrivée hier.	Sie ist angekommen.pp.f gestern.
+g059	Passé composé – être, Angleichung im Plural	Meine Freundinnen sind spät nach Hause gekommen.	Mes amies sont rentrées tard.	Meine.pl Freundinnen sind zurückgekehrt.pp.f.pl spät.
+g060	Passé composé – reflexives Verb	Ich bin um sieben Uhr aufgestanden.	Je me suis levé à sept heures.	Ich mich bin gehoben.pp um sieben Stunden.
+g061	Passé composé – reflexiv, Angleichung	Sie ist spät aufgewacht.	Elle s'est réveillée tard.	Sie sich ist aufgewacht.pp.f spät.
+g062	Passé composé – bleiben	Ich bin zu Hause geblieben.	Je suis resté à la maison.	Ich bin geblieben.pp zu der.f Haus.
+g063	Passé composé – Angleichung an das Objekt	Die Schlüssel, die ich verloren habe, sind hier.	Les clés que j'ai perdues sont ici.	Die.pl Schlüssel die ich-habe verloren.pp.f.pl sind hier.
+g064	Passé composé – Verneinung	Ich habe noch nicht gegessen.	Je n'ai pas encore mangé.	Ich nicht-habe nicht noch gegessen.pp.
+g065	Passé composé – kein Präteritum	Ich habe 2010 in Lyon gewohnt.	J'ai habité à Lyon en 2010.	Ich-habe gewohnt.pp zu Lyon in 2010.
+g066	Passé composé – zwei Pronomen	Ich habe es ihm gegeben.	Je le lui ai donné.	Ich es ihm habe gegeben.pp.
+g067	Imparfait – Gewohnheit	Als ich klein war, spielte ich jeden Tag draußen.	Quand j'étais petit, je jouais dehors tous les jours.	Als ich-war.impf klein, ich spielte.impf draußen alle die.pl Tage.
+g068	Imparfait – Beschreibung	Es regnete und es war kalt.	Il pleuvait et il faisait froid.	Es regnete.impf und es machte.impf kalt.
+g069	Imparfait – être	Ich war zu Hause.	J'étais à la maison.	Ich-war.impf zu der.f Haus.
+g070	Imparfait × passé composé	Ich schlief, als du angerufen hast.	Je dormais quand tu as appelé.	Ich schlief.impf als du hast angerufen.pp.
+g071	Imparfait – „pflegte“	Wir fuhren jeden Sommer ans Meer.	Nous allions à la mer chaque été.	Wir gingen.impf zu der.f Meer jeder.m Sommer.
+g072	Plus-que-parfait	Ich hatte schon gegessen, als sie ankam.	J'avais déjà mangé quand elle est arrivée.	Ich-hatte.impf schon gegessen.pp als sie ist angekommen.pp.f.
+g073	Futur proche (aller + Infinitiv)	Ich werde ihn morgen anrufen.	Je vais l'appeler demain.	Ich gehe ihn-anrufen morgen.
+g074	Futur simple	Morgen werde ich zu Hause arbeiten.	Demain, je travaillerai à la maison.	Morgen, ich arbeite.fut zu der.f Haus.
+g075	Futur simple – unregelmäßig	Am Montag werden wir Zeit haben.	Nous aurons le temps lundi.	Wir haben.fut der.m Zeit Montag.
+g076	Futur simple – unregelmäßig (être, aller)	Sie wird da sein, und ich werde auch gehen.	Elle sera là et j'irai aussi.	Sie sein.fut da und ich-gehe.fut auch.
+g077	Futur simple – nach quand	Wenn ich ankomme, rufe ich dich an.	Quand j'arriverai, je t'appellerai.	Wenn ich-ankomme.fut, ich dich-rufe.fut.
+g078	Präsens nach si	Wenn es regnet, bleiben wir zu Hause.	S'il pleut, nous resterons à la maison.	Wenn-es regnet, wir bleiben.fut zu der.f Haus.
+g079	Conditionnel présent	Ich hätte gern einen Kaffee.	Je voudrais un café.	Ich wollen.cond ein.m Kaffee.
+g080	Conditionnel – si + Imparfait	Wenn ich Zeit hätte, würde ich reisen.	Si j'avais le temps, je voyagerais.	Wenn ich-hatte.impf der.m Zeit, ich reise.cond.
+g081	Conditionnel – höfliche Bitte	Könnten Sie mir bitte helfen?	Pourriez-vous m'aider, s'il vous plaît ?	Könnte.cond-ihr.formal mir-helfen, wenn-es euch.formal gefällt?
+g082	Conditionnel passé	Wenn ich es gewusst hätte, wäre ich gekommen.	Si j'avais su, je serais venu.	Wenn ich-hatte.impf gewusst.pp, ich sein.cond gekommen.pp.
+g083	Imperativ – tu	Komm her!	Viens ici !	Komm hier!
+g084	Imperativ – tu, -er-Verben (ohne -s)	Sprich langsam!	Parle lentement !	Sprich langsam!
+g085	Imperativ – vous	Setzen Sie sich, bitte.	Asseyez-vous, s'il vous plaît.	Setzt-euch, wenn-es euch.formal gefällt.
+g086	Imperativ – nous	Gehen wir hin!	Allons-y !	Gehen-wir-dorthin!
+g087	Imperativ – verneint	Mach dir keine Sorgen!	Ne t'inquiète pas !	Nicht dich-beunruhige nicht!
+g088	Imperativ – mit Pronomen	Gib es mir!	Donne-le-moi !	Gib-es-mir!
+g089	Objektpronomen – le, la, les	Ich sehe ihn. Ich sehe sie. Ich sehe sie.	Je le vois. Je la vois. Je les vois.	Ich ihn sehe. Ich sie.f sehe. Ich sie.pl sehe.
+g090	Objektpronomen – vor dem Verb	Ich weiß es.	Je le sais.	Ich es weiß.
+g091	Objektpronomen – lui, leur	Ich gebe ihr ein Geschenk.	Je lui donne un cadeau.	Ich ihr gebe ein.m Geschenk.
+g092	Objektpronomen – mit Passé composé	Ich habe es gestern gekauft.	Je l'ai acheté hier.	Ich es-habe gekauft.pp gestern.
+g093	Objektpronomen – vor dem Infinitiv	Ich will es kaufen.	Je veux l'acheter.	Ich will es-kaufen.
+g094	Pronomen y	Ich gehe morgen dorthin.	J'y vais demain.	Ich dorthin gehe morgen.
+g095	Pronomen en – Teilungsartikel	Willst du Kaffee? Ja, ich will welchen.	Tu veux du café ? Oui, j'en veux.	Du willst von-dem Kaffee? Ja, ich davon-will.
+g096	Pronomen en – Menge	Ich habe drei davon.	J'en ai trois.	Ich davon-habe drei.
+g097	Pronomen – zwei zusammen	Ich gebe es ihm.	Je le lui donne.	Ich es ihm gebe.
+g098	Pronomen – y und en	Es gibt davon.	Il y en a.	Es dort davon hat.
+g099	Betonte Pronomen	Ich bin's. Ich komme mit dir.	C'est moi. Je viens avec toi.	Es-ist mich. Ich komme mit dir.
+g100	Präpositionen – à × de (Ort)	Ich komme aus Paris und fahre nach Lyon.	Je viens de Paris et je vais à Lyon.	Ich komme von Paris und ich gehe zu Lyon.
+g101	Präpositionen – Länder	Er wohnt in Frankreich, in Kanada und in den USA.	Il habite en France, au Canada et aux États-Unis.	Er wohnt in Frankreich, zu-dem Kanada und zu-den.pl Staaten-Vereinigte.
+g102	Präpositionen – à + Person	Ich spreche mit meinem Chef.	Je parle à mon patron.	Ich spreche zu mein.m Chef.
+g103	Präpositionen – penser à	Ich denke an meinen Urlaub.	Je pense à mes vacances.	Ich denke zu meine.pl Ferien.
+g104	Präpositionen – chez	Ich gehe zu meinem Freund.	Je vais chez mon ami.	Ich gehe bei mein.m Freund.
+g105	Verb + Infinitiv	Ich lese gern.	J'aime lire.	Ich-liebe lesen.
+g106	Verb + à + Infinitiv	Ich lerne schwimmen.	J'apprends à nager.	Ich-lerne zu schwimmen.
+g107	Verb + de + Infinitiv	Ich habe beschlossen abzureisen.	J'ai décidé de partir.	Ich-habe beschlossen.pp von abreisen.
+g108	Devoir	Ich muss gehen.	Je dois partir.	Ich muss abreisen.
+g109	Savoir × connaître	Ich kenne Paris, aber ich weiß nicht, wo er wohnt.	Je connais Paris, mais je ne sais pas où il habite.	Ich kenne Paris, aber ich nicht weiß nicht wo er wohnt.
+g110	Il faut	Man muss arbeiten.	Il faut travailler.	Es muss arbeiten.
+g111	Plaire – Subjekt und Objekt vertauscht	Das gefällt mir.	Ça me plaît.	Das mich gefällt.
+g112	Manquer – Subjekt und Objekt vertauscht	Du fehlst mir.	Tu me manques.	Du mich fehlst.
+g113	Il y a – Existenz	Es gibt ein Problem.	Il y a un problème.	Es dort hat ein.m Problem.
+g114	Il y a – „vor“ (zeitlich)	Ich bin vor zwei Tagen angekommen.	Je suis arrivé il y a deux jours.	Ich bin angekommen.pp es dort hat zwei Tage.
+g115	Depuis – Präsens	Ich wohne seit fünf Jahren hier.	J'habite ici depuis cinq ans.	Ich-wohne hier seit fünf Jahre.
+g116	Depuis – seit einem Datum	Ich arbeite seit 2020 hier.	Je travaille ici depuis 2020.	Ich arbeite hier seit 2020.
+g117	Venir de + Infinitiv	Ich bin gerade angekommen.	Je viens d'arriver.	Ich komme von-ankommen.
+g118	Être en train de	Ich bin gerade beim Essen.	Je suis en train de manger.	Ich bin in Zug von essen.
+g119	Gérondif (en + -ant)	Ich höre beim Arbeiten Musik.	J'écoute de la musique en travaillant.	Ich-höre von der.f Musik in arbeitend.
+g120	Komparativ	Sie ist größer als ich.	Elle est plus grande que moi.	Sie ist mehr groß.f als mich.
+g121	Superlativ	Das ist die schönste Stadt Frankreichs.	C'est la plus belle ville de France.	Es-ist die.f mehr schöne.f Stadt von Frankreich.
+g122	Gleichheit – aussi … que	Er ist so groß wie sein Vater.	Il est aussi grand que son père.	Er ist ebenso groß als sein.m Vater.
+g123	Relativsatz – qui	Der Mann, der hier wohnt, ist Arzt.	L'homme qui habite ici est médecin.	Der.m-Mann der wohnt hier ist Arzt.
+g124	Relativsatz – que	Der Film, den ich gesehen habe, war gut.	Le film que j'ai vu était bon.	Der.m Film den ich-habe gesehen.pp war.impf gut.
+g125	Relativsatz – où	Die Stadt, in der ich geboren bin, ist klein.	La ville où je suis né est petite.	Die.f Stadt wo ich bin geboren.pp ist klein.f.
+g126	Relativsatz – dont	Das Buch, von dem ich spreche, ist alt.	Le livre dont je parle est vieux.	Der.m Buch von-dem ich spreche ist alt.
+g127	Subjonctif – il faut que	Ich muss nach Hause gehen.	Il faut que je rentre.	Es muss dass ich zurückkehre.subj.
+g128	Subjonctif – vouloir que	Ich will, dass du kommst.	Je veux que tu viennes.	Ich will dass du kommen.subj.
+g129	Subjonctif – bien que	Obwohl er müde ist, arbeitet er.	Bien qu'il soit fatigué, il travaille.	Gut dass-er sei.subj müde, er arbeitet.
+g130	Subjonctif – avant que	Ich gehe, bevor er kommt.	Je pars avant qu'il arrive.	Ich reise-ab vor dass-er ankomme.subj.
+g131	Passiv	Das Haus wurde 1900 gebaut.	La maison a été construite en 1900.	Die.f Haus hat gewesen.pp gebaut.pp.f in 1900.
+g132	Passiv – Urheber (par)	Das Buch wurde von einem berühmten Autor geschrieben.	Le livre a été écrit par un auteur célèbre.	Der.m Buch hat gewesen.pp geschrieben.pp von ein.m Autor berühmt.
+g133	On – unpersönlich	Hier spricht man Französisch.	Ici, on parle français.	Hier, man spricht Französisch.
+g134	Konjunktion – parce que	Ich bleibe, weil ich müde bin.	Je reste parce que je suis fatigué.	Ich bleibe durch dass ich bin müde.
+g135	Indirekte Rede	Er sagt, dass er kommt.	Il dit qu'il vient.	Er sagt dass-er kommt.
+g136	Wortstellung – kein Verb an zweiter Stelle	Heute Abend gehen wir ins Restaurant.	Ce soir, nous allons au restaurant.	Dieser.m Abend, wir gehen zu-dem Restaurant.
+g137	Wortstellung – keine Inversion nach Adverb	Dann hat er die Tür geöffnet.	Puis il a ouvert la porte.	Dann er hat geöffnet.pp die.f Tür.
+g138	Wortstellung – Adverb nach dem Verb	Ich esse oft Fisch.	Je mange souvent du poisson.	Ich esse oft von-dem Fisch.
+g139	Uhrzeit	Es ist halb vier.	Il est trois heures et demie.	Es ist drei Stunden und halb.
+g140	Datum	Heute ist der erste Mai.	Aujourd'hui, c'est le premier mai.	Heute, es-ist der.m erste Mai.
+g141	Zahlen – 70, 80, 90	siebzig, achtzig, zweiundneunzig	soixante-dix, quatre-vingts, quatre-vingt-douze	sechzig-zehn, vier-zwanzig, vier-zwanzig-zwölf
+g142	Avoir – Alter	Ich bin zwanzig Jahre alt.	J'ai vingt ans.	Ich-habe zwanzig Jahre.
+g143	Avoir – Empfindungen	Ich habe Hunger und mir ist kalt.	J'ai faim et j'ai froid.	Ich-habe Hunger und ich-habe kalt.
+g144	Avoir – Schmerzen	Ich habe Kopfschmerzen.	J'ai mal à la tête.	Ich-habe Schmerz zu der.f Kopf.
+g145	Wetter (faire)	Heute ist schönes Wetter.	Il fait beau aujourd'hui.	Es macht schön heute.
+g146	Jouer à × jouer de	Er spielt Fußball und spielt Gitarre.	Il joue au football et il joue de la guitare.	Er spielt zu-dem Fußball und er spielt von die.f Gitarre.

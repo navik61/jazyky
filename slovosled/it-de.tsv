@@ -1,0 +1,136 @@
+id	tvar	de	it	doslovne
+g001	Präsens – -are-Verben	Ich spreche mit meinen Freunden Italienisch.	Parlo italiano con i miei amici.	(ich)-spreche Italienisch mit die.pl meine.pl Freunde.
+g002	Präsens – -are, keine Verlaufsform	Ich arbeite gerade.	Lavoro in questo momento.	(ich)-arbeite in diesem Moment.
+g003	Präsens – -ere-Verben	Wir lesen jeden Morgen die Zeitung.	Leggiamo il giornale ogni mattina.	(wir)-lesen die Zeitung jeden Morgen.
+g004	Präsens – -ire-Verben	Er schläft acht Stunden.	Dorme otto ore.	(er)-schläft acht Stunden.
+g005	Präsens – -ire mit -isc-	Sie hört um sechs mit der Arbeit auf.	Finisce di lavorare alle sei.	(sie)-beendet.isc von arbeiten zu-den.f.pl sechs.
+g006	Präsens – essere	Ich bin müde.	Sono stanco.	(ich)-bin müde.m.
+g007	Präsens – avere	Ich habe zwei Brüder.	Ho due fratelli.	(ich)-habe zwei Brüder.
+g008	Präsens – andare	Wir gehen auf den Markt.	Andiamo al mercato.	(wir)-gehen zu-dem Markt.
+g009	Präsens – fare	Was machst du heute Abend?	Che cosa fai stasera?	Was Ding (du)-machst diesen-Abend?
+g010	Präsens – volere, potere	Ich will kommen, aber ich kann nicht.	Voglio venire, ma non posso.	(ich)-will kommen, aber nicht (ich)-kann.
+g011	Weggelassenes Subjektpronomen	Sie wohnt in Rom und arbeitet in einer Bank.	Abita a Roma e lavora in banca.	(sie)-wohnt in Rom und (sie)-arbeitet in Bank.
+g012	Subjektpronomen zur Betonung	Ich bin derjenige, der bezahlt.	Pago io.	(ich)-zahle ich.
+g013	du × Sie (Höflichkeitsform)	Entschuldigen Sie, mein Herr, sprechen Sie Englisch?	Scusi, signore, parla inglese?	(Sie.formal)-entschuldigen, Herr, (Sie.formal)-sprechen Englisch?
+g014	Bestimmter Artikel – il, lo, la, l'	Der Junge, der Student, das Mädchen und der Freund sind hier.	Il ragazzo, lo studente, la ragazza e l'amico sono qui.	Der.m Junge, der.m Student, die.f Mädchen und der-Freund sind hier.
+g015	Bestimmter Artikel – Plural	Die Jungen, die Studenten und die Mädchen sind hier.	I ragazzi, gli studenti e le ragazze sono qui.	Die.pl Jungen, die.pl Studenten und die.f.pl Mädchen sind hier.
+g016	Bestimmter Artikel – Verallgemeinerung	Ich liebe Musik.	Amo la musica.	(ich)-liebe die Musik.
+g017	Unbestimmter Artikel	Ich habe einen Hund und eine Freundin.	Ho un cane e un'amica.	(ich)-habe ein.m Hund und eine.f-Freundin.f.
+g018	Teilungsartikel – einige, etwas	Ich kaufe Brot und Äpfel.	Compro del pane e delle mele.	(ich)-kaufe von-dem Brot und von-den.f.pl Äpfel.
+g019	Verschmelzung a + il = al	Ich gehe ins Kino.	Vado al cinema.	(ich)-gehe zu-dem Kino.
+g020	Verschmelzung di + il = del	Das ist das Buch des Lehrers.	Questo è il libro del professore.	Dies ist das Buch von-dem Lehrer.
+g021	Verschmelzung in + il = nel	Die Schlüssel sind in der Schublade.	Le chiavi sono nel cassetto.	Die.f.pl Schlüssel sind in-dem Schublade.
+g022	Verschmelzung su + il = sul	Das Buch liegt auf dem Tisch.	Il libro è sul tavolo.	Das Buch ist auf-dem Tisch.
+g023	Adjektiv – Übereinstimmung im Geschlecht	Meine Schwester ist groß und mein Bruder ist groß.	Mia sorella è alta e mio fratello è alto.	Meine.f Schwester ist groß.f und mein Bruder ist groß.m.
+g024	Adjektiv – Plural	Das sind große, alte Häuser.	Sono case grandi e vecchie.	(sie)-sind Häuser große.pl und alte.f.pl.
+g025	Adjektivstellung – nach dem Nomen	Ich suche ein schwarzes Auto.	Cerco una macchina nera.	(ich)-suche ein.f Auto schwarz.f.
+g026	Adjektivstellung – vor dem Nomen	Es ist ein schönes Haus.	È una bella casa.	(es)-ist ein.f schönes.f Haus.
+g027	Plural der Nomen	Die Freunde haben zwei Autos.	Gli amici hanno due macchine.	Die.pl Freunde haben zwei Autos.
+g028	Possessivum – mit Artikel	Mein Auto ist neu.	La mia macchina è nuova.	Das.f mein.f Auto ist neu.f.
+g029	Possessivum – ohne Artikel bei Verwandten	Meine Mutter wohnt in Mailand.	Mia madre abita a Milano.	Meine.f Mutter wohnt in Mailand.
+g030	Possessivum – richtet sich nach dem Besitz	Marco liebt seine Mutter und seinen Vater.	Marco ama sua madre e suo padre.	Marco liebt seine.f Mutter und sein.m Vater.
+g031	Kein possessives 's	Das ist Marias Buch.	Questo è il libro di Maria.	Dies ist das Buch von Maria.
+g032	Demonstrativa – questo, quello	Ich mag dieses Buch, nicht jenes.	Mi piace questo libro, non quello.	Mir gefällt dieses Buch, nicht jenes.
+g033	C'è × ci sono	Es gibt ein Problem und es gibt zwei Lösungen.	C'è un problema e ci sono due soluzioni.	Da-ist ein Problem und da sind zwei Lösungen.
+g034	Verneinung – non	Ich spreche kein Deutsch.	Non parlo tedesco.	Nicht (ich)-spreche Deutsch.
+g035	Verneinung – non … niente	Ich sehe nichts.	Non vedo niente.	Nicht (ich)-sehe nichts.
+g036	Verneinung – non … mai	Er trinkt nie Wein.	Non beve mai vino.	Nicht (er)-trinkt nie Wein.
+g037	Verneinung – non … nessuno	Ich kenne hier niemanden.	Non conosco nessuno qui.	Nicht (ich)-kenne niemanden hier.
+g038	Verneinung – non … più	Sie wohnt nicht mehr hier.	Non abita più qui.	Nicht (sie)-wohnt mehr hier.
+g039	Verneinung – nessuno vor dem Verb	Niemand weiß es.	Nessuno sa.	Niemand weiß.
+g040	Frage – nur Intonation	Wohnst du in Rom?	Abiti a Roma?	(du)-wohnst in Rom?
+g041	Frage – ohne Umstellung	Sprichst du Englisch?	Parli inglese?	(du)-sprichst Englisch?
+g042	Frage – Fragewort	Warum lachst du?	Perché ridi?	Warum (du)-lachst?
+g043	Frage – quanto	Wie viel kostet das?	Quanto costa?	Wie-viel (es)-kostet?
+g044	Reflexives Verb	Ich stehe um sieben auf.	Mi alzo alle sette.	Mich (ich)-erhebe zu-den.f.pl sieben.
+g045	Reflexives Verb – chiamarsi	Ich heiße Luca.	Mi chiamo Luca.	Mich (ich)-nenne Luca.
+g046	Reflexives Verb – Körperteile	Ich wasche mir die Hände.	Mi lavo le mani.	Mich (ich)-wasche die.f.pl Hände.
+g047	Passato prossimo – avere	Gestern habe ich Brot gekauft.	Ieri ho comprato il pane.	Gestern (ich)-habe gekauft.pp das Brot.
+g048	Passato prossimo – avere, unregelmäßiges Partizip	Ich habe diesen Film gesehen.	Ho visto quel film.	(ich)-habe gesehen.pp jenen Film.
+g049	Passato prossimo – essere (Bewegung)	Gestern bin ich nach Rom gefahren.	Ieri sono andato a Roma.	Gestern (ich)-bin gegangen.pp.m nach Rom.
+g050	Passato prossimo – essere, Übereinstimmung	Sie ist gestern angekommen.	È arrivata ieri.	(sie)-ist angekommen.pp.f gestern.
+g051	Passato prossimo – essere, Plural	Meine Freundinnen sind spät zurückgekommen.	Le mie amiche sono tornate tardi.	Die.f.pl meine.f.pl Freundinnen.f sind zurückgekehrt.pp.f.pl spät.
+g052	Passato prossimo – unregelmäßiges Partizip	Ich habe alles gemacht.	Ho fatto tutto.	(ich)-habe gemacht.pp alles.
+g053	Passato prossimo – reflexives Verb	Ich bin um sieben aufgestanden.	Mi sono alzato alle sette.	Mich (ich)-bin erhoben.pp.m zu-den.f.pl sieben.
+g054	Passato prossimo – reflexiv, Übereinstimmung	Sie ist spät aufgewacht.	Si è svegliata tardi.	Sich (sie)-ist aufgewacht.pp.f spät.
+g055	Passato prossimo – Verneinung	Ich habe noch nicht gegessen.	Non ho ancora mangiato.	Nicht (ich)-habe noch gegessen.pp.
+g056	Passato prossimo – Übereinstimmung mit Pronomen	Ich habe die Bücher gekauft und sie gelesen.	Ho comprato i libri e li ho letti.	(ich)-habe gekauft.pp die.pl Bücher und sie (ich)-habe gelesen.pp.pl.
+g057	Imperfetto – Gewohnheit in der Vergangenheit	Als Kind spielte ich jeden Tag draußen.	Da piccolo giocavo fuori ogni giorno.	Von klein.m (ich)-spielte.impf draußen jeden Tag.
+g058	Imperfetto – Beschreibung	Es regnete und es war kalt.	Pioveva e faceva freddo.	(es)-regnete.impf und (es)-machte.impf kalt.
+g059	Imperfetto – essere	Ich war zu Hause.	Ero a casa.	(ich)-war.impf zu Hause.
+g060	Imperfetto × passato prossimo	Ich schlief, als du angerufen hast.	Dormivo quando hai chiamato.	(ich)-schlief.impf als (du)-hast angerufen.pp.
+g061	Trapassato prossimo	Ich hatte schon gegessen, als sie ankam.	Avevo già mangiato quando è arrivata.	(ich)-hatte.impf schon gegessen.pp als (sie)-ist angekommen.pp.f.
+g062	Passato remoto	Dante wurde in Florenz geboren.	Dante nacque a Firenze.	Dante wurde-geboren.remote in Florenz.
+g063	Futuro semplice	Morgen arbeite ich zu Hause.	Domani lavorerò a casa.	Morgen (ich)-werde-arbeiten.fut zu Hause.
+g064	Futuro semplice – unregelmäßig	Am Montag werden wir Zeit haben.	Avremo tempo lunedì.	(wir)-werden-haben.fut Zeit Montag.
+g065	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	Dov'è Marco? Sarà a casa.	Wo-ist Marco? (er)-werde-sein.fut zu Hause.
+g066	Futuro – nach quando	Wenn ich ankomme, rufe ich dich an.	Quando arriverò, ti chiamerò.	Wenn (ich)-werde-ankommen.fut, dich (ich)-werde-rufen.fut.
+g067	Präsens für die Zukunft	Ich fahre morgen ab.	Parto domani.	(ich)-fahre-ab morgen.
+g068	Stare per + Infinitiv	Ich bin gerade im Begriff auszugehen.	Sto per uscire.	(ich)-stehe für ausgehen.
+g069	Stare + Gerundium	Ich lese gerade ein Buch.	Sto leggendo un libro.	(ich)-stehe lesend ein.m Buch.
+g070	Condizionale presente	Ich hätte gern einen Kaffee.	Vorrei un caffè.	(ich)-wollte.cond einen.m Kaffee.
+g071	Condizionale – höfliche Bitte	Könnten Sie mir bitte helfen?	Potrebbe aiutarmi, per favore?	(Sie.formal)-könnten.cond helfen-mir, für Gefallen?
+g072	Bedingung – se + Indikativ	Wenn es regnet, bleiben wir zu Hause.	Se piove, resteremo a casa.	Wenn (es)-regnet, (wir)-werden-bleiben.fut zu Hause.
+g073	Bedingung – se + congiuntivo imperfetto	Wenn ich Zeit hätte, würde ich reisen.	Se avessi tempo, viaggerei.	Wenn (ich)-hätte.subj Zeit, (ich)-würde-reisen.cond.
+g074	Condizionale passato	Wenn ich es gewusst hätte, wäre ich gekommen.	Se avessi saputo, sarei venuto.	Wenn (ich)-hätte.subj gewusst.pp, (ich)-wäre.cond gekommen.pp.m.
+g075	Imperativ – tu	Komm her!	Vieni qui!	Komm hier!
+g076	Imperativ – Lei	Nehmen Sie bitte Platz.	Si accomodi, prego.	Sich.formal setze.formal, bitte.
+g077	Imperativ – noi	Gehen wir!	Andiamo!	Gehen-wir!
+g078	Imperativ – verneint (tu)	Mach dir keine Sorgen!	Non preoccuparti!	Nicht sorge-dich!
+g079	Imperativ – mit Pronomen	Gib es mir!	Dammelo!	Gib-mir-es!
+g080	Imperativ – unregelmäßig	Geh weg und mach es jetzt!	Va' via e fallo adesso!	Geh weg und mach-es jetzt!
+g081	Objektpronomen – lo, la, li, le	Ich sehe ihn. Ich sehe sie. Ich sehe sie.	Lo vedo. La vedo. Li vedo.	Ihn (ich)-sehe. Sie.f (ich)-sehe. Sie.pl (ich)-sehe.
+g082	Objektpronomen – vor dem Verb	Ich weiß es.	Lo so.	Es (ich)-weiß.
+g083	Objektpronomen – gli, le	Ich gebe ihr ein Geschenk.	Le do un regalo.	Ihr (ich)-gebe ein Geschenk.
+g084	Objektpronomen – zwei zusammen	Ich gebe es ihm.	Glielo do.	Ihm-es (ich)-gebe.
+g085	Objektpronomen – nach dem Infinitiv	Ich will ihn sehen.	Voglio vederlo.	(ich)-will sehen-ihn.
+g086	Pronomen ci	Ich gehe morgen dorthin.	Ci vado domani.	Dorthin (ich)-gehe morgen.
+g087	Pronomen ne	Willst du davon? Ja, ich will davon.	Ne vuoi? Sì, ne voglio.	Davon (du)-willst? Ja, davon (ich)-will.
+g088	Pronomen ne – Menge	Ich habe drei davon.	Ne ho tre.	Davon (ich)-habe drei.
+g089	Betonte Pronomen	Ich bin es. Ich komme mit dir.	Sono io. Vengo con te.	(ich)-bin ich. (ich)-komme mit dir.
+g090	Präpositionen – a × in	Ich wohne in Rom, in Italien.	Abito a Roma, in Italia.	(ich)-wohne an Rom, in Italien.
+g091	Präposition – di	Ich komme aus Neapel.	Sono di Napoli.	(ich)-bin von Neapel.
+g092	Präposition – da	Ich gehe zum Arzt.	Vado dal medico.	(ich)-gehe von-dem Arzt.
+g093	Präposition – per	Dieses Geschenk ist für dich.	Questo regalo è per te.	Dieses Geschenk ist für dich.
+g094	Verb + Infinitiv	Ich lese gern.	Mi piace leggere.	Mir gefällt lesen.
+g095	Verb + a + Infinitiv	Ich lerne schwimmen.	Imparo a nuotare.	(ich)-lerne zu schwimmen.
+g096	Verb + di + Infinitiv	Ich habe beschlossen abzureisen.	Ho deciso di partire.	(ich)-habe beschlossen.pp von abreisen.
+g097	Modalverb – dovere	Ich muss abreisen.	Devo partire.	(ich)-muss abreisen.
+g098	Modalverb – potere	Darf ich hereinkommen?	Posso entrare?	(ich)-kann eintreten?
+g099	Sapere × conoscere	Ich kenne Rom, aber ich weiß nicht, wo er wohnt.	Conosco Roma, ma non so dove abita.	(ich)-kenne Rom, aber nicht (ich)-weiß wo (er)-wohnt.
+g100	Piacere – Singular	Ich mag Pizza.	Mi piace la pizza.	Mir gefällt die Pizza.
+g101	Piacere – Plural	Ich mag Katzen.	Mi piacciono i gatti.	Mir gefallen die.pl Katzen.
+g102	Piacere – mit Namen	Marco mag Kaffee.	A Marco piace il caffè.	Zu Marco gefällt der Kaffee.
+g103	Piacere – passato prossimo	Der Film hat mir gefallen.	Mi è piaciuto il film.	Mir (es)-ist gefallen.pp.m der Film.
+g104	Mancare	Du fehlst mir.	Mi manchi.	Mir (du)-fehlst.
+g105	Da + Zeit – Präsens	Ich wohne seit fünf Jahren hier.	Abito qui da cinque anni.	(ich)-wohne hier seit fünf Jahren.
+g106	Da + Datum	Ich arbeite hier seit 2020.	Lavoro qui dal 2020.	(ich)-arbeite hier von-dem 2020.
+g107	Fa – vor (zeitlich)	Ich bin vor zwei Tagen angekommen.	Sono arrivato due giorni fa.	(ich)-bin angekommen.pp.m zwei Tage macht.
+g108	Avere – Alter	Ich bin zwanzig Jahre alt.	Ho vent'anni.	(ich)-habe zwanzig-Jahre.
+g109	Avere – Befinden	Ich habe Hunger und mir ist kalt.	Ho fame e ho freddo.	(ich)-habe Hunger und (ich)-habe Kälte.
+g110	Wetter (fare)	Heute ist schönes Wetter.	Oggi fa bel tempo.	Heute (es)-macht schönes Wetter.
+g111	Wetter – unpersönliche Verben	Es regnet und schneit.	Piove e nevica.	(es)-regnet und (es)-schneit.
+g112	Uhrzeit	Es ist halb vier.	Sono le tre e mezza.	(sie)-sind die.f.pl drei und halb.
+g113	Datum	Heute ist der erste Mai.	Oggi è il primo maggio.	Heute ist der erste Mai.
+g114	Komparativ – di	Sie ist größer als ich.	Lei è più alta di me.	Sie ist mehr groß.f von mir.
+g115	Komparativ – che	Ich mag Tee lieber als Kaffee.	Mi piace più il tè che il caffè.	Mir gefällt mehr der Tee als der Kaffee.
+g116	Superlativ – relativ	Es ist die schönste Stadt Italiens.	È la città più bella d'Italia.	(es)-ist die.f Stadt mehr schöne.f von-Italien.
+g117	Superlativ – absolut (-issimo)	Der Film ist sehr schön.	Il film è bellissimo.	Der Film ist schön-issimo.
+g118	Gleichheit – come	Er ist so groß wie sein Vater.	È alto come suo padre.	(er)-ist groß wie sein.m Vater.
+g119	Adverbien auf -mente	Er spricht langsam und deutlich.	Parla lentamente e chiaramente.	(er)-spricht langsam-lich und klar-lich.
+g120	Relativsatz – che	Der Mann, der hier wohnt, ist Arzt.	L'uomo che abita qui è medico.	Der-Mann der wohnt hier ist Arzt.
+g121	Relativsatz – che (Objekt)	Der Film, den ich gesehen habe, war gut.	Il film che ho visto era bello.	Der Film den (ich)-habe gesehen.pp war.impf schön.
+g122	Relativsatz – cui	Der Freund, von dem ich spreche, ist Italiener.	L'amico di cui parlo è italiano.	Der-Freund von dem (ich)-spreche ist italienisch.
+g123	Congiuntivo – bisogna che	Ich muss nach Hause zurückkehren.	Bisogna che io torni a casa.	(es)-ist-nötig dass ich zurückkehre.subj zu Hause.
+g124	Congiuntivo – penso che	Ich glaube, dass er recht hat.	Penso che abbia ragione.	(ich)-denke dass (er)-habe.subj Recht.
+g125	Congiuntivo – volere che	Ich will, dass du kommst.	Voglio che tu venga.	(ich)-will dass du kommest.subj.
+g126	Congiuntivo – sebbene	Obwohl er müde ist, arbeitet er.	Sebbene sia stanco, lavora.	Obwohl (er)-sei.subj müde.m, (er)-arbeitet.
+g127	Congiuntivo – prima che	Ich fahre ab, bevor er ankommt.	Parto prima che arrivi.	(ich)-fahre-ab bevor dass (er)-ankomme.subj.
+g128	Passiv – essere	Das Haus wurde 1900 gebaut.	La casa è stata costruita nel 1900.	Das.f Haus ist gewesen.f gebaut.pp.f in-dem 1900.
+g129	Passiv – venire	Die Briefe werden jeden Tag verschickt.	Le lettere vengono spedite ogni giorno.	Die.f.pl Briefe kommen verschickt.pp.f.pl jeden Tag.
+g130	Si passivante	Hier spricht man Italienisch.	Qui si parla italiano.	Hier man spricht Italienisch.
+g131	Si impersonale	In Italien isst man gut.	In Italia si mangia bene.	In Italien man isst gut.
+g132	Konjunktion – perché	Ich bleibe, weil ich müde bin.	Resto perché sono stanco.	(ich)-bleibe weil (ich)-bin müde.m.
+g133	Indirekte Rede	Er sagt, dass er kommt.	Dice che viene.	(er)-sagt dass (er)-kommt.
+g134	Gerundium	Ich höre bei der Arbeit Musik.	Ascolto musica lavorando.	(ich)-höre Musik arbeitend.
+g135	Wortstellung – Adverbien	Ich esse oft Fisch.	Mangio spesso il pesce.	(ich)-esse oft den Fisch.

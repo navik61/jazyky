@@ -183,7 +183,7 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--bez-frazi`, `--no-phrases` | nezobrazovat a nečíst vzorové věty | oba |
 | `--bez-sumu`, `--no-noise` | bez tichého šumu na pozadí (viz [Zvuk na pozadí](#zvuk-na-pozadí)) | oba |
 | `--intro`, `intro` | před procvičováním úvodní obrázek s hudbou (viz [Intro](#intro---intro)) | oba |
-| `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, ru-cs, de-cs…) | interaktivní |
+| `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, de → cs/en/fr/it/es/ru, ru-cs…) | interaktivní |
 | `gr`, `--gr`, `--gramatika`, `-g` | přehled gramatiky cílového jazyka po kapitolách, viz [Gramatika](#gramatika-gr) (jen mateřština čeština) | samostatně |
 | `--vsechna`, `--all`, `-a` | projít celý slovník | pasivní |
 | `--pocet N`, `--count N`, `-n N` | počet slovíček (výchozí 30) | pasivní |
@@ -228,7 +228,7 @@ v cílovém jazyce, překlad v tvém jazyce a věta v cílovém jazyce.
 | `slovicka-view.py` | průhledné okno, nabídka a dialog intra (GTK4 + Pango), spouští se přes `uv run --script` |
 | `slovnik/obecne.tsv`, `slovnik/golf.tsv` | slovník pojmů – viz [Slovník pojmů](#slovník-pojmů) |
 | `fraze/<sada>-<jazyk>.tsv` | vzorové věty v cílovém jazyce a jejich překlady |
-| `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
+| `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`) |
 | `fraze/chybne.tsv` | věty označené klávesou `x` (vzniká sám) |
 | `locale/<kód>.tsv` | texty rozhraní (generuje `nastroje/texty-rozhrani.py`) |
 | `intro.txt`, `intro.<kód>.txt` | text úvodního obrázku (česky / v jazyce rozhraní) – každý řádek = jedna věta |
@@ -350,6 +350,7 @@ USD) převedeny na pojmy; doplnění na všech 7 jazyků vygeneroval Claude Sonn
 
 ```bash
 jaz sl              # cs → angličtina (podle tvého jazyka; cíl se vybere sám)
+jaz sl --z de       # mateřština němčina → čeština, angličtina, francouzština, italština, španělština nebo ruština
 jaz sl --z en       # mateřština angličtina → čeština, němčina, francouzština, italština, španělština nebo ruština
 # mateřština čeština má víc cílů (angličtina, němčina, francouzština, italština, španělština, ruština) – nabídne se výběr
 jaz sl --neznama    # jen uložené neznámé tvary
@@ -431,7 +432,12 @@ mateřském jazyce, věta v cílovém, doslovný překlad):
   rozkaz, **pády** (akuzativ, dativ, genitiv, předložky se 3./4. pádem),
   skloňování přídavných jmen, stupňování, vztažné věty, Konjunktiv I a II,
   pasivum, *man*, *es gibt*, zájmenná příslovce, čas a datum…
-- `cs-en.tsv` – čeština pro anglicky mluvící (68 vět): časy, vid (dokonavý ×
+- `en-de.tsv` (103), `fr-de.tsv` (146), `it-de.tsv` (135), `es-de.tsv` (139),
+  `ru-de.tsv` (134), `cs-de.tsv` (112) – angličtina, francouzština, italština,
+  španělština, ruština a čeština pro německy mluvící: stejná témata jako u
+  odpovídajících en-párů, štítky tvarů německy, doslovný překlad do němčiny
+  (značky jako u en-párů; `-wir` = 1. os. mn. č. rozkazu).
+- `cs-en.tsv` – čeština pro anglicky mluvící (106 vět): časy, vid (dokonavý ×
   nedokonavý), kondicionál, rozkaz, zvratná slovesa, slovesa pohybu, modální a
   neosobní konstrukce, **všech sedm pádů** (po několika příkladech), číslovky,
   shoda přídavných jmen, stupňování, vedlejší věty (*že, aby, jestli*)…

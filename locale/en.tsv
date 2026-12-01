@@ -81,9 +81,9 @@ pomoc.neznama	Only saved unknown words
 pomoc.bez_frazi	Do not show or read example sentences
 pomoc.bez_sumu	No quiet background noise (keeps a BT speaker awake)
 pomoc.intro	Intro picture with music for %s s before practice, then a %s s pause
-pomoc.sl	Word order: sentences with word order – your language, target language, word-by-word translation (for native speakers of Czech and English)
+pomoc.sl	Word order: sentences with word order – your language, target language, word-by-word translation (for native speakers of Czech, English and German)
 sl.nazev	Word order
-sl.neni	Word order is not available for your language (%s) yet – only for native speakers of Czech and English.
+sl.neni	Word order is not available for your language (%s) yet – only for native speakers of Czech, English and German.
 pomoc.gr	Grammar: grammar overview of the target language by chapter (Czech native speakers only)
 gr.nazev	Grammar
 gr.neni	The grammar overviews are only available in Czech so far (your native language: %s).
