@@ -97,6 +97,8 @@ jaz en --swap       # angličtina, nejdříve tvůj jazyk
 jaz it --neznama    # jen dříve neznámá slovíčka
 jaz es --z de       # španělština pro mluvčí němčiny
 jaz cs --z en --locale en   # čeština pro angličtináře, rozhraní anglicky
+jaz sl              # procvičování slovosledu (věty + doslovný překlad)
+jaz gr de           # přehled německé gramatiky po kapitolách (listování ←/→)
 jaz de --intro      # nejdřív 60 s úvodní obrázek s hudbou, 5 s pauza, pak procvičování
 jaz --pasivni de    # pasivní poslech (stačí i jen „pasivni“ nebo „--passive“)
 jaz pasivni it -n 50 --intro   # pasivní poslech 50 slovíček s intrem
@@ -181,7 +183,8 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--bez-frazi`, `--no-phrases` | nezobrazovat a nečíst vzorové věty | oba |
 | `--bez-sumu`, `--no-noise` | bez tichého šumu na pozadí (viz [Zvuk na pozadí](#zvuk-na-pozadí)) | oba |
 | `--intro`, `intro` | před procvičováním úvodní obrázek s hudbou (viz [Intro](#intro---intro)) | oba |
-| `--gr`, `gr`, `--gramatika`, `-g` | gramatika místo slovíček, viz [Gramatika](#gramatika---gr) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, ru-cs, de-cs…) | interaktivní |
+| `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, ru-cs, de-cs…) | interaktivní |
+| `gr`, `--gr`, `--gramatika`, `-g` | přehled gramatiky cílového jazyka po kapitolách, viz [Gramatika](#gramatika-gr) (jen mateřština čeština) | samostatně |
 | `--vsechna`, `--all`, `-a` | projít celý slovník | pasivní |
 | `--pocet N`, `--count N`, `-n N` | počet slovíček (výchozí 30) | pasivní |
 | `--pauza N`, `--pause N`, `-p N` | pauza mezi slovíčky v sekundách, i desetinná (výchozí 3) | pasivní |
@@ -225,13 +228,15 @@ v cílovém jazyce, překlad v tvém jazyce a věta v cílovém jazyce.
 | `slovicka-view.py` | průhledné okno, nabídka a dialog intra (GTK4 + Pango), spouští se přes `uv run --script` |
 | `slovnik/obecne.tsv`, `slovnik/golf.tsv` | slovník pojmů – viz [Slovník pojmů](#slovník-pojmů) |
 | `fraze/<sada>-<jazyk>.tsv` | vzorové věty v cílovém jazyce a jejich překlady |
-| `gramatika/<cíl>-<zdroj>.tsv` | gramatické tvary: věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
+| `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
 | `fraze/chybne.tsv` | věty označené klávesou `x` (vzniká sám) |
 | `locale/<kód>.tsv` | texty rozhraní (generuje `nastroje/texty-rozhrani.py`) |
 | `intro.txt`, `intro.<kód>.txt` | text úvodního obrázku (česky / v jazyce rozhraní) – každý řádek = jedna věta |
 | `intro/` | fotka a hudba pro intro; `intro/.vygenerovano/` = složené obrázky (vznikají samy) |
 | `intro-obrazek.py` | skládá úvodní obrázek (Pillow přes `uv run --script`) |
-| `neznama/<tvůj>-<cíl>.txt` | uložená neznámá slovíčka (vznikají samy, nejsou v gitu); u gramatiky `<tvůj>-<cíl>-gr.txt` |
+| `prehledy/<kód>.md` | gramatický přehled jazyka po kapitolách (`gr`; česky: `de`, `en`, `fr`, `it`, `es`, `ru`) |
+| `slovicka-gramatika.sh` | spouští čtečku přehledů (`gr`) |
+| `neznama/<tvůj>-<cíl>.txt` | uložená neznámá slovíčka (vznikají samy, nejsou v gitu); u slovosledu `<tvůj>-<cíl>-sl.txt` |
 | `generuj-claude.py` | doplňuje slova a věty přes Claude Batch API |
 | `nainstaluj-spoustece.sh` | vytvoří položky v nabídce aplikací (`.desktop`, přeložené) |
 | `nastroje/texty-rozhrani.py` | zdroj textů rozhraní ve všech jazycích |
@@ -341,17 +346,17 @@ USD) převedeny na pojmy; doplnění na všech 7 jazyků vygeneroval Claude Sonn
 5.5 za 59,04 USD (18 497 slov, ~21 000 nových vět, ~248 000 překladů). Všech 6
 555 pojmů má slovo, větu i překlady ve všech sedmi jazycích.
 
-## Gramatika (`--gr`)
+## Slovosled (`--sl`)
 
 ```bash
-jaz gr              # cs → angličtina (podle tvého jazyka; cíl se vybere sám)
-jaz gr --z en       # mateřština angličtina → čeština, němčina, francouzština, italština, španělština nebo ruština
+jaz sl              # cs → angličtina (podle tvého jazyka; cíl se vybere sám)
+jaz sl --z en       # mateřština angličtina → čeština, němčina, francouzština, italština, španělština nebo ruština
 # mateřština čeština má víc cílů (angličtina, němčina, francouzština, italština, španělština, ruština) – nabídne se výběr
-jaz gr --neznama    # jen uložené neznámé tvary
+jaz sl --neznama    # jen uložené neznámé tvary
 ```
 
-Procvičují se **gramatické tvary** cílového jazyka. Každá karta má tři části,
-vždy v tomto pořadí:
+Procvičují se **věty se slovosledem a gramatickými tvary** cílového jazyka.
+Každá karta má tři části, vždy v tomto pořadí:
 
 1. věta v **tvém jazyce**,
 2. věta v **cílovém jazyce**,
@@ -363,9 +368,9 @@ V záhlaví je název tvaru (Present Perfect – for, Conditional 2, Lokál – 
 Čtou se všechny tři části. Ovládání je stejné jako u slovíček (`Enter` znám, `n`
 neznám, mezera pauza, `z` znovu, `q` konec); pořadí je pevné, `--swap` se
 ignoruje. Kolo má 30 tvarů, neznámé se opakují a ukládají do
-`neznama/<tvůj>-<cíl>-gr.txt`.
+`neznama/<tvůj>-<cíl>-sl.txt`.
 
-**Co je v datech** (`gramatika/<cíl>-<zdroj>.tsv`, sloupce `id`, `tvar`, věta v
+**Co je v datech** (`slovosled/<cíl>-<zdroj>.tsv`, sloupce `id`, `tvar`, věta v
 mateřském jazyce, věta v cílovém, doslovný překlad):
 
 - `fr-en.tsv` (137), `it-en.tsv` (135), `es-en.tsv` (141) – francouzština,
@@ -451,11 +456,52 @@ budoucí čas, kondicionál, spojovací způsob (u it/es/fr/de i `.ser` / `.esta
 `.impf`, `.pr`).
 
 Při čtení se vynechá každá značka tvaru `.přípona` (`.acc`, `.pp`, `.ser` …),
-závorky, spojovníky a lomítka (`_gr_dosl_tts`).
+závorky, spojovníky a lomítka (`_sl_dosl_tts`).
 
-**Přidání dalšího jazyka:** vytvoř `gramatika/<cíl>-<zdroj>.tsv` se stejnými
-sloupci (hlavička + řádky oddělené tabulátorem); volba `--gr` ho najde sama,
+**Přidání dalšího jazyka:** vytvoř `slovosled/<cíl>-<zdroj>.tsv` se stejnými
+sloupci (hlavička + řádky oddělené tabulátorem); volba `--sl` ho najde sama,
 žádný kód se nemění.
+
+## Gramatika (`gr`)
+
+```bash
+jaz gr              # nabídka jazyků (de, en, fr, it, es, ru)
+jaz gr de           # německá gramatika rovnou
+jaz gr de --locale en   # jazyk rozhraní (texty čtečky)
+```
+
+Čtečka **gramatického přehledu** cílového jazyka ve stejném průhledném okně a
+stylu jako karty (barvy `SLOVICKA_STYL`, průhlednost `SLOVICKA_ALFA`, zoom
+`=` / `-` / `0`, přesun tažením myši). Přehledy jsou psané česky, proto `gr`
+funguje jen pro mateřštinu **čeština** (`--z cs`); jinak vypíše hlášení.
+
+Přehled je rozdělený do **kapitol** (logických celků, např. „Členy“, „Pády“,
+„Slovesné časy“, „Slovosled“) – jedna kapitola = jedna obrazovka. Mezi
+kapitolami se listuje, delší kapitola se posouvá:
+
+| klávesa | akce |
+|---------|------|
+| `→` / `l` / `n` | další kapitola |
+| `←` / `h` / `p` | předchozí kapitola |
+| `↓` / `j`, `↑` / `k`, kolečko | posun o řádky |
+| mezera / `PgDn`, `PgUp` / `b` | posun o stranu (na konci kapitoly přejde na další) |
+| `Home` / `End` | začátek / konec kapitoly |
+| `g` / `G` | první / poslední kapitola |
+| `o` / `Tab` / `Enter` | **obsah** (výběr kapitoly šipkami a `Enter`, nebo myší; `Esc` zpět) |
+| `q` / `Esc` | konec |
+
+V záhlaví je vlajka, název jazyka a pozice (`5/18`). Okno má pevnou výšku
+(podle nejdelší kapitoly, nejvýš 88 % výšky obrazovky), takže při listování
+neskáče; tenká lišta vpravo ukazuje posun. Tabulky se vykreslí zarovnaně
+neproporcionálním písmem; příliš široké (např. dlouhé výčty v ruštině) se
+přeskládají do karet „první sloupec – ostatní podle hlavičky“. Bez grafické
+relace se přehled otevře v `$PAGER` (`less`).
+
+**Data:** `prehledy/<kód>.md` – kopie přehledů z `~/Projects/HowTo/Jazyky/`
+(`anglicka_gramatika.md` → `en.md` atd.); kapitola = nadpis `## …`, obsah
+(`## Obsah`) a `---` se přeskočí. Psáno z paměti modelem, kontrolováno jen
+výběrově – před důležitým použitím ověř. Další jazyk = nový `prehledy/<kód>.md`
+ve stejné struktuře (kód se nemění).
 
 ## Neznámá slovíčka
 
@@ -612,9 +658,9 @@ generuje `mpv` přes filtr `anoisesrc` z ffmpeg, žádný soubor není potřeba.
 
 - **Cesty:** `CESTA_SLOVNIKU` se odvozuje z umístění skriptu (`readlink -f`),
   takže fungují symlinky i přesun složky – stačí upravit aliasy.
-- **Gramatika (`--gr`):** `_nacti_gramatiku` naplní `RADKY` identifikátory vět a
+- **Slovosled (`--sl`):** `_nacti_slovosled` naplní `RADKY` identifikátory vět a
   `RADEK_ID` / `ID_RADEK` jako identitu, takže neznámá, kolo a opakování fungují
-  beze změny; karta (`_zobraz_gramatiku`) posílá oknu větu v mateřském jazyce,
+  beze změny; karta (`_zobraz_slovosled`) posílá oknu větu v mateřském jazyce,
   cílovou a doslovný překlad (do pole „fráze“).
 - **Okno:** po výběru spustí skript sám sebe v `slovicka-view.py` (přes `setsid`
   a `uv run --script`, odpojeně od terminálu), viz [Průhledné

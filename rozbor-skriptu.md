@@ -2624,31 +2624,71 @@ s Haiku). Před ostrým během proto proběhla zkouška obou modelů na 8 větá
 (`--limit 8`, za haléře) a rozhodnutí padlo podle skutečných výsledků, ne podle
 dojmu.
 
-## 60a. Gramatika (`--gr`): stejná kostra, jiná data
+## 60a. Slovosled (`--sl`): stejná kostra, jiná data
 
 Nový režim nepotřeboval nový skript. Kolo, klávesy, čtení na pozadí i ukládání
-neznámých pracují s „řádky“ a jejich `id`, takže `_nacti_gramatiku` jen naplní
+neznámých pracují s „řádky“ a jejich `id`, takže `_nacti_slovosled` jen naplní
 `RADKY` identifikátory vět a `RADEK_ID` / `ID_RADEK` jako identitu
 (`RADEK_ID[g001]=g001`). Zbytek se liší jen na třech místech: `_zobraz_slovicko`
-a `_precti_znovu` se na začátku větví podle `GR` a `_soubor_neznamych` přidá
-příponu `-gr`. Věta s větvením na začátku funkce (`if … ; then _zobraz_gramatiku
+a `_precti_znovu` se na začátku větví podle `SL` a `_soubor_neznamych` přidá
+příponu `-sl`. Věta s větvením na začátku funkce (`if … ; then _zobraz_slovosled
 …; return; fi`) je nejlevnější způsob, jak do hotové funkce přidat režim bez
 přepisování.
 
-Data jsou asociativní pole podle `id` (`GR_TVAR`, `GR_ZDROJ`, `GR_CIL`,
-`GR_DOSL`), načtená smyčkou `while IFS=$'\t' read -r …` – stejný vzor jako u
+Data jsou asociativní pole podle `id` (`SL_TVAR`, `SL_ZDROJ`, `SL_CIL`,
+`SL_DOSL`), načtená smyčkou `while IFS=$'\t' read -r …` – stejný vzor jako u
 slovníku. Doslovný překlad se pro čtení čistí přes `sed -E` (značky pádů a
 závorky pryč). Cíl se bez zadání vybere z existujících souborů
-`gramatika/*-<zdroj>.tsv` (`_gr_cile`): jediný možný se vezme rovnou, víc
+`slovosled/*-<zdroj>.tsv` (`_sl_cile`): jediný možný se vezme rovnou, víc
 možností → nabídka.
 
-Čtení doslovného překladu (`_gr_dosl_tts`) čistí značky jedním regexem
+Čtení doslovného překladu (`_sl_dosl_tts`) čistí značky jedním regexem
 `s/([^[:space:].])(\.[[:alpha:]äöüß]+)+/\1/g`: tečka s písmeny hned za
 neprázdným znakem je značka (`bought.pp`, `[the].dat`), `…` a konec věty (tečka
 za mezerou nebo bez písmen) zůstanou. Dřívější seznam značek (`.acc|.dat|…`)
 jich spoustu nezachytil (`.fut .cond .subj .ser .ä`) a TTS je četl nahlas;
 záchyt jen po písmeni (`[[:alpha:]]`) zase míjel `[the].dat`. Nový regex je
 obecný, takže další jazyk nevyžaduje úpravu kódu.
+
+## 60b. Gramatika (`gr`): čtečka Markdownu v okně
+
+Původní `--gr` procvičovalo věty se slovosledem, a proto dostalo jméno `--sl`;
+`gr` je teď **čtečka přehledů** `prehledy/<kód>.md`. Nepotřebuje kolo, TTS ani
+neznámá, takže nemá cenu ji tlačit do `slovicka-interaktivni.sh`: `slovicka.sh`
+rozpozná `gr` a předá řízení malému `slovicka-gramatika.sh` (načte
+`spolecne.sh`, takže má `_vyber`, `_t`, `ZDROJ`, `_lze_gtk`). Ten jen vybere
+jazyk a spustí `slovicka-view.py --prehled soubor.md` odpojeně přes `setsid`.
+
+V Pythonu je to třetí okno vedle karty a nabídky, znovu přes mixin `Styl`
+(barvy, průhlednost, zoom, tažení). Nová je jen třída `Prirucka`:
+
+- **Dělení na celky.** `nacti_prehled` rozřeže soubor na nadpisech `## `,
+  přeskočí `## Obsah` a `---`; `bloky_kapitoly` pak řádky kapitoly změní na
+  sémantické bloky (`h3`, `p`, `li`, `quote`, `table`, `code`). Styl se
+  neřeší tady, takže jde stejné bloky vykreslit při jakémkoli zoomu.
+- **Markdown → Pango.** Nejdřív `markup_escape_text`, pak regexy pro `` `kód`
+  ``, `**tučné**` a `*kurzívu*`. Odstavec se **před** převodem spojí do jednoho
+  řetězce (značka `` `…` `` v textu zalomeném po 80 znacích přesahuje řádek).
+  Každý blok se ověří `Pango.parse_markup`; špatný se vykreslí jako čistý text
+  místo prázdné plochy (na všech 6 souborech je to 0 z 3 493 bloků).
+- **Visící odsazení.** Pango nemá odrážky, proto se šířka značky (`•  `)
+  změří a použije jako záporné `set_indent` – další řádky položky pak lícují
+  s textem.
+- **Tabulky.** Pokud se vejdou (`znaků × šířka znaku ≤ šířka okna`), vykreslí se
+  zarovnané neproporcionálním písmem (`font_family="monospace"`, sloupce
+  doplněné mezerami podle délky **bez** značek Markdownu). Široké (ruština až
+  247 znaků na řádek) se přeskládají do karet „první sloupec – hlavička:
+  hodnota“.
+- **Posun bez `ScrolledWindow`.** Okno je jedna `DrawingArea`; záhlaví a patka
+  se kreslí napevno, obsah pod `cr.clip()` posunutý o `offset`. Výška okna je
+  pevná (nejvyšší kapitola, max. 88 % obrazovky), aby při listování neskákalo.
+  Layouty kapitoly se cachují podle (kapitola, zoom, šířka).
+- **Obsah** je stejné okno v jiném režimu (`self.seznam`): položky jako layouty,
+  výběr šipkami, klik myší přes uložené `(y_od, y_do)`.
+
+Ověření bez očí nestačí: okno se spustilo na pozadí a nasnímalo se
+`niri msg action screenshot-window --id N --write-to-disk true`
+(celý výstup `grim` má 9600×5040 px a okno v něm splyne).
 
 ## 60. Cvičení k části 5
 

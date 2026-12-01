@@ -100,6 +100,8 @@ jaz en --swap       # English, your language first
 jaz it --neznama    # only previously unknown words
 jaz es --z de       # Spanish for German speakers
 jaz cs --z en --locale en   # Czech for English speakers, English interface
+jaz sl              # word-order practice (sentences + word-by-word translation)
+jaz gr de           # German grammar overview by chapter (page with ←/→)
 jaz de --intro      # first a 60 s intro picture with music, 5 s pause, then practice
 jaz --passive de    # passive listening (also "--pasivni" or just "pasivni")
 jaz pasivni it -n 50 --intro   # passive listening, 50 words, with intro
@@ -184,7 +186,8 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--neznama`, `--unknown`, `-u` | only saved unknown words | both |
 | `--bez-frazi`, `--no-phrases` | do not show or read example sentences | both |
 | `--bez-sumu`, `--no-noise` | no quiet background noise (see [Background sound](#background-sound)) | both |
-| `--gr`, `gr`, `--grammar`, `-g` | grammar instead of words, see [Grammar](#grammar---gr) (en ↔ cs for now) | interactive |
+| `--sl`, `sl`, `--slovosled`, `--word-order` | word order instead of words, see [Word order](#word-order---sl) (en ↔ cs for now) | interactive |
+| `gr`, `--gr`, `--grammar`, `-g` | grammar overview of the target language by chapter, see [Grammar](#grammar-gr) (Czech native speakers only) | standalone |
 | `--intro`, `intro` | intro picture with music before practice (see [Intro](#intro---intro)) | both |
 | `--vsechna`, `--all`, `-a` | go through the whole dictionary | passive |
 | `--pocet N`, `--count N`, `-n N` | number of words (default 30) | passive |
@@ -237,8 +240,10 @@ sentence in the target language.
 | `intro.txt`, `intro.<code>.txt` | text of the intro picture (Czech / interface language) – one sentence per line |
 | `intro/` | photo and music for the intro; `intro/.vygenerovano/` = composed pictures (generated) |
 | `intro-obrazek.py` | composes the intro picture (Pillow via `uv run --script`) |
-| `neznama/<yours>-<target>.txt` | saved unknown words (generated, not in git); for grammar `<yours>-<target>-gr.txt` |
-| `gramatika/<target>-<source>.tsv` | grammar forms: sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
+| `neznama/<yours>-<target>.txt` | saved unknown words (generated, not in git); for word order `<yours>-<target>-sl.txt` |
+| `prehledy/<code>.md` | grammar overview of a language by chapter (`gr`; in Czech: `de`, `en`, `fr`, `it`, `es`, `ru`) |
+| `slovicka-gramatika.sh` | starts the overview reader (`gr`) |
+| `slovosled/<target>-<source>.tsv` | word-order sentences (`--sl`): sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`) |
 | `generuj-claude.py` | fills in words and sentences via the Claude Batch API |
 | `nainstaluj-spoustece.sh` | creates application-menu entries (`.desktop`, translated) |
 | `nastroje/texty-rozhrani.py` | source of the interface texts in all languages |
@@ -282,16 +287,16 @@ in `spolecne.sh` (`JAZYKY`, `VLAJKY`, `TTS_MODELY`), as a new column in
 `slovnik/*.tsv` and `fraze/*.tsv`, in `generuj-claude.py` (`JAZYKY`, `NAZEV`)
 and in `nastroje/texty-rozhrani.py` (a new column of texts).
 
-## Grammar (`--gr`)
+## Word order (`--sl`)
 
 ```bash
-jaz gr              # target chosen from your language (cs → English)
-jaz gr --z en       # native English → Czech, German, French, Italian, Spanish or Russian
-jaz gr --neznama    # only saved unknown forms
+jaz sl              # target chosen from your language (cs → English)
+jaz sl --z en       # native English → Czech, German, French, Italian, Spanish or Russian
+jaz sl --neznama    # only saved unknown forms
 ```
 
-Practises **grammatical forms** of the target language. Each card has three
-parts, always in this order:
+Practises **sentences with word order and grammatical forms** of the target
+language. Each card has three parts, always in this order:
 
 1. a sentence in **your language**,
 2. the sentence in the **target language**,
@@ -303,9 +308,9 @@ The header names the form (Present Perfect – for, Conditional 2, Locative – 
 …). All three parts are read aloud. Keys are the same as for words (`Enter`
 known, `n` unknown, space pause, `z` repeat, `q` quit); the order is fixed and
 `--swap` is ignored. A round has 30 items; unknown ones are repeated and saved
-to `neznama/<yours>-<target>-gr.txt`.
+to `neznama/<yours>-<target>-sl.txt`.
 
-**Data** (`gramatika/<target>-<source>.tsv`, columns `id`, `tvar` (form name),
+**Data** (`slovosled/<target>-<source>.tsv`, columns `id`, `tvar` (form name),
 sentence in your language, target sentence, word-by-word translation):
 `fr-en.tsv` (137), `it-en.tsv` (135) and `es-en.tsv` (141) have French, Italian
 and Spanish sentences for English speakers (gender and agreement, possessives
@@ -338,7 +343,7 @@ conditionals, reported speech, questions, gerund vs. infinitive, comparison,
 relative clauses…), `cs-en.tsv` has 68 Czech ones (tenses, aspect, conditional,
 imperative, reflexives, verbs of motion, **all seven cases**, numerals,
 agreement, subordinate clauses…). To add another language create
-`gramatika/<target>-<source>.tsv` with the same columns – `--gr` finds it
+`slovosled/<target>-<source>.tsv` with the same columns – `--sl` finds it
 automatically.
 
 **Notation in the word-by-word line:** `[the]`, `[a]`, `[did]` = word
@@ -350,6 +355,49 @@ dropped pronoun, `.loc` `.acc` … = case, `.pf`/`.impf` = aspect, `.m .f .n .pl
 form (ru), `[is]` dropped *to be*. Join multi-word glosses with a hyphen, not a
 dot (`will-be`). Every `.suffix` tag, brackets, hyphens and slashes are skipped
 when reading aloud.
+
+## Grammar (`gr`)
+
+```bash
+jaz gr              # menu of languages (de, en, fr, it, es, ru)
+jaz gr de           # German grammar right away
+jaz gr de --locale en   # interface language of the reader
+```
+
+A reader for the **grammar overview** of the target language, in the same
+translucent window and style as the cards (colours `SLOVICKA_STYL`, opacity
+`SLOVICKA_ALFA`, zoom `=` / `-` / `0`, drag to move). The overviews are written
+in Czech, so `gr` works only for Czech native speakers (`--z cs`); otherwise it
+prints a message.
+
+The overview is split into **chapters** (logical units such as “Articles”,
+“Cases”, “Tenses”, “Word order”) – one chapter = one screen. You page between
+chapters and scroll within a longer one:
+
+| key | action |
+|-----|--------|
+| `→` / `l` / `n` | next chapter |
+| `←` / `h` / `p` | previous chapter |
+| `↓` / `j`, `↑` / `k`, mouse wheel | scroll by lines |
+| space / `PgDn`, `PgUp` / `b` | scroll by a page (at the end of a chapter it moves on) |
+| `Home` / `End` | start / end of the chapter |
+| `g` / `G` | first / last chapter |
+| `o` / `Tab` / `Enter` | **contents** (pick a chapter with arrows and `Enter`, or the mouse; `Esc` back) |
+| `q` / `Esc` | quit |
+
+The header shows the flag, language and position (`5/18`). The window has a
+fixed height (the tallest chapter, at most 88 % of the screen) so it does not
+jump while paging; a thin bar on the right shows the scroll position. Tables
+are drawn aligned in a monospace font; tables that are too wide (e.g. long
+lists in Russian) are rearranged into cards “first column – the rest by
+header”. Without a graphical session the overview opens in `$PAGER` (`less`).
+
+**Data:** `prehledy/<code>.md` – copies of the overviews from
+`~/Projects/HowTo/Jazyky/` (`anglicka_gramatika.md` → `en.md` etc.); a chapter
+is a `## …` heading, the contents (`## Obsah`) and `---` are skipped. Written
+from memory by a model and checked only selectively – verify before relying on
+it. Another language = a new `prehledy/<code>.md` with the same structure (no
+code change).
 
 ## Example sentences
 
