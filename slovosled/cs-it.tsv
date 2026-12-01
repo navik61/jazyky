@@ -1,0 +1,113 @@
+id	tvar	it	cs	doslovne
+g001	Presente – 1ª persona	Lavoro in una banca.	Pracuju v bance.	(io)-lavoro in banca.loc.
+g002	Presente – 3ª persona	Abita a Praga.	Bydlí v Praze.	(lei)-abita a Praga.loc.
+g003	Presente – negazione ne-	Non capisco.	Nerozumím.	(io)-non-capisco.
+g004	Presente – domanda con l'intonazione	Parli ceco?	Mluvíš česky?	(tu)-parli ceco ?
+g005	Presente – verbi in -ovat	Compriamo il pane.	Kupujeme chleba.	(noi)-compriamo pane.acc.
+g006	Passato (minulý čas) – maschile	Ieri ero a casa. (uomo)	Včera jsem byl doma.	Ieri (io)-sono ero.m a-casa.
+g007	Passato – femminile	Ieri ero a casa. (donna)	Včera jsem byla doma.	Ieri (io)-sono ero.f a-casa.
+g008	Passato – plurale	Abbiamo comprato una macchina.	Koupili jsme auto.	Comprato.pl (noi)-siamo macchina.acc.
+g009	Passato – 3ª persona senza ausiliare	Ha letto quel libro.	Přečetl tu knihu.	(lui)-lesse.pf quel libro.acc.
+g010	Passato – domanda	Lo sapevi?	Věděl jsi to?	Sapeva.m (tu)-sei questo.acc ?
+g011	Futuro – aspetto imperfettivo	Domani lavorerò a casa.	Zítra budu pracovat doma.	Domani (io)-sarò lavorare a-casa.
+g012	Futuro – aspetto perfettivo (presente = futuro)	Ti telefono domani.	Zavolám ti zítra.	(io)-telefonerò.pf a-te.dat domani.
+g013	Futuro – durata	Aspetteremo a lungo.	Budeme dlouho čekat.	(noi)-saremo a-lungo aspettare.impf.
+g014	Condizionale (podmiňovací způsob)	Prenderei volentieri un caffè.	Dal bych si kávu.	(io)-darei.pf a-me.dat caffè.acc.
+g015	Condizionale – kdyby	Se avessi tempo, verrei.	Kdybych měl čas, přišel bych.	Se-(io)-sarei avessi tempo.acc, venuto.pf (io)-sarei.
+g016	Condizionale – desiderio	Dormirei volentieri.	Rád bych spal.	Volentieri (io)-sarei dormivo.
+g017	Condizionale passato (minulý kondicionál)	Se l'avessi saputo, avrei telefonato.	Kdybych to byl věděl, byl bych zavolal.	Se-(io)-sarei questo.acc stato saputo, stato (io)-sarei telefonato.
+g018	Imperativo – forma tu	Aspetta qui!	Počkej tady!	Aspetta.imp.pf qui !
+g019	Imperativo – forma voi e plurale	Prego, entrate.	Pojďte dál, prosím.	Andate.imp.pl oltre, prego.
+g020	Imperativo – negazione	Non preoccuparti!	Neboj se!	Non-temere.imp ti.acc !
+g021	Imperativo – 1ª persona plurale	Andiamo a casa!	Pojďme domů!	Andiamo.imp.pl a-casa !
+g022	Verbi riflessivi – se	Oggi studio ceco.	Dnes se učím česky.	Oggi si.acc (io)-insegno ceco.
+g023	Verbi riflessivi – si (dativo)	Mi compro un telefono nuovo.	Kupuju si nový telefon.	(io)-compro a-me.dat nuovo telefono.acc.
+g024	Verbi riflessivi – saluto	Come stai?	Jak se máš?	Come ti.acc (tu)-hai ?
+g025	Verbi riflessivi – 3ª persona	Si lava ogni mattina.	Každé ráno se myje.	Ogni.acc mattina.acc si.acc (lui)-lava.
+g026	Aspetto imperfettivo – svolgimento	Scrivevo una lettera.	Psal jsem dopis.	Scriveva.impf (io)-sono lettera.acc.
+g027	Aspetto perfettivo – concluso	Ho scritto la lettera. (finita)	Napsal jsem ten dopis.	Scritto.pf (io)-sono quella lettera.acc.
+g028	Aspetto – ripetizione (imperfettivo)	Scrivevo spesso lettere.	Často jsem psal dopisy.	Spesso (io)-sono scriveva.impf lettere.acc.pl.
+g029	Aspetto – imperativo (perfettivo)	Scrivimi presto!	Napiš mi brzy!	Scrivi.pf.imp a-me.dat presto !
+g030	Aspetto – negazione (imperfettivo)	Non fumare tanto!	Nekuř tolik!	Non-fuma.impf.imp tanto !
+g031	Verbi di movimento – determinato (jdu)	Vado a scuola adesso.	Jdu do školy.	(io)-vado.det in scuola.gen.
+g032	Verbi di movimento – indeterminato (chodím)	Vado a scuola ogni giorno.	Chodím do školy každý den.	(io)-vado.indet in scuola.gen ogni.acc giorno.acc.
+g033	Verbi di movimento – veicolo (jedu)	Vado a Brno in treno.	Jedu vlakem do Brna.	(io)-vado.det treno.ins in Brno.gen.
+g034	Verbi di movimento – passato (byl × šel)	Sono stato al cinema.	Byl jsem v kině.	Stato.m (io)-sono in cinema.loc.
+g035	Verbi di movimento – prefisso (přijít)	È arrivato alle otto.	Přišel v osm hodin.	(lui)-venne.pf in otto ora.gen.pl.
+g036	Verbo modale – dovere	Devo andare.	Musím jít.	(io)-devo andare.
+g037	Verbo modale – potere	Posso entrare?	Můžu vstoupit?	(io)-posso entrare.pf ?
+g038	Verbo modale – volere	Voglio dormire.	Chci spát.	(io)-voglio dormire.
+g039	Verbo modale – divieto	Qui non puoi fumare.	Tady nesmíš kouřit.	Qui (tu)-non-puoi-lecito fumare.
+g040	Verbo modale – dovere (consiglio)	Dovresti dormire di più.	Měl bys víc spát.	Dovuto.m (tu)-saresti più dormire.
+g041	Dativo delle sensazioni – je mi	Ho freddo.	Je mi zima.	È a-me.dat freddo.
+g042	Dativo – piacere	Mi piace questo film.	Ten film se mi líbí.	Quel film.nom si a-me.dat piace.
+g043	Dativo – mancare	Mi manchi.	Chybíš mi.	(tu)-manchi a-me.dat.
+g044	Dativo – voglia (chce se mi)	Ho voglia di dormire.	Chce se mi spát.	Vuole si a-me.dat dormire.
+g045	Impersonale – tempo atmosferico	Piove.	Prší.	(esso)-piove.
+g046	Impersonale – è possibile	Qui si può parcheggiare.	Tady se dá parkovat.	Qui si dà parcheggiare.
+g047	Doppia negazione	Nessuno sa niente.	Nikdo nic neví.	Nessuno niente non-sa.
+g048	Doppia negazione – nikdy	Non sono mai stato in Italia.	Nikdy jsem nebyl v Itálii.	Mai (io)-sono non-stato.m in Italia.loc.
+g049	Doppia negazione – nikam	Non vado da nessuna parte.	Nikam nejdu.	Da-nessuna-parte (io)-non-vado.
+g050	Passivo	La casa è stata costruita nel 1990.	Dům byl postaven v roce 1990.	Casa.nom era costruita in anno.loc 1990.
+g051	Passivo riflessivo	Qui si parla ceco.	Tady se mluví česky.	Qui si parla ceco.
+g052	Nominativo (1º caso)	Questo è il mio amico.	To je můj kamarád.	Questo è mio amico.nom.
+g053	Nominativo – predicato	Petr è insegnante.	Petr je učitel.	Petr.nom è insegnante.nom.
+g054	Genitivo (2º caso) – bez	Caffè senza latte.	Káva bez mléka.	Caffè senza latte.gen.
+g055	Genitivo – quantità	Vorrei un bicchiere d'acqua.	Dal bych si sklenici vody.	(io)-darei.pf a-me.dat bicchiere.acc acqua.gen.
+g056	Genitivo – possesso	Questa è la macchina di mio fratello.	To je auto mého bratra.	Questo è macchina.nom di-mio.gen fratello.gen.
+g057	Genitivo – z / do / od	Vengo da Praga.	Jsem z Prahy.	(io)-sono da Praga.gen.
+g058	Genitivo – negazione del possesso	Non ho tempo.	Nemám čas.	(io)-non-ho tempo.acc.
+g059	Genitivo – dopo un numero	Ho cinque euro.	Mám pět eur.	(io)-ho cinque euro.gen.pl.
+g060	Dativo (3º caso) – komu	Do il libro a mio fratello.	Dávám knihu bratrovi.	(io)-do libro.acc fratello.dat.
+g061	Dativo – k	Vado dal medico.	Jdu k doktorovi.	(io)-vado presso medico.dat.
+g062	Dativo – díky	Grazie a te ce l'ho fatta.	Díky tobě jsem to zvládl.	Grazie te.dat (io)-sono questo.acc dominato.
+g063	Accusativo (4º caso) – animato	Vedo un cane.	Vidím psa.	(io)-vedo cane.acc.
+g064	Accusativo – inanimato	Leggo un libro.	Čtu knihu.	(io)-leggo libro.acc.
+g065	Accusativo – na / pro	Aspetto l'autobus.	Čekám na autobus.	(io)-aspetto su autobus.acc.
+g066	Accusativo – durata	Dorme tutto il giorno.	Spí celý den.	(lui)-dorme intero.acc giorno.acc.
+g067	Vocativo (5º caso) – appello	Petr, vieni qui!	Petře, pojď sem!	Petr.voc, vieni.imp qui !
+g068	Vocativo – signore	Buongiorno, signor Novák.	Dobrý den, pane Nováku.	Buon giorno, signore.voc Novák.voc.
+g069	Vocativo – signora	Buongiorno, signora Nováková.	Dobrý den, paní Nováková.	Buon giorno, signora.voc Nováková.voc.
+g070	Locativo (6º caso) – v / na	Abito a Praga.	Bydlím v Praze.	(io)-abito a Praga.loc.
+g071	Locativo – o	Parliamo del lavoro.	Mluvíme o práci.	(noi)-parliamo di lavoro.loc.
+g072	Locativo – na	Il libro è sul tavolo.	Kniha leží na stole.	Libro.nom giace su tavolo.loc.
+g073	Strumentale (7º caso) – s	Vado al cinema con un amico.	Jdu s kamarádem do kina.	(io)-vado con amico.ins a cinema.gen.
+g074	Strumentale – diventare	Vuole fare il medico.	Chce být doktorem.	(lui)-vuole essere medico.ins.
+g075	Strumentale – mezzo	Viaggio in treno.	Jezdím vlakem.	(io)-viaggio treno.ins.
+g076	Strumentale – před / za / nad	La macchina è davanti alla casa.	Auto stojí před domem.	Macchina.nom sta davanti casa.ins.
+g077	Numeri 2–4	Ho due fratelli.	Mám dva bratry.	(io)-ho due fratello.acc.pl.
+g078	Numeri da 5 – genitivo plurale	Nella stanza ci sono cinque persone.	V pokoji je pět lidí.	In stanza.loc è cinque gente.gen.pl.
+g079	Numero uno – genere	Ho un fratello e una sorella.	Mám jednoho bratra a jednu sestru.	(io)-ho uno.acc fratello.acc e una.acc sorella.acc.
+g080	Numeri – due (genere)	Ho due sorelle e due fratelli.	Mám dvě sestry a dva bratry.	(io)-ho due.f sorella.acc.pl e due.m fratello.acc.pl.
+g081	Aggettivi – concordanza di genere	Un bel film, un bel libro, una bella città.	Dobrý film, dobrá kniha, dobré město.	Buono.m film, buona.f libro, buono.n città.
+g082	Aggettivi – plurale	Sono belle città.	To jsou krásná města.	Questo sono belle.n.pl città.pl.
+g083	Comparativo	Questo film è migliore di quel libro.	Tento film je lepší než ta kniha.	Questo film.nom è migliore che quel libro.nom.
+g084	Comparativo – irregolare	Mio fratello è più vecchio di me.	Můj bratr je starší než já.	Mio fratello.nom è più-vecchio che io.nom.
+g085	Superlativo	È la città più bella.	To je nejkrásnější město.	Questo è la-più-bella città.
+g086	Superlativo – di tutti	È il migliore di tutti.	On je nejlepší ze všech.	Lui è il-migliore di tutti.gen.
+g087	Possessivo riflessivo – svůj	Prendo il mio libro.	Beru svou knihu.	(io)-prendo proprio.riflessivo libro.acc.
+g088	Subordinata – che	Ha detto che viene.	Řekl, že přijde.	(lui)-disse.pf, che (lui)-verrà.pf.
+g089	Subordinata – aby	Voglio che tu venga.	Chci, abys přišel.	(io)-voglio, affinché-(tu)-saresti venisti.pf.
+g090	Subordinata – se (interrogativo)	Non so se è a casa.	Nevím, jestli je doma.	(io)-non-so, se (lui)-è a-casa.
+g091	Subordinata – perché	Resto a casa perché sono malato.	Zůstanu doma, protože jsem nemocný.	(io)-resterò.pf a-casa, perché (io)-sono malato.
+g092	Subordinata – quando	Quando piove, restiamo a casa.	Když prší, zůstaneme doma.	Quando (esso)-piove, (noi)-resteremo.pf a-casa.
+g093	Interrogativi e si	Perché ridi?	Proč se směješ?	Perché ti.acc (tu)-ridi ?
+g094	Impersonale – ora	È già tardi.	Už je pozdě.	(esso)-è già tardi.
+g095	Piacere – mít rád	Mi piace il caffè.	Mám rád kávu.	(io)-ho caro caffè.acc.
+g096	Piacere – persona	Ti voglio bene.	Mám tě rád.	(io)-ho te.acc caro.
+g097	Età – dativo	Ho trent'anni.	Je mi třicet let.	È a-me.dat trenta anni.gen.pl.
+g098	Età – domanda	Quanti anni hai?	Kolik je ti let?	Quanti è a-te.dat anni.gen.pl ?
+g099	Ora – e mezza	Sono le tre e mezza.	Je půl čtvrté.	(esso)-è metà quarta.
+g100	Ora – e un quarto	Sono le cinque e un quarto.	Je čtvrt na šest.	(esso)-è quarto su sei.
+g101	Ora – alle	Il film comincia alle otto.	Film začíná v osm hodin.	Film.nom comincia in otto ora.gen.pl.
+g102	Data – genitivo	Oggi è il cinque maggio.	Dnes je pátého května.	Oggi è quinto.gen maggio.gen.
+g103	Data – domanda	Quanti ne abbiamo oggi?	Kolikátého je dnes?	Quantesimo.gen è oggi ?
+g104	Giorni della settimana – v + accusativo	Il lunedì lavoro.	V pondělí pracuju.	In lunedì.acc (io)-lavoro.
+g105	Mesi – v + locativo	A maggio vado in Italia.	V květnu jedu do Itálie.	In maggio.loc (io)-vado in Italia.gen.
+g106	Verbo ausiliare – být come copula	Oggi il tempo è bello.	Počasí je dnes hezké.	Tempo.nom è oggi bello.n.
+g107	Domanda – kdo / co	Chi è? Che cos'è?	Kdo je to? Co je to?	Chi.nom è questo ? Che.nom è questo ?
+g108	Possesso – mít	Ho un cane.	Mám psa.	(io)-ho cane.acc.
+g109	Possesso – u (genitivo)	Da me va tutto bene.	U mě je všechno v pořádku.	Presso me.gen è tutto in ordine.loc.
+g110	Negazione – genitivo dell'oggetto	Non vedo nessuno.	Nikoho nevidím.	Nessuno.acc (io)-non-vedo.
+g111	Congiunzione – a / ale	Vorrei venire, ma non ho tempo.	Chtěl bych přijít, ale nemám čas.	Voluto.m (io)-sarei venire.pf, ma (io)-non-ho tempo.acc.
+g112	Cortesia – prosím / děkuji	Grazie, prego.	Děkuji, prosím.	(io)-ringrazio, prego.

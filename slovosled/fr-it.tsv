@@ -1,0 +1,147 @@
+id	tvar	it	fr	doslovne
+g001	Presente – verbi in -er	Parlo francese con i miei amici.	Je parle français avec mes amis.	Io parlo francese con i.pl miei.pl amici.
+g002	Presente – niente forma progressiva	Lavoro in questo momento.	Je travaille en ce moment.	Io lavoro in questo momento.
+g003	Presente – verbi in -ir	Finiamo alle sei.	Nous finissons à six heures.	Noi finiamo a sei ore.
+g004	Presente – verbi in -re	Aspetto l'autobus.	J'attends le bus.	Io-aspetto il bus.
+g005	Presente – être	Lei è molto stanca.	Elle est très fatiguée.	Lei è molto stanca.f.
+g006	Presente – avoir	Ho due fratelli.	J'ai deux frères.	Io-ho due fratelli.
+g007	Presente – aller	Andiamo al mercato.	Nous allons au marché.	Noi andiamo a-il mercato.
+g008	Presente – faire	Che cosa fai stasera?	Qu'est-ce que tu fais ce soir ?	Che cosa-che tu fai questa sera ?
+g009	Presente – vouloir, pouvoir	Voglio venire, ma non posso.	Je veux venir, mais je ne peux pas.	Io voglio venire, ma io non posso.
+g010	Presente – on (= noi)	La domenica mangiamo a casa.	On mange à la maison le dimanche.	On mangia a la casa la domenica.
+g011	Presente – tu × vous	Scusi, signore, parla inglese?	Excusez-moi, monsieur, vous parlez anglais ?	Scusate.formal, signore, voi.formal parlate inglese ?
+g012	Elisione davanti a vocale	Amo la città e conosco l'albergo.	J'aime la ville et je connais l'hôtel.	J'-amo la città e io-conosco l'-albergo.
+g013	Articolo determinativo – generalizzazione	Amo il formaggio.	J'aime le fromage.	Io-amo il formaggio.
+g014	Articolo determinativo – generalizzazione	I bambini hanno bisogno dell'amore dei loro genitori.	Les enfants ont besoin de l'amour de leurs parents.	I.pl bambini hanno bisogno di-l'-amore di-i.pl loro.pl genitori.
+g015	Articolo indeterminativo	Ha un cane e due gatti.	Elle a un chien et deux chats.	Lei ha un cane e due gatti.
+g016	Articolo partitivo	Bevo dell'acqua.	Je bois de l'eau.	Io bevo di-l'-acqua.
+g017	Articolo partitivo	Mangiamo del pane e del formaggio.	Nous mangeons du pain et du fromage.	Noi mangiamo di-il pane e di-il formaggio.
+g018	Partitivo dopo la negazione (de)	Non ho soldi.	Je n'ai pas d'argent.	Io non-ho non di-denaro.
+g019	Contrazione à + le = au	Vado al cinema.	Je vais au cinéma.	Io vado a-il cinema.
+g020	Contrazione de + le = du	Torna dal mercato.	Il revient du marché.	Lui ritorna di-il mercato.
+g021	Contrazione de + les = des	Parlo dei problemi dei bambini.	Je parle des problèmes des enfants.	Io parlo di-i.pl problemi di-i.pl bambini.
+g022	Aggettivo – concordanza di genere	Mia sorella è alta e mio fratello è alto.	Ma sœur est grande et mon frère est grand.	Mia.f sorella è alta.f e mio.m fratello è alto.m.
+g023	Aggettivo – concordanza al plurale	Sono grandi case antiche.	Ce sont de grandes maisons anciennes.	Questo sono di grandi.pl case.pl antiche.pl.
+g024	Aggettivo – dopo il nome	Cerco una macchina nera.	Je cherche une voiture noire.	Io-cerco una macchina nera.
+g025	Aggettivo – prima del nome	È una bella vecchia casa.	C'est une belle vieille maison.	Questo-è una bella vecchia casa.
+g026	Aggettivo – il significato cambia con la posizione	Il mio ex capo abita in una casa antica.	Mon ancien patron habite dans une maison ancienne.	Mio ex capo abita in una casa antica.
+g027	Genere – diverso dall'italiano	La luna è bella oggi.	La lune est belle aujourd'hui.	La luna è bella oggi.
+g028	Plurale dei sostantivi	Gli animali sono in giardino.	Les animaux sont dans le jardin.	I.pl animali.pl sono in il giardino.
+g029	Possessivo – concorda con la cosa posseduta	Marie ama suo padre e sua madre.	Marie aime son père et sa mère.	Marie ama suo.m padre e sua.f madre.
+g030	Possessivo – suo di lui o di lei?	Paul è con sua sorella e Anna è con suo fratello.	Paul est avec sa sœur, et Anna est avec son frère.	Paul è con sua.f sorella, e Anna è con suo.m fratello.
+g031	Possessivo – mon davanti a vocale	La mia amica abita a Lione.	Mon amie habite à Lyon.	Mon.m-davanti-a-vocale amica abita a Lione.
+g032	Niente genitivo in -s	Questo è il libro di Marie.	C'est le livre de Marie.	Questo è il libro di Marie.
+g033	Dimostrativi – ce / cet / cette	Questo ragazzo, quest'albergo e questa donna sono qui.	Ce garçon, cet hôtel et cette femme sont ici.	Questo.m ragazzo, questo.m-davanti-a-vocale albergo e questa.f donna sono qui.
+g034	C'est × il est	È un medico. È stanco.	C'est un médecin. Il est fatigué.	Questo-è un medico. Lui-è stanco.
+g035	Negazione – ne … pas	Non mi piace il caffè.	Je n'aime pas le café.	Io non-amo non il caffè.
+g036	Negazione – ne … jamais	Non beve mai vino.	Il ne boit jamais de vin.	Lui non beve mai di-vino.
+g037	Negazione – ne … rien	Non vedo niente.	Je ne vois rien.	Io non vedo niente.
+g038	Negazione – ne … personne	Non conosco nessuno qui.	Je ne connais personne ici.	Io non conosco nessuno qui.
+g039	Negazione – ne … plus	Non abita più qui.	Elle n'habite plus ici.	Lei non abita più qui.
+g040	Negazione – ne … que	Ho solo dieci euro.	Je n'ai que dix euros.	Io non-ho se-non dieci euro.
+g041	Negazione – senza ne nel parlato	Non lo so.	Je sais pas.	Io so non.
+g042	Domanda – intonazione	Abiti a Parigi?	Tu habites à Paris ?	Tu abiti a Parigi ?
+g043	Domanda – est-ce que	Vi piace la musica?	Est-ce que vous aimez la musique ?	È-questo-che voi amate la musica ?
+g044	Domanda – inversione	Venite domani?	Venez-vous demain ?	Venite-voi domani ?
+g045	Domanda – interrogativo + être	Dov'è la stazione?	Où est la gare ?	Dove è la stazione ?
+g046	Domanda – interrogativo + inversione	Perché ridete?	Pourquoi riez-vous ?	Perché ridete-voi ?
+g047	Domanda – qu'est-ce que	Che cosa vuoi?	Qu'est-ce que tu veux ?	Che-cosa-è-questo-che tu vuoi ?
+g048	Domanda – quel	Quale libro preferisci?	Quel livre préfères-tu ?	Quale libro preferisci-tu ?
+g049	Domanda – passato con inversione	Hai già mangiato?	As-tu déjà mangé ?	Hai-tu già mangiato ?
+g050	Domanda – ora	Che ore sono?	Quelle heure est-il ?	Quale ora è-esso ?
+g051	Verbo riflessivo	Mi alzo alle sette.	Je me lève à sept heures.	Io mi alzo a sette ore.
+g052	Verbo riflessivo – nome	Mi chiamo Paul.	Je m'appelle Paul.	Io mi chiamo Paul.
+g053	Verbo riflessivo – reciproco	Si amano.	Ils s'aiment.	Loro si amano.
+g054	Verbo riflessivo – parti del corpo	Mi lavo le mani.	Je me lave les mains.	Io mi lavo le.pl mani.
+g055	Passé composé – avoir	Ieri ho comprato il pane.	Hier, j'ai acheté du pain.	Ieri io-ho comprato del pane.
+g056	Passé composé – avoir, participio irregolare	Ho visto quel film.	J'ai vu ce film.	Io-ho visto quel film.
+g057	Passé composé – être (movimento)	Ieri sono andato a Parigi.	Hier, je suis allé à Paris.	Ieri io sono.être andato.m a Parigi.
+g058	Passé composé – être, concordanza	È arrivata ieri.	Elle est arrivée hier.	Lei è.être arrivata.f ieri.
+g059	Passé composé – être, concordanza al plurale	Le mie amiche sono tornate tardi.	Mes amies sont rentrées tard.	Le.f.pl mie.f.pl amiche sono.être tornate.f.pl tardi.
+g060	Passé composé – verbo riflessivo	Mi sono alzato alle sette.	Je me suis levé à sept heures.	Io mi sono.être alzato.m a sette ore.
+g061	Passé composé – riflessivo, concordanza	Si è svegliata tardi.	Elle s'est réveillée tard.	Lei si è.être svegliata.f tardi.
+g062	Passé composé – rimanere	Sono rimasto a casa.	Je suis resté à la maison.	Io sono.être rimasto.m a casa.
+g063	Passé composé – concordanza con l'oggetto	Le chiavi che ho perso sono qui.	Les clés que j'ai perdues sont ici.	Le.f.pl chiavi che io-ho perse.f.pl sono qui.
+g064	Passé composé – negazione	Non ho ancora mangiato.	Je n'ai pas encore mangé.	Io non-ho non ancora mangiato.
+g065	Passé composé – niente passato remoto	Ho abitato a Lione nel 2010.	J'ai habité à Lyon en 2010.	Io-ho abitato a Lione in 2010.
+g066	Passé composé – due pronomi	Glielo ho dato.	Je le lui ai donné.	Io lo gli ho dato.
+g067	Imparfait – abitudine	Da piccolo giocavo fuori ogni giorno.	Quand j'étais petit, je jouais dehors tous les jours.	Quando io-ero piccolo, io giocavo fuori tutti.pl i.pl giorni.
+g068	Imparfait – descrizione	Pioveva e faceva freddo.	Il pleuvait et il faisait froid.	Esso pioveva e esso faceva freddo.
+g069	Imparfait – être	Ero a casa.	J'étais à la maison.	Io-ero a la casa.
+g070	Imparfait × passé composé	Dormivo quando hai chiamato.	Je dormais quand tu as appelé.	Io dormivo quando tu hai chiamato.
+g071	Imparfait – « solevamo »	Andavamo al mare ogni estate.	Nous allions à la mer chaque été.	Noi andavamo a la mare ogni estate.
+g072	Plus-que-parfait	Avevo già mangiato quando è arrivata.	J'avais déjà mangé quand elle est arrivée.	Io-avevo già mangiato quando lei è arrivata.f.
+g073	Futur proche (aller + infinito)	Lo chiamo domani.	Je vais l'appeler demain.	Io vado lo chiamare domani.
+g074	Futur simple	Domani lavorerò a casa.	Demain, je travaillerai à la maison.	Domani io lavorerò.fut a casa.
+g075	Futur simple – irregolare	Lunedì avremo tempo.	Nous aurons le temps lundi.	Lunedì noi avremo.fut il tempo.
+g076	Futur simple – irregolare (être, aller)	Lei sarà lì e andrò anch'io.	Elle sera là et j'irai aussi.	Lei sarà.fut lì e io-andrò.fut anche.
+g077	Futur simple – dopo quand	Quando arriverò, ti chiamerò.	Quand j'arriverai, je t'appellerai.	Quando io-arriverò.fut, io ti chiamerò.fut.
+g078	Presente dopo si	Se piove, resteremo a casa.	S'il pleut, nous resterons à la maison.	Se esso-piove, noi resteremo.fut a la casa.
+g079	Conditionnel présent	Vorrei un caffè.	Je voudrais un café.	Io vorrei.cond un caffè.
+g080	Conditionnel – si + imparfait	Se avessi tempo, viaggerei.	Si j'avais le temps, je voyagerais.	Se io-avessi.impf il tempo, io viaggerei.cond.
+g081	Conditionnel – richiesta cortese	Potrebbe aiutarmi, per favore?	Pourriez-vous m'aider, s'il vous plaît ?	Potreste.cond-voi aiutare-mi, se esso vi piace ?
+g082	Conditionnel passé	Se avessi saputo, sarei venuto.	Si j'avais su, je serais venu.	Se io-avessi.impf saputo, io sarei.cond venuto.m.
+g083	Imperativo – tu	Vieni qui!	Viens ici !	Vieni.imp qui !
+g084	Imperativo – tu, verbi in -er (senza -s)	Parla lentamente!	Parle lentement !	Parla.imp lentamente !
+g085	Imperativo – vous	Accomodatevi, prego.	Asseyez-vous, s'il vous plaît.	Sedete.imp-voi, se esso vi piace.
+g086	Imperativo – nous	Andiamo!	Allons-y !	Andiamo.imp-ci !
+g087	Imperativo – negativo	Non preoccuparti!	Ne t'inquiète pas !	Non ti preoccupa.imp non !
+g088	Imperativo – con pronomi	Dammelo!	Donne-le-moi !	Da.imp-lo-mi !
+g089	Pronomi oggetto – le, la, les	Lo vedo. La vedo. Li vedo.	Je le vois. Je la vois. Je les vois.	Io lo vedo. Io la vedo. Io li vedo.
+g090	Pronomi oggetto – davanti al verbo	Lo so.	Je le sais.	Io lo so.
+g091	Pronomi oggetto – lui, leur	Gli do un regalo.	Je lui donne un cadeau.	Io gli.lui do un regalo.
+g092	Pronomi oggetto – con il passé composé	L'ho comprato ieri.	Je l'ai acheté hier.	Io l'-ho comprato ieri.
+g093	Pronomi oggetto – davanti all'infinito	Voglio comprarlo.	Je veux l'acheter.	Io voglio lo comprare.
+g094	Pronome y	Ci vado domani.	J'y vais demain.	Io ci vado domani.
+g095	Pronome en – partitivo	Vuoi del caffè? Sì, ne voglio.	Tu veux du café ? Oui, j'en veux.	Tu vuoi di-il caffè ? Sì, io ne voglio.
+g096	Pronome en – quantità	Ne ho tre.	J'en ai trois.	Io ne ho tre.
+g097	Pronomi – due insieme	Glielo do.	Je le lui donne.	Io lo gli do.
+g098	Pronomi – y e en	Ce n'è.	Il y en a.	Esso ci ne ha.
+g099	Pronomi tonici	Sono io. Vengo con te.	C'est moi. Je viens avec toi.	Questo-è io. Io vengo con te.
+g100	Preposizioni – à × de (luogo)	Vengo da Parigi e vado a Lione.	Je viens de Paris et je vais à Lyon.	Io vengo di Parigi e io vado a Lione.
+g101	Preposizioni – paesi	Abita in Francia, in Canada e negli Stati Uniti.	Il habite en France, au Canada et aux États-Unis.	Lui abita in Francia, a-il Canada e a-i.pl Stati Uniti.
+g102	Preposizioni – à + persona	Parlo al mio capo.	Je parle à mon patron.	Io parlo a-il mio capo.
+g103	Preposizioni – penser à	Penso alle mie vacanze.	Je pense à mes vacances.	Io penso a-le.pl mie.pl vacanze.
+g104	Preposizioni – chez	Vado dal mio amico.	Je vais chez mon ami.	Io vado presso mio amico.
+g105	Verbo + infinito	Mi piace leggere.	J'aime lire.	Io-amo leggere.
+g106	Verbo + à + infinito	Imparo a nuotare.	J'apprends à nager.	Io-imparo a nuotare.
+g107	Verbo + de + infinito	Ho deciso di partire.	J'ai décidé de partir.	Io-ho deciso di partire.
+g108	Devoir	Devo partire.	Je dois partir.	Io devo partire.
+g109	Savoir × connaître	Conosco Parigi, ma non so dove abita.	Je connais Paris, mais je ne sais pas où il habite.	Io conosco.connaître Parigi, ma io non so.savoir non dove lui-abita.
+g110	Il faut	Bisogna lavorare.	Il faut travailler.	Esso-bisogna lavorare.
+g111	Plaire – soggetto e oggetto scambiati	Mi piace.	Ça me plaît.	Ciò mi piace.
+g112	Manquer – soggetto e oggetto scambiati	Mi manchi.	Tu me manques.	Tu mi manchi.
+g113	Il y a – esistenza	C'è un problema.	Il y a un problème.	Esso ci-ha un problema.
+g114	Il y a – « fa » (tempo)	Sono arrivato due giorni fa.	Je suis arrivé il y a deux jours.	Io sono.être arrivato.m esso ci-ha due giorni.
+g115	Depuis – presente	Abito qui da cinque anni.	J'habite ici depuis cinq ans.	Io-abito qui dal cinque anni.
+g116	Depuis – da una data	Lavoro qui dal 2020.	Je travaille ici depuis 2020.	Io-lavoro qui dal 2020.
+g117	Venir de + infinito	Sono appena arrivato.	Je viens d'arriver.	Io vengo di arrivare.
+g118	Être en train de	Sto mangiando.	Je suis en train de manger.	Io-sono in treno di mangiare.
+g119	Gérondif (en + -ant)	Ascolto musica lavorando.	J'écoute de la musique en travaillant.	Io-ascolto di la musica in lavorando.
+g120	Comparativo	Lei è più alta di me.	Elle est plus grande que moi.	Lei è più alta che me.
+g121	Superlativo	È la città più bella di Francia.	C'est la plus belle ville de France.	Questo-è la più bella città di Francia.
+g122	Uguaglianza – aussi … que	È alto come suo padre.	Il est aussi grand que son père.	Lui-è tanto alto quanto suo padre.
+g123	Relativa – qui	L'uomo che abita qui è medico.	L'homme qui habite ici est médecin.	Il-uomo che abita qui è medico.
+g124	Relativa – que	Il film che ho visto era bello.	Le film que j'ai vu était bon.	Il film che io-ho visto era buono.
+g125	Relativa – où	La città in cui sono nato è piccola.	La ville où je suis né est petite.	La città dove io sono.être nato.m è piccola.
+g126	Relativa – dont	Il libro di cui parlo è vecchio.	Le livre dont je parle est vieux.	Il libro di-cui io-parlo è vecchio.
+g127	Subjonctif – il faut que	Bisogna che io torni.	Il faut que je rentre.	Esso-bisogna che io torni.subj.
+g128	Subjonctif – vouloir que	Voglio che tu venga.	Je veux que tu viennes.	Io voglio che tu venga.subj.
+g129	Subjonctif – bien que	Sebbene sia stanco, lavora.	Bien qu'il soit fatigué, il travaille.	Sebbene lui sia.subj stanco, lui lavora.
+g130	Subjonctif – avant que	Parto prima che arrivi.	Je pars avant qu'il arrive.	Io parto prima che lui arrivi.subj.
+g131	Passivo	La casa è stata costruita nel 1900.	La maison a été construite en 1900.	La casa ha.être stata costruita.f in-il 1900.
+g132	Passivo – agente (par)	Il libro è stato scritto da un autore famoso.	Le livre a été écrit par un auteur célèbre.	Il libro ha.être stato scritto da un autore famoso.
+g133	On – impersonale	Qui si parla francese.	Ici, on parle français.	Qui on parla francese.
+g134	Congiunzione – parce que	Resto perché sono stanco.	Je reste parce que je suis fatigué.	Io-resto perché io sono stanco.
+g135	Discorso indiretto	Dice che viene.	Il dit qu'il vient.	Lui dice che lui viene.
+g136	Ordine delle parole – il verbo non è in seconda posizione	Stasera andiamo al ristorante.	Ce soir, nous allons au restaurant.	Questa sera noi andiamo a-il ristorante.
+g137	Ordine delle parole – niente inversione dopo l'avverbio	Poi ha aperto la porta.	Puis il a ouvert la porte.	Poi lui ha aperto la porta.
+g138	Ordine delle parole – avverbio dopo il verbo	Mangio spesso pesce.	Je mange souvent du poisson.	Io mangio spesso di-il pesce.
+g139	Ora	Sono le tre e mezza.	Il est trois heures et demie.	Esso è tre ore e mezza.
+g140	Data	Oggi è il primo maggio.	Aujourd'hui, c'est le premier mai.	Oggi questo-è il primo maggio.
+g141	Numeri – 70, 80, 90	settanta, ottanta, novantadue	soixante-dix, quatre-vingts, quatre-vingt-douze	sessanta-dieci, quattro-venti, quattro-venti-dodici
+g142	Avoir – età	Ho vent'anni.	J'ai vingt ans.	Io-ho venti anni.
+g143	Avoir – sensazioni	Ho fame e ho freddo.	J'ai faim et j'ai froid.	Io-ho fame e io-ho freddo.
+g144	Avoir – dolori	Ho mal di testa.	J'ai mal à la tête.	Io-ho male a la testa.
+g145	Meteo (faire)	Oggi fa bel tempo.	Il fait beau aujourd'hui.	Esso fa bello oggi.
+g146	Jouer à × jouer de	Gioca a calcio e suona la chitarra.	Il joue au football et il joue de la guitare.	Lui gioca a-il calcio e lui gioca di la chitarra.

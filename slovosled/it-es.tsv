@@ -1,0 +1,136 @@
+id	tvar	es	it	doslovne
+g001	Presente – verbos en -are	Hablo italiano con mis amigos.	Parlo italiano con i miei amici.	(yo)-hablo italiano con los.pl míos.pl amigos.
+g002	Presente – -are, sin forma progresiva	Trabajo en este momento.	Lavoro in questo momento.	(yo)-trabajo en este momento.
+g003	Presente – verbos en -ere	Leemos el periódico cada mañana.	Leggiamo il giornale ogni mattina.	(nosotros)-leemos el periódico cada mañana.
+g004	Presente – verbos en -ire	Duerme ocho horas.	Dorme otto ore.	(él)-duerme ocho horas.
+g005	Presente – -ire con -isc-	Termina de trabajar a las seis.	Finisce di lavorare alle sei.	(él)-termina.isc de trabajar a-las.f.pl seis.
+g006	Presente – essere	Estoy cansado.	Sono stanco.	(yo)-estoy.essere cansado.
+g007	Presente – avere	Tengo dos hermanos.	Ho due fratelli.	(yo)-tengo.avere dos hermanos.
+g008	Presente – andare	Vamos al mercado.	Andiamo al mercato.	(nosotros)-vamos a-el mercado.
+g009	Presente – fare	¿Qué haces esta noche?	Che cosa fai stasera?	Qué cosa (tú)-haces esta-noche ?
+g010	Presente – volere, potere	Quiero venir, pero no puedo.	Voglio venire, ma non posso.	(yo)-quiero venir, pero no (yo)-puedo.
+g011	Pronombre sujeto omitido	Vive en Roma y trabaja en un banco.	Abita a Roma e lavora in banca.	(él)-vive en Roma y (él)-trabaja en banco.
+g012	Pronombre sujeto para enfatizar	Pago yo.	Pago io.	(yo)-pago yo.
+g013	tu × Lei (forma de cortesía)	Perdone, señor, ¿habla inglés?	Scusi, signore, parla inglese?	Disculpe.formal, señor, (él)-habla.formal inglés ?
+g014	Artículo determinado – il, lo, la, l'	El chico, el estudiante, la chica y el amigo están aquí.	Il ragazzo, lo studente, la ragazza e l'amico sono qui.	El.il chico, el.lo estudiante, la chica y el.l' amigo (ellos)-están aquí.
+g015	Artículo determinado – plural	Los chicos, los estudiantes y las chicas están aquí.	I ragazzi, gli studenti e le ragazze sono qui.	Los.i chicos, los.gli estudiantes y las.le chicas (ellos)-están aquí.
+g016	Artículo determinado – generalidad	Amo la música.	Amo la musica.	(yo)-amo la música.
+g017	Artículo indeterminado	Tengo un perro y una amiga.	Ho un cane e un'amica.	(yo)-tengo un perro y una.un' amiga.
+g018	Artículo partitivo – del, delle	Compro pan y manzanas.	Compro del pane e delle mele.	(yo)-compro del.partitivo pan y de-las.partitivo manzanas.
+g019	Contracción a + il = al	Voy al cine.	Vado al cinema.	(yo)-voy a-el cine.
+g020	Contracción di + il = del	Este es el libro del profesor.	Questo è il libro del professore.	Este es el libro de-el profesor.
+g021	Contracción in + il = nel	Las llaves están en el cajón.	Le chiavi sono nel cassetto.	Las.f.pl llaves (ellas)-están en-el cajón.
+g022	Contracción su + il = sul	El libro está sobre la mesa.	Il libro è sul tavolo.	El libro está sobre-la mesa.
+g023	Adjetivo – concordancia de género	Mi hermana es alta y mi hermano es alto.	Mia sorella è alta e mio fratello è alto.	Mi hermana es alta.f y mi hermano es alto.m.
+g024	Adjetivo – plural	Son casas grandes y viejas.	Sono case grandi e vecchie.	(ellas)-son casas grandes.pl y viejas.pl.
+g025	Posición del adjetivo – detrás del nombre	Busco un coche negro.	Cerco una macchina nera.	(yo)-busco un coche negro.
+g026	Posición del adjetivo – delante del nombre	Es una casa bonita.	È una bella casa.	(ello)-es una bonita casa.
+g027	Plural de los sustantivos	Los amigos tienen dos coches.	Gli amici hanno due macchine.	Los.gli amigos.pl (ellos)-tienen dos coches.pl.
+g028	Posesivo – con artículo	Mi coche es nuevo.	La mia macchina è nuova.	El mío coche es nuevo.
+g029	Posesivo – sin artículo para la familia	Mi madre vive en Milán.	Mia madre abita a Milano.	Mía madre vive en Milán.
+g030	Posesivo – concuerda con la cosa poseída	Marco quiere a su madre y a su padre.	Marco ama sua madre e suo padre.	Marco quiere su.f madre y su.m padre.
+g031	Sin 's posesivo	Este es el libro de María.	Questo è il libro di Maria.	Este es el libro de María.
+g032	Demostrativos – questo, quello	Me gusta este libro, no aquel.	Mi piace questo libro, non quello.	A-mí gusta este libro, no aquel.
+g033	C'è × ci sono	Hay un problema y hay dos soluciones.	C'è un problema e ci sono due soluzioni.	Ahí-está un problema y ahí-están dos soluciones.
+g034	Negación – non	No hablo alemán.	Non parlo tedesco.	No (yo)-hablo alemán.
+g035	Negación – non … niente	No veo nada.	Non vedo niente.	No (yo)-veo nada.
+g036	Negación – non … mai	Nunca bebe vino.	Non beve mai vino.	No (él)-bebe nunca vino.
+g037	Negación – non … nessuno	No conozco a nadie aquí.	Non conosco nessuno qui.	No (yo)-conozco a-nadie aquí.
+g038	Negación – non … più	Ya no vive aquí.	Non abita più qui.	No (él)-vive más aquí.
+g039	Negación – nessuno antes del verbo	Nadie lo sabe.	Nessuno sa.	Nadie (él)-sabe.
+g040	Pregunta – solo entonación	¿Vives en Roma?	Abiti a Roma?	(tú)-vives en Roma ?
+g041	Pregunta – sin inversión	¿Hablas inglés?	Parli inglese?	(tú)-hablas inglés ?
+g042	Pregunta – interrogativo	¿Por qué te ríes?	Perché ridi?	Por-qué (tú)-ríes ?
+g043	Pregunta – quanto	¿Cuánto cuesta?	Quanto costa?	Cuánto (él)-cuesta ?
+g044	Verbo reflexivo	Me levanto a las siete.	Mi alzo alle sette.	Me (yo)-levanto a-las.f.pl siete.
+g045	Verbo reflexivo – chiamarsi	Me llamo Luca.	Mi chiamo Luca.	Me (yo)-llamo Luca.
+g046	Verbo reflexivo – partes del cuerpo	Me lavo las manos.	Mi lavo le mani.	Me (yo)-lavo las.f.pl manos.
+g047	Passato prossimo – avere	Ayer compré pan.	Ieri ho comprato il pane.	Ayer (yo)-he comprado el pan.
+g048	Passato prossimo – avere, participio irregular	Vi esa película.	Ho visto quel film.	(yo)-he visto esa película.
+g049	Passato prossimo – essere (movimiento)	Ayer fui a Roma.	Ieri sono andato a Roma.	Ayer (yo)-soy.essere ido.m a Roma.
+g050	Passato prossimo – essere, concordancia	Llegó ayer.	È arrivata ieri.	(ella)-es.essere llegada.f ayer.
+g051	Passato prossimo – essere, plural	Mis amigas volvieron tarde.	Le mie amiche sono tornate tardi.	Las.f.pl mías.f.pl amigas (ellas)-son.essere vueltas.f.pl tarde.
+g052	Passato prossimo – participio irregular	Lo hice todo.	Ho fatto tutto.	(yo)-he hecho todo.
+g053	Passato prossimo – verbo reflexivo	Me levanté a las siete.	Mi sono alzato alle sette.	Me (yo)-soy.essere levantado.m a-las.f.pl siete.
+g054	Passato prossimo – reflexivo, concordancia	Se despertó tarde.	Si è svegliata tardi.	Se (ella)-es.essere despertada.f tarde.
+g055	Passato prossimo – negación	Todavía no he comido.	Non ho ancora mangiato.	No (yo)-he todavía comido.
+g056	Passato prossimo – concordancia con el pronombre	Compré los libros y los he leído.	Ho comprato i libri e li ho letti.	(yo)-he comprado los.m.pl libros y los.m.pl (yo)-he leídos.m.pl.
+g057	Imparfait – costumbre en el pasado	De pequeño jugaba fuera todos los días.	Da piccolo giocavo fuori ogni giorno.	De pequeño (yo)-jugaba.impf fuera cada día.
+g058	Imparfait – descripción	Llovía y hacía frío.	Pioveva e faceva freddo.	(ello)-llovía.impf y (ello)-hacía.impf frío.
+g059	Imparfait – essere	Estaba en casa.	Ero a casa.	(yo)-estaba.impf en casa.
+g060	Imparfait × passato prossimo	Dormía cuando llamaste.	Dormivo quando hai chiamato.	(yo)-dormía.impf cuando (tú)-has llamado.
+g061	Plus-que-parfait	Ya había comido cuando llegó.	Avevo già mangiato quando è arrivata.	(yo)-había ya comido cuando (ella)-es llegada.f.
+g062	Passato remoto	Dante nació en Florencia.	Dante nacque a Firenze.	Dante nació.rem en Florencia.
+g063	Futuro semplice	Mañana trabajaré en casa.	Domani lavorerò a casa.	Mañana (yo)-trabajaré.fut en casa.
+g064	Futuro semplice – irregular	Tendremos tiempo el lunes.	Avremo tempo lunedì.	(nosotros)-tendremos.fut tiempo lunes.
+g065	Futuro – suposición	¿Dónde está Marco? Estará en casa.	Dov'è Marco? Sarà a casa.	Dónde-está Marco ? (él)-estará.fut en casa.
+g066	Futuro – tras quando	Cuando llegue, te llamaré.	Quando arriverò, ti chiamerò.	Cuando (yo)-llegaré.fut, te (yo)-llamaré.fut.
+g067	Presente por futuro	Me voy mañana.	Parto domani.	(yo)-me-voy mañana.
+g068	Stare per + infinitivo	Estoy a punto de salir.	Sto per uscire.	(yo)-estoy por salir.
+g069	Stare + gerundio	Estoy leyendo un libro.	Sto leggendo un libro.	(yo)-estoy leyendo un libro.
+g070	Condizionale presente	Quisiera un café.	Vorrei un caffè.	(yo)-querría.cond un café.
+g071	Condizionale – petición cortés	¿Podría ayudarme, por favor?	Potrebbe aiutarmi, per favore?	(él)-podría.cond ayudar-me, por favor ?
+g072	Condición – se + indicativo	Si llueve, nos quedaremos en casa.	Se piove, resteremo a casa.	Si (ello)-llueve, (nosotros)-nos-quedaremos.fut en casa.
+g073	Condición – se + subjuntivo imperfecto	Si tuviera tiempo, viajaría.	Se avessi tempo, viaggerei.	Si (yo)-tuviera.subj tiempo, (yo)-viajaría.cond.
+g074	Condizionale passato	Si lo hubiera sabido, habría venido.	Se avessi saputo, sarei venuto.	Si (yo)-hubiera.subj sabido, (yo)-sería.cond venido.m.
+g075	Imperativo – tu	¡Ven aquí!	Vieni qui!	Ven.imp aquí !
+g076	Imperativo – Lei	Siéntese, por favor.	Si accomodi, prego.	Siente.imp.formal-se, (yo)-ruego.
+g077	Imperativo – noi	¡Vamos!	Andiamo!	Vamos.imp !
+g078	Imperativo – negativo (tu)	¡No te preocupes!	Non preoccuparti!	No preocupa.imp-te !
+g079	Imperativo – con pronombres	¡Dámelo!	Dammelo!	Da.imp-me-lo !
+g080	Imperativo – irregular	¡Vete y hazlo ahora!	Va' via e fallo adesso!	Ve.imp lejos y haz.imp-lo ahora !
+g081	Pronombres de objeto – lo, la, li, le	Lo veo. La veo. Los veo.	Lo vedo. La vedo. Li vedo.	Lo (yo)-veo. La (yo)-veo. Los.m (yo)-veo.
+g082	Pronombres de objeto – delante del verbo	Lo sé.	Lo so.	Lo (yo)-sé.
+g083	Pronombres de objeto – gli, le	Le doy un regalo.	Le do un regalo.	A-ella (yo)-doy un regalo.
+g084	Pronombres de objeto – dos juntos	Se lo doy.	Glielo do.	Le-lo (yo)-doy.
+g085	Pronombres de objeto – tras el infinitivo	Quiero verlo.	Voglio vederlo.	(yo)-quiero ver-lo.
+g086	Pronombre ci	Voy allí mañana.	Ci vado domani.	Allí (yo)-voy mañana.
+g087	Pronombre ne	¿Quieres? Sí, quiero.	Ne vuoi? Sì, ne voglio.	De-ello (tú)-quieres ? Sí, de-ello (yo)-quiero.
+g088	Pronombre ne – cantidad	Tengo tres.	Ne ho tre.	De-ello (yo)-tengo tres.
+g089	Pronombres tónicos	Soy yo. Voy contigo.	Sono io. Vengo con te.	(yo)-soy yo. (yo)-voy con ti.
+g090	Preposiciones – a × in	Vivo en Roma, en Italia.	Abito a Roma, in Italia.	(yo)-vivo en Roma, en Italia.
+g091	Preposición – di	Soy de Nápoles.	Sono di Napoli.	(yo)-soy de Nápoles.
+g092	Preposición – da	Voy al médico.	Vado dal medico.	(yo)-voy a-casa-de-el médico.
+g093	Preposición – per	Este regalo es para ti.	Questo regalo è per te.	Este regalo es para ti.
+g094	Verbo + infinitivo	Me gusta leer.	Mi piace leggere.	A-mí gusta leer.
+g095	Verbo + a + infinitivo	Aprendo a nadar.	Imparo a nuotare.	(yo)-aprendo a nadar.
+g096	Verbo + di + infinitivo	He decidido irme.	Ho deciso di partire.	(yo)-he decidido de irme.
+g097	Verbo modal – dovere	Tengo que irme.	Devo partire.	(yo)-debo irme.
+g098	Verbo modal – potere	¿Puedo entrar?	Posso entrare?	(yo)-puedo entrar ?
+g099	Sapere × conoscere	Conozco Roma, pero no sé dónde vive.	Conosco Roma, ma non so dove abita.	(yo)-conozco.conoscere Roma, pero no (yo)-sé.sapere dónde (él)-vive.
+g100	Piacere – singular	Me gusta la pizza.	Mi piace la pizza.	A-mí gusta la pizza.
+g101	Piacere – plural	Me gustan los gatos.	Mi piacciono i gatti.	A-mí gustan los.m.pl gatos.
+g102	Piacere – con un nombre	A Marco le gusta el café.	A Marco piace il caffè.	A Marco gusta el café.
+g103	Piacere – passato prossimo	Me gustó la película.	Mi è piaciuto il film.	A-mí es.essere gustado.m la película.
+g104	Mancare	Te echo de menos.	Mi manchi.	A-mí (tú)-faltas.
+g105	Da + duración – presente	Vivo aquí desde hace cinco años.	Abito qui da cinque anni.	(yo)-vivo aquí desde cinco años.
+g106	Da + fecha	Trabajo aquí desde 2020.	Lavoro qui dal 2020.	(yo)-trabajo aquí desde-el 2020.
+g107	Fa – hace (tiempo)	Llegué hace dos días.	Sono arrivato due giorni fa.	(yo)-soy.essere llegado.m dos días hace.
+g108	Avere – edad	Tengo veinte años.	Ho vent'anni.	(yo)-tengo veinte-años.
+g109	Avere – sensaciones	Tengo hambre y tengo frío.	Ho fame e ho freddo.	(yo)-tengo hambre y (yo)-tengo frío.
+g110	Tiempo atmosférico (fare)	Hoy hace buen tiempo.	Oggi fa bel tempo.	Hoy (ello)-hace buen tiempo.
+g111	Tiempo atmosférico – verbos impersonales	Llueve y nieva.	Piove e nevica.	(ello)-llueve y (ello)-nieva.
+g112	La hora	Son las tres y media.	Sono le tre e mezza.	(ellas)-son las.f.pl tres y media.
+g113	Fecha	Hoy es uno de mayo.	Oggi è il primo maggio.	Hoy es el primero mayo.
+g114	Comparativo – di	Ella es más alta que yo.	Lei è più alta di me.	Ella es más alta de mí.
+g115	Comparativo – che	Me gusta más el té que el café.	Mi piace più il tè che il caffè.	A-mí gusta más el té que el café.
+g116	Superlativo – relativo	Es la ciudad más bonita de Italia.	È la città più bella d'Italia.	(ello)-es la ciudad más bonita de-Italia.
+g117	Superlativo – absoluto (-issimo)	La película es preciosísima.	Il film è bellissimo.	La película es bello-ísimo.
+g118	Igualdad – come	Es tan alto como su padre.	È alto come suo padre.	(él)-es alto como su padre.
+g119	Adverbios en -mente	Habla despacio y claramente.	Parla lentamente e chiaramente.	(él)-habla lenta-mente y clara-mente.
+g120	Oración de relativo – che	El hombre que vive aquí es médico.	L'uomo che abita qui è medico.	El-hombre que (él)-vive aquí es médico.
+g121	Oración de relativo – che (objeto)	La película que vi era bonita.	Il film che ho visto era bello.	La película que (yo)-he visto era bonita.
+g122	Oración de relativo – cui	El amigo del que hablo es italiano.	L'amico di cui parlo è italiano.	El-amigo de el-cual (yo)-hablo es italiano.
+g123	Congiuntivo – bisogna che	Hace falta que vuelva a casa.	Bisogna che io torni a casa.	Hace-falta que yo vuelva.subj a casa.
+g124	Congiuntivo – penso che	Creo que tiene razón.	Penso che abbia ragione.	(yo)-pienso que (él)-tenga.subj razón.
+g125	Congiuntivo – volere che	Quiero que vengas.	Voglio che tu venga.	(yo)-quiero que tú vengas.subj.
+g126	Congiuntivo – sebbene	Aunque está cansado, trabaja.	Sebbene sia stanco, lavora.	Aunque (él)-esté.subj cansado, (él)-trabaja.
+g127	Congiuntivo – prima che	Me voy antes de que llegue.	Parto prima che arrivi.	(yo)-me-voy antes que (él)-llegue.subj.
+g128	Pasiva – essere	La casa fue construida en 1900.	La casa è stata costruita nel 1900.	La casa es.essere sido construida.f en-el 1900.
+g129	Pasiva – venire	Las cartas se envían cada día.	Le lettere vengono spedite ogni giorno.	Las.f.pl cartas (ellas)-vienen.venire enviadas.f.pl cada día.
+g130	Si pasivo	Aquí se habla italiano.	Qui si parla italiano.	Aquí se habla italiano.
+g131	Si impersonal	En Italia se come bien.	In Italia si mangia bene.	En Italia se come bien.
+g132	Conjunción – perché	Me quedo porque estoy cansado.	Resto perché sono stanco.	(yo)-me-quedo porque (yo)-estoy cansado.
+g133	Estilo indirecto	Dice que viene.	Dice che viene.	(él)-dice que (él)-viene.
+g134	Gerundio	Escucho música mientras trabajo.	Ascolto musica lavorando.	(yo)-escucho música trabajando.
+g135	Orden de palabras – adverbios	A menudo como pescado.	Mangio spesso il pesce.	(yo)-como a-menudo el pescado.

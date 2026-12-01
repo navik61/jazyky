@@ -1,0 +1,104 @@
+id	tvar	ru	en	doslovne
+g001	Present Simple – привычка	Каждое утро я пью кофе.	I drink coffee every morning.	Я пить кофе каждое утро.
+g002	Present Simple – 3-е лицо (-s)	Моя сестра работает в больнице.	My sister works in a hospital.	Моя сестра работать-s в больнице.
+g003	Present Simple – общая истина	Вода кипит при ста градусах.	Water boils at one hundred degrees.	Вода кипеть-s при сто градусах.
+g004	Present Simple – отрицание (do not)	Я не люблю сладкий чай.	I do not like sweet tea.	Я [do] не любить сладкий чай.
+g005	Present Simple – отрицание (does not)	Он не говорит по-итальянски.	He does not speak Italian.	Он [does] не говорить итальянский.
+g006	Present Simple – вопрос	Ты живёшь возле центра?	Do you live near the centre?	[Do] ты жить возле центр ?
+g007	Present Simple – вопрос с вопросительным словом	Когда начинается фильм?	When does the film start?	Когда [does] фильм начинаться ?
+g008	Present Continuous – сейчас	Сейчас я готовлю ужин.	I am cooking dinner right now.	Я есть готовя ужин прямо сейчас.
+g009	Present Continuous – временная ситуация	На этой неделе я живу у друга.	I am staying with a friend this week.	Я есть живя с другом эту неделю.
+g010	Present Continuous – запланированное будущее	Завтра я встречаюсь с Петром.	I am meeting Peter tomorrow.	Я есть встречая Петра завтра.
+g011	Present Continuous – вопрос	На что ты смотришь?	What are you looking at?	Что есть ты смотря на ?
+g012	Past Simple – законченное действие	Вчера мы играли в футбол.	We played football yesterday.	Мы играли футбол вчера.
+g013	Past Simple – покупка	На прошлой неделе я купил новую машину.	I bought a new car last week.	Я купил новую машину прошлую неделю.
+g014	Past Simple – отрицание	Вчера я его не видел.	I did not see him yesterday.	Я [did] не видеть его вчера.
+g015	Past Simple – вопрос	Куда ты ездил в отпуск?	Where did you go on holiday?	Куда [did] ты ехать на отпуск ?
+g016	Past Continuous – действие в процессе	Я готовил, когда ты позвонил.	I was cooking when you called.	Я был готовя когда ты позвонил.
+g017	Past Continuous – два одновременных действия	Пока я учился, мой брат играл в игры.	While I was studying, my brother was playing games.	Пока я был учась, мой брат был играя игры.
+g018	Present Perfect – опыт	Я был в Лондоне.	I have been to London.	Я имею быть в Лондон.
+g019	Present Perfect – результат	Я потерял ключи.	I have lost my keys.	Я имею потерять мои ключи.
+g020	Present Perfect – for	Я живу здесь пять лет.	I have lived here for five years.	Я имею жить здесь в-течение пять лет.
+g021	Present Perfect – since	Я знаю её с 2015 года.	I have known her since 2015.	Я имею знать её с 2015.
+g022	Present Perfect – just	Мы только что приехали.	We have just arrived.	Мы имеем только-что приехать.
+g023	Present Perfect – yet	Я ещё не обедал.	I have not had lunch yet.	Я имею не иметь обед ещё.
+g024	Present Perfect Continuous – длительность	Дождь идёт всё утро.	It has been raining all morning.	Оно имеет быть идя дождь всё утро.
+g025	Present Perfect Continuous – for	Я учу английский два года.	I have been learning English for two years.	Я имею быть учась английский в-течение два года.
+g026	Past Perfect – предшествование	Когда я пришёл, фильм уже начался.	When I arrived, the film had already started.	Когда я пришёл, фильм имел уже начаться.
+g027	Past Perfect – причина	Он провалился, потому что не учился.	He failed because he had not studied.	Он провалился потому-что он имел не учиться.
+g028	Past Perfect Continuous	Он был уставшим, потому что работал весь день.	He was tired because he had been working all day.	Он был уставший потому-что он имел быть работая весь день.
+g029	Future – will (спонтанное решение)	Подожди, я тебе помогу.	Wait, I will help you.	Подожди, я будет помочь тебе.
+g030	Future – will (прогноз)	Завтра пойдёт дождь.	It will rain tomorrow.	Оно будет идти-дождь завтра.
+g031	Future – will (отрицание)	Это не займёт много времени.	It will not take long.	Оно будет не занять долго.
+g032	Future – be going to (намерение)	В следующем году я буду учить немецкий.	I am going to learn German next year.	Я есть идя к учить немецкий следующий год.
+g033	Future – be going to (очевидный признак)	Посмотри на те тучи. Сейчас пойдёт дождь.	Look at those clouds. It is going to rain.	Посмотри на те тучи. Оно есть идя к идти-дождь.
+g034	Future Continuous	Завтра в восемь я буду спать.	I will be sleeping at eight tomorrow.	Я будет быть спя в восемь завтра.
+g035	Future Perfect	К пятнице я это закончу.	I will have finished it by Friday.	Я будет иметь закончить это к пятнице.
+g036	Future Perfect Continuous	В июне будет десять лет, как я работаю в компании.	In June I will have been working at the company for ten years.	В июне я будет иметь быть работая в компании в-течение десять лет.
+g037	Passive – настоящее	На том заводе делают машины.	Cars are made in that factory.	Машины есть сделаны на том заводе.
+g038	Passive – прошедшее	Мост был построен в 1900 году.	The bridge was built in 1900.	Мост был построен в 1900.
+g039	Passive – Present Perfect	Все билеты уже проданы.	All the tickets have already been sold.	Все билеты имеют уже быть проданы.
+g040	Passive – будущее	Результаты объявят завтра.	The results will be announced tomorrow.	Результаты будет быть объявлены завтра.
+g041	Passive – модальный	Это нужно сделать к пятнице.	This must be done by Friday.	Это должно быть сделано к пятнице.
+g042	Passive – Present Continuous	Дорогу сейчас ремонтируют.	The road is being repaired right now.	Дорога есть будучи отремонтирована прямо сейчас.
+g043	Passive – агент (by)	Эту книгу написал известный автор.	This book was written by a famous author.	Эта книга была написана от известным автором.
+g044	Modal – can (умение)	Я умею плавать.	I can swim.	Я мочь плавать.
+g045	Modal – could (прошлое умение)	В детстве я умел играть на пианино.	I could play the piano when I was a child.	Я мог играть пианино когда я был ребёнком.
+g046	Modal – could (вежливая просьба)	Не могли бы вы мне помочь?	Could you help me?	Мог-бы ты помочь мне ?
+g047	Modal – may (разрешение)	Можно задать вопрос?	May I ask a question?	Можно я задать вопрос ?
+g048	Modal – might (возможность)	Может быть, я позвоню вечером.	I might call tonight.	Я мог-бы позвонить сегодня-вечером.
+g049	Modal – must (обязанность)	Сегодня я должен работать.	I must work today.	Я должен работать сегодня.
+g050	Modal – must not (запрет)	Здесь нельзя парковаться.	You must not park here.	Ты должен не парковаться здесь.
+g051	Modal – have to	Завтра мне надо рано встать.	I have to get up early tomorrow.	Я иметь к вставать рано завтра.
+g052	Modal – don't have to (нет необходимости)	Тебе не нужно ждать.	You do not have to wait.	Ты [do] не иметь к ждать.
+g053	Modal – should (совет)	Тебе стоит больше спать.	You should sleep more.	Ты стоило-бы спать больше.
+g054	Modal – would like (желание)	Я хотел бы чаю.	I would like some tea.	Я хотел-бы нравиться немного чай.
+g055	Modal – used to (прошлая привычка)	Раньше я играл в теннис.	I used to play tennis.	Я был-привычен к играть теннис.
+g056	Modal – will be able to	Ты сможешь прийти завтра?	Will you be able to come tomorrow?	Будет ты быть способен к прийти завтра ?
+g057	Modal – must have (вывод)	Он, должно быть, устал.	He must have been tired.	Он должен иметь быть уставший.
+g058	Modal – should have (упрёк)	Тебе следовало позвонить раньше.	You should have called earlier.	Ты следовало-бы иметь позвонить раньше.
+g059	Modal – might have	Возможно, он ошибся.	He might have made a mistake.	Он мог-бы иметь сделать ошибку.
+g060	Conditional 0 – общая истина	Если нагреть лёд, он тает.	If you heat ice, it melts.	Если ты нагреть лёд, оно таять-s.
+g061	Conditional 1 – возможное	Если пойдёт дождь, мы останемся дома.	If it rains, we will stay at home.	Если оно идти-дождь-s, мы будет остаться дома.
+g062	Conditional 2 – нереальное в настоящем	Если бы у меня было больше денег, я бы купил дом.	If I had more money, I would buy a house.	Если я имел-бы больше деньги, я хотел-бы купить дом.
+g063	Conditional 3 – нереальное в прошлом	Если бы ты пришёл вовремя, ты бы его увидел.	If you had arrived on time, you would have seen him.	Если ты пришёл-бы вовремя, ты хотел-бы иметь увидеть его.
+g064	Conditional смешанный	Если бы я вчера учил, сегодня я бы это знал.	If I had studied yesterday, I would know it today.	Если я учил-бы вчера, я хотел-бы знать это сегодня.
+g065	Wish – настоящее	Хотелось бы, чтобы у меня было больше времени.	I wish I had more time.	Я желать я имел-бы больше времени.
+g066	Wish – прошедшее	Жаль, что я не позвонил.	I wish I had called.	Я желать я позвонил-бы.
+g067	Unless	Если ты не начнёшь сейчас, у тебя не получится.	Unless you start now, you will not make it.	Если-не ты начать сейчас, ты будет не успеть.
+g068	Косвенная речь – утверждение	Он сказал, что устал.	He said that he was tired.	Он сказал что он был уставший.
+g069	Косвенная речь – вопрос	Она спросила, где я живу.	She asked where I lived.	Она спросила где я жил.
+g070	Косвенная речь – приказ	Она сказала мне подождать.	She told me to wait.	Она сказала мне к ждать.
+g071	Вопрос – подлежащее	Кто тебе это сказал?	Who told you that?	Кто сказал тебе это ?
+g072	Вопрос – дополнение	Кого ты вчера видел?	Who did you see yesterday?	Кого [did] ты видеть вчера ?
+g073	Question tag	Это трудно, не так ли?	It is difficult, isn't it?	Оно есть трудно, есть-не оно ?
+g074	Косвенный вопрос	Ты знаешь, где вокзал?	Do you know where the station is?	[Do] ты знать где вокзал есть ?
+g075	Never	Я там никогда не был.	I have never been there.	Я имею никогда быть там.
+g076	Повелительное наклонение – утвердительное	Закрой дверь, пожалуйста.	Please close the door.	Пожалуйста закрой дверь.
+g077	Повелительное наклонение – отрицательное	Не трогай это!	Do not touch that!	[Do] не трогать это !
+g078	Повелительное наклонение – let's	Пойдём в кино.	Let us go to the cinema.	Позволь нам идти в кино.
+g079	Герундий после глагола	Я люблю готовить.	I enjoy cooking.	Я наслаждаться готовя.
+g080	Инфинитив после глагола	Я хочу научиться плавать.	I want to learn to swim.	Я хотеть к учиться к плавать.
+g081	Инфинитив цели	Я пошёл в магазин купить хлеб.	I went to the shop to buy bread.	Я пошёл в магазин к купить хлеб.
+g082	Герундий после предлога	Он ушёл, ничего не сказав.	He left without saying anything.	Он ушёл без говоря что-нибудь.
+g083	Сравнительная степень – короткая	Этот чемодан тяжелее того.	This suitcase is heavier than that one.	Этот чемодан есть тяжёл-er чем тот один.
+g084	Сравнительная степень – длинная	Фильм интереснее книги.	The film is more interesting than the book.	Фильм есть более интересный чем книга.
+g085	Превосходная степень	Это лучший ресторан в городе.	It is the best restaurant in town.	Оно есть лучший ресторан в городе.
+g086	As … as	Он такой же высокий, как его отец.	He is as tall as his father.	Он есть так высокий как его отец.
+g087	Too	Это слишком дорого.	It is too expensive.	Оно есть слишком дорого.
+g088	Enough	У меня недостаточно денег.	I do not have enough money.	Я [do] не иметь достаточно денег.
+g089	Относительное предложение – who	Человек, который там стоит, мой учитель.	The man who is standing there is my teacher.	Человек кто есть стоя там есть мой учитель.
+g090	Относительное предложение – which	Книга, которую я читаю, замечательная.	The book which I am reading is great.	Книга которая я есть читая есть замечательная.
+g091	Саксонский генитив	Это машина моего брата.	It is my brother's car.	Оно есть мой брат-'s машина.
+g092	There is / there are	В комнате два стула.	There are two chairs in the room.	Там есть два стула в комнате.
+g093	Some / any	У нас нет молока.	We do not have any milk.	Мы [do] не иметь никакого молока.
+g094	How many / how much	Сколько там было людей?	How many people were there?	Как много люди были там ?
+g095	Каузатив – have something done	Я подстригся.	I had my hair cut.	Я имел мои волосы подстриженные.
+g096	Be used to	Я привык рано вставать.	I am used to getting up early.	Я есть привыкший к вставая рано.
+g097	Фразовый глагол	Выключи свет, пожалуйста.	Please turn off the light.	Пожалуйста поверни выключено свет.
+g098	Предлоги времени	Собрание в понедельник в девять утра.	The meeting is on Monday at nine in the morning.	Собрание есть в понедельник в девять в утре.
+g099	Предлоги – at	Обычно я ложусь спать в одиннадцать.	I usually go to bed at eleven.	Я обычно идти к постели в одиннадцать.
+g100	Наречия частоты	Она всегда пунктуальна.	She is always on time.	Она есть всегда вовремя.
+g101	Артикль – общее множественное число	Кошки любят молоко.	Cats like milk.	Кошки любить молоко.
+g102	Артикль – общая истина	Солнце встаёт на востоке.	The sun rises in the east.	Солнце вставать-s на востоке.
+g103	Much / many	У нас мало времени.	We do not have much time.	Мы [do] не иметь много времени.

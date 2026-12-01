@@ -82,9 +82,9 @@ pomoc.neznama	Solo le parole sconosciute salvate
 pomoc.bez_frazi	Non mostrare né leggere le frasi di esempio
 pomoc.bez_sumu	Senza leggero rumore di fondo (tiene sveglio l'altoparlante BT)
 pomoc.intro	Prima dell'esercizio %s s di immagine con musica, poi %s s di pausa
-pomoc.sl	Ordine delle parole: frasi con l'ordine delle parole – la tua lingua, lingua di destinazione, traduzione parola per parola (per madrelingua ceca, inglese e tedesca)
+pomoc.sl	Ordine delle parole: frasi con l'ordine delle parole – la tua lingua, lingua di destinazione, traduzione parola per parola (per madrelingua di tutte e sette le lingue)
 sl.nazev	Ordine delle parole
-sl.neni	L'ordine delle parole non è ancora disponibile per la tua lingua (%s) – solo per madrelingua ceca, inglese e tedesca.
+sl.neni	L'ordine delle parole non è ancora disponibile per la tua lingua (%s) – solo per madrelingua ceca, inglese, tedesca, francese, italiana, spagnola e russa.
 pomoc.gr	Grammatica: panoramica grammaticale della lingua di destinazione per capitoli (solo madrelingua ceca)
 gr.nazev	Grammatica
 gr.neni	Le panoramiche grammaticali esistono per ora solo in ceco (la tua madrelingua: %s).

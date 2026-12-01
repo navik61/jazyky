@@ -1,0 +1,143 @@
+id	tvar	fr	ru	doslovne
+g001	Présent – verbes en -ать	Je travaille dans une banque.	Я работаю в банке.	Je travaille dans banque.loc.
+g002	Présent – pas de forme progressive	Je lis un livre en ce moment.	Я сейчас читаю книгу.	Je maintenant lis livre.acc.
+g003	1re × 2e conjugaison (живёт × говорит)	Il parle russe et elle habite à Moscou.	Он говорит по-русски, а она живёт в Москве.	Il parle en-russe, et elle habite dans Moscou.loc.
+g004	Présent – objet avant le verbe (мы, вас)	Nous vous connaissons bien.	Мы хорошо вас знаем.	Nous bien vous.acc connaissons.
+g005	Présent – ты × вы	Excusez-moi, parlez-vous anglais ?	Извините, вы говорите по-английски?	Excusez.formal, vous.formal parlez en-anglais ?
+g006	Copule nulle – pas de « être » au présent	Je suis étudiant.	Я студент.	Je [suis] étudiant.
+g007	Copule nulle – adjectifs	Aujourd'hui, il fait beau.	Сегодня хорошая погода.	Aujourd'hui [est] bonne.f temps.
+g008	Copule nulle – lieu	Le livre est sur la table.	Книга на столе.	Livre.f [est] sur table.loc.
+g009	Copule nulle – « c'est »	C'est mon frère.	Это мой брат.	Cela [est] mon.m frère.
+g010	У меня есть – possession	J'ai une sœur.	У меня есть сестра.	Chez moi est sœur.
+g011	У меня нет + génitif	Je n'ai pas le temps.	У меня нет времени.	Chez moi ne-est temps.gen.
+g012	У меня – sans есть	J'ai une voiture neuve.	У меня новая машина.	Chez moi [est] neuve.f voiture.
+g013	У нас – possession avec génitif	Nous n'avons pas d'argent.	У нас нет денег.	Chez nous ne-est argent.gen.pl.
+g014	Passé – genre du locuteur	J'étais à la maison. (homme / femme)	Я был дома. Я была дома.	Je étais.m à-la-maison. Je étais.f à-la-maison.
+g015	Passé – accord avec le sujet	Elle lisait un livre et ils regardaient un film.	Она читала книгу, а они смотрели фильм.	Elle lisait.f livre.acc, et ils regardaient.pl film.acc.
+g016	Futur – быть	Demain, je serai à la maison.	Завтра я буду дома.	Demain je serai.fut à-la-maison.
+g017	Futur – imperfectif	Demain, je travaillerai toute la journée.	Завтра я буду работать весь день.	Demain je serai.fut travailler.impf tout.acc jour.acc.
+g018	Futur – perfectif	Demain, je lui écrirai une lettre.	Завтра я напишу ему письмо.	Demain je écrirai.pf.fut à-lui.dat lettre.acc.
+g019	Aspect – imperfectif : processus	J'ai lu un livre toute la soirée.	Я читал книгу весь вечер.	Je lisais.impf.m livre.acc tout.acc soir.acc.
+g020	Aspect – perfectif : résultat	J'ai lu le livre. (jusqu'au bout)	Я прочитал книгу.	Je lus.pf.m livre.acc.
+g021	Aspect – imperfectif : répétition	Je lui écrivais tous les jours.	Я писал ему каждый день.	Je écrivais.impf.m à-lui.dat chaque.acc jour.acc.
+g022	Aspect – perfectif : une seule fois	Hier, je lui ai écrit une lettre.	Вчера я написал ему письмо.	Hier je écrivis.pf.m à-lui.dat lettre.acc.
+g023	Aspect – « Qu'as-tu fait ? »	Qu'est-ce que tu as fait hier ?	Что ты делал вчера?	Quoi.acc tu faisais.impf.m hier ?
+g024	Aspect – perfectif avec « soudain »	Soudain, le téléphone a sonné.	Вдруг зазвонил телефон.	Soudain sonna.pf.m téléphone.
+g025	Aspect – après « commencer »	J'ai commencé à travailler.	Я начал работать.	Je commençai.pf.m travailler.impf.
+g026	Aspect – impératif négatif	N'ouvre pas la fenêtre !	Не открывай окно!	Ne ouvre.impf.imp fenêtre.acc !
+g027	Aspect – impératif affirmatif	Ouvre la fenêtre, s'il te plaît.	Открой окно, пожалуйста.	Ouvre.pf.imp fenêtre.acc, s'il-te-plaît.
+g028	Verbes de mouvement – идти (à pied, une direction)	Je vais au travail.	Я иду на работу.	Je vais.det sur travail.acc.
+g029	Verbes de mouvement – ходить (habituellement)	Je vais au travail tous les jours.	Я хожу на работу каждый день.	Je vais.indet sur travail.acc chaque.acc jour.acc.
+g030	Verbes de mouvement – ехать (en véhicule)	Nous allons à Moscou.	Мы едем в Москву.	Nous allons.det.véhicule dans Moscou.acc.
+g031	Verbes de mouvement – ездить	Je vais souvent à Moscou en train.	Я часто езжу в Москву на поезде.	Je souvent vais.indet.véhicule dans Moscou.acc sur train.loc.
+g032	Verbes de mouvement – passé, aller-retour	Je suis allé à Moscou. (et revenu)	Я ездил в Москву.	Je allai.indet.véhicule.m dans Moscou.acc.
+g033	Verbes de mouvement – avec préfixe (при-, у-)	Il est arrivé hier et il est reparti aujourd'hui.	Он приехал вчера и уехал сегодня.	Il arriva.pf.m hier et partit.pf.m aujourd'hui.
+g034	Verbes de mouvement – идти au futur	Demain, j'irai au cinéma.	Завтра я пойду в кино.	Demain je irai.pf.fut dans cinéma.
+g035	Négation – не	Je ne comprends pas.	Я не понимаю.	Je ne comprends.
+g036	Négation – double négation	Je ne vois rien.	Я ничего не вижу.	Je rien ne vois.
+g037	Négation – никто	Personne ne sait.	Никто не знает.	Personne ne sait.
+g038	Négation – никогда	Il ne boit jamais de vin.	Он никогда не пьёт вино.	Il jamais ne boit vin.acc.
+g039	Négation – génitif après нет	Il n'y a pas de lait dans le frigo.	В холодильнике нет молока.	Dans frigo.loc ne-est lait.gen.
+g040	Négation – нигде, никуда	Je ne vais nulle part.	Я никуда не иду.	Je nulle-part ne vais.det.
+g041	Négation – ни … ни	Je n'aime ni le thé ni le café.	Я не люблю ни чай, ни кофе.	Je ne aime ni thé.acc, ni café.acc.
+g042	Nominatif – sujet	L'étudiant lit un livre.	Студент читает книгу.	Étudiant.nom lit livre.acc.
+g043	Accusatif – objet inanimé	Je vois une maison.	Я вижу дом.	Je vois maison.acc.
+g044	Accusatif – féminin -а → -у	Je lis un livre et je bois de l'eau.	Я читаю книгу и пью воду.	Je lis livre.acc et bois eau.acc.
+g045	Accusatif – masculin animé = génitif	Je vois mon frère.	Я вижу моего брата.	Je vois mon.acc.gen frère.acc.gen.
+g046	Accusatif – féminin animé	Je connais ta sœur.	Я знаю твою сестру.	Je connais ta.acc sœur.acc.
+g047	Génitif – « de »	C'est la voiture de mon ami.	Это машина моего друга.	Cela [est] voiture mon.gen ami.gen.
+g048	Génitif – absence	Il n'y a plus de billets.	Билетов нет.	Billets.gen.pl ne-est.
+g049	Génitif – après les nombres 2–4	J'ai deux frères et trois sœurs.	У меня два брата и три сестры.	Chez moi deux frère.gen et trois sœur.gen.
+g050	Génitif – après les nombres 5+	Nous avons cinq pièces.	У нас пять комнат.	Chez nous cinq pièce.gen.pl.
+g051	Génitif – quantité	Je veux beaucoup d'eau.	Я хочу много воды.	Je veux beaucoup eau.gen.
+g052	Génitif – après prépositions (для, от)	Ce cadeau est pour maman, de ma part.	Этот подарок для мамы, от меня.	Ce cadeau [est] pour maman.gen, de moi.gen.
+g053	Datif – objet indirect	J'offre un cadeau à maman.	Я дарю маме подарок.	Je offre maman.dat cadeau.acc.
+g054	Datif – « plaire »	Ce film me plaît.	Мне нравится этот фильм.	À-moi.dat plaît ce film.nom.
+g055	Datif – « devoir »	Je dois y aller.	Мне надо идти.	À-moi.dat [est]-nécessaire aller.det.
+g056	Datif – âge	J'ai vingt ans.	Мне двадцать лет.	À-moi.dat vingt ans.gen.pl.
+g057	Datif – sensations	J'ai froid.	Мне холодно.	À-moi.dat [est]-froid.
+g058	Datif – « avoir envie »	J'ai envie de dormir.	Мне хочется спать.	À-moi.dat veut-se dormir.
+g059	Datif – préposition к	Je vais chez un ami.	Я иду к другу.	Je vais.det chez ami.dat.
+g060	Instrumental – avec	Je vais avec un ami.	Я иду с другом.	Je vais.det avec ami.ins.
+g061	Instrumental – instrument	J'écris avec un stylo.	Я пишу ручкой.	Je écris stylo.ins.
+g062	Instrumental – être (passé)	Il était médecin.	Он был врачом.	Il était.m médecin.ins.
+g063	Instrumental – travailler comme	Je travaille comme professeur.	Я работаю учителем.	Je travaille professeur.ins.
+g064	Instrumental – s'intéresser à	Je m'intéresse à la musique.	Я интересуюсь музыкой.	Je intéresse-me musique.ins.
+g065	Instrumental – préposition за	Le jardin est derrière la maison.	Сад за домом.	Jardin [est] derrière maison.ins.
+g066	Prépositionnel (locatif) – в, на	J'habite à Moscou, dans une grande maison.	Я живу в Москве, в большом доме.	Je habite dans Moscou.loc, dans grande.loc maison.loc.
+g067	Prépositionnel – о	Nous parlons d'un film.	Мы говорим о фильме.	Nous parlons de film.loc.
+g068	Prépositionnel – на (événement, activité)	Je suis à un concert, et lui est au travail.	Я на концерте, а он на работе.	Je [suis] sur concert.loc, et il [est] sur travail.loc.
+g069	Prépositionnel – terminaison particulière -у	Je suis à la maison, dans le jardin.	Я дома, в саду.	Je [suis] à-la-maison, dans jardin.loc.
+g070	в × на + accusatif (direction)	Je vais à l'école et à la gare.	Я иду в школу и на вокзал.	Je vais.det dans école.acc et sur gare.acc.
+g071	в × на – îles, régions	Je vais en Crimée et dans le Caucase.	Я еду на Крым и на Кавказ.	Je vais.det.véhicule sur Crimée.acc et sur Caucase.acc.
+g072	Où × vers où	Je suis dans le parc. Je vais au parc.	Я в парке. Я иду в парк.	Je [suis] dans parc.loc. Je vais.det dans parc.acc.
+g073	Cas – prépositions avec deux cas	Le livre est sur la table. Je pose le livre sur la table.	Книга лежит на столе. Я кладу книгу на стол.	Livre.nom est-couché sur table.loc. Je pose livre.acc sur table.acc.
+g074	Pluriel – nominatif	Les étudiants lisent des livres.	Студенты читают книги.	Étudiants.nom.pl lisent livres.acc.pl.
+g075	Pluriel – génitif	Il y a ici beaucoup de livres et beaucoup d'étudiants.	Здесь много книг и много студентов.	Ici beaucoup livres.gen.pl et beaucoup étudiants.gen.pl.
+g076	Adjectifs – accord en genre	Une maison neuve, une voiture neuve, une fenêtre neuve.	Новый дом, новая машина, новое окно.	Neuf.m maison, neuve.f voiture, neuf.n fenêtre.
+g077	Adjectifs – accord en cas	Je vois une grande maison et j'habite dans une grande maison.	Я вижу большой дом и живу в большом доме.	Je vois grande.acc maison.acc et habite dans grande.loc maison.loc.
+g078	Adjectifs – forme courte	Le magasin est fermé.	Магазин закрыт.	Magasin [est] fermé.court.
+g079	Pronoms – cas	Je le vois, je lui offre un livre.	Я вижу его, я дарю ей книгу.	Je vois lui.acc, je offre elle.dat livre.acc.
+g080	Pronoms – н- après préposition	Je vais avec lui et chez lui.	Я иду с ним и к нему.	Je vais.det avec lui.ins et chez lui.dat.
+g081	Possessifs – свой	J'aime ma famille, et lui aime la sienne.	Я люблю свою семью, а он любит свою семью.	Je aime propre.acc famille.acc, et il aime propre.acc famille.acc.
+g082	Possessifs – accord avec la chose possédée	C'est mon livre et ma maison.	Это моя книга и мой дом.	Cela [est] mon.f livre et mon.m maison.
+g083	Possessifs – его, её, их ne changent pas	Sa mère à lui et son frère à elle habitent ici.	Его мама и её брат живут здесь.	Son-à-lui mère et son-à-elle frère habitent ici.
+g084	Démonstratifs – этот, тот	J'aime cette maison-ci, pas celle-là.	Мне нравится этот дом, а не тот.	À-moi.dat plaît ce.nom maison, et pas celui-là.
+g085	Verbes pronominaux	Je me lave, et lui s'habille.	Я умываюсь, а он одевается.	Je lave-me, et il habille-se.
+g086	Verbes pronominaux – réciproque	Nous nous voyons chaque semaine.	Мы встречаемся каждую неделю.	Nous rencontrons-nous chaque.acc semaine.acc.
+g087	Modalité – можно, нельзя	Puis-je entrer ? Ici, il est interdit de fumer.	Можно войти? Здесь нельзя курить.	[Est]-possible entrer.pf ? Ici [est]-impossible fumer.
+g088	Modalité – надо, нужно	Demain, je dois travailler.	Мне завтра нужно работать.	À-moi.dat demain [est]-nécessaire travailler.
+g089	Modalité – мочь	Je peux venir demain.	Я могу прийти завтра.	Je peux venir.pf demain.
+g090	Modalité – уметь	Je sais nager.	Я умею плавать.	Je sais-faire nager.
+g091	Modalité – хотеть	Je veux boire du thé.	Я хочу пить чай.	Je veux boire thé.acc.
+g092	Impersonnel – холодно, жарко	Il fait chaud dans la pièce.	В комнате жарко.	Dans pièce.loc [est]-chaud.
+g093	Impersonnel – « on peut voir »	D'ici, on voit la mer.	Отсюда видно море.	D'ici [est]-visible mer.acc.
+g094	Existence – есть	Il y a un parc près de la maison.	Рядом с домом есть парк.	À-côté avec maison.ins est parc.
+g095	Existence – « il y a » avec lieu	Sur la table, il y a un chat.	На столе лежит кошка.	Sur table.loc est-couché chatte.
+g096	Heure – « à quelle heure ? »	Je me lève à sept heures.	Я встаю в семь часов.	Je lève-me dans sept heures.gen.pl.
+g097	Heure – « quelle heure est-il ? »	Il est trois heures et demie.	Сейчас половина четвёртого.	Maintenant moitié quatrième.gen.
+g098	Heure – jours de la semaine	Le lundi, je travaille.	В понедельник я работаю.	Dans lundi.acc je travaille.
+g099	Heure – mois	En mai, il fait doux.	В мае тепло.	Dans mai.loc [est]-tiède.
+g100	Date	Aujourd'hui, nous sommes le premier mai.	Сегодня первое мая.	Aujourd'hui premier.nom mai.gen.
+g101	Temps – « pendant une heure » × « dans une heure »	J'ai lu pendant une heure. Je finirai dans une heure.	Я читал час. Я закончу через час.	Je lisais.impf heure.acc. Je finirai.pf à-travers heure.acc.
+g102	Temps – « il y a »	Je suis arrivé il y a deux jours.	Я приехал два дня назад.	Je arrivai.pf.m deux jour.gen en-arrière.
+g103	Présent + уже pour « depuis »	J'habite ici depuis cinq ans.	Я живу здесь уже пять лет.	Je habite ici déjà cinq ans.gen.pl.
+g104	Conditionnel – бы	Si j'avais le temps, je viendrais.	Если бы у меня было время, я бы пришёл.	Si.cond chez moi était.n temps, je.cond vins.pf.m.
+g105	Conditionnel – бы, demande polie	Je voudrais du thé.	Я бы хотел чаю.	Je.cond voulais.m thé.gen.
+g106	Conditionnel – condition réelle	S'il pleut, nous resterons à la maison.	Если пойдёт дождь, мы останемся дома.	Si ira.pf.fut pluie, nous resterons.pf.fut à-la-maison.
+g107	But – чтобы	J'apprends le russe pour travailler à Moscou.	Я учу русский, чтобы работать в Москве.	Je apprends russe.acc, afin-que travailler dans Moscou.loc.
+g108	But – чтобы + passé (autre sujet)	Je veux que tu viennes.	Я хочу, чтобы ты пришёл.	Je veux, afin-que tu vins.m.
+g109	Subordonnée – что	Je pense qu'il a raison.	Я думаю, что он прав.	Je pense, que il [est] juste.court.
+g110	Subordonnée – потому что	Je reste à la maison parce que je suis malade.	Я остаюсь дома, потому что я болен.	Je reste à-la-maison, parce-que je [suis] malade.court.
+g111	Subordonnée – когда	Quand je rentre, je prépare le dîner.	Когда я прихожу домой, я готовлю ужин.	Quand je arrive.impf à-la-maison, je prépare dîner.acc.
+g112	Subordonnée – если	Si tu veux, allons-y.	Если хочешь, пойдём.	Si veux, allons.pf.
+g113	Relative – который	L'homme qui habite ici est médecin.	Человек, который живёт здесь, врач.	Homme, qui.nom.m habite ici, [est] médecin.
+g114	Relative – который, autres cas	Le livre que je lis est intéressant.	Книга, которую я читаю, интересная.	Livre, que.acc.f je lis, [est] intéressante.f.
+g115	Discours indirect – pas de concordance des temps	Il a dit qu'il travaillait.	Он сказал, что работает.	Il dit.pf.m, que travaille.
+g116	Question indirecte – ли	Je ne sais pas s'il viendra.	Я не знаю, придёт ли он.	Je ne sais, viendra.pf.fut si il.
+g117	Questions – pas d'inversion	Tu habites ici ?	Ты живёшь здесь?	Tu habites ici ?
+g118	Questions – mots interrogatifs	Où travailles-tu et que fais-tu ?	Где ты работаешь и что ты делаешь?	Où tu travailles et quoi.acc tu fais ?
+g119	Comparatif – -ее	Ce livre est plus intéressant que celui-là.	Эта книга интереснее той.	Ce.f livre [est] intéressant-plus celle-là.gen.
+g120	Comparatif – чем	Moscou est plus grande que Kazan.	Москва больше, чем Казань.	Moscou [est] plus-grande, que Kazan.
+g121	Comparatif – irrégulier	Aujourd'hui, c'est mieux qu'hier.	Сегодня лучше, чем вчера.	Aujourd'hui [est]-mieux, que hier.
+g122	Superlatif – самый	C'est la plus belle ville.	Это самый красивый город.	Cela [est] le-plus beau.m ville.m.
+g123	Adverbes	Il parle russe bien et vite.	Он говорит по-русски хорошо и быстро.	Il parle en-russe bien et vite.
+g124	Nombres – genre de « un », « deux »	un livre, deux livres, trois livres	одна книга, две книги, три книги	une.f livre, deux.f livre.gen, trois livre.gen.
+g125	Passif – participe court	Le livre est écrit en russe.	Книга написана по-русски.	Livre [est] écrite.court.f en-russe.
+g126	Passif – -ся	Le magasin ouvre à neuf heures.	Магазин открывается в девять.	Magasin ouvre-se dans neuf.
+g127	Impersonnel – « on dit »	On dit qu'il va pleuvoir.	Говорят, что будет дождь.	Disent, que sera pluie.
+g128	Impératif – ты	Viens ici !	Иди сюда!	Va.imp ici !
+g129	Impératif – вы	Asseyez-vous, s'il vous plaît.	Садитесь, пожалуйста.	Asseyez.imp.pl-vous, s'il-vous-plaît.
+g130	Impératif – « allons »	Allons-y !	Пойдёмте!	Allons.pf.imp !
+g131	Impératif – « qu'il »	Qu'il vienne.	Пусть он придёт.	Que il vienne.pf.
+g132	Impératif – négation	Ne sois pas en retard !	Не опаздывай!	Ne sois-en-retard.impf.imp !
+g133	Politesse	Merci beaucoup.	Большое спасибо.	Grand merci.
+g134	Météo	Il neige et il fait froid.	Идёт снег, и холодно.	Va neige, et [est]-froid.
+p01	Article – absent en russe	J'ai acheté un livre. Le livre est intéressant.	Я купил книгу. Книга интересная.	Je achetai.pf.m livre.acc. Livre.nom [est] intéressant.f.
+p02	« S'appeler » – verbe impersonnel	Je m'appelle Paul et elle s'appelle Marie.	Меня зовут Поль, а её зовут Мари.	Moi.acc on-appelle Paul, et elle.acc on-appelle Marie.
+p03	Encore × déjà – aspect	Je n'ai pas encore lu le livre, mais j'ai déjà vu le film.	Я ещё не читал эту книгу, но уже посмотрел фильм.	Je encore ne lisais.impf.m ce livre.acc, mais déjà regardai.pf.m film.acc.
+p04	Moments de la journée – instrumental	Le matin je travaille et l'après-midi j'étudie.	Утром я работаю, а днём учусь.	Matin.ins je travaille, et après-midi.ins je étudie-me.
+p05	Nombre – singulier en français, pluriel en russe (et inversement)	L'argent est sur la table et les informations sont utiles.	Деньги на столе, а информация полезная.	Argent.pl [est] sur table.loc, et informations.sg [sont] utile.f.
+p06	Genre – ne coïncide pas avec le français	C'est un grand problème et le thème est nouveau.	Это большая проблема, а тема новая.	Ceci [est] grande.f problème.f, et thème.f [est] nouvelle.f.
+p07	Ordre des mots – thème et rhème	C'est ma sœur qui travaille à la banque.	В банке работает моя сестра.	Ceci-est ma.f sœur qui travaille à banque.loc.
+p08	Attendre – accusatif × génitif	J'attends le bus et j'attends une réponse.	Я жду автобус и жду ответа.	Je attends bus.acc et attends réponse.gen.

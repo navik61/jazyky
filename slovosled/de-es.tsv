@@ -1,0 +1,109 @@
+id	tvar	es	de	doslovne
+g001	Presente – verbo regular	Cada mañana tomo café.	Jeden Morgen trinke ich Kaffee.	Cada.acc mañana bebo yo café.
+g002	Presente – verbo regular	Vivo en Berlín.	Ich wohne in Berlin.	Yo vivo en.dat Berlín.
+g003	Presente – 3.ª persona (-t)	Mi hermana trabaja en un hospital.	Meine Schwester arbeitet in einem Krankenhaus.	Mi hermana trabaja-t en un.dat hospital.
+g004	Presente – sein	Estoy cansado.	Ich bin müde.	Yo estoy cansado.
+g005	Presente – haben	Tengo dos hijos.	Ich habe zwei Kinder.	Yo tengo dos niños.
+g006	Presente – cambio de vocal (a → ä)	Va al trabajo en coche.	Er fährt mit dem Auto zur Arbeit.	Él va.ä-t con el.dat coche a-el.dat trabajo.
+g007	Presente – cambio de vocal (e → i)	Ella le da un libro.	Sie gibt ihm ein Buch.	Ella da.i-t a-él.dat un libro.
+g008	Presente – cambio de vocal (e → ie)	Mi padre lee el periódico.	Mein Vater liest die Zeitung.	Mi padre lee.ie-t el.acc periódico.
+g009	Presente – sin « do »	¿Hablas alemán?	Sprichst du Deutsch?	Habla.i-st tú alemán ?
+g010	Presente – sin « estoy haciendo »	Ahora estoy cocinando.	Ich koche gerade.	Yo cocino justo-ahora.
+g011	Verbo separable – oración principal	Me levanto a las siete.	Ich stehe um sieben Uhr auf.	Yo estoy a siete hora arriba.
+g012	Verbo separable – pregunta	¿Cuándo llega el tren?	Wann kommt der Zug an?	Cuándo viene-t el tren a ?
+g013	Verbo inseparable	Te entiendo muy bien.	Ich verstehe dich sehr gut.	Yo entiendo a-ti.acc muy bien.
+g014	Verbo reflexivo (acusativo)	Me visto.	Ich ziehe mich an.	Yo tiro a-mí.acc arriba.
+g015	Verbo reflexivo (dativo)	Me lavo las manos.	Ich wasche mir die Hände.	Yo lavo a-mí.dat las.acc manos.
+g016	Orden de palabras – verbo en segunda posición	Mañana voy al cine.	Morgen gehe ich ins Kino.	Mañana voy yo a-el.acc cine.
+g017	Orden de palabras – inversión tras adverbio	Hoy comemos pizza.	Heute essen wir Pizza.	Hoy comemos nosotros pizza.
+g018	Pregunta sin interrogativo	¿Vienes con nosotros?	Kommst du mit uns?	Vienes-s tú con nosotros.dat ?
+g019	Pregunta con interrogativo	¿Dónde vives?	Wo wohnst du?	Dónde vive-s tú ?
+g020	Negación – nicht	Hoy no vengo.	Ich komme heute nicht.	Yo vengo hoy no.
+g021	Negación – kein	No tengo tiempo.	Ich habe keine Zeit.	Yo tengo ningún.acc tiempo.
+g022	Subordinada – weil (verbo al final)	Me quedo en casa porque estoy enfermo.	Ich bleibe zu Hause, weil ich krank bin.	Yo me-quedo en casa, porque yo enfermo estoy.
+g023	Subordinada – dass	Creo que tiene razón.	Ich denke, dass er recht hat.	Yo pienso, que él razón tiene.
+g024	Subordinada – wenn	Si llueve, nos quedamos en casa.	Wenn es regnet, bleiben wir zu Hause.	Si ello llueve-t, nos-quedamos nosotros en casa.
+g025	Subordinada – obwohl	Aunque está cansado, trabaja.	Obwohl er müde ist, arbeitet er.	Aunque él cansado está, trabaja-t él.
+g026	Subordinada – ob	No sé si viene.	Ich weiß nicht, ob sie kommt.	Yo sé no, si ella viene-t.
+g027	Subordinada – verbo separable al final	Estoy cansado porque me levanto temprano cada día.	Ich bin müde, weil ich jeden Tag früh aufstehe.	Yo cansado estoy, porque yo cada.acc día temprano arriba-estoy.
+g028	Subordinada – oración subordinada en primer lugar	Cuando vuelvo a casa, cocino.	Wenn ich nach Hause komme, koche ich.	Cuando yo hacia casa vengo, cocino yo.
+g029	Infinitivo con zu	Olvidé llamarlo.	Ich habe vergessen, ihn anzurufen.	Yo he olvidado, a-él a-llamar.
+g030	Infinitivo – um ... zu (finalidad)	Estudio alemán para trabajar en Alemania.	Ich lerne Deutsch, um in Deutschland zu arbeiten.	Yo aprendo alemán, para en Alemania a trabajar.
+g031	Perfecto – haben	Ayer jugué al fútbol.	Gestern habe ich Fußball gespielt.	Ayer he yo fútbol ge-jugado.
+g032	Perfecto – sein (movimiento)	Fuimos a Múnich en coche.	Wir sind nach München gefahren.	Nosotros somos hacia Múnich ge-conducido.
+g033	Perfecto – sein (cambio de estado)	Se durmió a las diez.	Er ist um zehn eingeschlafen.	Él es a diez en-ge-dormido.
+g034	Perfecto – verbo irregular	Comí un bollo.	Ich habe ein Brötchen gegessen.	Yo he un bollo ge-comido.
+g035	Perfecto – verbo separable	Me llamó ayer.	Sie hat mich gestern angerufen.	Ella ha a-mí ayer a-ge-llamado.
+g036	Perfecto – verbo inseparable (sin ge-)	Encargué un móvil nuevo.	Ich habe ein neues Handy bestellt.	Yo he un nuevo.n móvil encargado.
+g037	Perfecto – verbo en -ieren	Estudió en Viena.	Er hat in Wien studiert.	Él ha en Viena estudiado.
+g038	Pretérito – sein	Ayer estuve en casa.	Gestern war ich zu Hause.	Ayer era yo en casa.
+g039	Pretérito – haben	No teníamos dinero.	Wir hatten kein Geld.	Nosotros teníamos ningún dinero.
+g040	Pretérito – verbo modal	Tenía que trabajar.	Ich musste arbeiten.	Yo deb-ía trabajar.
+g041	Pretérito – verbo regular	Vivió mucho tiempo en España.	Er lebte lange in Spanien.	Él viv-ió mucho-tiempo en España.
+g042	Pretérito – verbo irregular	Iba a la escuela cada día.	Er ging jeden Tag zur Schule.	Él fue cada.acc día a-la.dat escuela.
+g043	Pluscuamperfecto	Cuando llegué, la película ya había empezado.	Als ich ankam, hatte der Film schon begonnen.	Cuando yo a-llegué, había la película ya empezado.
+g044	Futuro – werden	El año que viene me mudaré a Hamburgo.	Nächstes Jahr werde ich nach Hamburg ziehen.	Próximo año me-vuelvo yo hacia Hamburgo mudar.
+g045	Futuro – suposición	Estará en casa.	Er wird wohl zu Hause sein.	Él se-vuelve probablemente en casa estar.
+g046	Presente por futuro	Mañana vuelo a Roma.	Morgen fliege ich nach Rom.	Mañana vuelo yo hacia Roma.
+g047	Verbo modal – können	Sé nadar.	Ich kann schwimmen.	Yo puedo nadar.
+g048	Verbo modal – müssen	Tienes que ir al médico.	Du musst zum Arzt gehen.	Tú debes a-el.dat médico ir.
+g049	Verbo modal – dürfen	¿Puedo abrir la ventana?	Darf ich das Fenster öffnen?	Puedo-permitido yo la.acc ventana abrir ?
+g050	Verbo modal – wollen	Queremos viajar a Italia.	Wir wollen nach Italien reisen.	Nosotros queremos hacia Italia viajar.
+g051	Verbo modal – sollen	Deberías beber más agua.	Du sollst mehr Wasser trinken.	Tú debes-deber más agua beber.
+g052	Verbo modal – möchte	Quisiera un café.	Ich möchte einen Kaffee.	Yo quisiera un.acc café.
+g053	Verbo modal – negativo	Aquí no puedes fumar.	Hier darfst du nicht rauchen.	Aquí puedes-permitido-s tú no fumar.
+g054	Imperativo – du	¡Ven aquí!	Komm her!	Ven aquí !
+g055	Imperativo – du (e → i)	¡Dame el libro!	Gib mir das Buch!	Da a-mí.dat el libro !
+g056	Imperativo – Sie	Siéntese, por favor.	Setzen Sie sich bitte.	Siente usted se por-favor.
+g057	Imperativo – plural	¡Abrid los libros!	Öffnet eure Bücher!	Abre-t vuestros libros !
+g058	Nominativo	El hombre es profesor.	Der Mann ist Lehrer.	El.nom hombre es [un] profesor.
+g059	Acusativo – artículo determinado	Veo al hombre.	Ich sehe den Mann.	Yo veo el.acc hombre.
+g060	Acusativo – artículo indeterminado	Compro un coche.	Ich kaufe einen Wagen.	Yo compro un.acc coche.
+g061	Acusativo – preposiciones (für, durch, ohne)	El regalo es para ti.	Das Geschenk ist für dich.	El regalo es para ti.acc.
+g062	Acusativo – expresión de tiempo	Estuve allí todo el día.	Ich war den ganzen Tag dort.	Yo estuve el.acc entero.acc día allí.
+g063	Dativo – complemento indirecto	Regalo flores a mi madre.	Ich schenke meiner Mutter Blumen.	Yo regalo mi.dat madre flores.
+g064	Dativo – preposiciones (mit, bei, nach, von, zu, aus)	Voy al médico con mi amigo.	Ich gehe mit meinem Freund zum Arzt.	Yo voy con mi.dat amigo a-el.dat médico.
+g065	Dativo – seit	Aprendo alemán desde hace dos años.	Ich lerne seit zwei Jahren Deutsch.	Yo aprendo desde dos.dat años alemán.
+g066	Dativo – verbos (helfen)	¿Puedes ayudarme?	Kannst du mir helfen?	Puedes tú a-mí.dat ayudar ?
+g067	Dativo – verbos (gefallen)	Me gusta la película.	Der Film gefällt mir.	La película gusta-t a-mí.dat.
+g068	Dativo – Wie geht's?	¿Cómo estás?	Wie geht es dir?	Cómo va-t ello a-ti.dat ?
+g069	Dos objetos – pronombres (acusativo antes del dativo)	Se lo doy.	Ich gebe es ihm.	Yo doy lo.acc a-él.dat.
+g070	Preposiciones mixtas – ¿dónde? (dativo)	El libro está sobre la mesa.	Das Buch liegt auf dem Tisch.	El libro yace-t sobre el.dat mesa.
+g071	Preposiciones mixtas – ¿adónde? (acusativo)	Pongo el libro sobre la mesa.	Ich lege das Buch auf den Tisch.	Yo pongo el libro sobre el.acc mesa.
+g072	Preposiciones mixtas – in (¿dónde?)	Estoy en la cocina.	Ich bin in der Küche.	Yo estoy en la.dat cocina.
+g073	Preposiciones mixtas – in (¿adónde?)	Voy a la cocina.	Ich gehe in die Küche.	Yo voy en la.acc cocina.
+g074	Genitivo – posesión	Este es el coche de mi hermano.	Das ist das Auto meines Bruders.	Esto es el coche de-mi.gen hermano.gen.
+g075	Genitivo – wegen	A causa de la lluvia nos quedamos en casa.	Wegen des Regens blieben wir zu Hause.	A-causa-de el.gen lluvia.gen nos-quedamos nosotros en casa.
+g076	Plural	Tengo tres hermanos y dos hermanas.	Ich habe drei Brüder und zwei Schwestern.	Yo tengo tres hermanos.pl y dos hermanas.pl.
+g077	Pronombres posesivos	¿Es tu bolso?	Ist das deine Tasche?	¿Es esto tu.f bolso ?
+g078	Género de los sustantivos	La chica juega.	Das Mädchen spielt.	La.n chica juega-t.
+g079	Adjetivo – artículo determinado	El anciano duerme.	Der alte Mann schläft.	El viejo.e hombre duerme.ä-t.
+g080	Adjetivo – artículo indeterminado	Tengo un coche nuevo.	Ich habe ein neues Auto.	Yo tengo un nuevo.es coche.
+g081	Adjetivo – sin artículo	Me gusta el café caliente.	Ich mag heißen Kaffee.	Yo quiero caliente.en café.
+g082	Adjetivo – predicativo (sin terminación)	El café está caliente.	Der Kaffee ist heiß.	El café está caliente.
+g083	Comparativo	Mi casa es más grande que la tuya.	Mein Haus ist größer als dein Haus.	Mi casa es grande-más que tu casa.
+g084	Superlativo	Es el más alto de la clase.	Er ist der Größte in der Klasse.	Él es el grande-más en la.dat clase.
+g085	Superlativo – am ...sten	Esta ciudad es la más bonita.	Diese Stadt ist am schönsten.	Esta ciudad es a-el bonito-más.
+g086	gern – lieber – am liebsten	Bebo té con gusto, pero prefiero café.	Ich trinke gern Tee, aber lieber Kaffee.	Yo bebo con-gusto té, pero más-con-gusto café.
+g087	Relativa – sujeto	El hombre que vive aquí es mi tío.	Der Mann, der hier wohnt, ist mein Onkel.	El hombre, que aquí vive-t, es mi tío.
+g088	Relativa – objeto	La película que vi era buena.	Der Film, den ich gesehen habe, war gut.	La película, que.acc yo ge-visto he, era buena.
+g089	Subjuntivo II – würde + infinitivo	Viajaría más si tuviera tiempo.	Ich würde mehr reisen, wenn ich Zeit hätte.	Yo querría más viajar, si yo tiempo tuviera.subj.
+g090	Subjuntivo II – wäre	Si fuera rico, compraría una casa.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Si yo rico fuera.subj, querría yo una casa comprar.
+g091	Subjuntivo II – petición cortés	¿Podría ayudarme?	Könnten Sie mir helfen?	Podrían.subj ustedes a-mí.dat ayudar ?
+g092	Subjuntivo II – deseo	Ojalá tuviera más tiempo.	Ich wünschte, ich hätte mehr Zeit.	Yo desearía.subj, yo tuviera.subj más tiempo.
+g093	Estilo indirecto – Subjuntivo I	Dijo que estaba enfermo.	Er sagte, er sei krank.	Él dijo, él sea.subj enfermo.
+g094	Pasiva – presente	Se abre la ventana.	Das Fenster wird geöffnet.	La ventana se-vuelve-t ge-abierta.
+g095	Pasiva – pretérito	La casa fue construida en 1990.	Das Haus wurde 1990 gebaut.	La casa se-volvió 1990 ge-construida.
+g096	Pasiva de estado	La tienda está cerrada.	Das Geschäft ist geschlossen.	La tienda está ge-cerrada.
+g097	Impersonal man	Aquí no se puede fumar.	Hier darf man nicht rauchen.	Aquí puede-permitido se no fumar.
+g098	Verbos con preposiciones	Espero el autobús.	Ich warte auf den Bus.	Yo espero sobre el.acc autobús.
+g099	Adverbios pronominales (da-)	Lo espero con ilusión.	Ich freue mich darauf.	Yo alegro me allí-sobre.
+g100	Es gibt	En la ciudad hay un parque.	In der Stadt gibt es einen Park.	En la.dat ciudad da-t ello un.acc parque.
+g101	Conjunción denn (sin inversión)	Me quedo en casa, porque estoy cansado.	Ich bleibe zu Hause, denn ich bin müde.	Yo me-quedo en casa, porque yo estoy cansado.
+g102	Orden de palabras – tiempo, modo, lugar	Mañana voy a Berlín en tren.	Ich fahre morgen mit dem Zug nach Berlin.	Yo voy mañana con el.dat tren hacia Berlín.
+g103	Forma de cortesía – Sie	¿Cómo está usted, señor Müller?	Wie geht es Ihnen, Herr Müller?	Cómo va-t ello a-ustedes.dat.formal, señor Müller ?
+g104	La hora	Son las tres y cuarto.	Es ist Viertel nach drei.	Ello es cuarto después tres.
+g105	Fecha – número ordinal	Hoy es el tres de mayo.	Heute ist der dritte Mai.	Hoy es el tercero mayo.
+g106	Números – 21 (unidad antes de la decena)	Tengo veintiún años.	Ich bin einundzwanzig Jahre alt.	Yo soy uno-y-veinte años viejo.
+g107	Verbo lassen	Me hago cortar el pelo.	Ich lasse mir die Haare schneiden.	Yo dejo a-mí.dat el.acc pelo cortar.
+g108	Verbo anfangen + zu	Empieza a llover.	Es fängt an zu regnen.	Ello toma.ä-t arriba a llover.

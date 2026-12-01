@@ -82,9 +82,9 @@ pomoc.neznama	Nur gespeicherte unbekannte Wörter
 pomoc.bez_frazi	Keine Beispielsätze zeigen oder vorlesen
 pomoc.bez_sumu	Ohne leises Hintergrundrauschen (hält BT-Lautsprecher wach)
 pomoc.intro	Vor dem Üben %s s Startbild mit Musik, dann %s s Pause
-pomoc.sl	Wortstellung: Sätze mit Satzbau – deine Sprache, Zielsprache, wörtliche Übersetzung (für Muttersprache Tschechisch, Englisch und Deutsch)
+pomoc.sl	Wortstellung: Sätze mit Satzbau – deine Sprache, Zielsprache, wörtliche Übersetzung (für alle sieben Muttersprachen)
 sl.nazev	Wortstellung
-sl.neni	Wortstellung ist für deine Sprache (%s) noch nicht verfügbar – nur für Muttersprache Tschechisch, Englisch und Deutsch.
+sl.neni	Wortstellung ist für deine Sprache (%s) noch nicht verfügbar – nur für Muttersprache Tschechisch, Englisch, Deutsch, Französisch, Italienisch, Spanisch und Russisch.
 pomoc.gr	Grammatik: Grammatikübersicht der Zielsprache nach Kapiteln (nur Tschechisch als Muttersprache)
 gr.nazev	Grammatik
 gr.neni	Die Grammatikübersichten gibt es bisher nur auf Tschechisch (deine Muttersprache: %s).

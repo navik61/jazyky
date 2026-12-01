@@ -82,9 +82,9 @@ pomoc.neznama	Seulement les mots inconnus enregistrés
 pomoc.bez_frazi	Ne pas afficher ni lire les phrases d'exemple
 pomoc.bez_sumu	Sans léger bruit de fond (garde l'enceinte BT éveillée)
 pomoc.intro	Avant l'entraînement, %s s d'image avec musique, puis %s s de pause
-pomoc.sl	Ordre des mots : phrases avec l'ordre des mots – ta langue, langue cible, traduction mot à mot (pour les langues maternelles tchèque, anglais et allemand)
+pomoc.sl	Ordre des mots : phrases avec l'ordre des mots – ta langue, langue cible, traduction mot à mot (pour les sept langues maternelles)
 sl.nazev	Ordre des mots
-sl.neni	L'ordre des mots n'est pas encore disponible pour ta langue (%s) – seulement pour les langues maternelles tchèque, anglais et allemand.
+sl.neni	L'ordre des mots n'est pas encore disponible pour ta langue (%s) – seulement pour les langues maternelles tchèque, anglais, allemand, français, italien, espagnol et russe.
 pomoc.gr	Grammaire : aperçu grammatical de la langue cible par chapitres (langue maternelle tchèque uniquement)
 gr.nazev	Grammaire
 gr.neni	Les aperçus grammaticaux n'existent pour l'instant qu'en tchèque (ta langue maternelle : %s).

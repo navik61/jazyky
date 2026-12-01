@@ -1,0 +1,104 @@
+id	tvar	es	en	doslovne
+g001	Present Simple – hábito	Cada mañana tomo café.	I drink coffee every morning.	Yo beber café cada mañana.
+g002	Present Simple – 3.ª persona (-s)	Mi hermana trabaja en un hospital.	My sister works in a hospital.	Mi hermana trabajar-s en un hospital.
+g003	Present Simple – verdad general	El agua hierve a cien grados.	Water boils at one hundred degrees.	Agua hervir-s a cien grados.
+g004	Present Simple – negación (do not)	No me gusta el té dulce.	I do not like sweet tea.	Yo [do] no gustar dulce té.
+g005	Present Simple – negación (does not)	No habla italiano.	He does not speak Italian.	Él [does] no hablar italiano.
+g006	Present Simple – pregunta	¿Vives cerca del centro?	Do you live near the centre?	[Do] tú vivir cerca el centro ?
+g007	Present Simple – pregunta con interrogativo	¿Cuándo empieza la película?	When does the film start?	Cuándo [does] la película empezar ?
+g008	Present Continuous – ahora mismo	Ahora mismo estoy preparando la cena.	I am cooking dinner right now.	Yo estoy cocinando cena justo ahora.
+g009	Present Continuous – situación temporal	Esta semana me quedo con un amigo.	I am staying with a friend this week.	Yo estoy quedándome con un amigo esta semana.
+g010	Present Continuous – futuro planeado	Mañana quedo con Pedro.	I am meeting Peter tomorrow.	Yo estoy encontrando Pedro mañana.
+g011	Present Continuous – pregunta	¿Qué estás mirando?	What are you looking at?	Qué estás tú mirando a ?
+g012	Past Simple – acción terminada	Ayer jugamos al fútbol.	We played football yesterday.	Nosotros jugamos fútbol ayer.
+g013	Past Simple – compra	La semana pasada compré un coche nuevo.	I bought a new car last week.	Yo compré un nuevo coche semana pasada.
+g014	Past Simple – negación	Ayer no lo vi.	I did not see him yesterday.	Yo [did] no ver a-él ayer.
+g015	Past Simple – pregunta	¿Adónde fuiste de vacaciones?	Where did you go on holiday?	Adónde [did] tú ir de vacaciones ?
+g016	Past Continuous – acción en curso	Estaba cocinando cuando llamaste.	I was cooking when you called.	Yo estaba cocinando cuando tú llamaste.
+g017	Past Continuous – dos acciones simultáneas	Mientras yo estudiaba, mi hermano jugaba a videojuegos.	While I was studying, my brother was playing games.	Mientras yo estaba estudiando, mi hermano estaba jugando juegos.
+g018	Present Perfect – experiencia	He estado en Londres.	I have been to London.	Yo he estado a Londres.
+g019	Present Perfect – resultado	He perdido las llaves.	I have lost my keys.	Yo he perdido mis llaves.
+g020	Present Perfect – for	Llevo cinco años viviendo aquí.	I have lived here for five years.	Yo he vivido aquí por cinco años.
+g021	Present Perfect – since	La conozco desde 2015.	I have known her since 2015.	Yo he conocido a-ella desde 2015.
+g022	Present Perfect – just	Acabamos de llegar.	We have just arrived.	Nosotros hemos justo llegado.
+g023	Present Perfect – yet	Todavía no he almorzado.	I have not had lunch yet.	Yo he no tenido almuerzo todavía.
+g024	Present Perfect Continuous – duración	Lleva toda la mañana lloviendo.	It has been raining all morning.	Ello ha estado lloviendo toda mañana.
+g025	Present Perfect Continuous – for	Llevo dos años aprendiendo inglés.	I have been learning English for two years.	Yo he estado aprendiendo inglés por dos años.
+g026	Past Perfect – anterioridad	Cuando llegué, la película ya había empezado.	When I arrived, the film had already started.	Cuando yo llegué, la película había ya empezado.
+g027	Past Perfect – causa	Suspendió porque no había estudiado.	He failed because he had not studied.	Él suspendió porque él había no estudiado.
+g028	Past Perfect Continuous	Estaba cansado porque había estado trabajando todo el día.	He was tired because he had been working all day.	Él estaba cansado porque él había estado trabajando todo día.
+g029	Future – will (decisión espontánea)	Espera, te ayudo yo.	Wait, I will help you.	Espera, yo voluntad ayudar a-ti.
+g030	Future – will (predicción)	Mañana lloverá.	It will rain tomorrow.	Ello voluntad llover mañana.
+g031	Future – will (negación)	No tardará mucho.	It will not take long.	Ello voluntad no tomar largo.
+g032	Future – be going to (intención)	El año que viene voy a aprender alemán.	I am going to learn German next year.	Yo estoy yendo a aprender alemán año próximo.
+g033	Future – be going to (señal evidente)	Mira esas nubes. Va a llover.	Look at those clouds. It is going to rain.	Mira esas nubes. Ello está yendo a llover.
+g034	Future Continuous	Mañana a las ocho estaré durmiendo.	I will be sleeping at eight tomorrow.	Yo voluntad estar durmiendo a ocho mañana.
+g035	Future Perfect	Para el viernes lo habré terminado.	I will have finished it by Friday.	Yo voluntad haber terminado ello para viernes.
+g036	Future Perfect Continuous	En junio llevaré diez años trabajando en la empresa.	In June I will have been working at the company for ten years.	En junio yo voluntad haber estado trabajando en la empresa por diez años.
+g037	Passive – presente	En esa fábrica se fabrican coches.	Cars are made in that factory.	Coches son hechos en esa fábrica.
+g038	Passive – pasado	El puente fue construido en 1900.	The bridge was built in 1900.	El puente era construido en 1900.
+g039	Passive – Present Perfect	Todas las entradas ya se han vendido.	All the tickets have already been sold.	Todas las entradas han ya estado vendidas.
+g040	Passive – futuro	Los resultados se anunciarán mañana.	The results will be announced tomorrow.	Los resultados voluntad ser anunciados mañana.
+g041	Passive – modal	Esto debe hacerse antes del viernes.	This must be done by Friday.	Esto debe ser hecho para viernes.
+g042	Passive – Present Continuous	La carretera se está reparando ahora mismo.	The road is being repaired right now.	La carretera está siendo reparada justo ahora.
+g043	Passive – complemento agente (by)	Este libro fue escrito por un autor famoso.	This book was written by a famous author.	Este libro era escrito por un famoso autor.
+g044	Modal – can (capacidad)	Sé nadar.	I can swim.	Yo poder nadar.
+g045	Modal – could (capacidad pasada)	De niño sabía tocar el piano.	I could play the piano when I was a child.	Yo pude tocar el piano cuando yo era un niño.
+g046	Modal – could (petición cortés)	¿Podrías ayudarme?	Could you help me?	Podría tú ayudar a-mí ?
+g047	Modal – may (permiso)	¿Puedo hacer una pregunta?	May I ask a question?	Puedo yo hacer una pregunta ?
+g048	Modal – might (posibilidad)	Quizá llame esta noche.	I might call tonight.	Yo podría llamar esta-noche.
+g049	Modal – must (obligación)	Hoy tengo que trabajar.	I must work today.	Yo deber trabajar hoy.
+g050	Modal – must not (prohibición)	Aquí no se puede aparcar.	You must not park here.	Tú deber no aparcar aquí.
+g051	Modal – have to	Mañana tengo que levantarme temprano.	I have to get up early tomorrow.	Yo tener a levantarse temprano mañana.
+g052	Modal – don't have to (sin obligación)	No tienes que esperar.	You do not have to wait.	Tú [do] no tener a esperar.
+g053	Modal – should (consejo)	Deberías dormir más.	You should sleep more.	Tú deberías dormir más.
+g054	Modal – would like (deseo)	Quisiera un poco de té.	I would like some tea.	Yo querría gustar algo de té.
+g055	Modal – used to (hábito pasado)	Antes jugaba al tenis.	I used to play tennis.	Yo era-acostumbrado a jugar tenis.
+g056	Modal – will be able to	¿Podrás venir mañana?	Will you be able to come tomorrow?	Voluntad tú ser capaz a venir mañana ?
+g057	Modal – must have (deducción)	Debía de estar cansado.	He must have been tired.	Él deber haber estado cansado.
+g058	Modal – should have (reproche)	Deberías haber llamado antes.	You should have called earlier.	Tú deberías haber llamado antes.
+g059	Modal – might have	Puede que se haya equivocado.	He might have made a mistake.	Él podría haber hecho un error.
+g060	Conditional 0 – verdad general	Si calientas hielo, se derrite.	If you heat ice, it melts.	Si tú calentar hielo, ello derretir-s.
+g061	Conditional 1 – posible	Si llueve, nos quedaremos en casa.	If it rains, we will stay at home.	Si ello llover-s, nosotros voluntad quedar en casa.
+g062	Conditional 2 – irreal del presente	Si tuviera más dinero, compraría una casa.	If I had more money, I would buy a house.	Si yo tuviera más dinero, yo querría comprar una casa.
+g063	Conditional 3 – irreal del pasado	Si hubieras llegado a tiempo, lo habrías visto.	If you had arrived on time, you would have seen him.	Si tú hubieras llegado a tiempo, tú querrías haber visto a-él.
+g064	Conditional mixto	Si hubiera estudiado ayer, hoy lo sabría.	If I had studied yesterday, I would know it today.	Si yo hubiera estudiado ayer, yo querría saber ello hoy.
+g065	Wish – presente	Ojalá tuviera más tiempo.	I wish I had more time.	Yo desear yo tuviera más tiempo.
+g066	Wish – pasado	Ojalá hubiera llamado.	I wish I had called.	Yo desear yo hubiera llamado.
+g067	Unless	Si no empiezas ya, no lo lograrás.	Unless you start now, you will not make it.	A-menos-que tú empezar ahora, tú voluntad no lograr ello.
+g068	Estilo indirecto – afirmación	Dijo que estaba cansado.	He said that he was tired.	Él dijo que él estaba cansado.
+g069	Estilo indirecto – pregunta	Preguntó dónde vivía yo.	She asked where I lived.	Ella preguntó dónde yo vivía.
+g070	Estilo indirecto – orden	Me dijo que esperara.	She told me to wait.	Ella dijo a-mí a esperar.
+g071	Pregunta – sujeto	¿Quién te lo dijo?	Who told you that?	Quién dijo a-ti eso ?
+g072	Pregunta – objeto	¿A quién viste ayer?	Who did you see yesterday?	A-quién [did] tú ver ayer ?
+g073	Question tag	Es difícil, ¿verdad?	It is difficult, isn't it?	Ello es difícil, es-no ello ?
+g074	Pregunta indirecta	¿Sabes dónde está la estación?	Do you know where the station is?	[Do] tú saber dónde la estación está ?
+g075	Never	Nunca he estado allí.	I have never been there.	Yo he nunca estado allí.
+g076	Imperativo – afirmativo	Cierra la puerta, por favor.	Please close the door.	Por-favor cierra la puerta.
+g077	Imperativo – negativo	¡No lo toques!	Do not touch that!	[Do] no tocar eso !
+g078	Imperativo – let's	Vamos al cine.	Let us go to the cinema.	Deja nosotros ir a el cine.
+g079	Gerundio tras un verbo	Disfruto cocinando.	I enjoy cooking.	Yo disfrutar cocinando.
+g080	Infinitivo tras un verbo	Quiero aprender a nadar.	I want to learn to swim.	Yo querer a aprender a nadar.
+g081	Infinitivo de finalidad	Fui a la tienda a comprar pan.	I went to the shop to buy bread.	Yo fui a la tienda a comprar pan.
+g082	Gerundio tras preposición	Se fue sin decir nada.	He left without saying anything.	Él dejó sin diciendo algo.
+g083	Comparativo – corto	Esta maleta pesa más que aquella.	This suitcase is heavier than that one.	Esta maleta es pesado-er que aquella una.
+g084	Comparativo – largo	La película es más interesante que el libro.	The film is more interesting than the book.	La película es más interesante que el libro.
+g085	Superlativo	Es el mejor restaurante de la ciudad.	It is the best restaurant in town.	Ello es el mejor restaurante en ciudad.
+g086	As … as	Es tan alto como su padre.	He is as tall as his father.	Él es tan alto como su padre.
+g087	Too	Es demasiado caro.	It is too expensive.	Ello es demasiado caro.
+g088	Enough	No tengo suficiente dinero.	I do not have enough money.	Yo [do] no tener suficiente dinero.
+g089	Relativa – who	El hombre que está allí es mi profesor.	The man who is standing there is my teacher.	El hombre quien está estando allí es mi profesor.
+g090	Relativa – which	El libro que estoy leyendo es genial.	The book which I am reading is great.	El libro que yo estoy leyendo es genial.
+g091	Genitivo sajón	Es el coche de mi hermano.	It is my brother's car.	Ello es mi hermano-'s coche.
+g092	There is / there are	Hay dos sillas en la habitación.	There are two chairs in the room.	Allí son dos sillas en la habitación.
+g093	Some / any	No tenemos leche.	We do not have any milk.	Nosotros [do] no tener ninguna leche.
+g094	How many / how much	¿Cuánta gente había?	How many people were there?	Cuánto muchas personas eran allí ?
+g095	Causativo – have something done	Me hice cortar el pelo.	I had my hair cut.	Yo tuve mi pelo cortado.
+g096	Be used to	Estoy acostumbrado a levantarme temprano.	I am used to getting up early.	Yo estoy acostumbrado a levantándose temprano.
+g097	Verbo con partícula	Apaga la luz, por favor.	Please turn off the light.	Por-favor girar apagado la luz.
+g098	Preposiciones de tiempo	La reunión es el lunes a las nueve de la mañana.	The meeting is on Monday at nine in the morning.	La reunión es en lunes a nueve en la mañana.
+g099	Preposiciones – at	Normalmente me acuesto a las once.	I usually go to bed at eleven.	Yo normalmente ir a cama a once.
+g100	Adverbios de frecuencia	Siempre es puntual.	She is always on time.	Ella es siempre a tiempo.
+g101	Artículo – plural general	A los gatos les gusta la leche.	Cats like milk.	Gatos gustar leche.
+g102	Artículo – verdad general	El sol sale por el este.	The sun rises in the east.	El sol salir-s en el este.
+g103	Much / many	No tenemos mucho tiempo.	We do not have much time.	Nosotros [do] no tener mucho tiempo.

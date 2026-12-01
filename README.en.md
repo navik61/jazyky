@@ -244,7 +244,7 @@ sentence in the target language.
 | `neznama/<yours>-<target>.txt` | saved unknown words (generated, not in git); for word order `<yours>-<target>-sl.txt` |
 | `prehledy/<code>.md` | grammar overview of a language by chapter (`gr`; in Czech: `de`, `en`, `fr`, `it`, `es`, `ru`) |
 | `slovicka-gramatika.sh` | starts the overview reader (`gr`) |
-| `slovosled/<target>-<source>.tsv` | word-order sentences (`--sl`): sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`) |
+| `slovosled/<target>-<source>.tsv` | word-order sentences (`--sl`): sentences and word-by-word translation (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`, `cs-fr.tsv`, `en-fr.tsv`, `de-fr.tsv`, `it-fr.tsv`, `es-fr.tsv`, `ru-fr.tsv`, `cs-it.tsv`, `en-it.tsv`, `de-it.tsv`, `fr-it.tsv`, `es-it.tsv`, `ru-it.tsv`) |
 | `generuj-claude.py` | fills in words and sentences via the Claude Batch API |
 | `nainstaluj-spoustece.sh` | creates application-menu entries (`.desktop`, translated) |
 | `nastroje/texty-rozhrani.py` | source of the interface texts in all languages |
@@ -293,8 +293,12 @@ and in `nastroje/texty-rozhrani.py` (a new column of texts).
 
 ```bash
 jaz sl              # target chosen from your language (cs → English)
+jaz sl --z fr       # native French → Czech, English, German, Italian, Spanish or Russian
+jaz sl --z it       # native Italian → Czech, English, German, French, Spanish or Russian
 jaz sl --z de       # native German → Czech, English, French, Italian, Spanish or Russian
 jaz sl --z en       # native English → Czech, German, French, Italian, Spanish or Russian
+jaz sl --z es       # native Spanish → Czech, English, German, French, Italian or Russian
+jaz sl --z ru       # native Russian → Czech, English, German, French, Italian or Spanish
 jaz sl --neznama    # only saved unknown forms
 ```
 
@@ -345,10 +349,23 @@ I/II, passive…), `en-cs.tsv` has 100 English sentences (tenses, passive, modal
 conditionals, reported speech, questions, gerund vs. infinitive, comparison,
 relative clauses…), `cs-en.tsv` has 106 Czech ones (tenses, aspect, conditional,
 imperative, reflexives, verbs of motion, **all seven cases**, numerals,
-agreement, subordinate clauses…). For German speakers there are
-`en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv` and
-`cs-de.tsv` (103–146 sentences each, German labels and word-by-word German
-gloss). To add another language create
+agreement, subordinate clauses…). For German speakers there are `en-de.tsv`,
+`fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv` and `cs-de.tsv` (103–146
+sentences each, German labels and word-by-word German gloss). The same six
+targets exist for French speakers (`cs-fr.tsv`, `en-fr.tsv`, `de-fr.tsv`,
+`it-fr.tsv`, `es-fr.tsv`, `ru-fr.tsv`, 103–139 sentences, French labels and
+gloss) and for Italian speakers (`cs-it.tsv`, `en-it.tsv`, `de-it.tsv`,
+`fr-it.tsv`, `es-it.tsv`, `ru-it.tsv`, 103–146 sentences, Italian labels and
+gloss), for Spanish speakers (`cs-es.tsv`, `en-es.tsv`, `de-es.tsv`,
+`fr-es.tsv`, `it-es.tsv`, `ru-es.tsv`, 103–146 sentences, Spanish labels and
+gloss) and for Russian speakers (`cs-ru.tsv`, `en-ru.tsv`, `de-ru.tsv`,
+`fr-ru.tsv`, `it-ru.tsv`, `es-ru.tsv`, 103–154 sentences, Russian labels and
+gloss in Cyrillic). All seven native languages are now covered. The Russian
+pairs (`es-ru`, `fr-ru`, `it-ru`, `ru-es`, `ru-fr`, `ru-it`) also have 8 extra
+sentences `p01`–`p08` with contrasts specific to the pair (articles, noun gender
+and number, *to be called* (звать), *to know*, *still × already*; for Russian as
+target also instrumental for parts of the day, topic–comment word order,
+*ждать* + acc. × gen.). To add another language create
 `slovosled/<target>-<source>.tsv` with the same columns – `--sl` finds it
 automatically.
 

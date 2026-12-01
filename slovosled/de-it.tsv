@@ -1,0 +1,109 @@
+id	tvar	it	de	doslovne
+g001	Presente – verbo regolare	Ogni mattina bevo il caffè.	Jeden Morgen trinke ich Kaffee.	Ogni.acc mattina bevo io caffè.
+g002	Presente – verbo regolare	Abito a Berlino.	Ich wohne in Berlin.	Io abito in.dat Berlino.
+g003	Presente – 3ª persona (-t)	Mia sorella lavora in un ospedale.	Meine Schwester arbeitet in einem Krankenhaus.	Mia sorella lavora-t in un.dat ospedale.
+g004	Presente – sein	Sono stanco.	Ich bin müde.	Io sono stanco.
+g005	Presente – haben	Ho due figli.	Ich habe zwei Kinder.	Io ho due bambini.
+g006	Presente – cambio di vocale (a → ä)	Va al lavoro in macchina.	Er fährt mit dem Auto zur Arbeit.	Lui va.ä-t con il.dat macchina a-la.dat lavoro.
+g007	Presente – cambio di vocale (e → i)	Lei gli dà un libro.	Sie gibt ihm ein Buch.	Lei dà.i-t a-lui.dat un libro.
+g008	Presente – cambio di vocale (e → ie)	Mio padre legge il giornale.	Mein Vater liest die Zeitung.	Mio padre legge.ie-t il.acc giornale.
+g009	Presente – niente « do »	Parli tedesco?	Sprichst du Deutsch?	Parla.i-st tu tedesco ?
+g010	Presente – niente « sto facendo »	Sto cucinando.	Ich koche gerade.	Io cucino proprio-ora.
+g011	Verbo separabile – frase principale	Mi alzo alle sette.	Ich stehe um sieben Uhr auf.	Io sto a sette ora su.
+g012	Verbo separabile – domanda	Quando arriva il treno?	Wann kommt der Zug an?	Quando viene-t il treno a ?
+g013	Verbo inseparabile	Ti capisco molto bene.	Ich verstehe dich sehr gut.	Io capisco te.acc molto bene.
+g014	Verbo riflessivo (accusativo)	Mi vesto.	Ich ziehe mich an.	Io tiro me.acc su.
+g015	Verbo riflessivo (dativo)	Mi lavo le mani.	Ich wasche mir die Hände.	Io lavo a-me.dat le.acc mani.
+g016	Ordine delle parole – verbo in seconda posizione	Domani vado al cinema.	Morgen gehe ich ins Kino.	Domani vado io in-il.acc cinema.
+g017	Ordine delle parole – inversione dopo l'avverbio	Oggi mangiamo la pizza.	Heute essen wir Pizza.	Oggi mangiamo noi pizza.
+g018	Domanda senza interrogativo	Vieni con noi?	Kommst du mit uns?	Vieni-s tu con noi.dat ?
+g019	Domanda con interrogativo	Dove abiti?	Wo wohnst du?	Dove abita-s tu ?
+g020	Negazione – nicht	Oggi non vengo.	Ich komme heute nicht.	Io vengo oggi non.
+g021	Negazione – kein	Non ho tempo.	Ich habe keine Zeit.	Io ho nessun.acc tempo.
+g022	Subordinata – weil (verbo alla fine)	Resto a casa perché sono malato.	Ich bleibe zu Hause, weil ich krank bin.	Io resto a casa, perché io malato sono.
+g023	Subordinata – dass	Penso che abbia ragione.	Ich denke, dass er recht hat.	Io penso, che lui ragione ha.
+g024	Subordinata – wenn	Se piove, restiamo a casa.	Wenn es regnet, bleiben wir zu Hause.	Se esso piove-t, restiamo noi a casa.
+g025	Subordinata – obwohl	Benché sia stanco, lavora.	Obwohl er müde ist, arbeitet er.	Benché lui stanco è, lavora-t lui.
+g026	Subordinata – ob	Non so se viene.	Ich weiß nicht, ob sie kommt.	Io so non, se lei viene-t.
+g027	Subordinata – verbo separabile alla fine	Sono stanco perché mi alzo presto ogni giorno.	Ich bin müde, weil ich jeden Tag früh aufstehe.	Io stanco sono, perché io ogni.acc giorno presto su-sto.
+g028	Subordinata – proposizione in prima posizione	Quando torno a casa, cucino.	Wenn ich nach Hause komme, koche ich.	Quando io verso casa vengo, cucino io.
+g029	Infinito con zu	Ho dimenticato di telefonargli.	Ich habe vergessen, ihn anzurufen.	Io ho dimenticato, lui a-chiamare.
+g030	Infinito – um ... zu (scopo)	Studio tedesco per lavorare in Germania.	Ich lerne Deutsch, um in Deutschland zu arbeiten.	Io imparo tedesco, per in Germania a lavorare.
+g031	Perfetto – haben	Ieri ho giocato a calcio.	Gestern habe ich Fußball gespielt.	Ieri ho io calcio ge-giocato.
+g032	Perfetto – sein (movimento)	Siamo andati a Monaco in macchina.	Wir sind nach München gefahren.	Noi siamo verso Monaco ge-guidato.
+g033	Perfetto – sein (cambiamento di stato)	Si è addormentato alle dieci.	Er ist um zehn eingeschlafen.	Lui è a dieci in-ge-dormito.
+g034	Perfetto – verbo irregolare	Ho mangiato un panino.	Ich habe ein Brötchen gegessen.	Io ho un panino ge-mangiato.
+g035	Perfetto – verbo separabile	Mi ha chiamato ieri.	Sie hat mich gestern angerufen.	Lei ha me ieri a-ge-chiamato.
+g036	Perfetto – verbo inseparabile (senza ge-)	Ho ordinato un cellulare nuovo.	Ich habe ein neues Handy bestellt.	Io ho un nuovo.n cellulare ordinato.
+g037	Perfetto – verbo in -ieren	Ha studiato a Vienna.	Er hat in Wien studiert.	Lui ha in Vienna studiato.
+g038	Preterito – sein	Ieri ero a casa.	Gestern war ich zu Hause.	Ieri era io a casa.
+g039	Preterito – haben	Non avevamo soldi.	Wir hatten kein Geld.	Noi avevamo nessun denaro.
+g040	Preterito – verbo modale	Dovevo lavorare.	Ich musste arbeiten.	Io dov-evo lavorare.
+g041	Preterito – verbo regolare	Visse a lungo in Spagna.	Er lebte lange in Spanien.	Lui viv-ette a-lungo in Spagna.
+g042	Preterito – verbo irregolare	Andava a scuola ogni giorno.	Er ging jeden Tag zur Schule.	Lui andò ogni.acc giorno a-la.dat scuola.
+g043	Piuccheperfetto	Quando sono arrivato, il film era già cominciato.	Als ich ankam, hatte der Film schon begonnen.	Quando io a-venni, aveva il film già cominciato.
+g044	Futuro – werden	L'anno prossimo mi trasferirò ad Amburgo.	Nächstes Jahr werde ich nach Hamburg ziehen.	Prossimo anno divento io verso Amburgo trasferire.
+g045	Futuro – supposizione	Sarà a casa.	Er wird wohl zu Hause sein.	Lui diventa probabilmente a casa essere.
+g046	Presente per il futuro	Domani volo a Roma.	Morgen fliege ich nach Rom.	Domani volo io verso Roma.
+g047	Verbo modale – können	So nuotare.	Ich kann schwimmen.	Io posso nuotare.
+g048	Verbo modale – müssen	Devi andare dal medico.	Du musst zum Arzt gehen.	Tu devi a-il.dat medico andare.
+g049	Verbo modale – dürfen	Posso aprire la finestra?	Darf ich das Fenster öffnen?	Posso-lecito io la.acc finestra aprire ?
+g050	Verbo modale – wollen	Vogliamo viaggiare in Italia.	Wir wollen nach Italien reisen.	Noi vogliamo verso Italia viaggiare.
+g051	Verbo modale – sollen	Dovresti bere più acqua.	Du sollst mehr Wasser trinken.	Tu devi-dovere più acqua bere.
+g052	Verbo modale – möchte	Vorrei un caffè.	Ich möchte einen Kaffee.	Io vorrei un.acc caffè.
+g053	Verbo modale – negativo	Qui non puoi fumare.	Hier darfst du nicht rauchen.	Qui puoi-lecito-s tu non fumare.
+g054	Imperativo – du	Vieni qui!	Komm her!	Vieni qui !
+g055	Imperativo – du (e → i)	Dammi il libro!	Gib mir das Buch!	Da a-me.dat il libro !
+g056	Imperativo – Sie	Si sieda, prego.	Setzen Sie sich bitte.	Sedete voi.formal si per-favore.
+g057	Imperativo – plurale	Aprite i libri!	Öffnet eure Bücher!	Apri-t vostri libri !
+g058	Nominativo	L'uomo è insegnante.	Der Mann ist Lehrer.	Il.nom uomo è [un] insegnante.
+g059	Accusativo – articolo determinativo	Vedo l'uomo.	Ich sehe den Mann.	Io vedo il.acc uomo.
+g060	Accusativo – articolo indeterminativo	Compro una macchina.	Ich kaufe einen Wagen.	Io compro un.acc auto.
+g061	Accusativo – preposizioni (für, durch, ohne)	Il regalo è per te.	Das Geschenk ist für dich.	Il regalo è per te.acc.
+g062	Accusativo – espressione di tempo	Sono stato lì tutto il giorno.	Ich war den ganzen Tag dort.	Io ero il.acc intero.acc giorno là.
+g063	Dativo – complemento di termine	Regalo dei fiori a mia madre.	Ich schenke meiner Mutter Blumen.	Io regalo mia.dat madre fiori.
+g064	Dativo – preposizioni (mit, bei, nach, von, zu, aus)	Vado dal medico con il mio amico.	Ich gehe mit meinem Freund zum Arzt.	Io vado con mio.dat amico a-il.dat medico.
+g065	Dativo – seit	Studio tedesco da due anni.	Ich lerne seit zwei Jahren Deutsch.	Io imparo da due.dat anni tedesco.
+g066	Dativo – verbi (helfen)	Puoi aiutarmi?	Kannst du mir helfen?	Puoi tu a-me.dat aiutare ?
+g067	Dativo – verbi (gefallen)	Mi piace il film.	Der Film gefällt mir.	Il film piace-t a-me.dat.
+g068	Dativo – Come stai?	Come stai?	Wie geht es dir?	Come va-t esso a-te.dat ?
+g069	Due oggetti – pronomi (accusativo prima del dativo)	Glielo do.	Ich gebe es ihm.	Io do lo.acc a-lui.dat.
+g070	Preposizioni miste – dove? (dativo)	Il libro è sul tavolo.	Das Buch liegt auf dem Tisch.	Il libro giace-t su il.dat tavolo.
+g071	Preposizioni miste – dove? verso dove? (accusativo)	Metto il libro sul tavolo.	Ich lege das Buch auf den Tisch.	Io metto il libro su il.acc tavolo.
+g072	Preposizioni miste – in (dove?)	Sono in cucina.	Ich bin in der Küche.	Io sono in la.dat cucina.
+g073	Preposizioni miste – in (verso dove?)	Vado in cucina.	Ich gehe in die Küche.	Io vado in la.acc cucina.
+g074	Genitivo – possesso	Questa è la macchina di mio fratello.	Das ist das Auto meines Bruders.	Questo è la macchina di-mio.gen fratello.gen.
+g075	Genitivo – wegen	A causa della pioggia siamo rimasti a casa.	Wegen des Regens blieben wir zu Hause.	A-causa-di il.gen pioggia.gen restammo noi a casa.
+g076	Plurale	Ho tre fratelli e due sorelle.	Ich habe drei Brüder und zwei Schwestern.	Io ho tre fratelli.pl e due sorelle.pl.
+g077	Pronomi possessivi	È la tua borsa?	Ist das deine Tasche?	È questo tua.f borsa ?
+g078	Genere dei sostantivi	La ragazza gioca.	Das Mädchen spielt.	La.n ragazza gioca-t.
+g079	Aggettivo – articolo determinativo	Il vecchio dorme.	Der alte Mann schläft.	Il vecchio.e uomo dorme.ä-t.
+g080	Aggettivo – articolo indeterminativo	Ho una macchina nuova.	Ich habe ein neues Auto.	Io ho una nuova.es auto.
+g081	Aggettivo – senza articolo	Mi piace il caffè caldo.	Ich mag heißen Kaffee.	Io amo caldo.en caffè.
+g082	Aggettivo – predicativo (senza desinenza)	Il caffè è caldo.	Der Kaffee ist heiß.	Il caffè è caldo.
+g083	Comparativo	La mia casa è più grande della tua.	Mein Haus ist größer als dein Haus.	Mia casa è grande-più che tua casa.
+g084	Superlativo	È il più alto della classe.	Er ist der Größte in der Klasse.	Lui è il grande-più in la.dat classe.
+g085	Superlativo – am ...sten	Questa città è la più bella.	Diese Stadt ist am schönsten.	Questa città è a-il bello-più.
+g086	gern – lieber – am liebsten	Bevo volentieri tè, ma preferisco il caffè.	Ich trinke gern Tee, aber lieber Kaffee.	Io bevo volentieri tè, ma più-volentieri caffè.
+g087	Relativa – soggetto	L'uomo che abita qui è mio zio.	Der Mann, der hier wohnt, ist mein Onkel.	Il uomo, che qui abita-t, è mio zio.
+g088	Relativa – oggetto	Il film che ho visto era bello.	Der Film, den ich gesehen habe, war gut.	Il film, che.acc io ge-visto ho, era buono.
+g089	Congiuntivo II – würde + infinito	Viaggerei di più se avessi tempo.	Ich würde mehr reisen, wenn ich Zeit hätte.	Io vorrei più viaggiare, se io tempo avessi.subj.
+g090	Congiuntivo II – wäre	Se fossi ricco, comprerei una casa.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Se io ricco fossi.subj, vorrei io una casa comprare.
+g091	Congiuntivo II – richiesta cortese	Potrebbe aiutarmi?	Könnten Sie mir helfen?	Potrebbero.subj voi.formal a-me.dat aiutare ?
+g092	Congiuntivo II – desiderio	Vorrei avere più tempo.	Ich wünschte, ich hätte mehr Zeit.	Io desidererei.subj, io avessi.subj più tempo.
+g093	Discorso indiretto – Congiuntivo I	Ha detto di essere malato.	Er sagte, er sei krank.	Lui disse, lui sia.subj malato.
+g094	Passivo – presente	Si apre la finestra.	Das Fenster wird geöffnet.	La finestra diventa-t ge-aperta.
+g095	Passivo – preterito	La casa fu costruita nel 1990.	Das Haus wurde 1990 gebaut.	La casa diventò 1990 ge-costruita.
+g096	Passivo di stato	Il negozio è chiuso.	Das Geschäft ist geschlossen.	Il negozio è ge-chiuso.
+g097	Impersonale man	Qui non si può fumare.	Hier darf man nicht rauchen.	Qui può-lecito si non fumare.
+g098	Verbi con preposizioni	Aspetto l'autobus.	Ich warte auf den Bus.	Io aspetto su il.acc bus.
+g099	Avverbi pronominali (da-)	Non vedo l'ora.	Ich freue mich darauf.	Io rallegro me là-su.
+g100	Es gibt	In città c'è un parco.	In der Stadt gibt es einen Park.	In la.dat città dà-t esso un.acc parco.
+g101	Congiunzione denn (senza inversione)	Resto a casa, perché sono stanco.	Ich bleibe zu Hause, denn ich bin müde.	Io resto a casa, perché io sono stanco.
+g102	Ordine delle parole – tempo, modo, luogo	Domani vado a Berlino in treno.	Ich fahre morgen mit dem Zug nach Berlin.	Io vado domani con il.dat treno verso Berlino.
+g103	Forma di cortesia – Sie	Come sta, signor Müller?	Wie geht es Ihnen, Herr Müller?	Come va-t esso a-voi.dat.formal, signor Müller ?
+g104	L'ora	Sono le tre e un quarto.	Es ist Viertel nach drei.	Esso è quarto dopo tre.
+g105	Data – numero ordinale	Oggi è il tre maggio.	Heute ist der dritte Mai.	Oggi è il terzo maggio.
+g106	Numeri – 21 (unità prima delle decine)	Ho ventun anni.	Ich bin einundzwanzig Jahre alt.	Io sono uno-e-venti anni vecchio.
+g107	Verbo lassen	Mi faccio tagliare i capelli.	Ich lasse mir die Haare schneiden.	Io lascio a-me.dat i.acc capelli tagliare.
+g108	Verbo anfangen + zu	Comincia a piovere.	Es fängt an zu regnen.	Esso prende.ä-t su a piovere.

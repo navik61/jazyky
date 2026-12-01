@@ -7,9 +7,8 @@ němčina, angličtina, italština, francouzština, španělština, ruština a h
 (písmo dévanágarí), plus golfová terminologie. Zvolíš si svůj (mateřský) jazyk a
 jazyk, který se učíš – Čech se učí španělsky, Němec česky, Rus anglicky…
 Rozhraní je v sedmi jazycích (hindština má zatím přeložené jen názvy, zbytek je
-anglicky). Hindština má vzorové věty zatím jen s angličtinou. Slovíčka se
-zobrazují v průhledném okně ve stylu poznámek, čtou se nahlas (TTS) a ke každému
-je vzorová věta s překladem do tvého jazyka.
+anglicky). Slovíčka se zobrazují v průhledném okně ve stylu poznámek, čtou se
+nahlas (TTS) a ke každému je vzorová věta s překladem do tvého jazyka.
 
 Dva režimy:
 
@@ -185,7 +184,7 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--bez-frazi`, `--no-phrases` | nezobrazovat a nečíst vzorové věty | oba |
 | `--bez-sumu`, `--no-noise` | bez tichého šumu na pozadí (viz [Zvuk na pozadí](#zvuk-na-pozadí)) | oba |
 | `--intro`, `intro` | před procvičováním úvodní obrázek s hudbou (viz [Intro](#intro---intro)) | oba |
-| `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, de → cs/en/fr/it/es/ru, ru-cs…) | interaktivní |
+| `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, de/fr/it → ostatní jazyky, ru-cs…) | interaktivní |
 | `gr`, `--gr`, `--gramatika`, `-g` | přehled gramatiky cílového jazyka po kapitolách, viz [Gramatika](#gramatika-gr) (jen mateřština čeština) | samostatně |
 | `--vsechna`, `--all`, `-a` | projít celý slovník | pasivní |
 | `--pocet N`, `--count N`, `-n N` | počet slovíček (výchozí 30) | pasivní |
@@ -230,7 +229,7 @@ v cílovém jazyce, překlad v tvém jazyce a věta v cílovém jazyce.
 | `slovicka-view.py` | průhledné okno, nabídka a dialog intra (GTK4 + Pango), spouští se přes `uv run --script` |
 | `slovnik/obecne.tsv`, `slovnik/golf.tsv` | slovník pojmů – viz [Slovník pojmů](#slovník-pojmů) |
 | `fraze/<sada>-<jazyk>.tsv` | vzorové věty v cílovém jazyce a jejich překlady |
-| `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`) |
+| `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`, `cs-fr.tsv`, `en-fr.tsv`, `de-fr.tsv`, `it-fr.tsv`, `es-fr.tsv`, `ru-fr.tsv`, `cs-it.tsv`, `en-it.tsv`, `de-it.tsv`, `fr-it.tsv`, `es-it.tsv`, `ru-it.tsv`) |
 | `fraze/chybne.tsv` | věty označené klávesou `x` (vzniká sám) |
 | `locale/<kód>.tsv` | texty rozhraní (generuje `nastroje/texty-rozhrani.py`) |
 | `intro.txt`, `intro.<kód>.txt` | text úvodního obrázku (česky / v jazyce rozhraní) – každý řádek = jedna věta |
@@ -354,7 +353,11 @@ USD) převedeny na pojmy; doplnění na všech 7 jazyků vygeneroval Claude Sonn
 ```bash
 jaz sl              # cs → angličtina (podle tvého jazyka; cíl se vybere sám)
 jaz sl --z de       # mateřština němčina → čeština, angličtina, francouzština, italština, španělština nebo ruština
+jaz sl --z fr       # mateřština francouzština → čeština, angličtina, němčina, italština, španělština nebo ruština
+jaz sl --z it       # mateřština italština → čeština, angličtina, němčina, francouzština, španělština nebo ruština
 jaz sl --z en       # mateřština angličtina → čeština, němčina, francouzština, italština, španělština nebo ruština
+jaz sl --z es       # mateřština španělština → čeština, angličtina, němčina, francouzština, italština nebo ruština
+jaz sl --z ru       # mateřština ruština → čeština, angličtina, němčina, francouzština, italština nebo španělština
 # mateřština čeština má víc cílů (angličtina, němčina, francouzština, italština, španělština, ruština) – nabídne se výběr
 jaz sl --neznama    # jen uložené neznámé tvary
 ```
@@ -440,6 +443,26 @@ mateřském jazyce, věta v cílovém, doslovný překlad):
   španělština, ruština a čeština pro německy mluvící: stejná témata jako u
   odpovídajících en-párů, štítky tvarů německy, doslovný překlad do němčiny
   (značky jako u en-párů; `-wir` = 1. os. mn. č. rozkazu).
+- `cs-fr.tsv` (112), `en-fr.tsv` (103), `de-fr.tsv` (108), `it-fr.tsv` (135),
+  `es-fr.tsv` (139), `ru-fr.tsv` (142) – čeština, angličtina, němčina,
+  italština, španělština a ruština pro francouzsky mluvící; `cs-it.tsv` (112),
+  `en-it.tsv` (103), `de-it.tsv` (108), `fr-it.tsv` (146), `es-it.tsv` (139),
+  `ru-it.tsv` (142) – totéž pro italsky mluvící: stejná témata jako u párů pro
+  němčinu, štítky tvarů francouzsky / italsky, doslovný překlad do francouzštiny
+  / italštiny (značky jako u ostatních párů).
+- `cs-es.tsv` (112), `en-es.tsv` (103), `de-es.tsv` (108), `fr-es.tsv` (146),
+  `it-es.tsv` (135), `ru-es.tsv` (142) – čeština, angličtina, němčina,
+  francouzština, italština a ruština pro španělsky mluvící; `cs-ru.tsv` (112),
+  `en-ru.tsv` (103), `de-ru.tsv` (108), `fr-ru.tsv` (154), `it-ru.tsv` (143),
+  `es-ru.tsv` (147) – totéž pro rusky mluvící: stejná témata jako u párů pro
+  francouzštinu a italštinu, štítky tvarů španělsky / rusky, doslovný překlad do
+  španělštiny / ruštiny (u ruského zdroje cyrilicí; značky jako u ostatních
+  párů). Tím jsou pokryty všech sedm mateřštin. Páry s ruštinou (`es-ru`,
+  `fr-ru`, `it-ru`, `ru-es`, `ru-fr`, `ru-it`) mají navíc 8 vět `p01`–`p08` s
+  kontrasty typickými pro danou dvojici (členy, rod a číslo podstatných jmen,
+  *jmenovat se* (звать), *znát*, *ještě × už*, u ruštiny jako cíle i
+  instrumentál denních dob, slovosled téma × réma, *ждать* + akuz. × gen.).
+  Ostatní páry mají jen společná témata cílového jazyka.
 - `cs-en.tsv` – čeština pro anglicky mluvící (106 vět): časy, vid (dokonavý ×
   nedokonavý), kondicionál, rozkaz, zvratná slovesa, slovesa pohybu, modální a
   neosobní konstrukce, **všech sedm pádů** (po několika příkladech), číslovky,

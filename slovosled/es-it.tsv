@@ -1,0 +1,140 @@
+id	tvar	it	es	doslovne
+g001	Presente – verbi in -ar	Parlo spagnolo con i miei amici.	Hablo español con mis amigos.	(io)-parlo spagnolo con i.pl miei.pl amici.
+g002	Presente – niente forma progressiva	Lavoro in questo momento.	Trabajo en este momento.	(io)-lavoro in questo momento.
+g003	Presente – verbi in -er	Mangiamo alle due.	Comemos a las dos.	(noi)-mangiamo a le.f.pl due.
+g004	Presente – verbi in -ir	Abita a Madrid.	Vive en Madrid.	(lui)-abita in Madrid.
+g005	Presente – cambio di radice e → ie	Voglio un caffè.	Quiero un café.	(io)-voglio.ie un caffè.
+g006	Presente – cambio di radice o → ue	Non riesco a dormire.	No puedo dormir.	Non (io)-posso.ue dormire.
+g007	Presente – cambio di radice e → i	Chiedo il conto.	Pido la cuenta.	(io)-chiedo.i il conto.
+g008	Presente – forma yo irregolare	So la risposta e faccio i compiti.	Sé la respuesta y hago los deberes.	(io)-so la risposta e (io)-faccio i.m.pl compiti.
+g009	Presente – ir	Andiamo al mercato.	Vamos al mercado.	(noi)-andiamo a-il mercato.
+g010	Presente – hacer	Che cosa fai stasera?	¿Qué haces esta noche?	Che (tu)-fai questa notte ?
+g011	Pronome soggetto omesso	Abita a Siviglia e lavora in una banca.	Vive en Sevilla y trabaja en un banco.	(lui)-abita in Siviglia e (lui)-lavora in una banca.
+g012	Pronome soggetto per enfasi	Pago io, non tu.	Yo pago, no tú.	Io pago, non tu.
+g013	Tú × usted	Scusi, signore, parla inglese?	Perdone, señor, ¿habla usted inglés?	Perdona.formal, signore, (lui)-parla voi.formal inglese ?
+g014	Ser – identità	Sono insegnante.	Soy profesor.	(io)-sono.ser professore.
+g015	Ser – origine	Sono del Messico.	Soy de México.	(io)-sono.ser di Messico.
+g016	Ser – ora	Sono le tre.	Son las tres.	(loro)-sono.ser le.f.pl tre.
+g017	Ser – qualità	Marta è intelligente.	Marta es inteligente.	Marta è.ser intelligente.
+g018	Estar – luogo	Le chiavi sono sul tavolo.	Las llaves están en la mesa.	Le.f.pl chiavi (loro)-stanno.estar su il tavolo.
+g019	Estar – stato	Sono stanco e la minestra è fredda.	Estoy cansado y la sopa está fría.	(io)-sto.estar stanco e la minestra sta.estar fredda.
+g020	Ser × estar – differenza di significato	Si annoia perché è noioso.	Está aburrido porque es aburrido.	(lui)-sta.estar annoiato perché (lui)-è.ser noioso.
+g021	Estar + gerundio	Sto leggendo un libro.	Estoy leyendo un libro.	(io)-sto.estar leggendo un libro.
+g022	Articolo determinativo – generalizzazione	Adoro la musica.	Me encanta la música.	A-me incanta la.f musica.
+g023	Articolo determinativo – giorni della settimana	Lavoro il lunedì.	Trabajo los lunes.	(io)-lavoro i.m.pl lunedì.
+g024	Niente articolo con i mestieri	Mio padre è medico.	Mi padre es médico.	Mio padre è medico.
+g025	Contrazione a + el = al	Vado al cinema.	Voy al cine.	(io)-vado a-il cinema.
+g026	Contrazione de + el = del	Questo è il libro del professore.	Este es el libro del profesor.	Questo è il libro di-il professore.
+g027	Aggettivo – concordanza di genere	Mia sorella è alta e mio fratello è alto.	Mi hermana es alta y mi hermano es alto.	Mia sorella è alta.f e mio fratello è alto.m.
+g028	Aggettivo – concordanza al plurale	Sono case grandi e vecchie.	Son casas grandes y viejas.	(loro)-sono case grandi.pl e vecchie.pl.
+g029	Posizione dell'aggettivo – dopo il nome	Cerco una macchina nera.	Busco un coche negro.	(io)-cerco una macchina nera.
+g030	Aggettivo – forma abbreviata (buen, gran)	È un buon libro e una grande città.	Es un buen libro y una gran ciudad.	(lui)-è un buon.apocope libro e una grande.apocope città.
+g031	Plurale dei sostantivi	Le lezioni sono i venerdì.	Las lecciones son los viernes.	Le.f.pl lezioni.pl sono i.m.pl venerdì.
+g032	Possessivo – davanti al nome	La mia casa è piccola.	Mi casa es pequeña.	Mia casa è piccola.
+g033	Possessivo – concorda solo col numero	Marta e Pablo amano il loro figlio e le loro figlie.	Marta y Pablo quieren a su hijo y a sus hijas.	Marta e Pablo amano a suo.sg figlio e a loro.pl figlie.
+g034	Possessivo – de él / de ella	È il libro di lui o di lei?	¿Es el libro de él o de ella?	È il libro di lui o di lei ?
+g035	Genitivo – costruzione con de	Questo è il libro di María.	Este es el libro de María.	Questo è il libro di María.
+g036	Dimostrativo – este, ese	Mi piace questo, non quello.	Me gusta este, no ese.	A-me piace questo, non quello.
+g037	Hay	C'è un problema e ci sono due soluzioni.	Hay un problema y hay dos soluciones.	C'-è un problema e c'-è due soluzioni.
+g038	Negazione – no	Non parlo tedesco.	No hablo alemán.	Non (io)-parlo tedesco.
+g039	Negazione – doppia negazione	Non vedo niente.	No veo nada.	Non (io)-vedo niente.
+g040	Negazione – no … nunca	Non beve mai vino.	No bebe nunca vino.	Non (lui)-beve mai vino.
+g041	Negazione – no … nadie	Non conosco nessuno qui.	No conozco a nadie aquí.	Non (io)-conosco a nessuno qui.
+g042	Negazione – nadie davanti al verbo	Nessuno lo sa.	Nadie sabe.	Nessuno (lui)-sa.
+g043	A personale	Vedo María e vedo la casa.	Veo a María y veo la casa.	(io)-vedo a María e (io)-vedo la casa.
+g044	A personale – oggetto non persona	Cerco il mio amico e cerco un lavoro.	Busco a mi amigo y busco un trabajo.	(io)-cerco a mio amico e (io)-cerco un lavoro.
+g045	Domanda – intonazione	Abiti a Madrid?	¿Vives en Madrid?	(tu)-abiti in Madrid ?
+g046	Domanda – verbo prima del soggetto	Marta parla tedesco?	¿Habla Marta alemán?	(lei)-parla Marta tedesco ?
+g047	Domanda – interrogativo	Perché ridi?	¿Por qué te ríes?	Per che ti (tu)-ridi ?
+g048	Domanda – cuánto	Quanto costa?	¿Cuánto cuesta?	Quanto (lui)-costa ?
+g049	Verbo riflessivo	Mi alzo alle sette.	Me levanto a las siete.	Mi (io)-alzo a le.f.pl sette.
+g050	Verbo riflessivo – llamarse	Mi chiamo Pablo.	Me llamo Pablo.	Mi (io)-chiamo Pablo.
+g051	Verbo riflessivo – parti del corpo	Mi lavo le mani.	Me lavo las manos.	Mi (io)-lavo le.f.pl mani.
+g052	Pretérito perfecto	Oggi ho già mangiato.	Hoy he comido ya.	Oggi (io)-ho.pp mangiato già.
+g053	Pretérito perfecto – participio irregolare	Ho visto quel film.	He visto esa película.	(io)-ho.pp visto quel.f film.
+g054	Pretérito indefinido – regolare	Ieri ho comprato il pane.	Ayer compré pan.	Ieri (io)-comprai.ind pane.
+g055	Pretérito indefinido – -er / -ir	Abbiamo mangiato a casa e lui è uscito presto.	Comimos en casa y él salió temprano.	(noi)-mangiammo.ind in casa e lui uscì.ind presto.
+g056	Pretérito indefinido – irregolare (ser, ir)	L'anno scorso sono andato in Perù.	El año pasado fui a Perú.	L'anno passato (io)-fui-andai.ind a Perù.
+g057	Pretérito indefinido – irregolare (hacer, tener)	Ho fatto tutto e lei non ha avuto tempo.	Hice todo y ella no tuvo tiempo.	(io)-feci.ind tutto e lei non ebbe.ind tempo.
+g058	Pretérito indefinido – cambio di radice	Ha chiesto dell'acqua e ha dormito male.	Pidió agua y durmió mal.	(lui)-chiese.i.ind acqua e (lui)-dormì.u.ind male.
+g059	Imperfecto – abitudine nel passato	Da piccolo giocavo fuori ogni giorno.	De pequeño jugaba fuera todos los días.	Da piccolo (io)-giocavo.impf fuori tutti i.m.pl giorni.
+g060	Imperfecto – descrizione	Pioveva e faceva freddo.	Llovía y hacía frío.	(esso)-pioveva.impf e (esso)-faceva.impf freddo.
+g061	Imperfecto – ser, ir	Ero piccolo e andavo a scuola.	Era pequeño e iba a la escuela.	(io)-ero.impf piccolo e (io)-andavo.impf a la scuola.
+g062	Imperfecto × indefinido	Dormivo quando hai chiamato.	Dormía cuando llamaste.	(io)-dormivo.impf quando (tu)-chiamasti.ind.
+g063	Pluscuamperfecto	Avevo già mangiato quando è arrivata.	Ya había comido cuando ella llegó.	Già (io)-avevo.pqp mangiato quando lei arrivò.ind.
+g064	Futuro simple	Domani lavorerò a casa.	Mañana trabajaré en casa.	Domani (io)-lavorerò.fut in casa.
+g065	Futuro simple – irregolare	Lunedì avremo tempo.	Tendremos tiempo el lunes.	(noi)-avremo.fut tempo il.m lunedì.
+g066	Futuro – supposizione	Dov'è Marco? Sarà a casa.	¿Dónde está Marco? Estará en casa.	Dove è Marco ? (lui)-sarà.fut in casa.
+g067	Ir a + infinito	Lo chiamo domani.	Voy a llamarlo mañana.	(io)-vado a chiamare-lo domani.
+g068	Presente per il futuro	Parto domani.	Salgo mañana.	(io)-parto domani.
+g069	Acabar de + infinito	Sono appena arrivato.	Acabo de llegar.	(io)-finisco di arrivare.
+g070	Estar a punto de	Sto per uscire.	Estoy a punto de salir.	(io)-sto.estar a punto di uscire.
+g071	Seguir + gerundio	Continuo a lavorare.	Sigo trabajando.	(io)-continuo lavorando.
+g072	Condicional	Vorrei un caffè.	Querría un café.	(io)-vorrei.cond un caffè.
+g073	Condicional – richiesta cortese	Potrebbe aiutarmi, per favore?	¿Podría ayudarme, por favor?	(lui)-potrebbe.cond aiutare-mi, per favore ?
+g074	Condizione – si + presente	Se piove, resteremo a casa.	Si llueve, nos quedaremos en casa.	Se (esso)-piove, ci (noi)-resteremo.fut in casa.
+g075	Condizione – si + imperfecto de subjuntivo	Se avessi tempo, viaggerei.	Si tuviera tiempo, viajaría.	Se (io)-avessi.subj tempo, (io)-viaggerei.cond.
+g076	Condicional perfecto	Se l'avessi saputo, sarei venuto.	Si lo hubiera sabido, habría venido.	Se lo (io)-avessi.subj saputo, (io)-avrei.cond venuto.
+g077	Imperativo – tú	Vieni qui!	¡Ven aquí!	Vieni.imp qui !
+g078	Imperativo – tú, regolare	Parla piano!	¡Habla despacio!	Parla.imp piano !
+g079	Imperativo – usted	Si accomodi, prego.	Siéntese, por favor.	Siede.imp.formal-si, per favore.
+g080	Imperativo – negazione	Non preoccuparti!	¡No te preocupes!	Non ti (tu)-preoccupi.subj !
+g081	Imperativo – con pronomi	Dammelo!	¡Dámelo!	Da.imp-mi-lo !
+g082	Pronomi oggetto – lo, la, los, las	Lo vedo. La vedo. Li vedo.	Lo veo. La veo. Los veo.	Lo (io)-vedo. La (io)-vedo. Li.m (io)-vedo.
+g083	Pronomi oggetto – davanti al verbo	Lo so.	Lo sé.	Lo (io)-so.
+g084	Pronomi oggetto – le, les	Gli do un regalo.	Le doy un regalo.	A-lui (io)-do un regalo.
+g085	Pronomi oggetto – le raddoppiato	Dico la verità a María.	Le digo la verdad a María.	A-lei (io)-dico la verità a María.
+g086	Pronomi oggetto – le → se	Glielo do.	Se lo doy.	Se lo (io)-do.
+g087	Pronomi oggetto – dopo l'infinito	Voglio vederlo.	Quiero verlo.	(io)-voglio vedere-lo.
+g088	Preposizioni – por × para (scopo)	Questo regalo è per te.	Este regalo es para ti.	Questo regalo è per.para te.
+g089	Preposizioni – por (causa)	Arrivo tardi a causa del traffico.	Llego tarde por el tráfico.	(io)-arrivo tardi per.por il traffico.
+g090	Preposizioni – por × para (scadenza)	Mi serve per lunedì.	Lo necesito para el lunes.	Lo (io)-ho-bisogno per.para il lunedì.
+g091	Preposizioni – por (attraverso, durata)	Camminiamo nel parco per un'ora.	Caminamos por el parque por una hora.	(noi)-camminiamo per.por il parco per.por un'ora.
+g092	Preposizioni – a (direzione)	Vado a Madrid.	Voy a Madrid.	(io)-vado a Madrid.
+g093	Preposizioni – en	Vivo in Spagna.	Vivo en España.	(io)-vivo in Spagna.
+g094	Preposizioni – con + mí/ti	Vuoi venire con me?	¿Quieres venir conmigo?	(tu)-vuoi venire con-me.conmigo ?
+g095	Verbo + infinito	Mi piace leggere.	Me gusta leer.	A-me piace leggere.
+g096	Verbo + a + infinito	Imparo a nuotare.	Aprendo a nadar.	(io)-imparo a nuotare.
+g097	Verbo + de + infinito	Ho smesso di fumare.	He dejado de fumar.	(io)-ho.pp lasciato di fumare.
+g098	Tener que × hay que	Devo andare e bisogna lavorare.	Tengo que irme y hay que trabajar.	(io)-ho che andare-mi e c'è che lavorare.
+g099	Poder	Posso entrare?	¿Puedo entrar?	(io)-posso entrare ?
+g100	Saber × conocer	Conosco Madrid, ma non so dove abita.	Conozco Madrid, pero no sé dónde vive.	(io)-conosco.conocer Madrid, ma non (io)-so.saber dove (lui)-vive.
+g101	Gustar – singolare	Mi piace la pizza.	Me gusta la pizza.	A-me piace la pizza.
+g102	Gustar – plurale	Mi piacciono i gatti.	Me gustan los gatos.	A-me piacciono i.m.pl gatti.
+g103	Gustar – con un nome	A Marco piace il caffè.	A Marco le gusta el café.	A Marco a-lui piace il caffè.
+g104	Gustar – enfasi	A me piace, ma a te no.	A mí me gusta, pero a ti no.	A me a-me piace, ma a te no.
+g105	Doler	Ho mal di testa.	Me duele la cabeza.	A-me fa-male la testa.
+g106	Encantar, interesar	Adoro questo film e mi interessa.	Me encanta esta película y me interesa.	A-me incanta questo.f film e a-me interessa.
+g107	Echar de menos	Mi manchi.	Te echo de menos.	Ti (io)-getto di meno.
+g108	Desde hace – presente	Abito qui da cinque anni.	Vivo aquí desde hace cinco años.	(io)-vivo qui da fa cinque anni.
+g109	Hace … que	Sono due anni che studio spagnolo.	Hace dos años que estudio español.	Fa due anni che (io)-studio spagnolo.
+g110	Llevar + gerundio	Aspetto da un'ora.	Llevo una hora esperando.	(io)-porto un'ora aspettando.
+g111	Hace – fa (tempo)	Sono arrivato due giorni fa.	Llegué hace dos días.	(io)-arrivai.ind fa due giorni.
+g112	Tener – età	Ho vent'anni.	Tengo veinte años.	(io)-ho venti anni.
+g113	Tener – sensazioni	Ho fame e ho freddo.	Tengo hambre y tengo frío.	(io)-ho fame e (io)-ho freddo.
+g114	Meteo (hacer)	Oggi fa bel tempo.	Hoy hace buen tiempo.	Oggi (esso)-fa buon tempo.
+g115	Meteo – verbi impersonali	Piove e nevica.	Llueve y nieva.	(esso)-piove e (esso)-nevica.
+g116	Ora	Sono le tre e mezza.	Son las tres y media.	(loro)-sono le.f.pl tre e mezza.
+g117	Data	Oggi è il primo maggio.	Hoy es el uno de mayo.	Oggi è il.m uno di maggio.
+g118	Comparativo – más … que	Lei è più alta di me.	Ella es más alta que yo.	Lei è più alta che io.
+g119	Comparativo – irregolare	Questo vino è migliore e lui canta meglio.	Este vino es mejor y él canta mejor.	Questo vino è migliore e lui canta meglio.
+g120	Superlativo	È la città più bella della Spagna.	Es la ciudad más bonita de España.	(lui)-è la città più bella di Spagna.
+g121	Superlativo assoluto (-ísimo)	Il film è bellissimo.	La película es hermosísima.	Il.f film è bello-issimo.
+g122	Uguaglianza – tan … como	È alto come suo padre.	Es tan alto como su padre.	(lui)-è tanto alto come suo padre.
+g123	Avverbi in -mente (solo l'ultimo)	Parla lentamente e chiaramente.	Habla lenta y claramente.	(lui)-parla lenta e chiaramente.
+g124	Relativa – que	L'uomo che abita qui è medico.	El hombre que vive aquí es médico.	Il uomo che (lui)-vive qui è medico.
+g125	Relativa – de quien	L'amico di cui parlo è spagnolo.	El amigo de quien hablo es español.	Il amico di chi (io)-parlo è spagnolo.
+g126	Subjuntivo – querer que	Voglio che tu venga.	Quiero que vengas.	(io)-voglio che (tu)-venga.subj.
+g127	Subjuntivo – es necesario que	È necessario che io torni a casa.	Es necesario que vuelva a casa.	(esso)-è necessario che (io)-torni.subj a casa.
+g128	Subjuntivo – espero que	Spero che tu stia bene.	Espero que estés bien.	(io)-spero che (tu)-stia.subj bene.
+g129	Subjuntivo – ojalá	Speriamo che non piova!	¡Ojalá no llueva!	Ojalá non (esso)-piova.subj !
+g130	Subjuntivo – cuando (futuro)	Quando arriverà, ti chiamerò.	Cuando llegue, te llamaré.	Quando (lui)-arrivi.subj, ti (io)-chiamerò.fut.
+g131	Subjuntivo – aunque	Anche se piove, usciremo.	Aunque llueva, saldremos.	Sebbene (esso)-piova.subj, (noi)-usciremo.fut.
+g132	Subjuntivo – antes de que	Me ne vado prima che arrivi.	Me voy antes de que llegue.	Mi (io)-vado prima di che (lui)-arrivi.subj.
+g133	Passivo – ser + participio	La casa fu costruita nel 1900.	La casa fue construida en 1900.	La casa fu.ser costruita in 1900.
+g134	Passivo – se	Qui si parla spagnolo.	Aquí se habla español.	Qui si parla spagnolo.
+g135	Se impersonale	In Spagna si mangia bene.	En España se come bien.	In Spagna si mangia bene.
+g136	Se accidentale	Mi sono cadute le chiavi.	Se me cayeron las llaves.	Si a-me caddero le.f.pl chiavi.
+g137	Congiunzione – porque	Resto perché sono stanco.	Me quedo porque estoy cansado.	Mi (io)-resto perché (io)-sono.estar stanco.
+g138	Discorso indiretto	Dice che viene.	Dice que viene.	(lui)-dice che (lui)-viene.
+g139	Gerundio	Ascolto musica lavorando.	Escucho música trabajando.	(io)-ascolto musica lavorando.
