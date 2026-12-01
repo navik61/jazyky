@@ -2,12 +2,14 @@
 
 **Česky** · [English](README.en.md)
 
-Procvičování slovíček **mezi libovolnými dvěma ze sedmi jazyků**: čeština,
-němčina, angličtina, italština, francouzština, španělština a ruština, plus
-golfová terminologie. Zvolíš si svůj (mateřský) jazyk a jazyk, který se učíš –
-Čech se učí španělsky, Němec česky, Rus anglicky… Rozhraní je ve všech sedmi
-jazycích. Slovíčka se zobrazují v průhledném okně ve stylu poznámek, čtou se
-nahlas (TTS) a ke každému je vzorová věta s překladem do tvého jazyka.
+Procvičování slovíček **mezi libovolnými dvěma z osmi jazyků**: čeština,
+němčina, angličtina, italština, francouzština, španělština, ruština a hindština
+(písmo dévanágarí), plus golfová terminologie. Zvolíš si svůj (mateřský) jazyk a
+jazyk, který se učíš – Čech se učí španělsky, Němec česky, Rus anglicky…
+Rozhraní je v sedmi jazycích (hindština má zatím přeložené jen názvy, zbytek je
+anglicky). Hindština má vzorové věty zatím jen s angličtinou. Slovíčka se
+zobrazují v průhledném okně ve stylu poznámek, čtou se nahlas (TTS) a ke každému
+je vzorová věta s překladem do tvého jazyka.
 
 Dva režimy:
 
@@ -273,6 +275,7 @@ o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 | `fr` | francouzština | Piper `fr_FR-siwis-medium` |
 | `es` | španělština | Piper `es_ES-davefx-medium` |
 | `ru` | ruština | Piper `ru_RU-irina-medium` |
+| `hi` | hindština | `edge-tts` hi-IN-SwaraNeural (online) |
 
 Hlas Piper stáhni z https://huggingface.co/rhasspy/piper-voices (`.onnx` i
 `.onnx.json`) do `~/.local/share/piper/`. Nový jazyk se přidá v `spolecne.sh`

@@ -62,8 +62,8 @@ unset XDG_ACTIVATION_TOKEN DESKTOP_STARTUP_ID
 # ── Jazyky ──────────────────────────────────────────────────────
 # Každý jazyk může být mateřský (ZDROJ, volba --z) i cílový (co se učíš).
 # Cílový „klíč“ je kód jazyka, u golfové terminologie <kód>_golf.
-readonly JAZYKY=(cs de en it fr es ru)
-declare -A VLAJKY=([cs]="🇨🇿" [de]="🇩🇪" [en]="🇬🇧" [it]="🇮🇹" [fr]="🇫🇷" [es]="🇪🇸" [ru]="🇷🇺")
+readonly JAZYKY=(cs de en it fr es ru hi)
+declare -A VLAJKY=([cs]="🇨🇿" [de]="🇩🇪" [en]="🇬🇧" [it]="🇮🇹" [fr]="🇫🇷" [es]="🇪🇸" [ru]="🇷🇺" [hi]="🇮🇳")
 declare -A TTS_MODELY=(
     [de]="$PIPER_MODELY/de_DE-thorsten-medium.onnx"
     [en]="$PIPER_MODELY/en_US-lessac-medium.onnx"
@@ -74,7 +74,10 @@ declare -A TTS_MODELY=(
     [cs]="$PIPER_MODELY/cs_CZ-jirka-medium.onnx"
 )
 
-# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru), fraze/<sada>-<cíl>.tsv (paralelní věty)
+# Jazyky s hlasem edge-tts (přirozenější než Piper, potřebuje internet); bez něj Piper / espeak-ng
+declare -A TTS_EDGE=([cs]="cs-CZ-AntoninNeural" [hi]="hi-IN-SwaraNeural")
+
+# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru hi), fraze/<sada>-<cíl>.tsv (paralelní věty)
 readonly ADRESAR_SLOVNIKU="$CESTA_SLOVNIKU/slovnik"
 readonly ADRESAR_FRAZI="$CESTA_SLOVNIKU/fraze"
 readonly ADRESAR_NEZNAMYCH="$CESTA_SLOVNIKU/neznama"
@@ -468,10 +471,10 @@ _tts_reci() {
         [[ "$prvni" == "0" ]] && sleep 0.5
         prvni=0
 
-        # Čeština — edge-tts (přirozenější hlas, potřebuje internet); bez něj Piper / espeak-ng
-        if [[ "$jazyk" == "cs" ]] && command -v edge-tts &>/dev/null; then
+        # edge-tts (čeština, hindština) — přirozenější hlas, potřebuje internet; bez něj Piper / espeak-ng
+        if [[ -n "${TTS_EDGE[$jazyk]:-}" ]] && command -v edge-tts &>/dev/null; then
             TMP_MP3=$(mktemp /tmp/tts_XXXXXX.mp3)
-            edge-tts --voice cs-CZ-AntoninNeural \
+            edge-tts --voice "${TTS_EDGE[$jazyk]}" \
                 --text "$cast" \
                 --write-media "$TMP_MP3" 2>/dev/null \
             && mpv --really-quiet --no-video --no-input-terminal "$TMP_MP3" 2>/dev/null

@@ -9,9 +9,15 @@ Chybějící klíč se vezme z angličtiny.
 """
 from pathlib import Path
 
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
+# Hindština: jen názvy jazyků; ostatní klíče se berou z angličtiny (viz _t v spolecne.sh)
+HI = {
+    "app": "शब्द", "golf": "गोल्फ",
+    "jazyk.cs": "चेक", "jazyk.de": "जर्मन", "jazyk.en": "अंग्रेज़ी", "jazyk.it": "इतालवी",
+    "jazyk.fr": "फ़्रेंच", "jazyk.es": "स्पेनिश", "jazyk.ru": "रूसी", "jazyk.hi": "हिन्दी",
+}
 
-# klíč: (cs, de, en, it, fr, es, ru)
+# klíč: (cs, de, en, it, fr, es, ru); hindština (hi) jen ve slovníku HI výše
 TEXTY = {
     "app": ("Slovíčka", "Vokabeln", "Vocabulary", "Vocaboli", "Vocabulaire", "Vocabulario", "Слова"),
     "jazyk.cs": ("Čeština", "Tschechisch", "Czech", "Ceco", "Tchèque", "Checo", "Чешский"),
@@ -21,6 +27,7 @@ TEXTY = {
     "jazyk.fr": ("Francouzština", "Französisch", "French", "Francese", "Français", "Francés", "Французский"),
     "jazyk.es": ("Španělština", "Spanisch", "Spanish", "Spagnolo", "Espagnol", "Español", "Испанский"),
     "jazyk.ru": ("Ruština", "Russisch", "Russian", "Russo", "Russe", "Ruso", "Русский"),
+    "jazyk.hi": ("Hindština", "Hindi", "Hindi", "Hindi", "Hindi", "Hindi", "Хинди"),
     "golf": ("Golf", "Golf", "Golf", "Golf", "Golf", "Golf", "Гольф"),
 
     "chyba": ("Chyba: %s", "Fehler: %s", "Error: %s", "Errore: %s", "Erreur : %s", "Error: %s", "Ошибка: %s"),
@@ -387,10 +394,14 @@ def main() -> None:
         with (cil / f"{kod}.tsv").open("w", encoding="utf-8") as f:
             f.write(f"# Texty rozhraní ({kod}) — generuje nastroje/texty-rozhrani.py, ruční úpravy dělej tam\n")
             for klic, preklady in TEXTY.items():
-                assert len(preklady) == len(JAZYKY), klic
+                assert len(preklady) == len(JAZYKY) - 1, klic
+                if kod == "hi":
+                    if klic in HI:
+                        f.write(f"{klic}\t{HI[klic]}\n")
+                    continue
                 assert "\t" not in preklady[i] and "\n" not in preklady[i], klic
                 f.write(f"{klic}\t{preklady[i]}\n")
-    print(f"{len(TEXTY)} klíčů × {len(JAZYKY)} jazyků → {cil}")
+    print(f"{len(TEXTY)} klíčů × {len(JAZYKY)} jazyků (hi jen část) → {cil}")
 
 
 if __name__ == "__main__":

@@ -7,12 +7,13 @@
 generuj-claude.py — doplní slovník pojmů a vzorové věty přes Claude Batch API.
 
 Kroky (spouštěj v tomto pořadí, každý doplňuje jen to, co chybí):
-  ./generuj-claude.py slova    # chybějící slova v slovnik/<sada>.tsv (sloupce cs de en it fr es ru)
-  ./generuj-claude.py vety     # věta ke každému pojmu v každém jazyce + překlady do ostatních 6
+  ./generuj-claude.py slova    # chybějící slova v slovnik/<sada>.tsv (sloupce cs de en it fr es ru hi)
+  ./generuj-claude.py vety     # věta ke každému pojmu v každém jazyce + překlady do ostatních 7
 
 Volby:
   --sady obecne golf          které sady (výchozí obě)
   --jazyky de es …            jen tyto cílové jazyky (vety) / doplňované jazyky (slova)
+  --preklady en hi            (vety) překládat věty jen do těchto jazyků (výchozí všechny)
   --limit N                   max. pojmů na sadu a jazyk (zkouška)
   --model, --effort, --davka  model (výchozí Sonnet), úroveň uvažování, položek v jednom dotazu
   --nanecisto                 jen plán a odhad ceny, nic neodešle
@@ -44,9 +45,9 @@ FRAZE = ADRESAR / "fraze"
 STAV = FRAZE / ".claude-batch.json"
 SOUBOR_KLICE = Path.home() / ".config" / "anthropic" / "api-key"
 
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
 NAZEV = {"cs": "Czech", "de": "German", "en": "English", "it": "Italian",
-         "fr": "French", "es": "Spanish", "ru": "Russian"}
+         "fr": "French", "es": "Spanish", "ru": "Russian", "hi": "Hindi"}
 SADY = ["obecne", "golf"]
 
 # Ceny Batch API v USD za milion tokenů (vstup, výstup)
@@ -139,9 +140,11 @@ def zadani_slova(sada: str, pojmy_vse: list[dict], polozky: list[dict]) -> str:
         "- if the Czech meaning lists several senses separated by '/', you may give up to two words "
         "separated by ' / ' (e.g. 'llamar / nombrar'); otherwise give one\n"
         "- no explanations, no '—', at most 6 words\n"
-        "- keep grammatical gender notes such as (m.) / (f.) only if the Czech meaning has them\n\n"
+        "- keep grammatical gender notes such as (m.) / (f.) only if the Czech meaning has them\n"
+        "- Hindi (hi): write in Devanagari script (never romanized), standard Hindi (not Urdu-style "
+        "vocabulary), verbs as infinitives in -ना, nouns without gender notes\n\n"
         'Return JSON {"items": [{"i": <number>, "de": "...", "en": "...", "it": "...", "fr": "...", '
-        '"es": "...", "ru": "..."}, ...]} with exactly one item per entry, same numbering.\n\nEntries:\n'
+        '"es": "...", "ru": "...", "hi": "..."}, ...]} with exactly one item per entry, same numbering.\n\nEntries:\n'
         + "\n".join(radky)
     )
 
@@ -171,9 +174,10 @@ def zadani_vety(sada: str, cil: str, polozky: list[dict]) -> str:
         "Then translate the sentence into every language listed after TRANSLATE INTO, as a native "
         "speaker would naturally say it (idiomatic, correct spelling and diacritics, verbs agreeing in "
         "person, number and gender; in Czech, Italian, Spanish and Russian omit unstressed subject "
-        "pronouns). Return an empty string for every other field.\n\n"
+        "pronouns; Hindi in Devanagari script, never romanized, neutral polite register). "
+        "Return an empty string for every other field.\n\n"
         'Return JSON {"items": [{"i": <number>, "cs": "...", "de": "...", "en": "...", "it": "...", '
-        '"fr": "...", "es": "...", "ru": "..."}, ...]} with exactly one item per entry, same numbering.'
+        '"fr": "...", "es": "...", "ru": "...", "hi": "..."}, ...]} with exactly one item per entry, same numbering.'
         "\n\nEntries:\n" + "\n".join(radky)
     )
 
@@ -216,7 +220,7 @@ def prace_vety(args) -> dict[tuple[str, str], list[dict]]:
                     continue                       # slovo v cílovém jazyce chybí → nejdřív `slova`
                 z = vety.get(p["id"], {})
                 veta = z.get(cil, "")
-                chybi = [j for j in JAZYKY if j != cil and not z.get(j)]
+                chybi = [j for j in (args.preklady or JAZYKY) if j != cil and not z.get(j)]
                 if veta and not chybi:
                     continue
                 polozky.append({"id": p["id"], "slovo": p[cil], "cs": p["cs"], "veta": veta,
@@ -421,6 +425,7 @@ def main() -> None:
     p.add_argument("krok", nargs="?", choices=["slova", "vety"], help="co doplnit")
     p.add_argument("--sady", nargs="+", default=SADY, choices=SADY)
     p.add_argument("--jazyky", nargs="+", choices=JAZYKY)
+    p.add_argument("--preklady", nargs="+", choices=JAZYKY)
     p.add_argument("--limit", type=int, default=0, help="max. pojmů na sadu (a jazyk)")
     p.add_argument("--davka", type=int, default=0, help="položek v jednom dotazu (výchozí 40 slova / 8 vety)")
     p.add_argument("--model", default="claude-sonnet-5-5", choices=list(CENY_BATCH))

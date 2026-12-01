@@ -2,13 +2,14 @@
 
 [Česky](README.md) · **English**
 
-Vocabulary practice **between any two of seven languages**: Czech, German,
-English, Italian, French, Spanish and Russian, plus golf terminology. You choose
-your (native) language and the language you are learning – a Czech learning
-Spanish, a German learning Czech, a Russian learning English… The interface is
-available in all seven languages. Words are shown in a translucent note-style
-window, read aloud (TTS), and each word comes with an example sentence
-translated into your language.
+Vocabulary practice **between any two of eight languages**: Czech, German,
+English, Italian, French, Spanish, Russian and Hindi (Devanagari script), plus
+golf terminology. You choose your (native) language and the language you are
+learning – a Czech learning Spanish, a German learning Czech, a Russian learning
+English… The interface is available in seven languages (Hindi has only the
+language names translated, the rest falls back to English). Words are shown in a
+translucent note-style window, read aloud (TTS), and each word comes with an
+example sentence translated into your language.
 
 > Command-line options exist in Czech and English (`--pasivni` / `--passive`,
 > `--neznama` / `--unknown`, …). Some file and function names in the code are
@@ -280,6 +281,7 @@ o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 | `fr` | French | Piper `fr_FR-siwis-medium` |
 | `es` | Spanish | Piper `es_ES-davefx-medium` |
 | `ru` | Russian | Piper `ru_RU-irina-medium` |
+| `hi` | Hindi | `edge-tts` hi-IN-SwaraNeural (online) |
 
 Download Piper voices from https://huggingface.co/rhasspy/piper-voices (both
 `.onnx` and `.onnx.json`) into `~/.local/share/piper/`. A new language is added
