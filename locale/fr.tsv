@@ -84,6 +84,13 @@ pomoc.intro	Avant l'entraînement, %s s d'image avec musique, puis %s s de pause
 pomoc.sl	Ordre des mots : phrases avec l'ordre des mots – ta langue, langue cible, traduction mot à mot (pour les langues maternelles tchèque et anglais)
 sl.nazev	Ordre des mots
 sl.neni	L'ordre des mots n'est pas encore disponible pour ta langue (%s) – seulement pour les langues maternelles tchèque et anglais.
+pomoc.gr	Grammaire : aperçu grammatical de la langue cible par chapitres (langue maternelle tchèque uniquement)
+gr.nazev	Grammaire
+gr.neni	Les aperçus grammaticaux n'existent pour l'instant qu'en tchèque (ta langue maternelle : %s).
+gr.chybi	Fichier d'aperçu manquant
+gr.obsah	Sommaire
+gr.napoveda	*←/→* chapitre  ·  *↑/↓* défiler  ·  *espace* page suivante  ·  *o* sommaire  ·  *q* quitter
+gr.napoveda_obsah	*↑/↓* choisir  ·  *Entrée* ouvrir  ·  *Échap* retour
 pomoc.vsechna	Parcourir tout le dictionnaire
 pomoc.pocet	Nombre de mots (30 par défaut)
 pomoc.pauza	Pause entre les mots en secondes (3 par défaut)

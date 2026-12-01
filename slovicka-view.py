@@ -19,6 +19,10 @@ Stisknuté klávesy jdou skriptu na stdin: v režimu „znaky“ jako znak (pasi
 v režimu „radky“ jako řádek (interaktivní, read -r; Enter = prázdný řádek).
 Přeskočení intra pošle skriptu Enter.
 
+--prehled soubor.md [--vlajka 🇩🇪] [--start N]: čtečka gramatického přehledu (Markdown). Každá kapitola
+(`## …`) je jedna obrazovka; ←/→ (h/l, n/p) = kapitola, ↑/↓ (j/k), kolečko, mezera/PgUp/PgDn = posun,
+o / Tab = obsah (kapitoly), Home/End = začátek/konec kapitoly, g/G = první/poslední kapitola, q/Esc = konec.
+
 --vyber: nabídka ve stejném stylu (náhrada rofi -dmenu, funguje na každém Waylandu i X11).
 Šipky / j k / číslice 1–9 / myš, Enter = vybrat, Esc / q = zrušit. Vypíše pořadové číslo
 volby (1..N) a na druhý řádek aktivační token (xdg-activation), aby další okno dostalo fokus.
@@ -462,6 +466,448 @@ class Vyber(Gtk.ApplicationWindow, Styl):
         self.presun(gesto, _n, _x, y)    # mimo položky = přesun okna
 
 
+# ── Čtečka gramatického přehledu (Markdown) ─────────────────────
+def bez_md(text):
+    """Text bez značek Markdownu (šířka sloupců tabulky)."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    return text.replace("**", "").replace("`", "")
+
+
+def nacti_prehled(cesta):
+    """Markdown → (titulek, [(název kapitoly, [řádky])]). Obsah a oddělovače `---` se přeskočí."""
+    with open(cesta, encoding="utf-8") as f:
+        radky = f.read().splitlines()
+    titulek, kapitoly, aktualni = "", [], None
+    for r in radky:
+        if r.startswith("# ") and not titulek:
+            titulek = r[2:].split(" — ")[0].strip()
+        elif r.startswith("## "):
+            nazev = r[3:].strip()
+            aktualni = None if nazev.lower() in ("obsah", "contents") else []
+            if aktualni is not None:
+                kapitoly.append((nazev, aktualni))
+        elif aktualni is not None and r.strip() != "---":
+            aktualni.append(r)
+    return titulek, kapitoly
+
+
+def bloky_kapitoly(radky):
+    """Řádky kapitoly → sémantické bloky: (druh, data). Druhy: h3, h4, p, li, quote, table, code."""
+    bloky, i, n = [], 0, len(radky)
+    while i < n:
+        r = radky[i]
+        if not r.strip():
+            i += 1
+        elif r.startswith("```"):
+            i += 1
+            kod = []
+            while i < n and not radky[i].startswith("```"):
+                kod.append(radky[i])
+                i += 1
+            i += 1
+            bloky.append(("code", "\n".join(kod)))
+        elif r.startswith("#### "):
+            bloky.append(("h4", r[5:].strip())); i += 1
+        elif r.startswith("### "):
+            bloky.append(("h3", r[4:].strip())); i += 1
+        elif r.lstrip().startswith("|"):
+            tab = []
+            while i < n and radky[i].lstrip().startswith("|"):
+                bunky = [b.strip() for b in radky[i].strip().strip("|").split("|")]
+                if not all(re.fullmatch(r":?-{2,}:?", b) for b in bunky):
+                    tab.append(bunky)
+                i += 1
+            bloky.append(("table", tab))
+        elif r.startswith(">"):
+            citat = []
+            while i < n and radky[i].startswith(">"):
+                citat.append(radky[i][1:].strip()); i += 1
+            bloky.append(("quote", citat))
+        elif re.match(r"\s*([-*•]|\d+\.)\s+", r):
+            m = re.match(r"(\s*)([-*•]|\d+\.)\s+(.*)", r)
+            znacka = "•" if m.group(2) in "-*•" else m.group(2)
+            bloky.append(("li", (len(m.group(1)) // 2, znacka, m.group(3).strip())))
+            i += 1
+            # navazující řádky téže položky (odsazené, bez značky)
+            while i < n and radky[i].startswith("  ") and radky[i].strip() \
+                    and not re.match(r"\s*([-*•]|\d+\.)\s+", radky[i]):
+                druh, (uroven, zn, text) = bloky[-1]
+                bloky[-1] = (druh, (uroven, zn, text + " " + radky[i].strip()))
+                i += 1
+        else:
+            odstavec = [r]
+            i += 1
+            while i < n and radky[i].strip() and not re.match(
+                    r"(#{3,4} |\||>|```|\s*([-*•]|\d+\.)\s+)", radky[i]):
+                odstavec.append(radky[i]); i += 1
+            bloky.append(("p", odstavec))
+    return bloky
+
+
+class Prirucka(Gtk.ApplicationWindow, Styl):
+    """Čtečka gramatického přehledu: kapitola = jedna obrazovka, mezi kapitolami se listuje."""
+
+    def __init__(self, app, cesta, vlajka="", start=1):
+        super().__init__(application=app, decorated=False, resizable=False)
+        self.set_title(f"{t('app')} – {t('gr.nazev')}")
+        self.nacti_styl()
+        if not os.environ.get("SLOVICKA_SIRKA"):
+            self.sirka = 920
+        self.vlajka = vlajka
+        self.titulek, self.kapitoly = nacti_prehled(cesta)
+        self.bloky = [bloky_kapitoly(r) for _n, r in self.kapitoly]
+        self.kap = min(max(start, 1), max(len(self.kapitoly), 1)) - 1
+        self.seznam, self.vybrano = False, self.kap
+        self.offset = 0
+        self.mezipamet = {}
+        self.pol_seznamu = []          # (y_od, y_do) položek obsahu — pro klik myší
+        monitory = Gdk.Display.get_default().get_monitors()
+        vyska_obr = monitory.get_item(0).get_geometry().height if monitory.get_n_items() else 1000
+        self.max_vyska = round(vyska_obr * 0.88)
+
+        self.plocha = Gtk.DrawingArea()
+        self.plocha.set_draw_func(self.kresli)
+        self.set_child(self.plocha)
+        klavesy = Gtk.EventControllerKey()
+        klavesy.connect("key-pressed", self.klavesa)
+        self.add_controller(klavesy)
+        klik = Gtk.GestureClick()
+        klik.connect("pressed", self.klik)
+        self.plocha.add_controller(klik)
+        kolecko = Gtk.EventControllerScroll.new(Gtk.EventControllerScrollFlags.VERTICAL)
+        kolecko.connect("scroll", self.kolecko)
+        self.add_controller(kolecko)
+        self.prekresli()
+
+    # ── Převod Markdownu na Pango ────────────────────────────────
+    def inline(self, text):
+        t_ = esc(text)
+        t_ = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t_)
+        t_ = re.sub(r"`([^`]+)`", rf'<span foreground="{self.fraze}">\1</span>', t_)
+        t_ = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t_)
+        t_ = re.sub(r"(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])", r"<i>\1</i>", t_)
+        return t_
+
+    @staticmethod
+    def platne(markup):
+        try:
+            Pango.parse_markup(markup, -1, "\0")
+            return True
+        except GLib.Error:
+            return False
+
+    def span(self, velikost, obsah, **atributy):
+        a = " ".join(f'{k}="{v}"' for k, v in atributy.items())
+        return f'<span {self.velikost(velikost)} {a}>{obsah}</span>'
+
+    def vrstva(self, markup, sirka, odsazeni=0, visi=0, font=None):
+        """Layout s volitelným visícím odsazením (visi px = další řádky jsou odsazené)."""
+        if not self.platne(markup):
+            markup = esc(re.sub(r"<[^>]+>", "", markup.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")))
+        lay = self.layout(self.plocha, markup, sirka - odsazeni - visi)
+        if font:
+            lay.set_font_description(Pango.FontDescription.from_string(font))
+        if visi:
+            lay.set_indent(-visi * Pango.SCALE)
+        return lay
+
+    def sirka_textu(self, markup, font=None):
+        lay = self.layout(self.plocha, markup, 100000)
+        if font:
+            lay.set_font_description(Pango.FontDescription.from_string(font))
+        return lay.get_pixel_size()[0]
+
+    def sestav(self, i):
+        """Kapitola i → ([(layout, x, y)], celková výška v px); zapamatuje se podle zoomu a šířky."""
+        klic = (i, round(self.zoom, 3), self.sirka)
+        if klic in self.mezipamet:
+            return self.mezipamet[klic]
+        m = self.okraj()
+        sirka = round(self.sirka * self.zoom) - 2 * m
+        z = self.zoom
+        polozky, y = [], 0
+        nazev = re.sub(r"^\d+\.\s*", "", self.kapitoly[i][0])
+
+        def pridej(markup, mezera, odsazeni=0, visi=0, font=None):
+            nonlocal y
+            lay = self.vrstva(markup, sirka, odsazeni, visi, font)
+            y += round(mezera * z)
+            polozky.append((lay, odsazeni + visi, y))
+            y += lay.get_pixel_size()[1]
+
+        pridej(self.span(20, esc(nazev), weight="bold", foreground=self.akcent), 0)
+        for druh, data in self.bloky[i]:
+            if druh == "h3":
+                pridej(self.span(15, self.inline(data), weight="bold", foreground=self.akcent), 16)
+            elif druh == "h4":
+                pridej(self.span(13, self.inline(data), weight="bold", foreground=self.fraze), 10)
+            elif druh == "p":
+                # řádky se nejdřív spojí (značka `…` může přesahovat řádek), tvrdý zlom = dvě mezery na konci
+                text = "".join(r.strip() + ("\x01" if r.endswith("  ") else " ") for r in data)
+                pridej(self.span(13, self.inline(text).replace("\x01", "\n").strip()), 7)
+            elif druh == "quote":
+                text = self.inline(" ".join(data).replace("  ", " "))
+                znacka = self.span(13, "▎ ", foreground=self.akcent)
+                visi = self.sirka_textu(znacka)
+                pridej(znacka + self.span(13, f"<i>{text}</i>", alpha="80%"), 8, 0, visi)
+            elif druh == "li":
+                uroven, znacka, text = data
+                zn = self.span(13, esc(znacka) + "  ", foreground=self.akcent)
+                visi = self.sirka_textu(zn)
+                pridej(zn + self.span(13, self.inline(text)), 3, round(uroven * 22 * z) + round(8 * z), visi)
+            elif druh == "code":
+                pridej(self.span(12, esc(data), foreground=self.fraze, font_family="monospace"), 8)
+            elif druh == "table":
+                self.tabulka(data, sirka, pridej)
+        vysledek = (polozky, y)
+        self.mezipamet[klic] = vysledek
+        return vysledek
+
+    def tabulka(self, radky, sirka, pridej):
+        if not radky:
+            return
+        hlavicka, telo = radky[0], radky[1:]
+        sloupce = len(hlavicka)
+        telo = [(r + [""] * sloupce)[:sloupce] for r in telo]
+        sirky = [max(len(bez_md(r[c])) for r in [hlavicka] + telo) for c in range(sloupce)]
+        oddelovac = "  │  "
+        celkem = sum(sirky) + len(oddelovac) * (sloupce - 1)
+        znak = self.sirka_textu(self.span(12, "M" * 40, font_family="monospace")) / 40
+        if celkem * znak <= sirka:
+            def radek(bunky, jako_hlavicka=False):
+                casti = []
+                for c, b in enumerate(bunky):
+                    pad = " " * (sirky[c] - len(bez_md(b)))
+                    obsah = f"<b>{esc(bez_md(b))}</b>" if jako_hlavicka else self.inline(b)
+                    casti.append(obsah + pad)
+                return oddelovac.join(casti).rstrip()
+            cara = "-" * celkem
+            text = [self.span(12, radek(hlavicka, True), foreground=self.akcent, font_family="monospace"),
+                    self.span(12, cara, alpha="40%", font_family="monospace")]
+            text += [self.span(12, radek(r), font_family="monospace") for r in telo]
+            pridej("\n".join(text), 8)
+            return
+        # Široká tabulka: každý řádek jako karta „první sloupec — ostatní podle hlavičky“
+        for k, r in enumerate(telo):
+            prvni = self.span(13, self.inline(r[0]), weight="bold", foreground=self.fraze)
+            zbytek = []
+            for c in range(1, sloupce):
+                if r[c]:
+                    stitek = f"<i>{esc(bez_md(hlavicka[c]))}:</i> " if sloupce > 2 and hlavicka[c] else ""
+                    zbytek.append(self.span(13, stitek + self.inline(r[c])))
+            znacka = self.span(13, "▸ ", foreground=self.akcent)
+            visi = self.sirka_textu(znacka)
+            if sloupce == 2:
+                pridej(znacka + prvni + self.span(13, " — ") + "".join(zbytek), 8 if k == 0 else 3, 0, visi)
+            else:
+                pridej(znacka + prvni + "\n" + "\n".join(zbytek), 8 if k == 0 else 5, 0, visi)
+
+    # ── Rozměry ──────────────────────────────────────────────────
+    def hlavicka(self, sirka):
+        pozice = f"{self.kap + 1}/{len(self.kapitoly)}" if not self.seznam else t("gr.obsah")
+        text = f"{self.vlajka} {self.titulek}  ·  {pozice}".strip()
+        return self.layout(self.plocha, self.span(10, esc(text), alpha="65%"), sirka)
+
+    def patka(self, sirka):
+        text = re.sub(r"\*([^*]+)\*", rf'<span weight="bold" foreground="{self.akcent}">\1</span>',
+                      esc(t("gr.napoveda_obsah" if self.seznam else "gr.napoveda")))
+        return self.layout(self.plocha, self.span(10, text, alpha="60%"), sirka)
+
+    def seznam_kapitol(self, sirka):
+        """Obsah jako položky (layout, y_od, y_do)."""
+        z, y, vysl = self.zoom, 0, []
+        for i, (nazev, _r) in enumerate(self.kapitoly):
+            cislo = re.match(r"(\d+)\.\s*(.*)", nazev)
+            text = f"{cislo.group(1):>2}  {esc(cislo.group(2))}" if cislo else esc(nazev)
+            if i == self.vybrano:
+                markup = self.span(14, f"▶ {text}", weight="bold", foreground=self.akcent)
+            else:
+                markup = self.span(14, f"   {text}")
+            lay = self.layout(self.plocha, markup, sirka)
+            v = lay.get_pixel_size()[1]
+            vysl.append((lay, y, y + v))
+            y += v + round(5 * z)
+        return vysl, y
+
+    def vyska_okna(self):
+        """Pevná výška podle nejvyšší kapitoly (okno při listování neskáče), omezená obrazovkou."""
+        m, z = self.okraj(), self.zoom
+        sirka = round(self.sirka * z) - 2 * m
+        hl, pa = self.hlavicka(sirka).get_pixel_size()[1], self.patka(sirka).get_pixel_size()[1]
+        nejvyssi = max([self.sestav(i)[1] for i in range(len(self.kapitoly))]
+                       + [self.seznam_kapitol(sirka)[1]] + [100])
+        okolo = 2 * m + hl + pa + 2 * round(14 * z)
+        return min(nejvyssi + okolo, self.max_vyska), okolo
+
+    def prekresli(self):
+        vyska, _okolo = self.vyska_okna()
+        self.plocha.set_content_width(round(self.sirka * self.zoom))
+        self.plocha.set_content_height(vyska)
+        self.plocha.queue_draw()
+
+    def vyska_obsahu(self):
+        vyska, okolo = self.vyska_okna()
+        return vyska - okolo
+
+    def celkem(self):
+        sirka = round(self.sirka * self.zoom) - 2 * self.okraj()
+        return self.seznam_kapitol(sirka)[1] if self.seznam else self.sestav(self.kap)[1]
+
+    def omez_posun(self):
+        self.offset = max(0, min(self.offset, self.celkem() - self.vyska_obsahu()))
+
+    # ── Vykreslení ───────────────────────────────────────────────
+    def kresli(self, _plocha, cr, sirka_okna, vyska_okna):
+        self.pozadi(cr)
+        m, z = self.okraj(), self.zoom
+        sirka = sirka_okna - 2 * m
+        mezera = round(14 * z)
+        hl, pa = self.hlavicka(sirka), self.patka(sirka)
+        cr.set_source_rgb(*rgb(self.fg))
+        cr.move_to(m, m)
+        PangoCairo.show_layout(cr, hl)
+        horni = m + hl.get_pixel_size()[1] + mezera
+        dolni = vyska_okna - m - pa.get_pixel_size()[1]
+        cr.move_to(m, dolni)
+        PangoCairo.show_layout(cr, pa)
+
+        zobrazeno = dolni - mezera - horni
+        self.omez_posun()
+        cr.save()
+        cr.rectangle(0, horni, sirka_okna, zobrazeno)
+        cr.clip()
+        cr.set_source_rgb(*rgb(self.fg))
+        if self.seznam:
+            polozky, _v = self.seznam_kapitol(sirka)
+            self.pol_seznamu = []
+            if polozky:
+                _l, od, do = polozky[self.vybrano]
+                if od < self.offset:
+                    self.offset = od
+                elif do > self.offset + zobrazeno:
+                    self.offset = do - zobrazeno
+            for lay, od, do in polozky:
+                cr.move_to(m, horni + od - self.offset)
+                PangoCairo.show_layout(cr, lay)
+                self.pol_seznamu.append((horni + od - self.offset, horni + do - self.offset))
+        else:
+            polozky, _v = self.sestav(self.kap)
+            for lay, x, y in polozky:
+                if y + lay.get_pixel_size()[1] < self.offset or y > self.offset + zobrazeno:
+                    continue
+                cr.move_to(m + x, horni + y - self.offset)
+                PangoCairo.show_layout(cr, lay)
+        cr.restore()
+        # indikátor posunu (tenká lišta vpravo)
+        celkem = self.celkem()
+        if celkem > zobrazeno:
+            r, g, b = rgb(self.akcent)
+            cr.set_source_rgba(r, g, b, 0.45)
+            vyska_lisity = max(20, zobrazeno * zobrazeno / celkem)
+            y0 = horni + (zobrazeno - vyska_lisity) * self.offset / (celkem - zobrazeno)
+            cr.rectangle(sirka_okna - round(8 * z), y0, round(3 * z), vyska_lisity)
+            cr.fill()
+
+    # ── Ovládání ─────────────────────────────────────────────────
+    def jdi(self, kap, na_konec=False):
+        kap = max(0, min(kap, len(self.kapitoly) - 1))
+        if kap == self.kap and not self.seznam:
+            return
+        self.kap, self.vybrano, self.seznam = kap, kap, False
+        self.offset = 0
+        if na_konec:
+            self.offset = 10 ** 9
+        self.plocha.queue_draw()
+
+    def posun(self, pixelu):
+        self.offset += pixelu
+        self.omez_posun()
+        self.plocha.queue_draw()
+
+    def strana(self, smer):
+        """Posun o obrazovku; na konci/začátku kapitoly přejde na další/předchozí."""
+        zobrazeno = self.vyska_obsahu()
+        if self.seznam:
+            return self.posun(smer * zobrazeno)
+        if smer > 0 and self.offset >= self.celkem() - zobrazeno:
+            self.jdi(self.kap + 1)
+        elif smer < 0 and self.offset <= 0:
+            self.jdi(self.kap - 1, na_konec=True)
+        else:
+            self.posun(smer * round(zobrazeno * 0.9))
+
+    def otevri_seznam(self, otevrit):
+        self.seznam, self.vybrano = otevrit, self.kap
+        self.offset = 0
+        self.plocha.queue_draw()
+
+    def kolecko(self, _ctl, _dx, dy):
+        self.posun(round(dy * 60 * self.zoom))
+        return True
+
+    def klik(self, gesto, _n, x, y):
+        if self.seznam:
+            for i, (od, do) in enumerate(self.pol_seznamu):
+                if od <= y < do:
+                    self.jdi(i)
+                    return
+        self.presun(gesto, _n, x, y)
+
+    def klavesa(self, _ctl, keyval, _code, _stav):
+        k = Gdk.keyval_name(keyval)
+        radek = round(48 * self.zoom)
+        if k in ("equal", "plus", "KP_Add"):
+            self.zoom *= KROK
+            self.prekresli()
+        elif k in ("minus", "KP_Subtract"):
+            self.zoom /= KROK
+            self.prekresli()
+        elif k in ("0", "KP_0"):
+            self.zoom = 1.0
+            self.prekresli()
+        elif self.seznam:
+            if k in ("Down", "j", "Tab"):
+                self.vybrano = (self.vybrano + 1) % len(self.kapitoly)
+            elif k in ("Up", "k", "ISO_Left_Tab"):
+                self.vybrano = (self.vybrano - 1) % len(self.kapitoly)
+            elif k in ("Return", "KP_Enter", "space", "Right", "l"):
+                self.jdi(self.vybrano)
+            elif k in ("Escape", "o", "q", "Q"):
+                self.otevri_seznam(False)
+            else:
+                return False
+            self.plocha.queue_draw()
+        elif k in ("Right", "l", "n"):
+            self.jdi(self.kap + 1)
+        elif k in ("Left", "h", "p"):
+            self.jdi(self.kap - 1)
+        elif k in ("Down", "j"):
+            self.posun(radek)
+        elif k in ("Up", "k"):
+            self.posun(-radek)
+        elif k in ("space", "Page_Down", "KP_Next"):
+            self.strana(1)
+        elif k in ("Page_Up", "KP_Prior", "b"):
+            self.strana(-1)
+        elif k in ("Home", "KP_Home"):
+            self.offset = 0
+            self.plocha.queue_draw()
+        elif k in ("End", "KP_End"):
+            self.offset = 10 ** 9
+            self.plocha.queue_draw()
+        elif k == "g":
+            self.jdi(0)
+        elif k == "G":
+            self.jdi(len(self.kapitoly) - 1)
+        elif k in ("o", "Tab", "m", "Return", "KP_Enter"):
+            self.otevri_seznam(True)
+        elif k in ("q", "Q", "Escape"):
+            self.close()
+        else:
+            return False
+        return True
+
+
 def css_pruhledne():
     css = Gtk.CssProvider()
     css.load_from_data(CSS)
@@ -488,8 +934,31 @@ def hlavni_vyber(vyzva, polozky):
     return 0
 
 
+def hlavni_prehled(argv):
+    cesta = argv[0] if argv else ""
+    if not os.path.isfile(cesta):
+        print(f"{t('gr.chybi')}: {cesta}", file=sys.stderr)
+        return 1
+    vlajka, start = "", 1
+    for i, a in enumerate(argv[1:], 1):
+        if a == "--vlajka" and i + 1 < len(argv):
+            vlajka = argv[i + 1]
+        elif a == "--start" and i + 1 < len(argv):
+            start = int(argv[i + 1])
+    app = Gtk.Application(application_id="cz.slovicka.prehled", flags=Gio.ApplicationFlags.NON_UNIQUE)
+
+    def spust(app):
+        css_pruhledne()
+        Prirucka(app, cesta, vlajka, start).present()
+
+    app.connect("activate", spust)
+    return app.run([sys.argv[0]])
+
+
 def main():
     argv = sys.argv[1:]
+    if argv[:1] == ["--prehled"]:
+        return hlavni_prehled(argv[1:])
     if argv[:1] == ["--vyber"]:
         return hlavni_vyber(argv[1] if len(argv) > 1 else "Vyber", argv[2:])
     rezim = "znaky"

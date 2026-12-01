@@ -58,7 +58,8 @@ _pouziti() {
         "--bez-frazi, --no-phrases" "$(_t pomoc.bez_frazi)" \
         "--bez-sumu, --no-noise" "$(_t pomoc.bez_sumu)" \
         "--intro, intro" "$(_t pomoc.intro "$INTRO_DELKA" "$INTRO_PAUZA")" \
-        "--sl, --slovosled, --word-order" "$(_t pomoc.sl)"
+        "--sl, --slovosled, --word-order" "$(_t pomoc.sl)" \
+        "gr, --gr, -g" "$(_t pomoc.gr)"
     echo
     _t pomoc.ovladani_i; echo
     exit "${1:-0}"

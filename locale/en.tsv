@@ -84,6 +84,13 @@ pomoc.intro	Intro picture with music for %s s before practice, then a %s s pause
 pomoc.sl	Word order: sentences with word order – your language, target language, word-by-word translation (for native speakers of Czech and English)
 sl.nazev	Word order
 sl.neni	Word order is not available for your language (%s) yet – only for native speakers of Czech and English.
+pomoc.gr	Grammar: grammar overview of the target language by chapter (Czech native speakers only)
+gr.nazev	Grammar
+gr.neni	The grammar overviews are only available in Czech so far (your native language: %s).
+gr.chybi	Overview file is missing
+gr.obsah	Contents
+gr.napoveda	*←/→* chapter  ·  *↑/↓* scroll  ·  *space* next page  ·  *o* contents  ·  *q* quit
+gr.napoveda_obsah	*↑/↓* select  ·  *Enter* open  ·  *Esc* back
 pomoc.vsechna	Go through the whole dictionary
 pomoc.pocet	Number of words (default 30)
 pomoc.pauza	Pause between words in seconds (default 3)
