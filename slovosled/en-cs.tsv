@@ -26,15 +26,15 @@ g024	Present Perfect Continuous – déšť	Celé ráno prší.	It has been rain
 g025	Present Perfect Continuous – učení	Učím se anglicky už dva roky.	I have been learning English for two years.	Já mám byl učící se angličtina po dva rok.
 g026	Past Perfect – dřívější děj	Když jsem přišel, film už začal.	When I arrived, the film had already started.	Když já přijel, [the] film měl už začal.
 g027	Past Perfect – příčina	Neuspěl, protože se neučil.	He failed because he had not studied.	On neuspěl protože on měl ne studoval.
-g028	Past Perfect Continuous	Byl unavený, protože celý den pracoval.	He was tired because he had been working all day.	On byl unavený protože on měl byl pracující celý den.
+g028	Past Perfect Continuous – předminulý průběhový čas	Byl unavený, protože celý den pracoval.	He was tired because he had been working all day.	On byl unavený protože on měl byl pracující celý den.
 g029	Future – will (spontánní rozhodnutí)	Počkej, já ti pomůžu.	Wait, I will help you.	Počkej, já budu pomoct ty.
 g030	Future – will (předpověď)	Zítra bude pršet.	It will rain tomorrow.	To bude pršet zítra.
 g031	Future – will (zápor)	Nebude to trvat dlouho.	It will not take long.	To bude ne trvat dlouho.
 g032	Future – going to (záměr)	Příští rok se budu učit německy.	I am going to learn German next year.	Já jsem jdoucí učit se němčina příští rok.
 g033	Future – going to (důkaz)	Podívej se na ty mraky. Bude pršet.	Look at those clouds. It is going to rain.	Dívej se na ty mraky. To je jdoucí pršet.
-g034	Future Continuous	Zítra v osm budu spát.	I will be sleeping at eight tomorrow.	Já budu být spící v osm zítra.
-g035	Future Perfect	Do pátku to dokončím.	I will have finished it by Friday.	Já budu mít dokončil to do pátek.
-g036	Future Perfect Continuous	V červnu budu ve firmě pracovat deset let.	In June I will have been working at the company for ten years.	V červen já budu mít byl pracující v [the] firma po deset rok.
+g034	Future Continuous – budoucí průběhový čas	Zítra v osm budu spát.	I will be sleeping at eight tomorrow.	Já budu být spící v osm zítra.
+g035	Future Perfect – předbudoucí čas	Do pátku to dokončím.	I will have finished it by Friday.	Já budu mít dokončil to do pátek.
+g036	Future Perfect Continuous – předbudoucí průběhový čas	V červnu budu ve firmě pracovat deset let.	In June I will have been working at the company for ten years.	V červen já budu mít byl pracující v [the] firma po deset rok.
 g037	Passive – Present Simple	V té továrně se vyrábějí auta.	Cars are made in that factory.	Auta jsou vyrobený v ten továrna.
 g038	Passive – Past Simple	Most byl postaven v roce 1900.	The bridge was built in 1900.	[The] most byl postavený v rok 1900.
 g039	Passive – Present Perfect	Všechny lístky už byly prodány.	All the tickets have already been sold.	Všechen [the] lístek mít už byl prodaný.
@@ -62,7 +62,7 @@ g060	Conditional 0 – obecná pravda	Když ohřeješ led, roztaje.	If you heat 
 g061	Conditional 1 – reálná budoucnost	Když bude pršet, zůstaneme doma.	If it rains, we will stay at home.	Jestli to pršet-s, my budeme zůstat doma.
 g062	Conditional 2 – nereálná přítomnost	Kdybych měl víc peněz, koupil bych dům.	If I had more money, I would buy a house.	Jestli já měl víc peníze, já bych koupit [a] dům.
 g063	Conditional 3 – nereálná minulost	Kdybys přišel včas, viděl bys ho.	If you had arrived on time, you would have seen him.	Jestli ty měl přijel včas, ty bys mít viděl on.
-g064	Mixed conditional	Kdybych se včera učil, dnes bych to uměl.	If I had studied yesterday, I would know it today.	Jestli já měl studoval včera, já bych vědět to dnes.
+g064	Mixed conditional – smíšená podmínka	Kdybych se včera učil, dnes bych to uměl.	If I had studied yesterday, I would know it today.	Jestli já měl studoval včera, já bych vědět to dnes.
 g065	wish – přání (přítomnost)	Kéž bych měl víc času.	I wish I had more time.	Já přát já měl víc čas.
 g066	wish – lítost (minulost)	Kéž bych byl zavolal.	I wish I had called.	Já přát já měl zavolal.
 g067	unless – ledaže	Pokud nezačneš hned, nestihneš to.	Unless you start now, you will not make it.	Ledaže ty začít teď, ty budeš ne stihnout to.
@@ -83,19 +83,19 @@ g081	Infinitiv účelu	Šel jsem do obchodu koupit chleba.	I went to the shop to
 g082	Gerund po předložce	Odešel, aniž by něco řekl.	He left without saying anything.	On odešel bez říkající cokoli.
 g083	Comparative – krátká přídavná jména	Tenhle kufr je těžší než ten.	This suitcase is heavier than that one.	Tento kufr je těžší než ten jeden.
 g084	Comparative – dlouhá přídavná jména	Ten film je zajímavější než kniha.	The film is more interesting than the book.	[The] film je více zajímavý než [the] kniha.
-g085	Superlative	To je nejlepší restaurace ve městě.	It is the best restaurant in town.	To je [the] nejlepší restaurace v město.
+g085	Superlative – třetí stupeň	To je nejlepší restaurace ve městě.	It is the best restaurant in town.	To je [the] nejlepší restaurace v město.
 g086	as … as – rovnost	Je stejně vysoký jako jeho otec.	He is as tall as his father.	On je tak vysoký jako jeho otec.
 g087	too – příliš	Je to příliš drahé.	It is too expensive.	To je příliš drahý.
 g088	enough – dost	Nemám dost peněz.	I do not have enough money.	Já dělat ne mít dost peníze.
 g089	Vztažná věta – who	Muž, který tam stojí, je můj učitel.	The man who is standing there is my teacher.	[The] muž který je stojící tam je můj učitel.
 g090	Vztažná věta – which	Kniha, kterou čtu, je skvělá.	The book which I am reading is great.	[The] kniha která já jsem čtoucí je skvělý.
 g091	Přivlastnění ('s)	To je auto mého bratra.	It is my brother's car.	To je můj bratr-'s auto.
-g092	There is / there are	V pokoji jsou dvě židle.	There are two chairs in the room.	Tam jsou dva židle v [the] pokoj.
-g093	some / any	Nemáme žádné mléko.	We do not have any milk.	My dělat ne mít jakýkoli mléko.
+g092	There is / there are – existence, výskyt	V pokoji jsou dvě židle.	There are two chairs in the room.	Tam jsou dva židle v [the] pokoj.
+g093	some / any – nějaký, žádný	Nemáme žádné mléko.	We do not have any milk.	My dělat ne mít jakýkoli mléko.
 g094	many / much – otázka na počet	Kolik lidí tam bylo?	How many people were there?	Jak mnoho lidé byl tam?
 g095	Kauzativ – have + příčestí	Nechal jsem si ostříhat vlasy.	I had my hair cut.	Já měl můj vlasy ostříhaný.
-g096	be used to + gerund	Jsem zvyklý vstávat brzy.	I am used to getting up early.	Já jsem zvyklý k vstávající brzy.
-g097	Frázové sloveso	Vypni prosím světlo.	Please turn off the light.	Prosím otočit vypnuto [the] světlo.
+g096	be used to + gerund – být zvyklý	Jsem zvyklý vstávat brzy.	I am used to getting up early.	Já jsem zvyklý k vstávající brzy.
+g097	Frázové sloveso (phrasal verb)	Vypni prosím světlo.	Please turn off the light.	Prosím otočit vypnuto [the] světlo.
 g098	Předložky času – on / at / in	Schůzka je v pondělí v devět ráno.	The meeting is on Monday at nine in the morning.	[The] schůzka je na pondělí v devět v [the] ráno.
-g099	Příslovce četnosti	Obvykle chodím spát v jedenáct.	I usually go to bed at eleven.	Já obvykle jít do postel v jedenáct.
-g100	so / such	To byl ale dobrý film!	It was such a good film!	To bylo takový [a] dobrý film!
+g099	Příslovce četnosti (always, often…)	Obvykle chodím spát v jedenáct.	I usually go to bed at eleven.	Já obvykle jít do postel v jedenáct.
+g100	so / such – tak, takový	To byl ale dobrý film!	It was such a good film!	To bylo takový [a] dobrý film!

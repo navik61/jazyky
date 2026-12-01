@@ -6,9 +6,9 @@ Procvičování slovíček **mezi libovolnými dvěma z osmi jazyků**: češtin
 němčina, angličtina, italština, francouzština, španělština, ruština a hindština
 (písmo dévanágarí), plus golfová terminologie. Zvolíš si svůj (mateřský) jazyk a
 jazyk, který se učíš – Čech se učí španělsky, Němec česky, Rus anglicky…
-Rozhraní je v sedmi jazycích (hindština má zatím přeložené jen názvy, zbytek je
-anglicky). Slovíčka se zobrazují v průhledném okně ve stylu poznámek, čtou se
-nahlas (TTS) a ke každému je vzorová věta s překladem do tvého jazyka.
+Rozhraní je v osmi jazycích (včetně hindštiny – Ind, který se učí anglicky,
+uvidí menu hindsky). Slovíčka se zobrazují v průhledném okně ve stylu poznámek,
+čtou se nahlas (TTS) a ke každému je vzorová věta s překladem do tvého jazyka.
 
 Dva režimy:
 
@@ -503,9 +503,16 @@ jaz gr de --locale en   # jazyk rozhraní (texty čtečky)
 ```
 
 Čtečka **gramatického přehledu** cílového jazyka ve stejném průhledném okně a
-stylu jako karty (barvy `SLOVICKA_STYL`, průhlednost `SLOVICKA_ALFA`, zoom
-`=` / `-` / `0`, přesun tažením myši). Přehledy jsou psané česky, proto `gr`
-funguje jen pro mateřštinu **čeština** (`--z cs`); jinak vypíše hlášení.
+stylu jako karty (barvy `SLOVICKA_STYL`, průhlednost `SLOVICKA_ALFA`, zoom `=` /
+`-` / `0`, přesun tažením myši). Přehledy jsou psané česky, proto `gr` funguje
+pro mateřštinu **čeština** (`--z cs`, přehledy `prehledy/<kód>.md`) a
+**hindština** (`--z hi`, jen angličtina: `jaz gr en --z hi`, soubor
+`prehledy/hi-en.md` – gramatika pro hindsky mluvící psaná **hindsky**, anglicky
+jen příklady, 16 kapitol) a **angličtina** (`--z en`, jen čeština: `jaz gr cs
+--z en`, soubor `prehledy/en-cs.md` – česká gramatika psaná anglicky, 18
+kapitol); obsah je psán z paměti a zkontrolován jen výběrově; jinak vypíše
+hlášení. Rozhraní (`--locale`) se při `--z` řídí mateřštinou, pokud `-l`
+nezadáš. Další dvojice = nový soubor `prehledy/<zdroj>-<cíl>.md`.
 
 Přehled je rozdělený do **kapitol** (logických celků, např. „Členy“, „Pády“,
 „Slovesné časy“, „Slovosled“) – jedna kapitola = jedna obrazovka. Mezi
@@ -622,6 +629,39 @@ konfiguraci. Bez okna (terminálový režim) hraje jen hudba.
 dílo (Wikimedia Commons); hudba W. A. Mozart – *Malá noční hudba* (Serenáda G
 dur, K. 525), 1. věta Allegro, prvních 60 s nahrávky Musopen, volné dílo
 (Wikimedia Commons).
+
+## Video pro YouTube (`nastroje/video-hi-en.py`)
+
+Natočí video hindština ↔ angličtina se všemi variantami procvičování: intro s
+obrázkem a hudbou, interaktivní hi → en, `--swap` (en → hi), `--bez-frazi`,
+`--neznama`, pasivní poslech oběma směry, gramatika (`gr en --z hi`) a opačný
+směr (`en --z hi`). Nad každou ukázkou svítí titulek s příkazem. Stisky kláves
+se ve výchozím stavu nezobrazují; volba `--klavesy` je zobrazí ve spodní části
+monitoru (showmethekey).
+
+```bash
+nastroje/video-hi-en.py                     # vše → ~/Videos/jazyky-hi-en-<datum>.mp4
+nastroje/video-hi-en.py --seznam            # názvy ukázek
+nastroje/video-hi-en.py --scena intro,swap  # jen vybrané ukázky
+nastroje/video-hi-en.py --bez-nahravani     # zkouška bez záznamu
+nastroje/video-hi-en.py --test-klaves       # jen ověření overlaye kláves
+```
+
+Volby: `--monitor` (výchozí DP-2), `--vystup`, `--zoom`, `--intro-delka`,
+`--klavesy`, `--bez-zvuku`.
+
+- Klávesy (pro `--klavesy`): skript je posílá přes virtuální klávesnici
+  `/dev/uinput` (uživatel musí být ve skupině `input`), ne přes `wtype` – jen
+  tak je vidí showmethekey (čte přes libinput). Overlay se otevře jako plovoucí
+  okno dole uprostřed monitoru (okno se umístí příkazy `niri msg action`,
+  konfigurace niri se nemění).
+- Rozložení klávesnice se na dobu natáčení přepne na US a vrátí;
+  neznámá slovíčka, `fraze/chybne.tsv` a nastavení se zálohují a vrátí.
+- Během natáčení nesahej na klávesnici ani myš. Hindský hlas (edge-tts)
+  potřebuje internet. `--sl` a `gr` pro hindštinu nejsou, proto ve videu
+  nejsou.
+- Úvodní obrázek (`--intro`) má vlajku 🇮🇳 (seznam vlajek je z `JAZYKY`;
+  při změně se obrázek sám přegeneruje).
 
 ## Jiná prostředí (Wayland, X11)
 

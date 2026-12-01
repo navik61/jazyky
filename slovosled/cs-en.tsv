@@ -1,107 +1,107 @@
 id	tvar	en	cs	doslovne
-c001	Present tense (přítomný čas) – 1. osoba	I work in a bank.	Pracuju v bance.	(I)-work in bank.loc.
-c002	Present tense – 3. osoba	She lives in Prague.	Bydlí v Praze.	(She)-lives in Prague.loc.
-c003	Present tense – zápor ne-	I do not understand.	Nerozumím.	(I)-not-understand.
-c004	Present tense – otázka intonací	Do you speak Czech?	Mluvíš česky?	(You)-speak Czech-ly?
-c005	Past tense (minulý čas) – mužský rod	I was at home yesterday. (muž)	Včera jsem byl doma.	Yesterday (I)-am was.m at-home.
-c006	Past tense – ženský rod	I was at home yesterday. (žena)	Včera jsem byla doma.	Yesterday (I)-am was.f at-home.
-c007	Past tense – množné číslo	We bought a car.	Koupili jsme auto.	Bought.pl (we)-are car.acc.
-c008	Past tense – 3. osoba bez pomocného slovesa	He read the book.	Přečetl tu knihu.	(He)-read.pf that book.acc.
-c009	Future (budoucí čas) – nedokonavé sloveso	Tomorrow I will work at home.	Zítra budu pracovat doma.	Tomorrow (I)-will work at-home.
-c010	Future – dokonavé sloveso (přítomný tvar = budoucnost)	I will call you tomorrow.	Zavolám ti zítra.	(I)-will-call.pf you.dat tomorrow.
+c001	Present tense (přítomný čas) – 1st person	I work in a bank.	Pracuju v bance.	(I)-work in bank.loc.
+c002	Present tense – 3rd person	She lives in Prague.	Bydlí v Praze.	(She)-lives in Prague.loc.
+c003	Present tense – negation with ne-	I do not understand.	Nerozumím.	(I)-not-understand.
+c004	Present tense – question by intonation	Do you speak Czech?	Mluvíš česky?	(You)-speak Czech-ly?
+c005	Past tense (minulý čas) – masculine	I was at home yesterday. (muž)	Včera jsem byl doma.	Yesterday (I)-am was.m at-home.
+c006	Past tense – feminine	I was at home yesterday. (žena)	Včera jsem byla doma.	Yesterday (I)-am was.f at-home.
+c007	Past tense – plural	We bought a car.	Koupili jsme auto.	Bought.pl (we)-are car.acc.
+c008	Past tense – 3rd person without the auxiliary verb	He read the book.	Přečetl tu knihu.	(He)-read.pf that book.acc.
+c009	Future (budoucí čas) – imperfective verb	Tomorrow I will work at home.	Zítra budu pracovat doma.	Tomorrow (I)-will work at-home.
+c010	Future – perfective verb (present form = future)	I will call you tomorrow.	Zavolám ti zítra.	(I)-will-call.pf you.dat tomorrow.
 c011	Conditional (podmiňovací způsob)	I would like a coffee.	Dal bych si kávu.	(I)-would give myself.dat coffee.acc.
-c012	Conditional – kdyby	If I had time, I would come.	Kdybych měl čas, přišel bych.	If-(I)-would had time.acc, came.pf (I)-would.
-c013	Past conditional – minulý kondicionál	If I had known, I would have called.	Kdybych to byl věděl, byl bych zavolal.	If-(I)-would it.acc been known, been (I)-would called.
-c014	Imperative (rozkaz) – tykání	Wait here!	Počkej tady!	Wait.imp here!
-c015	Imperative – vykání a množné číslo	Please come in.	Pojďte dál, prosím.	Go.imp.pl further, please.
-c016	Imperative – zápor	Don't worry!	Neboj se!	Not-fear.imp yourself.acc!
+c012	Conditional – kdyby (if)	If I had time, I would come.	Kdybych měl čas, přišel bych.	If-(I)-would had time.acc, came.pf (I)-would.
+c013	Past conditional	If I had known, I would have called.	Kdybych to byl věděl, byl bych zavolal.	If-(I)-would it.acc been known, been (I)-would called.
+c014	Imperative (rozkaz) – informal (ty)	Wait here!	Počkej tady!	Wait.imp here!
+c015	Imperative – formal (vy) and plural	Please come in.	Pojďte dál, prosím.	Go.imp.pl further, please.
+c016	Imperative – negative	Don't worry!	Neboj se!	Not-fear.imp yourself.acc!
 c017	Reflexive verbs (zvratná slovesa) – se	I am studying Czech today.	Dnes se učím česky.	Today self.acc (I)-teach Czech-ly.
-c018	Reflexive verbs – si (dativ)	I am buying myself a new phone.	Kupuju si nový telefon.	(I)-buy self.dat new phone.acc.
-c019	Vid nedokonavý – probíhající děj	I was writing a letter.	Psal jsem dopis.	Wrote.impf (I)-am letter.acc.
-c020	Vid dokonavý – dokončený děj	I wrote the letter.	Napsal jsem ten dopis.	Wrote.pf (I)-am that letter.acc.
-c021	Slovesa pohybu – určitá (jdu)	I am going to school (right now).	Jdu do školy.	(I)-go.now into school.gen.
-c022	Slovesa pohybu – neurčitá (chodím)	I go to school every day.	Chodím do školy každý den.	(I)-go.habitually into school.gen every day.acc.
-c023	Modální sloveso – muset	I have to go.	Musím jít.	(I)-must go.
-c024	Modální sloveso – moct	May I come in?	Můžu vstoupit?	(I)-can enter?
-c025	Modální sloveso – chtít	I want to sleep.	Chci spát.	(I)-want sleep.
-c026	Modální sloveso – smět	You are not allowed to smoke here.	Tady nesmíš kouřit.	Here (you)-not-may smoke.
-c027	Dativ pocitů – je mi	I am cold.	Je mi zima.	Is me.dat cold.
-c028	Dativ – líbit se	I like this film.	Ten film se mi líbí.	That film.nom self me.dat pleases.
-c029	Dativ – chybět	I miss you.	Chybíš mi.	(You)-are-missing me.dat.
-c030	Dvojitý zápor	Nobody knows anything.	Nikdo nic neví.	Nobody nothing not-knows.
-c031	Trpný rod (passive)	The house was built in 1990.	Dům byl postaven v roce 1990.	House.nom was built in year.loc 1990.
-c032	Zvratné pasivum	Czech is spoken here.	Tady se mluví česky.	Here self speaks Czech-ly.
-c033	Nominativ (1. pád)	This is my friend.	To je můj kamarád.	This is my friend.nom.
-c034	Genitiv (2. pád) – bez	Coffee without milk.	Káva bez mléka.	Coffee without milk.gen.
-c035	Genitiv – míra, množství	I would like a glass of water.	Dal bych si sklenici vody.	(I)-would give myself.dat glass.acc water.gen.
-c036	Genitiv – přivlastnění	This is my brother's car.	To je auto mého bratra.	This is car.nom my.gen brother.gen.
-c037	Genitiv – z / do / od	I am from Prague.	Jsem z Prahy.	(I)-am from Prague.gen.
-c038	Dativ (3. pád) – komu	I give the book to my brother.	Dávám knihu bratrovi.	(I)-give book.acc brother.dat.
-c039	Dativ – k	I am going to the doctor.	Jdu k doktorovi.	(I)-go to doctor.dat.
-c040	Akuzativ (4. pád) – životné	I see a dog.	Vidím psa.	(I)-see dog.acc.
-c041	Akuzativ – neživotné	I am reading a book.	Čtu knihu.	(I)-read book.acc.
-c042	Akuzativ – na / pro	I am waiting for the bus.	Čekám na autobus.	(I)-wait for bus.acc.
-c043	Vokativ (5. pád) – oslovení	Peter, come here!	Petře, pojď sem!	Peter.voc, come.imp here!
-c044	Vokativ – pan	Good day, Mr Novák.	Dobrý den, pane Nováku.	Good day, mister.voc Novák.voc.
-c045	Lokál (6. pád) – v / na	I live in Prague.	Bydlím v Praze.	(I)-live in Prague.loc.
-c046	Lokál – o	We are talking about work.	Mluvíme o práci.	(We)-talk about work.loc.
-c047	Instrumentál (7. pád) – s	I am going to the cinema with a friend.	Jdu do kina s kamarádem.	(I)-go into cinema.gen with friend.ins.
-c048	Instrumentál – být kým	He wants to be a doctor.	Chce být lékařem.	(He)-wants be doctor.ins.
-c049	Instrumentál – prostředek	I travel by train.	Cestuju vlakem.	(I)-travel train.ins.
-c050	Instrumentál – před / za / nad	The car is standing in front of the house.	Auto stojí před domem.	Car.nom stands before house.ins.
-c051	Číslovky 2–4	I have two brothers.	Mám dva bratry.	(I)-have two brother.acc.pl.
-c052	Číslovky 5 a více – genitiv množný	There are five people in the room.	V pokoji je pět lidí.	In room.loc is five people.gen.pl.
-c053	Číslovka jeden – shoda v rodě	I have one brother and one sister.	Mám jednoho bratra a jednu sestru.	(I)-have one.acc brother.acc and one.acc sister.acc.
-c054	Přídavná jména – shoda v rodě	A good film, a good book, a good city.	Dobrý film, dobrá kniha, dobré město.	Good.m film, good.f book, good.n city.
-c055	Komparativ	This film is better than that book.	Tento film je lepší než ta kniha.	This film.nom is better than that book.nom.
-c056	Superlativ	It is the most beautiful city.	Je to nejkrásnější město.	(It)-is it most-beautiful city.
-c057	Zvratné přivlastňování – svůj	I am taking my book.	Beru svou knihu.	(I)-take own.reflexive book.acc.
-c058	Vedlejší věta – že	He said that he would come.	Řekl, že přijde.	(He)-said that (he)-will-come.
-c059	Vedlejší věta – aby	I want you to come.	Chci, abys přišel.	(I)-want, so-that-(you) came.
-c060	Vedlejší věta – jestli	I do not know if he is at home.	Nevím, jestli je doma.	(I)-not-know whether (he)-is at-home.
-c061	Tázací slova a zvratné se	Why are you laughing?	Proč se směješ?	Why self.acc (you)-laugh?
-c062	Zvratné se – pozdrav	How are you?	Jak se máš?	How self.acc (you)-have?
-c063	Neosobní sloveso – počasí	It is raining.	Prší.	(It)-rains.
-c064	Mít rád	I like coffee.	Mám rád kávu.	(I)-have glad coffee.acc.
-c065	Čas na hodinách	It is half past three.	Je půl čtvrté.	(It)-is half fourth.
-c066	Věk – dativ	I am thirty years old.	Je mi třicet let.	Is me.dat thirty years.gen.pl.
-c067	Datum – genitiv	Today is the fifth of May.	Dnes je pátého května.	Today is fifth.gen May.gen.
-c068	Dny v týdnu – v + akuzativ	On Monday I work.	V pondělí pracuju.	On Monday.acc (I)-work.
-c069	Nepravidelné sloveso – být (my)	We are in Brno.	Jsme v Brně.	(We)-are in Brno.loc.
-c070	Nepravidelné sloveso – být (oni), zápor	They are not at home.	Nejsou doma.	(They)-not-are at-home.
-c071	Nepravidelné sloveso – mít	She has a sister.	Má sestru.	(She)-has sister.acc.
-c072	Nepravidelné sloveso – jít (oni)	They are going home.	Jdou domů.	(They)-go homewards.
-c073	Nepravidelné sloveso – jíst	What are you eating?	Co jíš?	What.acc (you)-eat?
-c074	Nepravidelné sloveso – moct (zápor)	He cannot come.	Nemůže přijít.	(He)-not-can come.pf.
-c075	Slovesa pohybu – jet (dopravním prostředkem)	We are going to Prague by car.	Jedeme do Prahy autem.	(We)-ride into Prague.gen car.ins.
-c076	Slovesa pohybu – předpona při-	When will you arrive?	Kdy přijdeš?	When (you)-will-come.pf?
-c077	Slovesa pohybu – předpona ode-, před + instrumentál	She left an hour ago.	Odešla před hodinou.	Away-went.pf.f before hour.ins.
-c078	Číslovky 2–4 – ženský rod	Two cats are sleeping.	Dvě kočky spí.	Two.f cat.nom.pl sleep.
-c079	Číslovky – instrumentál	I live with three friends.	Bydlím se třemi kamarády.	(I)-live with three.ins friend.ins.pl.
-c080	Číslovky 20 a více – genitiv množný (cena)	It costs twenty crowns.	Stojí to dvacet korun.	Costs it twenty crown.gen.pl.
-c081	Datum – pořadová číslovka v genitivu	My birthday is on the third of June.	Mám narozeniny třetího června.	(I)-have birthday third.gen June.gen.
-c082	Čas – v + hodina	The film starts at eight o'clock.	Film začíná v osm hodin.	Film.nom begins at eight hours.gen.pl.
-c083	Trpný rod – příčestí středního rodu	The window was opened.	Okno bylo otevřeno.	Window.nom was opened.n.
-c084	Trpný rod – původce v instrumentálu	The book was written by a friend.	Kniha byla napsána přítelem.	Book.nom was written.f friend.ins.
-c085	Přídavné jméno z příčestí – přítomné (-cí)	A sleeping child.	Spící dítě.	Sleeping.n child.
-c086	Přídavné jméno z příčestí – trpné (-ný)	The shop is closed.	Obchod je zavřený.	Shop.nom is closed.m.
-c087	Vztažná věta – který (nominativ)	The man who lives here is my uncle.	Muž, který tady bydlí, je můj strýc.	Man.nom, who.nom here lives, is my uncle.nom.
-c088	Vztažná věta – který (akuzativ)	The book that I am reading is good.	Kniha, kterou čtu, je dobrá.	Book.nom, which.f.acc (I)-read, is good.f.
-c089	Vztažná věta – co	Tell me what you know.	Řekni mi, co víš.	Tell.imp me.dat, what.acc (you)-know.
-c090	Vztažná věta – kde	The town where I live is small.	Město, kde bydlím, je malé.	Town.nom, where (I)-live, is small.n.
-c091	Nepravidelný komparativ – starý	My brother is older than me.	Můj bratr je starší než já.	My brother.nom is older than I.nom.
-c092	Nepravidelný komparativ – hodně	He has more money than I.	Má víc peněz než já.	(He)-has more money.gen.pl than I.nom.
-c093	Nepravidelný komparativ – špatný	The weather is worse today.	Dnes je počasí horší.	Today is weather.nom worse.
-c094	Nepravidelný superlativ – dobrý	This is the best restaurant.	To je nejlepší restaurace.	This is best restaurant.nom.
-c095	Předložka u + genitiv	I am at my grandmother's.	Jsem u babičky.	(I)-am at grandmother.gen.
-c096	Předložka od + genitiv	This is a letter from my father.	To je dopis od otce.	This is letter.nom from father.gen.
-c097	Předložka za + akuzativ – čas	I will come in an hour.	Přijdu za hodinu.	(I)-will-come.pf behind hour.acc.
-c098	Předložka na + lokál	The book is on the table.	Kniha je na stole.	Book.nom is on table.loc.
-c099	Zvratné si – části těla	I am washing my hands.	Myju si ruce.	(I)-wash self.dat hands.acc.
-c100	Zvratné se – oblékání	I am getting dressed.	Oblékám se.	(I)-dress self.acc.
-c101	Zápor – žádný	I have no time.	Nemám žádný čas.	(I)-not-have no time.acc.
-c102	Zápor – nikdy, nikam	I never go anywhere.	Nikdy nikam nechodím.	Never nowhere (I)-not-go.habitually.
-c103	Modální sloveso – umět	I can swim.	Umím plavat.	(I)-know-how swim.
-c104	Modální sloveso – mít (doporučení)	You should rest.	Měl bys odpočívat.	Had.m (you)-would rest.
-c105	Vedlejší věta – protože	I am staying at home because I am ill.	Zůstávám doma, protože jsem nemocný.	(I)-stay at-home, because (I)-am ill.m.
-c106	Vedlejší věta – když	When it rains, I stay at home.	Když prší, zůstávám doma.	When (it)-rains, (I)-stay at-home.
+c018	Reflexive verbs – si (dative)	I am buying myself a new phone.	Kupuju si nový telefon.	(I)-buy self.dat new phone.acc.
+c019	Imperfective aspect (nedokonavý vid) – ongoing action	I was writing a letter.	Psal jsem dopis.	Wrote.impf (I)-am letter.acc.
+c020	Perfective aspect (dokonavý vid) – completed action	I wrote the letter.	Napsal jsem ten dopis.	Wrote.pf (I)-am that letter.acc.
+c021	Verbs of motion – determinate (jdu)	I am going to school (right now).	Jdu do školy.	(I)-go.now into school.gen.
+c022	Verbs of motion – indeterminate (chodím)	I go to school every day.	Chodím do školy každý den.	(I)-go.habitually into school.gen every day.acc.
+c023	Modal verb – muset (must, have to)	I have to go.	Musím jít.	(I)-must go.
+c024	Modal verb – moct (can, may)	May I come in?	Můžu vstoupit?	(I)-can enter?
+c025	Modal verb – chtít (want)	I want to sleep.	Chci spát.	(I)-want sleep.
+c026	Modal verb – smět (be allowed to)	You are not allowed to smoke here.	Tady nesmíš kouřit.	Here (you)-not-may smoke.
+c027	Dative of feeling – je mi (I feel)	I am cold.	Je mi zima.	Is me.dat cold.
+c028	Dative – líbit se (like)	I like this film.	Ten film se mi líbí.	That film.nom self me.dat pleases.
+c029	Dative – chybět (miss)	I miss you.	Chybíš mi.	(You)-are-missing me.dat.
+c030	Double negative	Nobody knows anything.	Nikdo nic neví.	Nobody nothing not-knows.
+c031	Passive voice (trpný rod)	The house was built in 1990.	Dům byl postaven v roce 1990.	House.nom was built in year.loc 1990.
+c032	Reflexive passive (zvratné pasivum)	Czech is spoken here.	Tady se mluví česky.	Here self speaks Czech-ly.
+c033	Nominative (1st case, 1. pád)	This is my friend.	To je můj kamarád.	This is my friend.nom.
+c034	Genitive (2nd case, 2. pád) – bez (without)	Coffee without milk.	Káva bez mléka.	Coffee without milk.gen.
+c035	Genitive – quantity, amount	I would like a glass of water.	Dal bych si sklenici vody.	(I)-would give myself.dat glass.acc water.gen.
+c036	Genitive – possession	This is my brother's car.	To je auto mého bratra.	This is car.nom my.gen brother.gen.
+c037	Genitive – z / do / od (from / to / from)	I am from Prague.	Jsem z Prahy.	(I)-am from Prague.gen.
+c038	Dative (3rd case, 3. pád) – to whom	I give the book to my brother.	Dávám knihu bratrovi.	(I)-give book.acc brother.dat.
+c039	Dative – k (towards)	I am going to the doctor.	Jdu k doktorovi.	(I)-go to doctor.dat.
+c040	Accusative (4th case, 4. pád) – animate	I see a dog.	Vidím psa.	(I)-see dog.acc.
+c041	Accusative – inanimate	I am reading a book.	Čtu knihu.	(I)-read book.acc.
+c042	Accusative – na / pro (for)	I am waiting for the bus.	Čekám na autobus.	(I)-wait for bus.acc.
+c043	Vocative (5th case, 5. pád) – addressing someone	Peter, come here!	Petře, pojď sem!	Peter.voc, come.imp here!
+c044	Vocative – pan (Mr)	Good day, Mr Novák.	Dobrý den, pane Nováku.	Good day, mister.voc Novák.voc.
+c045	Locative (6th case, 6. pád) – v / na (in / on)	I live in Prague.	Bydlím v Praze.	(I)-live in Prague.loc.
+c046	Locative – o (about)	We are talking about work.	Mluvíme o práci.	(We)-talk about work.loc.
+c047	Instrumental (7th case, 7. pád) – s (with)	I am going to the cinema with a friend.	Jdu do kina s kamarádem.	(I)-go into cinema.gen with friend.ins.
+c048	Instrumental – being someone	He wants to be a doctor.	Chce být lékařem.	(He)-wants be doctor.ins.
+c049	Instrumental – means, tool	I travel by train.	Cestuju vlakem.	(I)-travel train.ins.
+c050	Instrumental – před / za / nad (in front of / behind / above)	The car is standing in front of the house.	Auto stojí před domem.	Car.nom stands before house.ins.
+c051	Numerals 2–4	I have two brothers.	Mám dva bratry.	(I)-have two brother.acc.pl.
+c052	Numerals 5 and more – genitive plural	There are five people in the room.	V pokoji je pět lidí.	In room.loc is five people.gen.pl.
+c053	Numeral jeden (one) – gender agreement	I have one brother and one sister.	Mám jednoho bratra a jednu sestru.	(I)-have one.acc brother.acc and one.acc sister.acc.
+c054	Adjectives – gender agreement	A good film, a good book, a good city.	Dobrý film, dobrá kniha, dobré město.	Good.m film, good.f book, good.n city.
+c055	Comparative	This film is better than that book.	Tento film je lepší než ta kniha.	This film.nom is better than that book.nom.
+c056	Superlative	It is the most beautiful city.	Je to nejkrásnější město.	(It)-is it most-beautiful city.
+c057	Reflexive possessive – svůj (one's own)	I am taking my book.	Beru svou knihu.	(I)-take own.reflexive book.acc.
+c058	Subordinate clause – že (that)	He said that he would come.	Řekl, že přijde.	(He)-said that (he)-will-come.
+c059	Subordinate clause – aby (so that)	I want you to come.	Chci, abys přišel.	(I)-want, so-that-(you) came.
+c060	Subordinate clause – jestli (if, whether)	I do not know if he is at home.	Nevím, jestli je doma.	(I)-not-know whether (he)-is at-home.
+c061	Question words and reflexive se	Why are you laughing?	Proč se směješ?	Why self.acc (you)-laugh?
+c062	Reflexive se – greeting	How are you?	Jak se máš?	How self.acc (you)-have?
+c063	Impersonal verb – weather	It is raining.	Prší.	(It)-rains.
+c064	Mít rád (to like)	I like coffee.	Mám rád kávu.	(I)-have glad coffee.acc.
+c065	Telling the time	It is half past three.	Je půl čtvrté.	(It)-is half fourth.
+c066	Age – dative	I am thirty years old.	Je mi třicet let.	Is me.dat thirty years.gen.pl.
+c067	Date – genitive	Today is the fifth of May.	Dnes je pátého května.	Today is fifth.gen May.gen.
+c068	Days of the week – v + accusative	On Monday I work.	V pondělí pracuju.	On Monday.acc (I)-work.
+c069	Irregular verb – být (we)	We are in Brno.	Jsme v Brně.	(We)-are in Brno.loc.
+c070	Irregular verb – být (they), negative	They are not at home.	Nejsou doma.	(They)-not-are at-home.
+c071	Irregular verb – mít (to have)	She has a sister.	Má sestru.	(She)-has sister.acc.
+c072	Irregular verb – jít (they)	They are going home.	Jdou domů.	(They)-go homewards.
+c073	Irregular verb – jíst (to eat)	What are you eating?	Co jíš?	What.acc (you)-eat?
+c074	Irregular verb – moct (negative)	He cannot come.	Nemůže přijít.	(He)-not-can come.pf.
+c075	Verbs of motion – jet (by vehicle)	We are going to Prague by car.	Jedeme do Prahy autem.	(We)-ride into Prague.gen car.ins.
+c076	Verbs of motion – prefix při- (arriving)	When will you arrive?	Kdy přijdeš?	When (you)-will-come.pf?
+c077	Verbs of motion – prefix ode- (leaving), před + instrumental	She left an hour ago.	Odešla před hodinou.	Away-went.pf.f before hour.ins.
+c078	Numerals 2–4 – feminine	Two cats are sleeping.	Dvě kočky spí.	Two.f cat.nom.pl sleep.
+c079	Numerals – instrumental	I live with three friends.	Bydlím se třemi kamarády.	(I)-live with three.ins friend.ins.pl.
+c080	Numerals 20 and more – genitive plural (price)	It costs twenty crowns.	Stojí to dvacet korun.	Costs it twenty crown.gen.pl.
+c081	Date – ordinal numeral in the genitive	My birthday is on the third of June.	Mám narozeniny třetího června.	(I)-have birthday third.gen June.gen.
+c082	Time – v + hour	The film starts at eight o'clock.	Film začíná v osm hodin.	Film.nom begins at eight hours.gen.pl.
+c083	Passive voice – neuter participle	The window was opened.	Okno bylo otevřeno.	Window.nom was opened.n.
+c084	Passive voice – agent in the instrumental	The book was written by a friend.	Kniha byla napsána přítelem.	Book.nom was written.f friend.ins.
+c085	Adjective from a participle – present (-cí)	A sleeping child.	Spící dítě.	Sleeping.n child.
+c086	Adjective from a participle – passive (-ný)	The shop is closed.	Obchod je zavřený.	Shop.nom is closed.m.
+c087	Relative clause – který (nominative)	The man who lives here is my uncle.	Muž, který tady bydlí, je můj strýc.	Man.nom, who.nom here lives, is my uncle.nom.
+c088	Relative clause – který (accusative)	The book that I am reading is good.	Kniha, kterou čtu, je dobrá.	Book.nom, which.f.acc (I)-read, is good.f.
+c089	Relative clause – co (what, that)	Tell me what you know.	Řekni mi, co víš.	Tell.imp me.dat, what.acc (you)-know.
+c090	Relative clause – kde (where)	The town where I live is small.	Město, kde bydlím, je malé.	Town.nom, where (I)-live, is small.n.
+c091	Irregular comparative – starý (old)	My brother is older than me.	Můj bratr je starší než já.	My brother.nom is older than I.nom.
+c092	Irregular comparative – hodně (a lot)	He has more money than I.	Má víc peněz než já.	(He)-has more money.gen.pl than I.nom.
+c093	Irregular comparative – špatný (bad)	The weather is worse today.	Dnes je počasí horší.	Today is weather.nom worse.
+c094	Irregular superlative – dobrý (good)	This is the best restaurant.	To je nejlepší restaurace.	This is best restaurant.nom.
+c095	Preposition u + genitive	I am at my grandmother's.	Jsem u babičky.	(I)-am at grandmother.gen.
+c096	Preposition od + genitive	This is a letter from my father.	To je dopis od otce.	This is letter.nom from father.gen.
+c097	Preposition za + accusative – time	I will come in an hour.	Přijdu za hodinu.	(I)-will-come.pf behind hour.acc.
+c098	Preposition na + locative	The book is on the table.	Kniha je na stole.	Book.nom is on table.loc.
+c099	Reflexive si – body parts	I am washing my hands.	Myju si ruce.	(I)-wash self.dat hands.acc.
+c100	Reflexive se – getting dressed	I am getting dressed.	Oblékám se.	(I)-dress self.acc.
+c101	Negation – žádný (no, none)	I have no time.	Nemám žádný čas.	(I)-not-have no time.acc.
+c102	Negation – nikdy, nikam (never, nowhere)	I never go anywhere.	Nikdy nikam nechodím.	Never nowhere (I)-not-go.habitually.
+c103	Modal verb – umět (can, know how to)	I can swim.	Umím plavat.	(I)-know-how swim.
+c104	Modal verb – mít (should)	You should rest.	Měl bys odpočívat.	Had.m (you)-would rest.
+c105	Subordinate clause – protože (because)	I am staying at home because I am ill.	Zůstávám doma, protože jsem nemocný.	(I)-stay at-home, because (I)-am ill.m.
+c106	Subordinate clause – když (when)	When it rains, I stay at home.	Když prší, zůstávám doma.	When (it)-rains, (I)-stay at-home.

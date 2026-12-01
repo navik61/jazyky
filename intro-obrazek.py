@@ -46,8 +46,19 @@ OKRAJ = 140                # vodorovný okraj textu
 MAX_VYSKA_TEXTU = 400      # text se zmenšuje, dokud se nevejde
 
 
+# Dévanágarí (hindština) latinský Noto Sans nemá → pro takový text se bere Noto Sans Devanagari
+FONT_DEVANAGARI = fc_match("Noto Sans Devanagari:bold", "devanagari")
+FONTY_VYBRANE: list[str] = []
+
+
+def nastav_fonty_pro_text(text: str) -> None:
+    """Při textu s dévanágarí dá do popředí font, který ho umí."""
+    FONTY_VYBRANE[:] = ([FONT_DEVANAGARI] if FONT_DEVANAGARI and any("\u0900" <= z <= "\u097f" for z in text)
+                        else []) + FONTY_TEXT
+
+
 def font_textu(velikost: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    for cesta in FONTY_TEXT:
+    for cesta in FONTY_VYBRANE or FONTY_TEXT:
         if Path(cesta).exists():
             return ImageFont.truetype(cesta, velikost)
     return ImageFont.load_default(velikost)
@@ -145,6 +156,7 @@ def main() -> None:
         obr.alpha_composite(pas, (x, 52))
 
     odstavce = [r.strip() for r in args.text.read_text(encoding="utf-8").splitlines() if r.strip()]
+    nastav_fonty_pro_text(" ".join(odstavce))
     if odstavce:
         font, bloky, radkovani, mezera = rozvrhni_text(odstavce)
         vyska = sum(len(b) for b in bloky) * radkovani + mezera * (len(bloky) - 1)

@@ -813,10 +813,11 @@ _spolecna_volba() {
     case "$1" in
         --z|--from|-f)
             _je_kod "${2:-}" || _chyba "$(_t chyba.jazyk "${2:-}" "${JAZYKY[*]}")"
-            _nastav_jazyky "$2" ""; return 2 ;;
+            # student dostane rozhraní ve svém jazyce, pokud nezadal --locale
+            _nastav_jazyky "$2" "$([[ -n "${LOCALE_ZADAN:-}" ]] || printf '%s' "$2")"; return 2 ;;
         --locale|-l)
             _je_kod "${2:-}" || _chyba "$(_t chyba.jazyk "${2:-}" "${JAZYKY[*]}")"
-            _nastav_jazyky "" "$2"; return 2 ;;
+            LOCALE_ZADAN=1; _nastav_jazyky "" "$2"; return 2 ;;
     esac
     return 1
 }

@@ -85,9 +85,9 @@ pomoc.intro	Antes de practicar, %s s de imagen con música y luego %s s de pausa
 pomoc.sl	Orden de las palabras: frases con el orden de las palabras – tu idioma, idioma de destino, traducción palabra por palabra (para hablantes nativos de los siete idiomas)
 sl.nazev	Orden de las palabras
 sl.neni	El orden de las palabras aún no está disponible para tu idioma (%s) – solo para hablantes nativos de checo, inglés, alemán, francés, italiano, español y ruso.
-pomoc.gr	Gramática: resumen gramatical del idioma de destino por capítulos (solo hablantes nativos de checo)
+pomoc.gr	Gramática: resumen gramatical del idioma de destino por capítulos (lengua materna checo o hindi)
 gr.nazev	Gramática
-gr.neni	Los resúmenes de gramática solo existen por ahora en checo (tu lengua materna: %s).
+gr.neni	Todavía no hay resúmenes de gramática para esta lengua materna (%s).
 gr.chybi	Falta el archivo del resumen
 gr.obsah	Índice
 gr.napoveda	*←/→* capítulo  ·  *↑/↓* desplazar  ·  *espacio* página siguiente  ·  *o* índice  ·  *q* salir

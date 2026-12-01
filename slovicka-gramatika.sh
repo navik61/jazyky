@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # ================================================================
 # slovicka-gramatika.sh
-# Přehled gramatiky cílového jazyka po kapitolách (prehledy/<kód>.md) ve čtečce
+# Přehled gramatiky cílového jazyka po kapitolách (prehledy/<kód>.md pro mateřštinu cs,
+# prehledy/<zdroj>-<kód>.md pro ostatní, např. hi-en.md) ve čtečce
 # slovicka-view.py (--prehled). Spouští se přes slovicka.sh gr [jazyk] [--z cs] [--locale X].
 # Mimo grafickou relaci se přehled vypíše přes $PAGER (less).
 # ================================================================
@@ -15,6 +16,15 @@ source "$CESTA_SLOVNIKU/spolecne.sh" || { echo "Chybí $CESTA_SLOVNIKU/spolecne.
 trap 'rm -f "$TOKEN_SOUBOR"' EXIT
 
 readonly ADRESAR_PREHLEDU="$CESTA_SLOVNIKU/prehledy"
+
+# Soubor přehledu pro cíl $1 podle mateřského jazyka (cs: <cíl>.md, jinak <zdroj>-<cíl>.md)
+_prehled_soubor() {
+    if [[ "$ZDROJ" == "cs" ]]; then
+        printf '%s/%s.md' "$ADRESAR_PREHLEDU" "$1"
+    else
+        printf '%s/%s-%s.md' "$ADRESAR_PREHLEDU" "$ZDROJ" "$1"
+    fi
+}
 
 _pouziti() {
     _t pomoc.pouziti "$0 gr"; echo; echo
@@ -45,15 +55,13 @@ main() {
         (( ++i ))
     done
 
-    [[ "$ZDROJ" == "cs" ]] || _chyba "$(_t gr.neni "$(_nazev_jazyka "$ZDROJ")")"
-
     # Jazyky, pro které přehled existuje
     local -a dostupne=()
     local j
     for j in "${JAZYKY[@]}"; do
-        [[ "$j" != "$ZDROJ" && -f "$ADRESAR_PREHLEDU/$j.md" ]] && dostupne+=("$j")
+        [[ "$j" != "$ZDROJ" && -f "$(_prehled_soubor "$j")" ]] && dostupne+=("$j")
     done
-    (( ${#dostupne[@]} )) || _chyba "$(_t gr.chybi): $ADRESAR_PREHLEDU"
+    (( ${#dostupne[@]} )) || _chyba "$(_t gr.neni "$(_nazev_jazyka "$ZDROJ")")"
 
     if [[ -z "$jazyk" ]]; then
         local -a polozky=()
@@ -61,14 +69,18 @@ main() {
         jazyk=$(_volba_z "$(_vyber "$(_t vyber.jazyk)" "${polozky[@]}")" "${dostupne[@]}") || exit $?
         [[ -n "$jazyk" ]] || exit 0
     fi
-    [[ -f "$ADRESAR_PREHLEDU/$jazyk.md" ]] || _chyba "$(_t gr.chybi): $ADRESAR_PREHLEDU/$jazyk.md"
+    local soubor
+    soubor=$(_prehled_soubor "$jazyk")
+    if [[ ! -f "$soubor" ]]; then
+        _chyba "$(_t gr.chybi): $(_nazev_jazyka "$jazyk") ← $(_nazev_jazyka "$ZDROJ")  (--z $ZDROJ → ${dostupne[*]})"
+    fi
 
     if _lze_gtk; then
-        _s_tokenem setsid -f uv run --quiet --script "$VIEW_PY" --prehled "$ADRESAR_PREHLEDU/$jazyk.md" \
+        _s_tokenem setsid -f uv run --quiet --script "$VIEW_PY" --prehled "$soubor" \
             --vlajka "${VLAJKY[$jazyk]}" </dev/null &>/dev/null
         echo -e "\e[0;90m$(_t okno.bezi)\e[0m"
     else
-        "${PAGER:-less}" "$ADRESAR_PREHLEDU/$jazyk.md"
+        "${PAGER:-less}" "$soubor"
     fi
 }
 

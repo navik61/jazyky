@@ -85,9 +85,9 @@ pomoc.intro	Intro picture with music for %s s before practice, then a %s s pause
 pomoc.sl	Word order: sentences with word order – your language, target language, word-by-word translation (for native speakers of all seven languages)
 sl.nazev	Word order
 sl.neni	Word order is not available for your language (%s) yet – only for native speakers of Czech, English, German, French, Italian, Spanish and Russian.
-pomoc.gr	Grammar: grammar overview of the target language by chapter (Czech native speakers only)
+pomoc.gr	Grammar: grammar overview of the target language by chapter (native language Czech or Hindi)
 gr.nazev	Grammar
-gr.neni	The grammar overviews are only available in Czech so far (your native language: %s).
+gr.neni	No grammar overviews yet for this native language (%s).
 gr.chybi	Overview file is missing
 gr.obsah	Contents
 gr.napoveda	*←/→* chapter  ·  *↑/↓* scroll  ·  *space* next page  ·  *o* contents  ·  *q* quit

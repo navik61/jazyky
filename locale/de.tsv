@@ -85,9 +85,9 @@ pomoc.intro	Vor dem Üben %s s Startbild mit Musik, dann %s s Pause
 pomoc.sl	Wortstellung: Sätze mit Satzbau – deine Sprache, Zielsprache, wörtliche Übersetzung (für alle sieben Muttersprachen)
 sl.nazev	Wortstellung
 sl.neni	Wortstellung ist für deine Sprache (%s) noch nicht verfügbar – nur für Muttersprache Tschechisch, Englisch, Deutsch, Französisch, Italienisch, Spanisch und Russisch.
-pomoc.gr	Grammatik: Grammatikübersicht der Zielsprache nach Kapiteln (nur Tschechisch als Muttersprache)
+pomoc.gr	Grammatik: Grammatikübersicht der Zielsprache nach Kapiteln (Muttersprache Tschechisch oder Hindi)
 gr.nazev	Grammatik
-gr.neni	Die Grammatikübersichten gibt es bisher nur auf Tschechisch (deine Muttersprache: %s).
+gr.neni	Für diese Muttersprache gibt es noch keine Grammatikübersichten (%s).
 gr.chybi	Übersichtsdatei fehlt
 gr.obsah	Inhalt
 gr.napoveda	*←/→* Kapitel  ·  *↑/↓* scrollen  ·  *Leertaste* nächste Seite  ·  *o* Inhalt  ·  *q* Ende

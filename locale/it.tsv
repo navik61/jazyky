@@ -85,9 +85,9 @@ pomoc.intro	Prima dell'esercizio %s s di immagine con musica, poi %s s di pausa
 pomoc.sl	Ordine delle parole: frasi con l'ordine delle parole – la tua lingua, lingua di destinazione, traduzione parola per parola (per madrelingua di tutte e sette le lingue)
 sl.nazev	Ordine delle parole
 sl.neni	L'ordine delle parole non è ancora disponibile per la tua lingua (%s) – solo per madrelingua ceca, inglese, tedesca, francese, italiana, spagnola e russa.
-pomoc.gr	Grammatica: panoramica grammaticale della lingua di destinazione per capitoli (solo madrelingua ceca)
+pomoc.gr	Grammatica: panoramica grammaticale della lingua di destinazione per capitoli (madrelingua ceca o hindi)
 gr.nazev	Grammatica
-gr.neni	Le panoramiche grammaticali esistono per ora solo in ceco (la tua madrelingua: %s).
+gr.neni	Per questa madrelingua non ci sono ancora panoramiche grammaticali (%s).
 gr.chybi	File della panoramica mancante
 gr.obsah	Indice
 gr.napoveda	*←/→* capitolo  ·  *↑/↓* scorri  ·  *spazio* pagina successiva  ·  *o* indice  ·  *q* esci

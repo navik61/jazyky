@@ -85,9 +85,9 @@ pomoc.intro	Před procvičováním %s s úvodní obrázek s hudbou, pak %s s pau
 pomoc.sl	Slovosled: věty se slovosledem – tvůj jazyk, cílový jazyk, doslovný překlad (pro všech sedm mateřštin)
 sl.nazev	Slovosled
 sl.neni	Slovosled zatím není pro tvůj jazyk (%s) k dispozici – jen pro mateřštinu čeština, angličtina, němčina, francouzština, italština, španělština a ruština.
-pomoc.gr	Gramatika: přehled gramatiky cílového jazyka po kapitolách (jen čeština jako mateřština)
+pomoc.gr	Gramatika: přehled gramatiky cílového jazyka po kapitolách (mateřština čeština nebo hindština)
 gr.nazev	Gramatika
-gr.neni	Přehledy gramatiky jsou zatím jen česky (tvůj mateřský jazyk: %s).
+gr.neni	Přehledy gramatiky pro tento mateřský jazyk zatím nejsou (%s).
 gr.chybi	Chybí soubor s přehledem
 gr.obsah	Obsah
 gr.napoveda	*←/→* kapitola  ·  *↑/↓* posun  ·  *mezera* další strana  ·  *o* obsah  ·  *q* konec

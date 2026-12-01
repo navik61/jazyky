@@ -6,8 +6,8 @@ Vocabulary practice **between any two of eight languages**: Czech, German,
 English, Italian, French, Spanish, Russian and Hindi (Devanagari script), plus
 golf terminology. You choose your (native) language and the language you are
 learning – a Czech learning Spanish, a German learning Czech, a Russian learning
-English… The interface is available in seven languages (Hindi has only the
-language names translated, the rest falls back to English). Words are shown in a
+English… The interface is available in eight languages (including Hindi – a
+Hindi speaker learning English sees the menus in Hindi). Words are shown in a
 translucent note-style window, read aloud (TTS), and each word comes with an
 example sentence translated into your language.
 
@@ -390,8 +390,14 @@ jaz gr de --locale en   # interface language of the reader
 A reader for the **grammar overview** of the target language, in the same
 translucent window and style as the cards (colours `SLOVICKA_STYL`, opacity
 `SLOVICKA_ALFA`, zoom `=` / `-` / `0`, drag to move). The overviews are written
-in Czech, so `gr` works only for Czech native speakers (`--z cs`); otherwise it
-prints a message.
+in Czech (`--z cs`, files `prehledy/<code>.md`) or, for Hindi native speakers
+(`--z hi`), English grammar explained in **Hindi** (examples in English): `jaz
+gr en --z hi` (file `prehledy/hi-en.md`, 16 chapters) and, for English native
+speakers (`--z en`), Czech grammar written in English: `jaz gr cs --z en` (file
+`prehledy/en-cs.md`, 18 chapters); all written from memory, only spot-checked;
+otherwise it prints a message. With `--z`, the interface language follows your
+native language unless you pass `-l`. Another pair = a new file
+`prehledy/<source>-<target>.md`.
 
 The overview is split into **chapters** (logical units such as “Articles”,
 “Cases”, “Tenses”, “Word order”) – one chapter = one screen. You page between
@@ -582,6 +588,39 @@ configuration rules. Without a window (terminal mode) only the music plays.
 domain (Wikimedia Commons); music W. A. Mozart – *Eine kleine Nachtmusik*
 (Serenade in G major, K. 525), 1st movement Allegro, first 60 s of the Musopen
 recording, public domain (Wikimedia Commons).
+
+## Video for YouTube (`nastroje/video-hi-en.py`)
+
+Records a Hindi ↔ English video covering every practice variant: the intro
+picture with music, interactive hi → en, `--swap` (en → hi), `--bez-frazi`,
+`--neznama`, passive listening both ways, grammar (`gr en --z hi`) and the
+reverse direction (`en --z hi`). A caption with the command is shown above each
+demo. Key presses are not shown by default; `--klavesy` displays them at the
+bottom of the monitor (showmethekey).
+
+```bash
+nastroje/video-hi-en.py                     # everything → ~/Videos/jazyky-hi-en-<date>.mp4
+nastroje/video-hi-en.py --seznam            # demo names
+nastroje/video-hi-en.py --scena intro,swap  # only selected demos
+nastroje/video-hi-en.py --bez-nahravani     # dry run, no recording
+nastroje/video-hi-en.py --test-klaves       # only check the key overlay
+```
+
+Options: `--monitor` (default DP-2), `--vystup`, `--zoom`, `--intro-delka`,
+`--klavesy`, `--bez-zvuku`.
+
+- Keys (for `--klavesy`) are sent through a virtual keyboard on `/dev/uinput`
+  (the user must be in the `input` group), not `wtype` – only that way
+  showmethekey (which reads libinput) can see them. The overlay is a floating
+  window at the bottom centre of the monitor (placed with `niri msg action`, the
+  niri config is not changed).
+- The keyboard layout is switched to US during recording and restored;
+  unknown words, `fraze/chybne.tsv` and settings are backed up and restored.
+- Do not touch the keyboard or mouse while recording. The Hindi voice
+  (edge-tts) needs internet. `--sl` and `gr` do not exist for Hindi, so they
+  are not in the video.
+- The intro picture (`--intro`) includes the 🇮🇳 flag (flags come from
+  `JAZYKY`; the picture regenerates itself on change).
 
 ## Other environments (Wayland, X11)
 
