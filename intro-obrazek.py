@@ -11,7 +11,7 @@ text z intro.txt (každý neprázdný řádek = jeden odstavec). Pod vlajkami a 
 je tmavý přechod, aby byly čitelné na jakékoli fotce.
 
 Použití:
-  ./intro-obrazek.py --obrazek intro/louka.jpg --text intro.txt \\
+  ./intro-obrazek.py --obrazek intro/jazyky.jpg --text intro.txt \\
                      --vystup intro/.vygenerovano/intro.jpg --vlajky "🇩🇪 🇬🇧 🇮🇹"
 
 Spouští ho spolecne.sh (_intro_priprav) jen když se změnil text, fotka, vlajky
