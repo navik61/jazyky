@@ -374,16 +374,15 @@ The overview is split into **chapters** (logical units such as “Articles”,
 “Cases”, “Tenses”, “Word order”) – one chapter = one screen. You page between
 chapters and scroll within a longer one:
 
-| key | action |
-|-----|--------|
-| `→` / `l` / `n` | next chapter |
-| `←` / `h` / `p` | previous chapter |
-| `↓` / `j`, `↑` / `k`, mouse wheel | scroll by lines |
-| space / `PgDn`, `PgUp` / `b` | scroll by a page (at the end of a chapter it moves on) |
-| `Home` / `End` | start / end of the chapter |
-| `g` / `G` | first / last chapter |
-| `o` / `Tab` / `Enter` | **contents** (pick a chapter with arrows and `Enter`, or the mouse; `Esc` back) |
-| `q` / `Esc` | quit |
+- `→` / `l` / `n` – next chapter; `←` / `h` / `p` – previous
+- `↓` / `j`, `↑` / `k`, mouse wheel – scroll by lines
+- space / `PgDn`, `PgUp` / `b` – scroll by a page (at the end of a chapter it
+  moves on)
+- `Home` / `End` – start / end of the chapter; `g` / `G` – first / last
+  chapter
+- `o` / `Tab` / `Enter` – **contents** (pick a chapter with arrows and
+  `Enter`, or the mouse; `Esc` back)
+- `q` / `Esc` – quit
 
 The header shows the flag, language and position (`5/18`). The window has a
 fixed height (the tallest chapter, at most 88 % of the screen) so it does not

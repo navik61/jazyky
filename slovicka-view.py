@@ -470,7 +470,8 @@ class Vyber(Gtk.ApplicationWindow, Styl):
 def bez_md(text):
     """Text bez značek Markdownu (šířka sloupců tabulky)."""
     text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
-    return text.replace("**", "").replace("`", "")
+    text = text.replace("**", "").replace("`", "")
+    return re.sub(r"(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])", r"\1", text)
 
 
 def nacti_prehled(cesta):
@@ -643,8 +644,8 @@ class Prirucka(Gtk.ApplicationWindow, Styl):
                 pridej(self.span(13, self.inline(data), weight="bold", foreground=self.fraze), 10)
             elif druh == "p":
                 # řádky se nejdřív spojí (značka `…` může přesahovat řádek), tvrdý zlom = dvě mezery na konci
-                text = "".join(r.strip() + ("\x01" if r.endswith("  ") else " ") for r in data)
-                pridej(self.span(13, self.inline(text).replace("\x01", "\n").strip()), 7)
+                text = "".join(r.strip() + ("\n" if r.endswith("  ") else " ") for r in data)
+                pridej(self.span(13, self.inline(text).strip()), 7)
             elif druh == "quote":
                 text = self.inline(" ".join(data).replace("  ", " "))
                 znacka = self.span(13, "▎ ", foreground=self.akcent)

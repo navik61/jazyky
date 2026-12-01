@@ -479,16 +479,15 @@ Přehled je rozdělený do **kapitol** (logických celků, např. „Členy“, 
 „Slovesné časy“, „Slovosled“) – jedna kapitola = jedna obrazovka. Mezi
 kapitolami se listuje, delší kapitola se posouvá:
 
-| klávesa | akce |
-|---------|------|
-| `→` / `l` / `n` | další kapitola |
-| `←` / `h` / `p` | předchozí kapitola |
-| `↓` / `j`, `↑` / `k`, kolečko | posun o řádky |
-| mezera / `PgDn`, `PgUp` / `b` | posun o stranu (na konci kapitoly přejde na další) |
-| `Home` / `End` | začátek / konec kapitoly |
-| `g` / `G` | první / poslední kapitola |
-| `o` / `Tab` / `Enter` | **obsah** (výběr kapitoly šipkami a `Enter`, nebo myší; `Esc` zpět) |
-| `q` / `Esc` | konec |
+- `→` / `l` / `n` – další kapitola; `←` / `h` / `p` – předchozí
+- `↓` / `j`, `↑` / `k`, kolečko myši – posun o řádky
+- mezera / `PgDn`, `PgUp` / `b` – posun o stranu (na konci kapitoly přejde
+  na další)
+- `Home` / `End` – začátek / konec kapitoly; `g` / `G` – první / poslední
+  kapitola
+- `o` / `Tab` / `Enter` – **obsah** (výběr kapitoly šipkami a `Enter`, nebo
+  myší; `Esc` zpět)
+- `q` / `Esc` – konec
 
 V záhlaví je vlajka, název jazyka a pozice (`5/18`). Okno má pevnou výšku
 (podle nejdelší kapitoly, nejvýš 88 % výšky obrazovky), takže při listování
