@@ -621,6 +621,10 @@ cd web && python3 -m http.server 8000     # then http://localhost:8000
 - **Sound:** Web Speech API. Voices depend on the browser and the system – Chrome
   on Linux has no Czech voice, for example; without a voice the app runs silently
   and says so. Windows and Chromebook are untested.
+- **No sound on Linux:** Firefox and Zen take voices from `speech-dispatcher`,
+  which needs a voice for each language (`spd-say -L` lists them; with Piper,
+  an `AddVoice` line in the module). After a change run
+  `pkill speech-dispatcher` and restart the browser.
 - **Server:** `fetch` does not work from `file://`; use any HTTP server (GitHub
   Pages, etc.).
 
