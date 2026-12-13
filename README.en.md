@@ -2,6 +2,13 @@
 
 [Česky](README.md) · **English**
 
+**▶ Web version – no installation:** <https://navik61.github.io/jazyky/>
+
+Just open it in your browser (all 8 languages). Reading aloud depends on the
+voices of your browser and system – see
+[Web version](#web-version-web-all-8-languages). For the Linux desktop version
+see [Installation](#installation).
+
 Vocabulary practice **between any two of eight languages**: Czech, German,
 English, Italian, French, Spanish, Russian and Hindi (Devanagari script), plus
 golf terminology. You choose your (native) language and the language you are

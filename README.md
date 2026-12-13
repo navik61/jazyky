@@ -2,6 +2,13 @@
 
 **Česky** · [English](README.en.md)
 
+**▶ Webová verze – bez instalace:** <https://navik61.github.io/jazyky/>
+
+Stačí otevřít v prohlížeči (všech 8 jazyků). Čtení nahlas závisí na hlasech
+prohlížeče a systému – podrobnosti v kapitole
+[Webová verze](#webová-verze-web-všech-8-jazyků). Desktopová verze pro Linux se
+instaluje podle kapitoly [Instalace](#instalace).
+
 Procvičování slovíček **mezi libovolnými dvěma z osmi jazyků**: čeština,
 němčina, angličtina, italština, francouzština, španělština, ruština a hindština
 (písmo dévanágarí), plus golfová terminologie. Zvolíš si svůj (mateřský) jazyk a
