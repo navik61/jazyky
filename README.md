@@ -630,6 +630,40 @@ dílo (Wikimedia Commons); hudba W. A. Mozart – *Malá noční hudba* (Serená
 dur, K. 525), 1. věta Allegro, prvních 60 s nahrávky Musopen, volné dílo
 (Wikimedia Commons).
 
+## Webová verze (`web/`, všech 8 jazyků)
+
+Statická aplikace bez instalace a bez knihoven – jen prohlížeč (Linux, Windows,
+Chromebook, telefon). Slovíčka, věty, slovosled a gramatiku bere z JSON, který
+vyrábí `nastroje/web-data.py` ze stejných souborů jako desktopová verze.
+
+**Vyzkoušet online:** <https://navik61.github.io/jazyky/> (po každém pushi ji
+ze zdrojových dat sestaví GitHub Actions, `web/data/` se necommituje).
+
+```bash
+nastroje/web-data.py                      # znovu vygeneruje web/data/
+cd web && python3 -m http.server 8000     # pak http://localhost:8000
+```
+
+- **Jazyky:** libovolná mateřština a libovolný jiný cílový jazyk (56 dvojic).
+  Rozhraní je v mateřštině (`web/i18n.js`; jiné než čeština a angličtina
+  nezkontroloval rodilý mluvčí).
+- **Co kde chybí:** tlačítka Slovosled a Gramatika se ukážou jen u dvojic,
+  které pro ně mají data (slovosled všechny bez hindštiny, gramatika 8 dvojic).
+  U hindštiny jako cíle má věta překlad zatím jen do angličtiny.
+- **Data:** po jazycích v `web/data/` (asi 37 MB), prohlížeč stahuje jen
+  soubory zvolené dvojice.
+- **Režimy:** procvičování (Mezera = překlad, Enter = znám, `n` = neznám, `z` =
+  znovu, `x` = chybná věta, `q` = konec; na dotyku velká tlačítka), pasivní
+  poslech, jen neznámá slovíčka, slovosled, gramatika. Sady: obecná, golf.
+- **Ukládání:** neznámá slovíčka a chybné věty v `localStorage` prohlížeče
+  (export chybných vět do `chybne.tsv`). Po první návštěvě funguje offline
+  (`sw.js`).
+- **Zvuk:** Web Speech API. Hlasy závisí na prohlížeči a systému – v Chrome na
+  Linuxu chybí například čeština; bez hlasu aplikace poběží tiše a upozorní na
+  to. Windows a Chromebook jsou netestované.
+- **Server:** `fetch` nefunguje ze `file://`, je potřeba jakýkoli HTTP server
+  (GitHub Pages apod.).
+
 ## Video pro YouTube (`nastroje/video-hi-en.py`)
 
 Natočí video hindština ↔ angličtina se všemi variantami procvičování: intro s

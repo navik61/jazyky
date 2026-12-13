@@ -589,6 +589,41 @@ domain (Wikimedia Commons); music W. A. Mozart – *Eine kleine Nachtmusik*
 (Serenade in G major, K. 525), 1st movement Allegro, first 60 s of the Musopen
 recording, public domain (Wikimedia Commons).
 
+## Web version (`web/`, all 8 languages)
+
+A static app with no installation and no libraries – just a browser (Linux,
+Windows, Chromebook, phone). Words, sentences, word order and grammar come from
+JSON built by `nastroje/web-data.py` from the same files as the desktop version.
+
+**Try it online:** <https://navik61.github.io/jazyky/> (GitHub Actions builds it
+from the source data after each push; `web/data/` is not committed).
+
+```bash
+nastroje/web-data.py                      # regenerates web/data/
+cd web && python3 -m http.server 8000     # then http://localhost:8000
+```
+
+- **Languages:** any native language and any other target (56 pairs). The
+  interface is in the native language (`web/i18n.js`; other than Czech and
+  English not checked by a native speaker).
+- **Gaps:** the Word order and Grammar buttons appear only for pairs that have
+  data (word order: all without Hindi; grammar: 8 pairs). With Hindi as the
+  target, sentences are translated only into English so far.
+- **Data:** split by language in `web/data/` (about 37 MB); the browser downloads
+  only the files of the chosen pair.
+- **Modes:** practice (Space = translation, Enter = I know it, `n` = don't know,
+  `z` = again, `x` = wrong sentence, `q` = quit; big buttons on touch screens),
+  passive listening, unknown words only, word order, grammar. Sets: general,
+  golf.
+- **Storage:** unknown words and wrong sentences in the browser's
+  `localStorage` (wrong sentences can be exported as `chybne.tsv`). Works
+  offline after the first visit (`sw.js`).
+- **Sound:** Web Speech API. Voices depend on the browser and the system – Chrome
+  on Linux has no Czech voice, for example; without a voice the app runs silently
+  and says so. Windows and Chromebook are untested.
+- **Server:** `fetch` does not work from `file://`; use any HTTP server (GitHub
+  Pages, etc.).
+
 ## Video for YouTube (`nastroje/video-hi-en.py`)
 
 Records a Hindi ↔ English video covering every practice variant: the intro

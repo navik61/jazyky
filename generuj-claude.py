@@ -154,8 +154,9 @@ def zadani_vety(sada: str, cil: str, polozky: list[dict]) -> str:
     radky = []
     for i, p in enumerate(polozky, 1):
         if p["veta"]:
+            anglicky = f"| ENGLISH: {p['en']} " if p.get("en") and cil != "en" else ""
             radky.append(f"{i}. word: {p['slovo']} (meaning: {p['cs']}) | SENTENCE GIVEN: {p['veta']} "
-                         f"| TRANSLATE INTO: {', '.join(p['chybi'])}")
+                         f"{anglicky}| TRANSLATE INTO: {', '.join(p['chybi'])}")
         else:
             radky.append(f"{i}. word: {p['slovo']} (meaning: {p['cs']}) | WRITE NEW SENTENCE "
                          f"| TRANSLATE INTO: {', '.join(p['chybi'])}")
@@ -169,8 +170,10 @@ def zadani_vety(sada: str, cil: str, polozky: list[dict]) -> str:
         f"- a typical, useful context (who, where, why), not a trivial definition\n"
         f"- if the word lists alternatives separated by '/', use the first one; ignore notes in parentheses\n"
         f"- do not copy the entry itself\n"
-        f"If the entry says SENTENCE GIVEN, return that sentence unchanged.\n"
-        f"Put the {jazyk} sentence into the field \"{cil}\".\n\n"
+        f"Put a newly written sentence into the field \"{cil}\".\n"
+        f"If the entry says SENTENCE GIVEN, do not repeat it: leave the field \"{cil}\" empty. "
+        f"If ENGLISH is also given, it is an existing translation of that sentence: use it to resolve "
+        f"ambiguity, but translate from the {jazyk} sentence.\n\n"
         "Then translate the sentence into every language listed after TRANSLATE INTO, as a native "
         "speaker would naturally say it (idiomatic, correct spelling and diacritics, verbs agreeing in "
         "person, number and gender; in Czech, Italian, Spanish and Russian omit unstressed subject "
@@ -224,7 +227,7 @@ def prace_vety(args) -> dict[tuple[str, str], list[dict]]:
                 if veta and not chybi:
                     continue
                 polozky.append({"id": p["id"], "slovo": p[cil], "cs": p["cs"], "veta": veta,
-                                "chybi": chybi, "heslo": f"{p[cil]} — {p['cs']}"})
+                                "en": z.get("en", ""), "chybi": chybi, "heslo": f"{p[cil]} — {p['cs']}"})
             if args.limit:
                 polozky = polozky[:args.limit]
             if polozky:

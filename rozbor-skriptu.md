@@ -2618,6 +2618,10 @@ pole `cs … ru` a model vrací prázdný řetězec tam, kde nic nechceme. Jedno
 než schéma pro každou kombinaci chybějících jazyků – a pár prázdných řetězců
 stojí zanedbatelně tokenů.
 
+**Neplatit za opis.** Je-li věta hotová (`SENTENCE GIVEN`), model ji neopakuje
+a pole cílového jazyka nechá prázdné – skript si ji bere z tabulky. Existující
+anglický překlad posílá jako nápovědu (`ENGLISH:`) pro rozlišení významu.
+
 **Nejdřív zkouška, pak rozhodnutí.** Odhad pro všech 7 mateřských jazyků vyšel
 řádově jinak než první odhad z hlavy (~50 USD místo ~15 USD se Sonnetem, ~3 USD
 s Haiku). Před ostrým během proto proběhla zkouška obou modelů na 8 větách
@@ -2689,6 +2693,30 @@ V Pythonu je to třetí okno vedle karty a nabídky, znovu přes mixin `Styl`
 Ověření bez očí nestačí: okno se spustilo na pozadí a nasnímalo se
 `niri msg action screenshot-window --id N --write-to-disk true`
 (celý výstup `grim` má 9600×5040 px a okno v něm splyne).
+
+## 60c. Webová verze: stejná data, jiný klient
+
+`web/` je to samé co `slovicka-interaktivni.sh`, ale v prohlížeči. Důležité
+rozhodnutí: **data se nepíšou znovu**, `nastroje/web-data.py` je z
+`slovnik/*.tsv`, `fraze/`, `slovosled/` a `prehledy/*.md` převede do
+`web/data/`. Data jsou **po jazycích, ne po dvojicích**: `slova/<jazyk>.json` a
+`vety/<cíl>/<jazyk>.json`. Soubor pro každou z 56 dvojic by stejné věty opakoval
+pořád dokola; takhle si je `nactiSlova()` v prohlížeči spojí podle id ze čtyř
+souborů (stáhnou se souběžně přes `Promise.all`). Stejně jako `_nacti_slovnik`
+přeskočí pojmy, které nemají slovo v obou jazycích.
+
+Markdown se na HTML převádí už v Pythonu (nadpisy, tabulky, seznamy, citace,
+tučné, kurzíva), takže prohlížeč nepotřebuje žádnou knihovnu. Kapitola je `## `,
+stejně jako ve třídě `Prirucka`.
+
+`app.js` je jedna funkce na obrazovku (`menu`, `kolo`, `pasivni`, `slovosled`,
+`gramatika`); každá nejdřív zavolá `obrazovka()`, která uklidí předchozí
+(časovače, klávesy, zvuk). Zvuk je Web Speech API a **hlas nemusí existovat**
+(Chrome na Linuxu nemá češtinu), proto `mluv()` bez hlasu hned skončí a menu to
+řekne. Texty rozhraní jsou v `i18n.js`; názvy jazyků se nepřekládají ručně, dodá
+je prohlížeč přes `Intl.DisplayNames`.
+
+---
 
 ## 60. Cvičení k části 5
 

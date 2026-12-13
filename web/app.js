@@ -1,0 +1,381 @@
+"use strict";
+// Webová verze Slovíček (libovolný pár z 8 jazyků). Bez knihoven, funguje offline (sw.js).
+// Data generuje nastroje/web-data.py, texty rozhraní jsou v i18n.js.
+
+const JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"];
+const HLAS = { cs: "cs-CZ", de: "de-DE", en: "en-GB", it: "it-IT", fr: "fr-FR", es: "es-ES", ru: "ru-RU", hi: "hi-IN" };
+
+const $ = s => document.querySelector(s);
+const obsah = $("#obsah"), napoveda = $("#napoveda"), titulek = $("#titulek"), pocitadlo = $("#pocitadlo");
+
+// ── nastavení a úložiště ─────────────────────────────────────────
+const ulozeno = JSON.parse(localStorage.getItem("slovicka") || "{}");
+const mojeRec = navigator.language.slice(0, 2);
+const nast = Object.assign({ zdroj: JAZYKY.includes(mojeRec) ? mojeRec : "en",
+                             sada: "obecne", poradi: "cil", pocet: 30, pauza: 3, zvuk: true }, ulozeno);
+if (!JAZYKY.includes(nast.cil) || nast.cil === nast.zdroj) nast.cil = nast.zdroj === "en" ? "cs" : "en";
+const uloz = () => localStorage.setItem("slovicka", JSON.stringify(nast));
+const t = k => T[nast.zdroj][k] || k;
+const cil = () => nast.cil;
+const nazev = (j, v = nast.zdroj) => {
+  const n = new Intl.DisplayNames([v], { type: "language" }).of(j);
+  return n.charAt(0).toLocaleUpperCase(v) + n.slice(1);
+};
+const par = () => `${cil()}-${nast.zdroj}`;
+const seznamId = klic => new Set(JSON.parse(localStorage.getItem(klic) || "[]"));
+const ulozSeznam = (klic, mnozina) => localStorage.setItem(klic, JSON.stringify([...mnozina]));
+const neznama = () => seznamId(`neznama:${par()}`);
+
+const cache = {};
+function nacti(cesta) {
+  if (!cache[cesta]) {
+    cache[cesta] = fetch(`data/${cesta}.json`).then(r => {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+    cache[cesta].catch(() => delete cache[cesta]);
+  }
+  return cache[cesta];
+}
+// [[id, cíl, mateřština, věta cíle, překlad věty, sada], …]; jen pojmy se slovem v obou jazycích
+async function nactiSlova() {
+  const [c, z] = [cil(), nast.zdroj];
+  const [sc, sz, vc, vz] = await Promise.all(
+    [`slova/${c}`, `slova/${z}`, `vety/${c}/${c}`, `vety/${c}/${z}`].map(nacti));
+  return Object.keys(sc).flatMap(sada => Object.entries(sc[sada]).filter(([id]) => sz[sada][id])
+    .map(([id, slovo]) => [id, slovo, sz[sada][id], vc[id] || "", vz[id] || "", sada]));
+}
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const michej = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// ── zvuk (Web Speech) ────────────────────────────────────────────
+let hlasy = [];
+const nactiHlasy = () => {
+  const pred = hlasy.length;
+  hlasy = speechSynthesis.getVoices();
+  if (hlasy.length !== pred && document.querySelector("#start")) menu();   // hlasy se načtou až po startu
+};
+if ("speechSynthesis" in window) { nactiHlasy(); speechSynthesis.onvoiceschanged = nactiHlasy; }
+const maHlas = j => hlasy.some(h => h.lang.toLowerCase().startsWith(j));
+function mluv(text, jazyk) {
+  return new Promise(hotovo => {
+    if (!nast.zvuk || !("speechSynthesis" in window) || !text || !maHlas(jazyk)) return hotovo();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = HLAS[jazyk];
+    const h = hlasy.find(x => x.lang.replace("_", "-").toLowerCase() === HLAS[jazyk].toLowerCase())
+           || hlasy.find(x => x.lang.toLowerCase().startsWith(jazyk));
+    if (h) u.voice = h;
+    u.onend = u.onerror = () => hotovo();
+    speechSynthesis.speak(u);
+  });
+}
+const ticho = () => "speechSynthesis" in window && speechSynthesis.cancel();
+const upozorneniHlas = () => {
+  if (!nast.zvuk) return "";
+  const chybi = [cil(), nast.zdroj].filter(j => !maHlas(j));
+  return chybi.length ? `<div class="upozorneni">${esc(t("bez_hlasu").replace("%s", chybi.map(j => nazev(j)).join(", ")))}</div>` : "";
+};
+
+// ── obecná obrazovka ─────────────────────────────────────────────
+let uklid = () => {};
+let klavesy = () => {};
+function obrazovka(nadpis, html, napovedaText = "", zpet = true) {
+  uklid(); uklid = () => {}; klavesy = () => {}; ticho();
+  titulek.textContent = nadpis;
+  obsah.innerHTML = html;
+  napoveda.textContent = napovedaText;
+  $("#domu").hidden = !zpet;
+  pocitadlo.textContent = "";
+  window.scrollTo(0, 0);
+}
+$("#domu").onclick = () => menu();
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+  klavesy(e);
+});
+
+// ── menu ─────────────────────────────────────────────────────────
+function volba(nazev, hodnoty, aktualni, popisky, pri) {
+  const el = document.createElement("div");
+  el.className = "volba";
+  hodnoty.forEach(h => {
+    const b = document.createElement("button");
+    b.textContent = popisky[h];
+    b.setAttribute("aria-pressed", h === aktualni);
+    b.onclick = () => pri(h);
+    el.appendChild(b);
+  });
+  return el;
+}
+
+let index = null;                       // které páry mají slovosled a gramatiku
+function menu() {
+  if (!index) nacti("index").then(i => { index = i; if (document.querySelector("#start")) menu(); });
+  document.documentElement.lang = nast.zdroj;
+  document.title = t("app");
+  obrazovka(t("app"), `
+    ${upozorneniHlas()}
+    <label class="pole">${esc(t("jaz_ja"))}</label><div id="v-zdroj"></div>
+    <label class="pole">${esc(t("uci"))}</label><div id="v-cil"></div>
+    <label class="pole">${esc(t("sada"))}</label><div id="v-sada"></div>
+    <label class="pole">${esc(t("poradi"))}</label><div id="v-poradi"></div>
+    <label class="pole">${esc(t("zvuk"))}</label><div id="v-zvuk"></div>
+    <label class="pole">${esc(t("pocet"))} <input id="pocet" type="number" min="1" max="500" value="${nast.pocet}">
+      &nbsp; ${esc(t("pauza"))} <input id="pauza" type="number" min="0" max="30" step="0.5" value="${nast.pauza}"></label>
+    <div class="mrizka" id="start"></div>`, "", false);
+  const dosad = (id, el) => $(id).replaceWith(el);
+  // mateřština se nabízí ve své vlastní řeči, aby ji našel i ten, kdo aktuálnímu rozhraní nerozumí
+  dosad("#v-zdroj", volba("zdroj", JAZYKY, nast.zdroj, Object.fromEntries(JAZYKY.map(j => [j, nazev(j, j)])),
+    j => { if (j === nast.cil) nast.cil = nast.zdroj; nast.zdroj = j; uloz(); menu(); }));
+  dosad("#v-cil", volba("cil", JAZYKY.filter(j => j !== nast.zdroj), nast.cil,
+    Object.fromEntries(JAZYKY.map(j => [j, nazev(j)])), j => { nast.cil = j; uloz(); menu(); }));
+  dosad("#v-sada", volba("sada", ["obecne", "golf", "vse"], nast.sada,
+    { obecne: t("s_obecne"), golf: t("s_golf"), vse: t("s_vse") }, s => { nast.sada = s; uloz(); menu(); }));
+  dosad("#v-poradi", volba("poradi", ["cil", "zdroj"], nast.poradi,
+    { cil: t("p_cil"), zdroj: t("p_zdroj") }, p => { nast.poradi = p; uloz(); menu(); }));
+  dosad("#v-zvuk", volba("zvuk", ["1", "0"], nast.zvuk ? "1" : "0",
+    { 1: t("zap"), 0: t("vyp") }, z => { nast.zvuk = z === "1"; uloz(); menu(); }));
+  $("#pocet").onchange = e => { nast.pocet = Math.max(1, +e.target.value || 30); uloz(); };
+  $("#pauza").onchange = e => { nast.pauza = Math.max(0, +e.target.value || 0); uloz(); };
+  const n = neznama().size;
+  const polozky = [
+    ["start_i", "hlavni", () => spust(false)], ["start_p", "", () => pasivni()],
+    ["start_n", "", () => spust(true)],
+  ];
+  if (index?.sl.includes(par())) polozky.push(["start_s", "", () => slovosled()]);
+  if (index?.gr.includes(par())) polozky.push(["start_g", "", () => gramatika()]);
+  polozky.forEach(([k, trida, fn]) => {
+    const b = document.createElement("button");
+    b.className = trida;
+    b.textContent = t(k) + (k === "start_n" ? ` (${n})` : "");
+    b.onclick = fn;
+    $("#start").appendChild(b);
+  });
+  if (localStorage.getItem("chybne")) {
+    const b = document.createElement("button");
+    b.textContent = t("exp");
+    b.onclick = exportChybnych;
+    $("#start").appendChild(b);
+  }
+}
+
+function exportChybnych() {
+  const radky = JSON.parse(localStorage.getItem("chybne") || "[]").map(r => r.join("\t")).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([radky + "\n"], { type: "text/tab-separated-values" }));
+  a.download = "chybne.tsv";
+  a.click();
+}
+
+// ── výběr slov ───────────────────────────────────────────────────
+async function vyberSlova(jenNeznama) {
+  const vsechna = await nactiSlova();
+  const sady = nast.sada === "vse" ? ["obecne", "golf"] : [nast.sada];
+  let slova = vsechna.filter(s => sady.includes(s[5]));
+  if (jenNeznama) {
+    const n = neznama();
+    slova = vsechna.filter(s => n.has(s[0]));
+    return michej(slova);
+  }
+  return michej(slova).slice(0, nast.pocet);
+}
+
+// ── interaktivní režim ───────────────────────────────────────────
+async function spust(jenNeznama) {
+  obrazovka(t("app"), `<p>${esc(t("nacitam"))}</p>`);
+  let slova;
+  try { slova = await vyberSlova(jenNeznama); } catch { return obrazovka(t("app"), `<p>${esc(t("chyba"))}</p>`); }
+  if (!slova.length) return obrazovka(t("app"), `<p>${esc(t("nic_neznama"))}</p>`);
+  kolo(slova, 1);
+}
+
+function kolo(slova, cisloKola) {
+  const pozn = neznama();
+  let i = 0, odhaleno = false, ukazano = null;
+  const spatne = [];
+  const jednoKolo = () => {
+    const [id, slCil, slZdroj, vCil, vZdroj] = slova[i];
+    const prvniCil = nast.poradi === "cil";
+    const prvni = prvniCil ? [slCil, cil()] : [slZdroj, nast.zdroj];
+    const druhy = prvniCil ? [slZdroj, nast.zdroj] : [slCil, cil()];
+    uklid(); ticho();
+    titulek.textContent = `${t("kolo")} ${cisloKola}`;
+    pocitadlo.textContent = `${i + 1}/${slova.length}`;
+    obsah.innerHTML = `
+      <div class="karta">
+        <div class="stitek">${esc(nazev(prvni[1]))}${odhaleno ? " → " + esc(nazev(druhy[1])) : ""}</div>
+        <div class="slovo">${esc(prvni[0])}</div>
+        <div class="preklad ${odhaleno ? "" : "skryto"}">${odhaleno ? esc(druhy[0]) : "…"}</div>
+        ${odhaleno && vCil ? `<div class="veta">${esc(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}
+      </div>
+      <div class="akce">
+        ${odhaleno ? `<button class="znam" data-a="znam">${esc(t("znam"))}</button>
+                      <button class="neznam" data-a="neznam">${esc(t("neznam"))}</button>
+                      <button data-a="znovu">${esc(t("znovu"))}</button>
+                      <button data-a="chybna">${esc(t("chybna"))}</button>`
+                   : `<button class="hlavni" data-a="ukaz">${esc(t("ukaz"))}</button>`}
+        <button data-a="konec">${esc(t("konec"))}</button>
+      </div>`;
+    napoveda.textContent = t("nap_karta");
+    obsah.querySelectorAll("button").forEach(b => b.onclick = () => akce(b.dataset.a));
+    if (!odhaleno) mluv(prvni[0], prvni[1]);
+    ukazano = { prvni, druhy, vCil };
+  };
+  const odhal = async () => {
+    odhaleno = true; jednoKolo();
+    await mluv(ukazano.druhy[0], ukazano.druhy[1]);
+    if (ukazano.vCil) await mluv(ukazano.vCil, cil());
+  };
+  const dalsi = () => { i++; odhaleno = false; i < slova.length ? jednoKolo() : konecKola(); };
+  const akce = a => {
+    const [id] = slova[i];
+    if (a === "ukaz") return odhal();
+    if (a === "konec") return menu();
+    if (!odhaleno && a !== "konec") return odhal();
+    if (a === "znovu") { ticho(); return odhal(); }
+    if (a === "chybna") return oznacChybnou(slova[i]);
+    if (a === "znam") { pozn.delete(id); ulozSeznam(`neznama:${par()}`, pozn); }
+    if (a === "neznam") { pozn.add(id); ulozSeznam(`neznama:${par()}`, pozn); spatne.push(slova[i]); }
+    dalsi();
+  };
+  const konecKola = () => {
+    uklid(); ticho();
+    if (!spatne.length) {
+      obrazovka(t("app"), `<div class="karta"><p>${esc(t("vyborne"))}</p></div>
+        <button class="hlavni" id="ok">${esc(t("menu"))}</button>`);
+      $("#ok").onclick = menu;
+      return;
+    }
+    obrazovka(t("app"), `<div class="karta"><p>${esc(t("opakovat").replace("%s", spatne.length))}</p>
+      <div class="akce"><button class="hlavni" id="ano">${esc(t("ano"))}</button><button id="ne">${esc(t("ne"))}</button></div></div>`);
+    $("#ano").onclick = () => kolo(michej(spatne.slice()), cisloKola + 1);
+    $("#ne").onclick = menu;
+    klavesy = e => { if (e.key === "Enter") $("#ano").click(); else if (e.key === "n" || e.key === "q") menu(); };
+  };
+  jednoKolo();
+  klavesy = e => {
+    if (e.key === "Enter") return akce(odhaleno ? "znam" : "ukaz");
+    if (e.key === " ") { e.preventDefault(); return akce(odhaleno ? "znovu" : "ukaz"); }
+    if (e.key === "n") return akce("neznam");
+    if (e.key === "z") return akce("znovu");
+    if (e.key === "x") return akce("chybna");
+    if (e.key === "q" || e.key === "Escape") return menu();
+  };
+}
+
+function oznacChybnou(s) {
+  if (!s[3]) { alert(t("bez_vety")); return; }
+  const seznam = JSON.parse(localStorage.getItem("chybne") || "[]");
+  if (!seznam.some(r => r[1] === s[0] && r[0] === par())) seznam.push([par(), s[0], nast.zdroj, s[3], s[4]]);
+  localStorage.setItem("chybne", JSON.stringify(seznam));
+  napoveda.textContent = t("oznaceno");
+}
+
+// ── pasivní poslech ──────────────────────────────────────────────
+async function pasivni() {
+  obrazovka(t("app"), `<p>${esc(t("nacitam"))}</p>`);
+  let slova;
+  try { slova = await vyberSlova(false); } catch { return obrazovka(t("app"), `<p>${esc(t("chyba"))}</p>`); }
+  let i = 0, bezi = true, zrusit = false, pauzaPromise = null, probudit = () => {};
+  const ceka = ms => new Promise(r => { const x = setTimeout(r, ms); probudit = () => { clearTimeout(x); r(); }; });
+  const jdi = async () => {
+    for (; i < slova.length && !zrusit; i++) {
+      const [, slCil, slZdroj, vCil, vZdroj] = slova[i];
+      const prvniCil = nast.poradi === "cil";
+      const [a, ja, b, jb] = prvniCil ? [slCil, cil(), slZdroj, nast.zdroj] : [slZdroj, nast.zdroj, slCil, cil()];
+      pocitadlo.textContent = `${i + 1}/${slova.length}`;
+      obsah.innerHTML = `<div class="karta"><div class="stitek">${esc(nazev(ja))} → ${esc(nazev(jb))}</div>
+        <div class="slovo">${esc(a)}</div><div class="preklad">${esc(b)}</div>
+        ${vCil ? `<div class="veta">${esc(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}</div>
+        <div class="akce"><button id="p-pauza">${esc(t("pauza_b"))}</button><button id="p-konec">${esc(t("konec"))}</button></div>`;
+      $("#p-pauza").onclick = prepniPauzu; $("#p-konec").onclick = menu;
+      await mluv(a, ja); await ceka(nast.pauza * 500);
+      await mluv(b, jb); await ceka(nast.pauza * 500);
+      if (vCil) { await mluv(vCil, cil()); await ceka(nast.pauza * 1000); }
+      while (!bezi && !zrusit) await (pauzaPromise = new Promise(r => { probudit = r; }));
+    }
+    if (!zrusit) obrazovka(t("app"), `<div class="karta"><p>${esc(t("hotovo"))}</p></div><button class="hlavni" id="ok">${esc(t("menu"))}</button>`),
+      $("#ok").onclick = menu;
+  };
+  const prepniPauzu = () => {
+    bezi = !bezi;
+    $("#p-pauza").textContent = bezi ? t("pauza_b") : t("dal_b");
+    if (bezi) { probudit(); } else ticho();
+  };
+  uklid = () => { zrusit = true; bezi = true; probudit(); };
+  klavesy = e => {
+    if (e.key === " ") { e.preventDefault(); prepniPauzu(); }
+    else if (e.key === "q" || e.key === "Escape") menu();
+    else if (e.key === "z") { ticho(); probudit(); i = Math.max(-1, i - 1); }
+  };
+  napoveda.textContent = t("nap_pas");
+  jdi();
+}
+
+// ── slovosled ────────────────────────────────────────────────────
+async function slovosled() {
+  obrazovka(t("sl_nadpis"), `<p>${esc(t("nacitam"))}</p>`);
+  let sl;
+  try { sl = await nacti(`sl/${par()}`); } catch { return obrazovka(t("sl_nadpis"), `<p>${esc(t("chyba"))}</p>`); }
+  const vety = michej(sl.slice());
+  let i = 0, odhaleno = false;
+  const ukaz = () => {
+    const [id, tvar, zdroj, veta, dosl] = vety[i];
+    pocitadlo.textContent = `${i + 1}/${vety.length}`;
+    obsah.innerHTML = `<div class="karta"><div class="stitek">${esc(t("sl_tvar"))}: ${esc(tvar)}</div>
+      <div class="slovo">${esc(zdroj)}</div>
+      ${odhaleno ? `<div class="preklad">${esc(veta)}</div><div class="veta-pr">${esc(t("sl_dosl"))}: ${esc(dosl)}</div>`
+                 : `<div class="preklad skryto">…</div>`}</div>
+      <div class="akce">${odhaleno ? `<button class="znam" data-a="d">${esc(t("dalsi"))}</button>
+        <button data-a="z">${esc(t("znovu"))}</button>` : `<button class="hlavni" data-a="u">${esc(t("ukaz"))}</button>`}
+        <button data-a="q">${esc(t("konec"))}</button></div>`;
+    obsah.querySelectorAll("button").forEach(b => b.onclick = () => akce(b.dataset.a));
+    if (odhaleno) mluv(veta, cil());
+  };
+  const akce = a => {
+    if (a === "q") return menu();
+    if (a === "u") { odhaleno = true; return ukaz(); }
+    if (a === "z") { ticho(); return ukaz(); }
+    i++; odhaleno = false;
+    i < vety.length ? ukaz() : (obrazovka(t("sl_nadpis"), `<div class="karta"><p>${esc(t("hotovo"))}</p></div><button class="hlavni" id="ok">${esc(t("menu"))}</button>`),
+      $("#ok").onclick = menu);
+  };
+  titulek.textContent = t("sl_nadpis");
+  klavesy = e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); akce(odhaleno ? "d" : "u"); }
+    else if (e.key === "z") akce("z");
+    else if (e.key === "q" || e.key === "Escape") menu();
+  };
+  napoveda.textContent = t("nap_karta");
+  ukaz();
+}
+
+// ── gramatika ────────────────────────────────────────────────────
+async function gramatika(k = null) {
+  obrazovka(t("gr_nadpis"), `<p>${esc(t("nacitam"))}</p>`);
+  let gr;
+  try { gr = await nacti(`gr/${par()}`); } catch { return obrazovka(t("gr_nadpis"), `<p>${esc(t("chyba"))}</p>`); }
+  if (k === null) {
+    obrazovka(`${t("gr_nadpis")} – ${t("obsah")}`, `<div class="kapitoly">${gr.map((c, j) =>
+      `<button data-k="${j}">${esc(c[0])}</button>`).join("")}</div>`);
+    obsah.querySelectorAll("button").forEach(b => b.onclick = () => gramatika(+b.dataset.k));
+    return;
+  }
+  obrazovka(gr[k][0], `<div class="text"><h2>${esc(gr[k][0])}</h2>${gr[k][1]}</div>
+    <div class="nav"><button id="g-pred" ${k ? "" : "disabled"}>${esc(t("pred"))}</button>
+      <button id="g-obs">${esc(t("obsah"))}</button>
+      <button id="g-po" ${k < gr.length - 1 ? "" : "disabled"}>${esc(t("po"))}</button></div>`);
+  $("#g-pred").onclick = () => gramatika(k - 1);
+  $("#g-po").onclick = () => gramatika(k + 1);
+  $("#g-obs").onclick = () => gramatika();
+  klavesy = e => {
+    if (e.key === "ArrowLeft" && k) gramatika(k - 1);
+    else if (e.key === "ArrowRight" && k < gr.length - 1) gramatika(k + 1);
+    else if (e.key === "o") gramatika();
+    else if (e.key === "q" || e.key === "Escape") menu();
+  };
+}
+
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js");
+menu();
