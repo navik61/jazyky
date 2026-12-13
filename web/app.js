@@ -192,14 +192,18 @@ async function spust(jenNeznama) {
 
 function kolo(slova, cisloKola) {
   const pozn = neznama();
-  let i = 0, odhaleno = false, ukazano = null;
+  let i = 0, odhaleno = false, ukazano = null, davka = 0;
   const spatne = [];
+  const prehraj = async casti => {
+    const d = davka;                       // jiná karta nebo Znovu → zbytek se nečte
+    for (const [text, jazyk] of casti) if (d === davka) await mluv(text, jazyk);
+  };
   const jednoKolo = () => {
     const [id, slCil, slZdroj, vCil, vZdroj] = slova[i];
     const prvniCil = nast.poradi === "cil";
     const prvni = prvniCil ? [slCil, cil()] : [slZdroj, nast.zdroj];
     const druhy = prvniCil ? [slZdroj, nast.zdroj] : [slCil, cil()];
-    uklid(); ticho();
+    davka++; uklid(); ticho();
     titulek.textContent = `${t("kolo")} ${cisloKola}`;
     pocitadlo.textContent = `${i + 1}/${slova.length}`;
     obsah.innerHTML = `
@@ -214,7 +218,8 @@ function kolo(slova, cisloKola) {
                       <button class="neznam" data-a="neznam">${esc(t("neznam"))}</button>
                       <button data-a="znovu">${esc(t("znovu"))}</button>
                       <button data-a="chybna">${esc(t("chybna"))}</button>`
-                   : `<button class="hlavni" data-a="ukaz">${esc(t("ukaz"))}</button>`}
+                   : `<button class="hlavni" data-a="ukaz">${esc(t("ukaz"))}</button>
+                      <button data-a="znovu">${esc(t("znovu"))}</button>`}
         <button data-a="konec">${esc(t("konec"))}</button>
       </div>`;
     napoveda.textContent = t("nap_karta");
@@ -222,18 +227,20 @@ function kolo(slova, cisloKola) {
     if (!odhaleno) mluv(prvni[0], prvni[1]);
     ukazano = { prvni, druhy, vCil };
   };
-  const odhal = async () => {
+  const odhal = () => {
     odhaleno = true; jednoKolo();
-    await mluv(ukazano.druhy[0], ukazano.druhy[1]);
-    if (ukazano.vCil) await mluv(ukazano.vCil, cil());
+    return prehraj([ukazano.druhy, [ukazano.vCil, cil()]]);
   };
   const dalsi = () => { i++; odhaleno = false; i < slova.length ? jednoKolo() : konecKola(); };
   const akce = a => {
     const [id] = slova[i];
     if (a === "ukaz") return odhal();
     if (a === "konec") return menu();
-    if (!odhaleno && a !== "konec") return odhal();
-    if (a === "znovu") { ticho(); return odhal(); }
+    if (a === "znovu") {
+      jednoKolo();                         // před odhalením tím přečte zadání
+      return odhaleno ? prehraj([ukazano.prvni, ukazano.druhy, [ukazano.vCil, cil()]]) : null;
+    }
+    if (!odhaleno) return odhal();
     if (a === "chybna") return oznacChybnou(slova[i]);
     if (a === "znam") { pozn.delete(id); ulozSeznam(`neznama:${par()}`, pozn); }
     if (a === "neznam") { pozn.add(id); ulozSeznam(`neznama:${par()}`, pozn); spatne.push(slova[i]); }
@@ -277,7 +284,7 @@ async function pasivni() {
   obrazovka(t("app"), `<p>${esc(t("nacitam"))}</p>`);
   let slova;
   try { slova = await vyberSlova(false); } catch { return obrazovka(t("app"), `<p>${esc(t("chyba"))}</p>`); }
-  let i = 0, bezi = true, zrusit = false, pauzaPromise = null, probudit = () => {};
+  let i = 0, bezi = true, zrusit = false, znovu = false, preruseni = 0, probudit = () => {};
   const ceka = ms => new Promise(r => { const x = setTimeout(r, ms); probudit = () => { clearTimeout(x); r(); }; });
   const jdi = async () => {
     for (; i < slova.length && !zrusit; i++) {
@@ -288,12 +295,19 @@ async function pasivni() {
       obsah.innerHTML = `<div class="karta"><div class="stitek">${esc(nazev(ja))} → ${esc(nazev(jb))}</div>
         <div class="slovo">${esc(a)}</div><div class="preklad">${esc(b)}</div>
         ${vCil ? `<div class="veta">${esc(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}</div>
-        <div class="akce"><button id="p-pauza">${esc(t("pauza_b"))}</button><button id="p-konec">${esc(t("konec"))}</button></div>`;
-      $("#p-pauza").onclick = prepniPauzu; $("#p-konec").onclick = menu;
-      await mluv(a, ja); await ceka(nast.pauza * 500);
-      await mluv(b, jb); await ceka(nast.pauza * 500);
-      if (vCil) { await mluv(vCil, cil()); await ceka(nast.pauza * 1000); }
-      while (!bezi && !zrusit) await (pauzaPromise = new Promise(r => { probudit = r; }));
+        <div class="akce"><button id="p-pauza">${esc(t("pauza_b"))}</button>
+        <button id="p-znovu">${esc(t("znovu"))}</button><button id="p-konec">${esc(t("konec"))}</button></div>`;
+      $("#p-pauza").onclick = prepniPauzu; $("#p-znovu").onclick = zopakuj; $("#p-konec").onclick = menu;
+      const kroky = [() => mluv(a, ja), () => ceka(nast.pauza * 500),
+                     () => mluv(b, jb), () => ceka(nast.pauza * 500)];
+      if (vCil) kroky.push(() => mluv(vCil, cil()), () => ceka(nast.pauza * 1000));
+      for (let k = 0; k < kroky.length && !zrusit && !znovu;) {
+        if (!bezi) { await new Promise(r => { probudit = r; }); continue; }
+        const pred = preruseni;
+        await kroky[k]();
+        if (pred === preruseni) k++;       // přerušený krok se zopakuje
+      }
+      if (znovu) { znovu = false; i--; }   // i++ cyklu vrátí totéž slovíčko
     }
     if (!zrusit) obrazovka(t("app"), `<div class="karta"><p>${esc(t("hotovo"))}</p></div><button class="hlavni" id="ok">${esc(t("menu"))}</button>`),
       $("#ok").onclick = menu;
@@ -301,13 +315,15 @@ async function pasivni() {
   const prepniPauzu = () => {
     bezi = !bezi;
     $("#p-pauza").textContent = bezi ? t("pauza_b") : t("dal_b");
-    if (bezi) { probudit(); } else ticho();
+    if (!bezi) { preruseni++; ticho(); }
+    probudit();
   };
-  uklid = () => { zrusit = true; bezi = true; probudit(); };
+  const zopakuj = () => { znovu = true; bezi = true; preruseni++; ticho(); probudit(); };
+  uklid = () => { zrusit = true; bezi = true; preruseni++; probudit(); };
   klavesy = e => {
     if (e.key === " ") { e.preventDefault(); prepniPauzu(); }
     else if (e.key === "q" || e.key === "Escape") menu();
-    else if (e.key === "z") { ticho(); probudit(); i = Math.max(-1, i - 1); }
+    else if (e.key === "z") zopakuj();
   };
   napoveda.textContent = t("nap_pas");
   jdi();

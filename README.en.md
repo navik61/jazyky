@@ -609,18 +609,19 @@ cd web && python3 -m http.server 8000     # then http://localhost:8000
 - **Gaps:** the Word order and Grammar buttons appear only for pairs that have
   data (word order: all without Hindi; grammar: 8 pairs). With Hindi as the
   target, sentences are translated only into English so far.
-- **Data:** split by language in `web/data/` (about 37 MB); the browser downloads
-  only the files of the chosen pair.
+- **Data:** split by language in `web/data/` (about 37 MB); the browser
+  downloads only the files of the chosen pair.
 - **Modes:** practice (Space = translation, Enter = I know it, `n` = don't know,
   `z` = again, `x` = wrong sentence, `q` = quit; big buttons on touch screens),
-  passive listening, unknown words only, word order, grammar. Sets: general,
-  golf.
+  passive listening (Space = pause, `z` = again), unknown words only, word
+  order, grammar. Sets: general, golf. The “Again” button repeats the current
+  word in practice and listening.
 - **Storage:** unknown words and wrong sentences in the browser's
   `localStorage` (wrong sentences can be exported as `chybne.tsv`). Works
   offline after the first visit (`sw.js`).
-- **Sound:** Web Speech API. Voices depend on the browser and the system – Chrome
-  on Linux has no Czech voice, for example; without a voice the app runs silently
-  and says so. Windows and Chromebook are untested.
+- **Sound:** Web Speech API. Voices depend on the browser and the system –
+  Chrome on Linux has no Czech voice, for example; without a voice the app runs
+  silently and says so. Windows and Chromebook are untested.
 - **No sound on Linux:** Firefox and Zen take voices from `speech-dispatcher`,
   which needs a voice for each language (`spd-say -L` lists them; with Piper,
   an `AddVoice` line in the module). After a change run

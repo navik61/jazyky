@@ -654,7 +654,9 @@ cd web && python3 -m http.server 8000     # pak http://localhost:8000
   soubory zvolené dvojice.
 - **Režimy:** procvičování (Mezera = překlad, Enter = znám, `n` = neznám, `z` =
   znovu, `x` = chybná věta, `q` = konec; na dotyku velká tlačítka), pasivní
-  poslech, jen neznámá slovíčka, slovosled, gramatika. Sady: obecná, golf.
+  poslech (mezera = pauza, `z` = znovu), jen neznámá slovíčka, slovosled,
+  gramatika. Sady: obecná, golf. Tlačítko „Znovu“ zopakuje aktuální slovíčko v
+  procvičování i poslechu.
 - **Ukládání:** neznámá slovíčka a chybné věty v `localStorage` prohlížeče
   (export chybných vět do `chybne.tsv`). Po první návštěvě funguje offline
   (`sw.js`).
