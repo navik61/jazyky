@@ -333,27 +333,27 @@ Jako podmět NELZE vynechat:
 ## 6. Slovesné časy — přehled
 
 ### Přehledová tabulka
-| Čas | Tvar | Příklad |
-|-----|------|---------|
-| Present Simple | V / V+s | I work / she works |
-| Present Continuous | am/is/are + V-ing | I am working |
-| Present Perfect | have/has + PP | I have worked |
-| Present Perfect Continuous | have/has been + V-ing | I have been working |
-| Past Simple | V-ed / irregular | I worked / I went |
-| Past Continuous | was/were + V-ing | I was working |
-| Past Perfect | had + PP | I had worked |
-| Past Perfect Continuous | had been + V-ing | I had been working |
-| Future Simple | will + V | I will work |
-| Future Continuous | will be + V-ing | I will be working |
-| Future Perfect | will have + PP | I will have worked |
-| Future Perfect Continuous | will have been + V-ing | I will have been working |
-| be going to | am/is/are going to + V | I am going to work |
+| Čas | Česky | Tvar | Příklad |
+|-----|-------|------|---------|
+| Present Simple | přítomný prostý (zvyk, fakta) | V / V+s | I work / she works |
+| Present Continuous | přítomný průběhový (děje teď) | am/is/are + V-ing | I am working |
+| Present Perfect | předpřítomný (výsledek, zkušenost) | have/has + PP | I have worked |
+| Present Perfect Continuous | předpřítomný průběhový (trvání do teď) | have/has been + V-ing | I have been working |
+| Past Simple | minulý prostý (ukončený děj) | V-ed / irregular | I worked / I went |
+| Past Continuous | minulý průběhový (děj v průběhu) | was/were + V-ing | I was working |
+| Past Perfect | předminulý (před jiným minulým dějem) | had + PP | I had worked |
+| Past Perfect Continuous | předminulý průběhový | had been + V-ing | I had been working |
+| Future Simple | budoucí prostý (rozhodnutí, predikce) | will + V | I will work |
+| Future Continuous | budoucí průběhový | will be + V-ing | I will be working |
+| Future Perfect | předbudoucí (hotovo do určité doby) | will have + PP | I will have worked |
+| Future Perfect Continuous | předbudoucí průběhový | will have been + V-ing | I will have been working |
+| be going to | záměr / jisté budoucí (plánuji) | am/is/are going to + V | I am going to work |
 
 ---
 
 ## 7. Přítomné časy
 
-### Present Simple
+### Present Simple (přítomný prostý)
 **Tvoření:**
 - Kladná: `I/you/we/they work` | `he/she/it works`
 - Záporná: `I don't work` | `he doesn't work`
@@ -378,7 +378,7 @@ involve`
 `I'm thinking about it.` ✓ (myslet = uvažovat — process)  
 `I think it's great.` ✓ (myslet = věřit — stav)
 
-### Present Continuous
+### Present Continuous (přítomný průběhový)
 **Tvoření:** `am/is/are + V-ing`  
 Pravopis: `make → making`, `run → running`, `lie → lying`
 
@@ -389,7 +389,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
 - Plány a domluvené věci v budoucnosti: `I'm meeting John tomorrow.`
 - S `always` pro vyjádření obtěžující zvyklosti: `He's always losing his keys!`
 
-### Present Perfect
+### Present Perfect (předpřítomný)
 **Tvoření:** `have/has + Past Participle`
 
 **Použití:**
@@ -408,7 +408,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
 `just` — kladné věty (právě před chvílí): `She's just left.`  
 `yet` — záporné věty a otázky: `I haven't finished yet. Have you eaten yet?`
 
-### Present Perfect Continuous
+### Present Perfect Continuous (předpřítomný průběhový)
 **Tvoření:** `have/has been + V-ing`
 
 **Použití:**
@@ -425,7 +425,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
 
 ## 8. Minulé časy
 
-### Past Simple
+### Past Simple (minulý prostý)
 **Tvoření:**
 - Pravidelná: `work → worked`, `stop → stopped`, `study → studied`
 - Nepravidelná: nutno učit se (viz tabulka níže)
@@ -513,7 +513,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
 | win | won | won | vyhrát |
 | write | wrote | written | psát |
 
-### Past Continuous
+### Past Continuous (minulý průběhový)
 **Tvoření:** `was/were + V-ing`
 
 **Použití:**
@@ -522,7 +522,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
 - Paralelní děje v minulosti: `She was reading while he was sleeping.`
 - Kontext pro hlavní děj: `It was raining when we arrived.`
 
-### Past Perfect
+### Past Perfect (předminulý)
 **Tvoření:** `had + Past Participle`
 
 **Použití:**
@@ -531,7 +531,7 @@ Pravopis: `make → making`, `run → running`, `lie → lying`
   `She had never seen snow before she moved to Prague.`
 - V podmínkových větách 3. typu: `If I had known, I would have helped.`
 
-### Past Perfect Continuous
+### Past Perfect Continuous (předminulý průběhový)
 **Tvoření:** `had been + V-ing`
 
 **Použití:**
@@ -578,7 +578,7 @@ Pevně domluvené, naplánované události v blízké budoucnosti:
 Jízdní řády, programy, rozvrhy:  
 `The train leaves at 9:15.` / `The match starts at 8.`
 
-### Future Continuous
+### Future Continuous (budoucí průběhový)
 **Tvoření:** `will be + V-ing`
 
 **Použití:**
@@ -586,7 +586,7 @@ Jízdní řády, programy, rozvrhy:
   flying to London.`
 - Zdvořilé otázky na plány druhého: `Will you be using the car tonight?`
 
-### Future Perfect
+### Future Perfect (předbudoucí)
 **Tvoření:** `will have + Past Participle`
 
 **Použití:**
@@ -594,7 +594,7 @@ Jízdní řády, programy, rozvrhy:
   `By next year, I will have finished my degree.`  
   `She will have left by the time you arrive.`
 
-### Future Perfect Continuous
+### Future Perfect Continuous (předbudoucí průběhový)
 **Tvoření:** `will have been + V-ing`
 
 **Použití:**
