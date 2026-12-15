@@ -29,7 +29,7 @@ const neznama = () => seznamId(`neznama:${par()}`);
 const cache = {};
 function nacti(cesta) {
   if (!cache[cesta]) {
-    cache[cesta] = fetch(`data/${cesta}.json`).then(r => {
+    cache[cesta] = fetch(`data/${cesta}.json`, { cache: "no-cache" }).then(r => {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     });
