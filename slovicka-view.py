@@ -636,6 +636,17 @@ class Prirucka(Gtk.ApplicationWindow, Styl):
             polozky.append((lay, odsazeni + visi, y))
             y += lay.get_pixel_size()[1]
 
+        def pridej_bunky(markupy, xs, sirky, mezera):
+            """Řádek tabulky: buňky vedle sebe na pixelových pozicích (dévanágarí nemá monospace)."""
+            nonlocal y
+            y += round(mezera * z)
+            vyska = 0
+            for markup, x, sir in zip(markupy, xs, sirky):
+                lay = self.vrstva(markup, x + sir + 1, x)
+                polozky.append((lay, x, y))
+                vyska = max(vyska, lay.get_pixel_size()[1])
+            y += vyska
+
         pridej(self.span(20, esc(nazev), weight="bold", foreground=self.akcent), 0)
         for druh, data in self.bloky[i]:
             if druh == "h3":
@@ -659,34 +670,32 @@ class Prirucka(Gtk.ApplicationWindow, Styl):
             elif druh == "code":
                 pridej(self.span(12, esc(data), foreground=self.fraze, font_family="monospace"), 8)
             elif druh == "table":
-                self.tabulka(data, sirka, pridej)
+                self.tabulka(data, sirka, pridej, pridej_bunky)
         vysledek = (polozky, y)
         self.mezipamet[klic] = vysledek
         return vysledek
 
-    def tabulka(self, radky, sirka, pridej):
+    def tabulka(self, radky, sirka, pridej, pridej_bunky):
         if not radky:
             return
         hlavicka, telo = radky[0], radky[1:]
         sloupce = len(hlavicka)
         telo = [(r + [""] * sloupce)[:sloupce] for r in telo]
-        sirky = [max(len(bez_md(r[c])) for r in [hlavicka] + telo) for c in range(sloupce)]
-        oddelovac = "  │  "
-        celkem = sum(sirky) + len(oddelovac) * (sloupce - 1)
-        znak = self.sirka_textu(self.span(12, "M" * 40, font_family="monospace")) / 40
-        if celkem * znak <= sirka:
-            def radek(bunky, jako_hlavicka=False):
-                casti = []
-                for c, b in enumerate(bunky):
-                    pad = " " * (sirky[c] - len(bez_md(b)))
-                    obsah = f"<b>{esc(bez_md(b))}</b>" if jako_hlavicka else self.inline(b)
-                    casti.append(obsah + pad)
-                return oddelovac.join(casti).rstrip()
-            cara = "-" * celkem
-            text = [self.span(12, radek(hlavicka, True), foreground=self.akcent, font_family="monospace"),
-                    self.span(12, cara, alpha="40%", font_family="monospace")]
-            text += [self.span(12, radek(r), font_family="monospace") for r in telo]
-            pridej("\n".join(text), 8)
+        mezera = round(28 * self.zoom)
+        def bunka(b, jako_hlavicka):
+            if jako_hlavicka:
+                return self.span(13, f"<b>{esc(bez_md(b))}</b>", foreground=self.akcent)
+            return self.span(13, self.inline(b))
+        sirky = [max(self.sirka_textu(bunka(r[c], r is hlavicka)) for r in [hlavicka] + telo) + 1
+                 for c in range(sloupce)]
+        celkem = sum(sirky) + mezera * (sloupce - 1)
+        if celkem <= sirka:
+            xs = [sum(sirky[:c]) + mezera * c for c in range(sloupce)]
+            pridej_bunky([bunka(b, True) for b in hlavicka], xs, sirky, 8)
+            cara = self.sirka_textu(self.span(13, "─" * 20)) / 20
+            pridej(self.span(13, "─" * int(celkem / cara), alpha="40%"), 0)
+            for r in telo:
+                pridej_bunky([bunka(b, False) for b in r], xs, sirky, 2)
             return
         # Široká tabulka: každý řádek jako karta „první sloupec — ostatní podle hlavičky“
         for k, r in enumerate(telo):
