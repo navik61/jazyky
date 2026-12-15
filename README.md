@@ -513,18 +513,19 @@ jaz gr de --locale en   # jazyk rozhraní (texty čtečky)
 stylu jako karty (barvy `SLOVICKA_STYL`, průhlednost `SLOVICKA_ALFA`, zoom `=` /
 `-` / `0`, přesun tažením myši). Přehledy jsou psané česky, proto `gr` funguje
 pro mateřštinu **čeština** (`--z cs`, přehledy `prehledy/<kód>.md`) a
-**hindština** (`--z hi`, jen angličtina: `jaz gr en --z hi`, soubor
-`prehledy/hi-en.md` – gramatika pro hindsky mluvící psaná **hindsky**, anglicky
-jen příklady, 16 kapitol), **angličtina** (`--z en`, jen čeština: `jaz gr cs --z
-en`, soubor `prehledy/en-cs.md` – česká gramatika psaná anglicky, 18 kapitol) a
-**němčina, francouzština, italština, španělština, ruština** (`--z
-de|fr|it|es|ru`, cíle všech pět + `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z
-ru`; soubory `prehledy/<zdroj>-<cíl>.md`; cílem je i hindština (`jaz gr hi --z
-de`, `prehledy/hi.md` pro Čechy), 14–18 kapitol, psáno v jazyce studenta,
-příklady česky / anglicky, s kontrasty a „falešnými přáteli“ pro daný jazyk);
-obsah je psán z paměti a zkontrolován jen výběrově; jinak vypíše hlášení.
-Rozhraní (`--locale`) se při `--z` řídí mateřštinou, pokud `-l` nezadáš. Další
-dvojice = nový soubor `prehledy/<zdroj>-<cíl>.md`.
+**hindština** (`--z hi`, cíle en, cs, de, fr, it, es, ru: `jaz gr de --z hi`,
+soubory `prehledy/hi-<cíl>.md` – gramatika pro hindsky mluvící psaná
+**hindsky**, v cíli jen příklady; `hi-en` 16 kapitol, ostatní 13–14),
+**angličtina** (`--z en`, jen čeština: `jaz gr cs --z en`, soubor
+`prehledy/en-cs.md` – česká gramatika psaná anglicky, 18 kapitol) a **němčina,
+francouzština, italština, španělština, ruština** (`--z de|fr|it|es|ru`, cíle
+všech pět + `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`; soubory
+`prehledy/<zdroj>-<cíl>.md`; cílem je i hindština (`jaz gr hi --z de`,
+`prehledy/hi.md` pro Čechy), 14–18 kapitol, psáno v jazyce studenta, příklady
+česky / anglicky, s kontrasty a „falešnými přáteli“ pro daný jazyk); obsah je
+psán z paměti a zkontrolován jen výběrově; jinak vypíše hlášení. Rozhraní
+(`--locale`) se při `--z` řídí mateřštinou, pokud `-l` nezadáš. Další dvojice =
+nový soubor `prehledy/<zdroj>-<cíl>.md`.
 
 Přehled je rozdělený do **kapitol** (logických celků, např. „Členy“, „Pády“,
 „Slovesné časy“, „Slovosled“) – jedna kapitola = jedna obrazovka. Mezi

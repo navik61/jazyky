@@ -398,17 +398,18 @@ A reader for the **grammar overview** of the target language, in the same
 translucent window and style as the cards (colours `SLOVICKA_STYL`, opacity
 `SLOVICKA_ALFA`, zoom `=` / `-` / `0`, drag to move). The overviews are written
 in Czech (`--z cs`, files `prehledy/<code>.md`) or, for Hindi native speakers
-(`--z hi`), English grammar explained in **Hindi** (examples in English): `jaz
-gr en --z hi` (file `prehledy/hi-en.md`, 16 chapters) and, for English native
-speakers (`--z en`), Czech grammar written in English: `jaz gr cs --z en` (file
+(`--z hi`), grammar of en, cs, de, fr, it, es, ru explained in **Hindi**
+(examples in the target): `jaz gr de --z hi` (files `prehledy/hi-<target>.md`;
+`hi-en` 16 chapters, the others 13–14) and, for English native speakers (`--z
+en`), Czech grammar written in English: `jaz gr cs --z en` (file
 `prehledy/en-cs.md`, 18 chapters) and for German, French, Italian, Spanish and
 Russian native speakers (`--z de|fr|it|es|ru`, targets the other four of the
 five plus `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`; files
 `prehledy/<source>-<target>.md` (Hindi too: `jaz gr hi --z de`, `prehledy/hi.md`
-for Czech speakers), 14–18 chapters, written in the learner's
-language with contrasts and false friends); all written from memory, only
-spot-checked; otherwise it prints a message. With `--z`, the interface language
-follows your native language unless you pass `-l`. Another pair = a new file
+for Czech speakers), 14–18 chapters, written in the learner's language with
+contrasts and false friends); all written from memory, only spot-checked;
+otherwise it prints a message. With `--z`, the interface language follows your
+native language unless you pass `-l`. Another pair = a new file
 `prehledy/<source>-<target>.md`.
 
 The overview is split into **chapters** (logical units such as “Articles”,
