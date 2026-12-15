@@ -639,7 +639,7 @@ piaccio, piaci, piace, piacciamo, piacete, piacciono`.
 | futuro semplice | infinitiv + -ò | budoucnost, domněnka |
 | futuro anteriore | futuro avere/essere + příčestí | dokončená budoucnost |
 
-### Passato prossimo
+### Passato prossimo (složený minulý čas)
 
 `avere` nebo `essere` v prézentu + **příčestí minulé** (participio passato).
 
@@ -687,7 +687,7 @@ Příklady: `Ho mangiato la pizza.` (Snědl jsem pizzu.) — `Sono andato a Roma
 **Použití:** dokončený děj v minulosti, výsledek je důležitý pro přítomnost,
 v mluvě často i dávné události (zejména na severu Itálie).
 
-### Imperfetto
+### Imperfetto (imperfektum, minulý čas průběhový)
 
 Kmen infinitivu + **-avo, -avi, -ava, -avamo, -avate, -avano** (-are), nebo
 **-evo…** (-ere), **-ivo…** (-ire).
@@ -718,13 +718,13 @@ ponevo`.
 **Imperfetto × passato prossimo** (zásadní téma): `Ieri pioveva (probíhalo)
 quando sono uscito (dokončený děj).`
 
-### Trapassato prossimo
+### Trapassato prossimo (předminulý čas)
 
 `avere`/`essere` v imperfektu + příčestí: `Avevo mangiato.`, `Ero partito.`
 Děj, který proběhl **před** jiným minulým dějem: `Quando sono arrivato, lui
 era già uscito.` (Když jsem přišel, on už byl odešel.)
 
-### Passato remoto
+### Passato remoto (dávno minulý čas)
 
 Tvary jsou zvláštní. Užívá se hlavně v literatuře, v historických
 vyprávěních a v mluvě **jižní Itálie** (a Toskánska); na severu se nahrazuje
@@ -764,7 +764,7 @@ v roce 1265.) — `Fu una giornata lunga.`
 *Trapassato remoto* (`ebbi + příčestí`) se používá jen v literatuře po
 `dopo che`, `appena`: `Appena ebbe finito, uscì.`
 
-### Futuro semplice
+### Futuro semplice (budoucí čas)
 
 Infinitiv bez -e + **-ò, -ai, -à, -emo, -ete, -anno**. U -are se mění `a → e`:
 `parlare → parlerò`.
@@ -800,7 +800,7 @@ Infinitiv bez -e + **-ò, -ai, -à, -emo, -ete, -anno**. U -are se mění `a →
 - **domněnka** o přítomnosti: `Dov'è Marco? – Sarà a casa.` (Asi je doma.),
   `Avrà trent'anni.` (Bude mu asi třicet.)
 
-### Futuro anteriore
+### Futuro anteriore (předbudoucí čas)
 
 `avrò/sarò + příčestí`: dokončená budoucnost nebo domněnka o minulosti.
 `Quando avrò finito, ti chiamerò.` (Až skončím, zavolám ti.), `Sarà

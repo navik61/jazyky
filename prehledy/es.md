@@ -729,7 +729,7 @@ Použití:
 4. **Historické přítomné**: `En 1492 Colón llega a América.`
 5. **Rozkaz** (důrazně): `Usted viene mañana.`
 
-### Pretérito indefinido (pretérito perfecto simple)
+### Pretérito indefinido (pretérito perfecto simple) (minulý čas dokonavý)
 
 Uzavřený děj v minulosti.
 
@@ -787,7 +787,7 @@ vencí.` (Přišel jsem, uviděl jsem, zvítězil jsem.)
 Typické signální výrazy: `ayer`, `anoche`, `el año pasado`, `hace dos días`,
 `en 2010`, `de repente`, `una vez`.
 
-### Pretérito imperfecto
+### Pretérito imperfecto (imperfektum, minulý čas průběhový)
 
 | | -ar | -er / -ir |
 |---|-----|-----------|
@@ -842,7 +842,7 @@ unavený, tak jsem šel brzy spát.)
 | poder | Podía salir. (Mohl jsem odejít.) | Pude salir. (Podařilo se mi odejít.) |
 | tener | Tenía un hijo. (Měl jsem syna.) | Tuve un hijo. (Narodil se mi syn.) |
 
-### Pretérito perfecto (compuesto)
+### Pretérito perfecto (compuesto) (předpřítomný čas)
 
 **haber** (presente) + **příčestí**: `he hablado, has hablado, ha hablado,
 hemos hablado, habéis hablado, han hablado`.
@@ -864,7 +864,7 @@ Použití:
 > **Latinské Americe** (a v částech Španělska) se i pro tyto děje běžně
 > používá **indefinido** (`Esta mañana comí tarde.`).
 
-### Pluscuamperfecto
+### Pluscuamperfecto (předminulý čas)
 
 **haber** (imperfecto) + **příčestí**: `había hablado, habías hablado,
 había hablado, habíamos hablado, habíais hablado, habían hablado.`
@@ -932,7 +932,7 @@ Použití:
 > Po `si` (jestliže) **nikdy** nepoužívej budoucí čas: `Si llueve, me
 > quedaré en casa.` (nikoli *`si lloverá`).
 
-### Futuro perfecto
+### Futuro perfecto (předbudoucí čas)
 
 **habré** + příčestí: `Habré terminado para las cinco.` (Do páté to budu mít
 hotové.) Také domněnka o minulosti: `Habrá salido.` (Asi odešel.)
@@ -961,7 +961,7 @@ Použití:
 | **Budoucnost v minulosti** | Dijo que vendría. (Řekl, že přijde.) |
 | **Domněnka o minulosti** | Serían las diez. (Bylo asi deset.) |
 
-### Condicional perfecto
+### Condicional perfecto (minulý podmiňovací způsob)
 
 **habría** + příčestí: `Habría ido, pero no tenía tiempo.` (Byl bych šel,
 ale neměl jsem čas.)

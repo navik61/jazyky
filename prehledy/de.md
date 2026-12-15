@@ -371,17 +371,17 @@ Koncovky Konj.II: `-e, -est, -e, -en, -et, -en`
 
 ## 9. Slovesné časy
 
-### Prézens (Gegenwart)
+### Prézens (Gegenwart) – přítomný čas
 Přítomnost, ale i budoucnost s časovým určením.  
 `Ich arbeite heute.` / `Ich komme morgen.`
 
-### Préteritum (Imperfekt / Präteritum)
+### Préteritum (Präteritum) – minulý čas prostý
 Minulost — převážně v psaném jazyce, literatuře, zprávách.  
 `Er kam spät nach Hause.` / `Sie schrieben einen Brief.`  
 V mluvené řeči se préteritum běžně používá jen u `sein`, `haben` a modálních
 sloves.
 
-### Perfektum (Perfekt)
+### Perfektum (Perfekt) – předpřítomný / složený minulý čas
 Minulost v mluvené řeči — `haben/sein + Partizip II`
 
 **Kdy sein?**
@@ -397,16 +397,16 @@ Minulost v mluvené řeči — `haben/sein + Partizip II`
 
 `Ich habe das Buch gelesen.` / `Er ist nach Berlin gefahren.`
 
-### Plusquamperfektum (Vorvergangenheit)
+### Plusquamperfektum (Vorvergangenheit) – předminulý čas
 Předminulost — `hatte/war + Partizip II`  
 Co se stalo *dříve* než jiná minulá událost.  
 `Als ich ankam, hatte er schon gegessen.`
 
-### Futur I
+### Futur I – budoucí čas
 `werden + Infinitiv` — budoucnost nebo domněnka v přítomnosti  
 `Ich werde morgen kommen.` / `Er wird krank sein.` (asi je nemocný)
 
-### Futur II
+### Futur II – předbudoucí čas
 `werden + Partizip II + haben/sein` — dokončená budoucnost  
 `Bis morgen werde ich das erledigt haben.` (Do zítřka to budu mít vyřízené.)
 
