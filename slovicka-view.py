@@ -563,7 +563,8 @@ class Prirucka(Gtk.ApplicationWindow, Styl):
         self.mezipamet = {}
         self.pol_seznamu = []          # (y_od, y_do) položek obsahu — pro klik myší
         monitory = Gdk.Display.get_default().get_monitors()
-        vyska_obr = monitory.get_item(0).get_geometry().height if monitory.get_n_items() else 1000
+        # okno se otevře na neznámém monitoru → výška podle nejnižšího
+        vyska_obr = min((monitory.get_item(i).get_geometry().height for i in range(monitory.get_n_items())), default=1000)
         self.max_vyska = round(vyska_obr * 0.88)
 
         self.plocha = Gtk.DrawingArea()
