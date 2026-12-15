@@ -518,11 +518,11 @@ pro mateřštinu **čeština** (`--z cs`, přehledy `prehledy/<kód>.md`) a
 jen příklady, 16 kapitol), **angličtina** (`--z en`, jen čeština: `jaz gr cs --z
 en`, soubor `prehledy/en-cs.md` – česká gramatika psaná anglicky, 18 kapitol) a
 **němčina, francouzština, italština, španělština, ruština** (`--z
-de|fr|it|es|ru`, cíle `cs` a `en`: `jaz gr cs --z de`, `jaz gr en --z ru`;
-soubory `prehledy/<zdroj>-cs.md` a `prehledy/<zdroj>-en.md`, 18 kapitol, psáno v
-jazyce studenta, příklady česky / anglicky, s kontrasty a „falešnými přáteli“
-pro daný jazyk); obsah je psán z paměti a zkontrolován jen výběrově; jinak
-vypíše hlášení. Rozhraní (`--locale`) se při `--z` řídí mateřštinou, pokud `-l`
+de|fr|it|es|ru`, cíle všech pět + `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z
+ru`; soubory `prehledy/<zdroj>-<cíl>.md`, 14–18 kapitol, psáno v jazyce
+studenta, příklady česky / anglicky, s kontrasty a „falešnými přáteli“ pro daný
+jazyk); obsah je psán z paměti a zkontrolován jen výběrově; jinak vypíše
+hlášení. Rozhraní (`--locale`) se při `--z` řídí mateřštinou, pokud `-l`
 nezadáš. Další dvojice = nový soubor `prehledy/<zdroj>-<cíl>.md`.
 
 Přehled je rozdělený do **kapitol** (logických celků, např. „Členy“, „Pády“,

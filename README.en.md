@@ -401,13 +401,13 @@ in Czech (`--z cs`, files `prehledy/<code>.md`) or, for Hindi native speakers
 (`--z hi`), English grammar explained in **Hindi** (examples in English): `jaz
 gr en --z hi` (file `prehledy/hi-en.md`, 16 chapters) and, for English native
 speakers (`--z en`), Czech grammar written in English: `jaz gr cs --z en` (file
-`prehledy/en-cs.md`, 18 chapters) and for German, French, Italian, Spanish
-and Russian native speakers (`--z de|fr|it|es|ru`, targets `cs` and `en`: `jaz
-gr cs --z de`, `jaz gr en --z ru`; files `prehledy/<source>-cs.md` and
-`prehledy/<source>-en.md`, 18 chapters, written in the learner's language with
-contrasts and false friends); all written from memory, only spot-checked;
-otherwise it prints a message. With `--z`, the interface language follows your
-native language unless you pass `-l`. Another pair = a new file
+`prehledy/en-cs.md`, 18 chapters) and for German, French, Italian, Spanish and
+Russian native speakers (`--z de|fr|it|es|ru`, targets the other four of the
+five plus `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`; files
+`prehledy/<source>-<target>.md`, 14–18 chapters, written in the learner's
+language with contrasts and false friends); all written from memory, only
+spot-checked; otherwise it prints a message. With `--z`, the interface language
+follows your native language unless you pass `-l`. Another pair = a new file
 `prehledy/<source>-<target>.md`.
 
 The overview is split into **chapters** (logical units such as “Articles”,
