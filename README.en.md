@@ -383,6 +383,19 @@ form (ru), `[is]` dropped *to be*. Join multi-word glosses with a hyphen, not a
 dot (`will-be`). Every `.suffix` tag, brackets, hyphens and slashes are skipped
 when reading aloud.
 
+### Hindi sentences (prepared, translated via the API)
+
+```bash
+nastroje/slovosled-hi.py --nanecisto   # plan and cost estimate
+nastroje/slovosled-hi.py --limit 4     # trial with 4 sentences per file
+nastroje/slovosled-hi.py               # everything that is missing (~1–2 USD)
+./generuj-claude.py vety --jazyky hi   # Hindi example sentences into 6 languages
+```
+
+No new sentences are invented: existing ones are translated (Hindi speakers:
+`slovosled/<target>-hi.tsv`; learning Hindi: `slovosled/hi-<source>.tsv`).
+Pair-specific `p01`–`p08` are skipped.
+
 ## Grammar (`gr`)
 
 ```bash

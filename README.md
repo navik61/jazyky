@@ -551,6 +551,20 @@ relace se přehled otevře v `$PAGER` (`less`).
 výběrově – před důležitým použitím ověř. Další jazyk = nový `prehledy/<kód>.md`
 ve stejné struktuře (kód se nemění).
 
+### Hindské věty (připraveno, překlad přes API)
+
+```bash
+nastroje/slovosled-hi.py --nanecisto   # plán a odhad ceny
+nastroje/slovosled-hi.py --limit 4     # zkouška na 4 větách v souboru
+nastroje/slovosled-hi.py               # všechno, co chybí (asi 1–2 USD)
+./generuj-claude.py vety --jazyky hi   # hindské vzorové věty do 6 jazyků
+```
+
+`slovosled-hi.py` nové věty nevymýšlí: pro hindsky mluvící
+(`slovosled/<cíl>-hi.tsv`) ponechá cílové věty z en-párů a doplní hindštinu;
+pro učení hindštiny (`slovosled/hi-<zdroj>.tsv`) přeloží anglické věty z
+`en-cs.tsv`. Párové `p01`–`p08` vynechává. Výstup po překladu zkontroluj.
+
 ## Neznámá slovíčka
 
 Slovíčka označená v interaktivním režimu `n` se ukládají do `neznama/<tvůj

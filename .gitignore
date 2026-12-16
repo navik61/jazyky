@@ -3,6 +3,7 @@ __pycache__/
 
 # Rozpracovaná dávka Claude Batch API (dočasný stav generátoru)
 fraze/.claude-batch.json
+slovosled/.claude-batch-hi.json
 
 # Dočasné soubory při atomickém zápisu
 *.tmp
