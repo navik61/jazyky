@@ -1,6 +1,6 @@
 id	tvar	fr	it	doslovne
 g001	Présent – verbes en -are	Je parle italien avec mes amis.	Parlo italiano con i miei amici.	(je)-parle italien avec les.pl mes.pl amis.
-g002	Présent – -are, pas de forme progressive	Je travaille en ce moment.	Lavoro in questo momento.	(je)-travaille dans ce moment.
+g002	Présent – verbes en -are (présent à valeur progressive)	Je travaille en ce moment.	Lavoro in questo momento.	(je)-travaille dans ce moment.
 g003	Présent – verbes en -ere	Nous lisons le journal tous les matins.	Leggiamo il giornale ogni mattina.	(nous)-lisons le journal chaque matin.
 g004	Présent – verbes en -ire	Il dort huit heures.	Dorme otto ore.	(il)-dort huit heures.
 g005	Présent – -ire avec -isc-	Il finit de travailler à six heures.	Finisce di lavorare alle sei.	(il)-finit.isc de travailler à-les.f.pl six.
@@ -16,7 +16,7 @@ g014	Article défini – il, lo, la, l'	Le garçon, l'étudiant, la fille et l'a
 g015	Article défini – pluriel	Les garçons, les étudiants et les filles sont ici.	I ragazzi, gli studenti e le ragazze sono qui.	Les.i garçons, les.gli étudiants et les.le filles (ils)-sont ici.
 g016	Article défini – généralité	J'aime la musique.	Amo la musica.	(j')-aime la musique.
 g017	Article indéfini	J'ai un chien et une amie.	Ho un cane e un'amica.	(j')-ai un chien et une.un' amie.
-g018	Article partitif – quelques, du	J'achète du pain et des pommes.	Compro del pane e delle mele.	(j')-achète du.partitif pain et des.partitif pommes.
+g018	Article partitif – du, des	J'achète du pain et des pommes.	Compro del pane e delle mele.	(j')-achète du.partitif pain et des.partitif pommes.
 g019	Contraction a + il = al	Je vais au cinéma.	Vado al cinema.	(je)-vais à-le cinéma.
 g020	Contraction di + il = del	C'est le livre du professeur.	Questo è il libro del professore.	Celui-ci est le livre de-le professeur.
 g021	Contraction in + il = nel	Les clés sont dans le tiroir.	Le chiavi sono nel cassetto.	Les clés (elles)-sont dans-le tiroir.
@@ -37,7 +37,7 @@ g035	Négation – non … niente	Je ne vois rien.	Non vedo niente.	Ne (je)-vois
 g036	Négation – non … mai	Il ne boit jamais de vin.	Non beve mai vino.	Ne (il)-boit jamais vin.
 g037	Négation – non … nessuno	Je ne connais personne ici.	Non conosco nessuno qui.	Ne (je)-connais personne ici.
 g038	Négation – non … più	Il n'habite plus ici.	Non abita più qui.	Ne (il)-habite plus ici.
-g039	Négation – nessuno avant le verbe	Personne ne sait.	Nessuno sa.	Personne (il)-sait.
+g039	Négation – nessuno avant le verbe	Personne ne sait.	Nessuno sa.	Personne sait.
 g040	Question – intonation seulement	Tu habites à Rome ?	Abiti a Roma?	(tu)-habites à Rome ?
 g041	Question – sans inversion	Tu parles anglais ?	Parli inglese?	(tu)-parles anglais ?
 g042	Question – mot interrogatif	Pourquoi ris-tu ?	Perché ridi?	Pourquoi (tu)-ris ?
@@ -64,7 +64,7 @@ g062	Passé simple	Dante est né à Florence.	Dante nacque a Firenze.	Dante naqu
 g063	Futur simple	Demain, je travaillerai à la maison.	Domani lavorerò a casa.	Demain (je)-travaillerai.fut à maison.
 g064	Futur simple – irrégulier	Nous aurons du temps lundi.	Avremo tempo lunedì.	(nous)-aurons.fut temps lundi.
 g065	Futur – supposition	Où est Marco ? Il doit être à la maison.	Dov'è Marco? Sarà a casa.	Où-est Marco ? (il)-sera.fut à maison.
-g066	Futur – après quand	Quand j'arriverai, je t'appellerai.	Quando arriverò, ti chiamerò.	Quand (j')-arriverai.fut, te (je)-appellerai.fut.
+g066	Futur – après quand	Quand j'arriverai, je t'appellerai.	Quando arriverò, ti chiamerò.	Quand (j')-arriverai.fut, te (j')-appellerai.fut.
 g067	Présent pour le futur	Je pars demain.	Parto domani.	(je)-pars demain.
 g068	Stare per + infinitif	Je suis sur le point de sortir.	Sto per uscire.	(je)-reste pour sortir.
 g069	Stare + gérondif	Je suis en train de lire un livre.	Sto leggendo un libro.	(je)-reste lisant un livre.
@@ -76,7 +76,7 @@ g074	Condizionale passé	Si je l'avais su, je serais venu.	Se avessi saputo, sar
 g075	Impératif – tu	Viens ici !	Vieni qui!	Viens.imp ici !
 g076	Impératif – Lei	Installez-vous, je vous en prie.	Si accomodi, prego.	Installe.imp.formal-se, (je)-prie.
 g077	Impératif – noi	Allons-y !	Andiamo!	Allons.imp !
-g078	Impératif – négatif (tu)	Ne t'inquiète pas !	Non preoccuparti!	Ne inquiète.imp-te !
+g078	Impératif – négatif (tu)	Ne t'inquiète pas !	Non preoccuparti!	Ne inquiéter.inf-te !
 g079	Impératif – avec pronoms	Donne-le-moi !	Dammelo!	Donne.imp-me-le !
 g080	Impératif – irrégulier	Va-t'en et fais-le maintenant !	Va' via e fallo adesso!	Va.imp loin et fais.imp-le maintenant !
 g081	Pronoms objets – lo, la, li, le	Je le vois. Je la vois. Je les vois.	Lo vedo. La vedo. Li vedo.	Le (je)-vois. La (je)-vois. Les.m (je)-vois.

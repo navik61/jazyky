@@ -240,8 +240,8 @@ Stem + **-ऊँगा / -एगा / -ोगे / -ेंगे** (*ā → ī* 
 
 #### Imperative (by respect level)
 - **तू**: stem (*कर*); **तुम**: stem + **-ो** (*करो*); **आप**: stem + **-इए**
-  (*कीजिए*, *बैठिए*). Irregular: *करना → कीजिए*, *देना → दीजिए*, *लेना →
-  लीजिए*, *पीना → पीजिए*.
+  (*बैठिए*, *लिखिए*). Irregular: *करना → कीजिए*, *देना → दीजिए*, *लेना → लीजिए*,
+  *पीना → पीजिए*.
 - **Negative**: **मत** + verb: *मत जाओ!* (Don't go!)
 
 #### Subjunctive
@@ -271,9 +271,10 @@ come.) *अगर वह आए तो…* (If he comes, …)
   *कैसे* (how), *क्यों* (why), *कितना / कितने* (how much / many), *कौन-सा*
   (which).
 - **Negation**: **नहीं** before the verb: *मैं नहीं जाता.*; **मत** for
-  imperatives; **न** in formal speech. In the present, *है* is often dropped:
-  *वह घर पर नहीं है.* No *do not*.
-- **Double negation** is correct: *मैं किसी को नहीं जानता.* (I know nobody.)
+  imperatives; **न** in formal speech. In the present habitual, the auxiliary
+  *है / हूँ* is often dropped: *वह नहीं आता.* No *do not*.
+- Indefinite pronoun + **नहीं** expresses "nobody / nothing": *मैं किसी को नहीं
+  जानता.* (I don't know anybody.)
 
 ---
 
@@ -304,7 +305,8 @@ irregular** (*ग्यारह, बारह, … बीस, इक्की�
   था.* (yesterday) × *कल मैं जाऊँगा.* (tomorrow). *परसों* = the day before
   yesterday / after tomorrow.
 - **Days**: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Ordinals**: *पहला, दूसरा, तीसरा*, then **-वाँ**: *चौथा, पाँचवाँ*.
+- **Ordinals**: *पहला, दूसरा, तीसरा, चौथा* (and *छठा*) are irregular, then
+  **-वाँ**: *पाँचवाँ, सातवाँ*.
 
 ---
 

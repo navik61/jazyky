@@ -276,8 +276,8 @@ Tema + **-ूँ / -े / -ो / -ें**: *मैं जाऊँ?* (Devo anda
   (quando), *कैसे* (come), *क्यों* (perché), *कितना / कितने* (quanto / quanti),
   *कौन-सा* (quale).
 - **Negazione**: **नहीं** prima del verbo: *मैं नहीं जाता.*; **मत** per
-  l'imperativo; **न** nello scritto formale. Al presente *है* spesso cade: *वह
-  घर पर नहीं है.*
+  l'imperativo; **न** nello scritto formale. Al presente l'ausiliare spesso
+  cade: *मैं नहीं जाता.* (= *मैं नहीं जाता हूँ*)
 - **Doppia negazione** corretta (come in italiano): *मैं किसी को नहीं जानता.*
   (Non conosco nessuno.)
 
@@ -309,7 +309,8 @@ irregolari** (*ग्यारह, बारह, … बीस, इक्की�
 - **कल = ieri e domani**; il tempo del verbo decide: *कल मैं गया था.* (ieri) ×
   *कल मैं जाऊँगा.* (domani). *परसों* = l'altro ieri / dopodomani.
 - **Giorni**: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Ordinali**: *पहला, दूसरा, तीसरा*, poi **-वाँ**: *चौथा, पाँचवाँ*.
+- **Ordinali**: *पहला, दूसरा, तीसरा, चौथा, छठा* (irregolari), poi **-वाँ**:
+  *पाँचवाँ, सातवाँ*.
 
 ---
 

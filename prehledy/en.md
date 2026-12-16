@@ -190,7 +190,8 @@ Přízvuk zpravidla na **první části**: **FOOT**ball, **SUN**flower
 - Sporty a hry: `play golf, play chess, play football`
 - Jídla obecně: `I like coffee, I eat rice`
 - Látky obecně: `Water is important`
-- Roční doby obecně (AmE spíše bez, BrE kolísá): `in summer / in the summer`
+- Roční doby obecně (v BrE i AmE kolísá, AmE častěji se členem): `in summer / in
+  the summer`
 - Dny, měsíce: `on Monday, in January`
 - Dopravní prostředky: `by car, by bus, by train`
 - Části dne ve výrazech: `at night, at noon, at dawn`
@@ -199,7 +200,7 @@ Přízvuk zpravidla na **první části**: **FOOT**ball, **SUN**flower
   `the Netherlands`)
 
 ### Typické chyby se členy
-`I go to school` (jako student) vs. `I went to the school` (budovu navštívit)  
+`I go to school` (jako student) vs. `I went to the school` (navštívit budovu)  
 `in hospital` (BrE: jako pacient) vs. `in the hospital` (AmE a BrE pro návštěvu)  
 `go to bed` vs. `sit on the bed`  
 `go home` (žádný člen) vs. `go to the house`
@@ -302,11 +303,11 @@ nebo nespecifikovaného pohlaví:
 `that` — pro lidi i věci (v omezujících větách)  
 `whose` — přivlastňovací (lidi i věci)
 
-**Omezující vs. neohranzující věty:**
+**Omezující vs. neomezující věty:**
 - Omezující (defining) — bez čárek, `that` možné:  
   `The book that I read was great.` (Která kniha? Ta, co jsem četl.)
-- Neohranzující (non-defining) — s čárkami, `that` NELZE:  
-  `My car, which is red, is very fast.` (Jen jedna moje auto — dodáváme info
+- Neomezující (non-defining) — s čárkami, `that` NELZE:  
+  `My car, which is red, is very fast.` (Mám jen jedno auto — dodáváme info
   navíc.)
 
 **Vynechání vztažného zájmena (Contact Clause):** Jako předmět vedlejší věty lze
@@ -375,7 +376,7 @@ hear, smell, taste, seem, appear, contain, belong, own, have (= mít), include,
 involve`
 
 `I know the answer.` ✓ (ne: `I am knowing`) 
-`I'm thinking about it.` ✓ (myslet = uvažovat — process)  
+`I'm thinking about it.` ✓ (myslet = uvažovat — proces)  
 `I think it's great.` ✓ (myslet = věřit — stav)
 
 ### Present Continuous (přítomný průběhový)
@@ -547,7 +548,7 @@ Záporná: `I didn't use to like coffee.`
 
 **Would + infinitiv:** minulé opakující se děje (ne trvalé stavy)  
 `Every summer we would go to the lake.`  
-(nelze: `I would live in London.` ❌ — trvalý stav → must use `used to`)
+(nelze: `I would live in London.` ❌ — trvalý stav → je nutné použít `used to`)
 
 **Was/were going to:** záměr v minulosti, který se neuskutečnil  
 `I was going to call you, but I forgot.`
@@ -748,7 +749,7 @@ you're honest.`
 **Must have + PP:** logický závěr o minulosti  
 `She must have left already — the door is locked.`
 
-**Can't have + PP:** logické zamítnutí o minulosti  
+**Can't have + PP:** logické vyloučení možnosti v minulosti  
 `He can't have done that — he was with me.`
 
 ### Ought to
@@ -780,7 +781,7 @@ Podobné jako `should`, mírně formálnější:
 | Future Simple | They will announce the results. | The results will be announced. |
 | Future Perfect | They will have completed it. | It will have been completed. |
 | Modál | They must fix this. | This must be fixed. |
-| Infinitiv | They want to do it. | It wants to be done. |
+| Infinitiv | They want to do it. | They want it to be done. |
 
 ### Původce děje (Agent)
 Uvádí se s `by` jen tehdy, je-li důležitý nebo nový:  
@@ -950,11 +951,9 @@ Angličtina má pevný slovosled **Subject – Verb – Object**:
 `I (S) eat (V) apples (O).`  
 Na rozdíl od češtiny nelze libovolně přeházet: ❌ `Apples I eat.`
 
-### Místo příslovcí způsobu
-- Před hlavním slovesem (ale za `be`):  
-  `She quickly ran.` → `She ran quickly.` (příslovce způsobu spíše za slovesem)  
-  `He is always late.` (za `be`)  
-  `I always drink coffee.` (před plným slovesem)
+### Místo příslovcí
+- Příslovce způsobu obvykle stojí za slovesem (nebo za předmětem):
+  `She ran quickly.` / `He speaks English well.`
 - Příslovce frekvence: `always, usually, often, sometimes, rarely, never` — před
   plným slovesem, za `be`/modálním:  
   `I often go to the gym.` / `She is never late.` / `You should always check.`
@@ -1112,7 +1111,7 @@ Pozor: žádná inverze ani pomocné `do/did` v nepřímé otázce!
 **Nepřechodná (intransitive) — bez předmětu:**  
 `The engine broke down.` / `He gave up.` / `She turned up late.`
 
-**Přechodná odlučitelná (separable) — předmět může být uprostřed nebo na
+**Přechodná oddělitelná (separable) — předmět může být uprostřed nebo na
 konci:**  
 `Turn off the TV.` / `Turn the TV off.`  
 Pokud je předmět zájmeno — **musí** být uprostřed:  
@@ -1141,7 +1140,7 @@ Pokud je předmět zájmeno — **musí** být uprostřed:
 `call off` — zrušit  
 `call back` — zavolat zpátky  
 `call for` — vyžadovat; přijet pro (někoho)  
-`call on` — navštívit; požádat o slovo
+`call on` — navštívit; vyzvat (někoho) k řeči / k odpovědi
 
 **carry**
 `carry on` — pokračovat  
@@ -1171,7 +1170,7 @@ Pokud je předmět zájmeno — **musí** být uprostřed:
 `get up` — vstát  
 `get on (with)` — vycházet dobře; pokračovat  
 `get over` — překonat (nemoc, smutek)  
-`get away with` — vyjít s (nepotrestem)  
+`get away with` — vyváznout bez trestu; projít (komu co)  
 `get through` — projít; spojit se (telefonicky)  
 `get across` — sdělit, přenést (myšlenku)  
 `get along (with)` — vycházet si  
@@ -1223,7 +1222,7 @@ Pokud je předmět zájmeno — **musí** být uprostřed:
 
 **make**
 `make up` — vymyslet; smířit se; nalíčit se  
-`make out` — vidět/rozlišit; přesvědčovat; vyplnit (šek)  
+`make out` — vidět/rozlišit; tvrdit, předstírat; vyplnit (šek)  
 `make up for` — kompenzovat  
 `make do (with)` — vystačit si s  
 `make off with` — utéct s (ukradeným)
@@ -1233,13 +1232,13 @@ Pokud je předmět zájmeno — **musí** být uprostřed:
 `pick out` — vybrat  
 `pick on` — šikanovat; vybrat si (někoho)
 
-**put**
-`put off` — odkládat; odradit  
+**put** `put off` — odkládat; odradit  
 `put up with` — snášet, tolerovat  
 `put on` — obléknout si; přibrat; zapnout  
 `put out` — uhasit; vydávat  
 `put forward` — navrhnout  
-`put through` — propojit (telefonát); provést (těžkostí)  
+`put through` — propojit (telefonát); vystavit (těžkostem), nechat projít
+(těžkostmi)  
 `put down` — položit; ponížit; utratit (zvíře)
 
 **run**
@@ -1269,7 +1268,7 @@ Pokud je předmět zájmeno — **musí** být uprostřed:
 `turn up` — přijít; nalézt; zvýšit  
 `turn down` — odmítnout; snížit  
 `turn on/off` — zapnout/vypnout  
-`turn out` — ukázat se (výsledek); vylézt (lidi)  
+`turn out` — ukázat se (výsledek); dostavit se, přijít (lidi)  
 `turn into` — proměnit se v  
 `turn around` — otočit se; obrátit (situaci)
 
@@ -1335,7 +1334,7 @@ seventeen, 18 eighteen, 19 nineteen`
 
 ## 20. British vs. American English — gramatika
 
-### Slovní zásoby a pravopis
+### Slovní zásoba a pravopis
 | British | American | Česky |
 |---------|----------|-------|
 | colour, favour | color, favor | barva, přízeň |
@@ -1432,7 +1431,7 @@ infinitiv!)
 `Aren't you coming?` → `Yes, I am.` (ano, přicházím) / `No, I'm not.`  
 (Česky bychom odpověděli „Ne, přicházím" — v angličtině je to naopak!)
 
-### Zbytečné předměty nebo záměny
+### Zbytečné předložky nebo záměny vazeb
 `We discussed about it.` ❌ → `We discussed it.` ✓  
 `I entered into the room.` ❌ → `I entered the room.` ✓  
 `She explained me the problem.` ❌ → `She explained the problem to me.` ✓  
@@ -1457,5 +1456,5 @@ Na rozdíl od češtiny musí anglická věta mít podmět (kromě rozkazovacíc
 
 *Dokument pokrývá gramatiku úrovně A2 až C1. Klíčová oblast pro česky mluvící
 studenty je správné použití časů (zvláště Present Perfect vs. Past Simple),
-členů, a záměna gerundium/infinitiv. Doporučuji každou kapitolu procvičit na
+členů a záměna gerundia a infinitivu. Doporučuji každou kapitolu procvičit na
 vlastních příkladových větách z reálného kontextu.*

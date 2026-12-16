@@ -183,8 +183,9 @@ they're; isn't, aren't, wasn't, weren't.*
   - मुझे भूख लगी है → *I **am** hungry.* (✗ *I have hunger.*)
   - मेरी उम्र 25 साल है → *I **am** 25 years old.* (✗ *I have 25 years.*)
   - मुझे ठंड लग रही है → *I **am** cold.*
-- अधिकार के लिए **have / has**: मेरे पास एक कार है → *I **have** a car.* He /
-  she / it के साथ **has**: *She has two brothers.* (उसके दो भाई हैं।)
+- स्वामित्व (किसी चीज़ के पास होने) के लिए **have / has**: मेरे पास एक कार है →
+  *I **have** a car.* He / she / it के साथ **has**: *She has two brothers.*
+  (उसके दो भाई हैं।)
 
 #### "There is / there are"
 *There is a book on the table.* (मेज़ पर एक किताब है।)
@@ -281,8 +282,8 @@ they're; isn't, aren't, wasn't, weren't.*
 ## 10. प्रश्न और नकारात्मक वाक्य
 
 #### हाँ / नहीं वाले प्रश्न
-हिन्दी: शुरू में **क्या**, या सिर्फ़ ऊँची आवाज़ (तुम चाय पियोगे?)।
-अंग्रेज़ी: सहायक क्रिया **पहले** आती है।
+हिन्दी: शुरू में **क्या**, या सिर्फ़ आवाज़ का उतार-चढ़ाव, यानी अंत में उठती
+आवाज़ (तुम चाय पियोगे?)। अंग्रेज़ी: सहायक क्रिया **पहले** आती है।
 - *Are you ready?* (*be* के साथ "do" नहीं)
 - ***Do** you speak English?* / ***Does** she live here?* / ***Did** he come?*
 - **do / does / did** के बाद मुख्य क्रिया **मूल रूप** में रहती है:
@@ -426,7 +427,8 @@ school, speak, star.*
 #### बलाघात (Stress)
 अंग्रेज़ी में हर शब्द का **एक अक्षर** ज़्यादा ज़ोर और लंबाई से बोला जाता है,
 बाकी कमज़ोर रहते हैं (schwa /ə/)। बलाघात से अर्थ बदलता है: *PREsent* (उपहार) –
-*preSENT* (देना), *REcord* – *reCORD*, *PHOtograph* – *phoTOgraphy*।
+*preSENT* (देना), *REcord* – *reCORD*, *PHOtograph* – *phoTOgraphy* (अलग-अलग
+शब्दों में बलाघात की जगह बदलती है)।
 
 #### मौन अक्षर
 *knife, know, write, wrong, listen, hour, honest, island, doubt, climb,

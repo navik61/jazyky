@@ -32,7 +32,7 @@
 | -a | feminine | -e (casa → case) |
 | -e | either | -i (notte → notti) |
 
-- Exceptions: *la mano, il problema, il giorno, la foto*.
+- Exceptions: *la mano, il problema, la radio, la foto*.
 - Words with a final accent or a consonant do not change: *le città, i film*.
 - Irregular: *l'uomo → gli uomini, l'uovo → le uova*.
 
@@ -170,6 +170,6 @@
 - ✗ *Sono venti anni* (age) → *Ho venti anni*.
 - *I like you* = ***Mi piaci***.
 - *camera* = room; *libreria* = bookshop; *parenti* = relatives.
-- ✗ *Io sono uno studente* is fine, but usually just *Sono studente*.
+- *Io sono uno studente* is fine, but usually just *Sono studente*.
 - Do not forget the article: ***Il** caffè è caldo.*
 - *to visit a person* = *andare a trovare*.

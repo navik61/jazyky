@@ -243,7 +243,7 @@ modal** (*war, hatte, konnte*) ही अक्सर।
 
 | पूर्वसर्ग | अर्थ | कारक |
 |-----------|------|------|
-| in | में | Dativ (कहाँ) / Akkusativ (कहाँ तक) |
+| in | में | Dativ (कहाँ) / Akkusativ (कहाँ / किधर को) |
 | auf | पर | वही |
 | an | पर, पास | वही |
 | mit | के साथ | **Dativ** |
@@ -251,8 +251,8 @@ modal** (*war, hatte, konnte*) ही अक्सर।
 | für | के लिए | **Akkusativ** |
 | zu | को, तक | **Dativ** |
 
-- **कहाँ? = Dativ**: *Ich bin **in der** Schule.* **कहाँ तक? = Akkusativ**: *Ich
-  gehe **in die** Schule.*
+- **कहाँ? = Dativ**: *Ich bin **in der** Schule.* **कहाँ को / किधर? (wohin) =
+  Akkusativ**: *Ich gehe **in die** Schule.*
 - **शहर / देश**: *Ich fahre **nach** Indien / **nach** Delhi.*
 
 ---

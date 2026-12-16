@@ -18,7 +18,7 @@ determina la pronuncia delle vocali.
 | Д д | d | *дом* (casa) |
 | Е е | «ie» | *есть* |
 | Ё ё | «io» | *её* |
-| Ж ж | «j» francese di «jour» (come *s* di «rosa» con la lingua di *sc*) | *жена* (donna) |
+| Ж ж | «j» francese di «jour» (come *s* di «rosa» con la lingua di *sc*) | *жена* (moglie) |
 | З з | z sonora (come *s* di «rosa») | *зима* (inverno) |
 | И и | i | *и* (e) |
 | Й й | «i» breve (semiconsonante) | *мой* (mio) |
@@ -283,8 +283,8 @@ Tema + **-л**; concorda in **genere e numero**, **non in persona**:
   c'è): *Нет времени.*
 - **Doppia negazione** corretta (come in italiano): *Я никогда ничего не знаю.*
 - **Genitivo dopo la negazione**: *У меня нет книги.* (✗ *книга*).
-- **Domande**: **intonazione** (*Ты читаешь?*) o **ли**: *Читаешь ли ты?* — non
-  cambia l'ordine.
+- **Domande**: **intonazione** (*Ты читаешь?*) o **ли**: *Читаешь ли ты?* — la
+  parola interrogata va all'inizio, seguita da **ли**.
 - **Parole interrogative**: *кто, что, где, куда, откуда, когда, почему, как,
   сколько, какой, чей*.
 

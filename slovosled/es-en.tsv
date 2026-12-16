@@ -42,7 +42,7 @@ g040	Negation – no … nunca	He never drinks wine.	No bebe nunca vino.	Not (he
 g041	Negation – no … nadie	I don't know anyone here.	No conozco a nadie aquí.	Not (I)-know to nobody here.
 g042	Negation – nadie before the verb	Nobody knows.	Nadie sabe.	Nobody knows.
 g043	Personal a	I see Maria and I see the house.	Veo a María y veo la casa.	(I)-see to Maria and (I)-see the house.
-g044	Personal a – no object person	I'm looking for my friend and I'm looking for a job.	Busco a mi amigo y busco un trabajo.	(I)-look-for to my friend and (I)-look-for a job.
+g044	Personal a – not with things	I'm looking for my friend and I'm looking for a job.	Busco a mi amigo y busco un trabajo.	(I)-look-for to my friend and (I)-look-for a job.
 g045	Question – intonation	You live in Madrid?	¿Vives en Madrid?	¿(You)-live in Madrid?
 g046	Question – no do-support	Do you speak English?	¿Hablas inglés?	¿(You)-speak English?
 g047	Question – question word	Why are you laughing?	¿Por qué te ríes?	¿For what yourself (you)-laugh?
@@ -86,7 +86,7 @@ g084	Object pronouns – le, les	I'm giving her a gift.	Le doy un regalo.	To-her
 g085	Object pronouns – redundant le	I'm telling Maria the truth.	Le digo la verdad a María.	To-her (I)-tell the truth to Maria.
 g086	Object pronouns – le → se	I'm giving it to him.	Se lo doy.	To-him it (I)-give.
 g087	Object pronouns – after the infinitive	I want to see it.	Quiero verlo.	(I)-want see-it.
-g088	Prepositions – por × para (purpose)	This gift is for you.	Este regalo es para ti.	This gift is.ser for you.
+g088	Prepositions – por × para (recipient)	This gift is for you.	Este regalo es para ti.	This gift is.ser for you.
 g089	Prepositions – por (reason)	I'm late because of the traffic.	Llego tarde por el tráfico.	(I)-arrive late for the traffic.
 g090	Prepositions – por × para (deadline)	I need it for Monday.	Lo necesito para el lunes.	It (I)-need for the Monday.
 g091	Prepositions – por (through, duration)	We walk through the park for an hour.	Caminamos por el parque por una hora.	(We)-walk through the park for an.f hour.

@@ -9,7 +9,7 @@ g007	Present Simple – otázka (does)	Kdy začíná film?	When does the film st
 g008	Present Continuous – děje se právě teď	Právě vařím večeři.	I am cooking dinner right now.	Já jsem vařící večeře právě teď.
 g009	Present Continuous – dočasný stav	Tento týden bydlím u kamaráda.	I am staying with a friend this week.	Já jsem bydlící s [a] kamarád tento týden.
 g010	Present Continuous – budoucí plán	Zítra se vidím s Petrem.	I am meeting Peter tomorrow.	Já jsem scházející Petr zítra.
-g011	Present Continuous – otázka	Na co se díváš?	What are you looking at?	Co jsou ty dívající se na?
+g011	Present Continuous – otázka	Na co se díváš?	What are you looking at?	Co jsi ty dívající se na?
 g012	Past Simple – pravidelné sloveso	Včera jsme hráli fotbal.	We played football yesterday.	My hrál fotbal včera.
 g013	Past Simple – nepravidelné sloveso	Minulý týden jsem koupil nové auto.	I bought a new car last week.	Já koupil [a] nový auto minulý týden.
 g014	Past Simple – zápor (did not)	Včera jsem ho neviděl.	I did not see him yesterday.	Já [did] ne vidět on včera.
@@ -20,7 +20,7 @@ g018	Present Perfect – zkušenost	Už jsem byl v Londýně.	I have been to Lon
 g019	Present Perfect – výsledek	Ztratil jsem klíče.	I have lost my keys.	Já mám ztratil můj klíče.
 g020	Present Perfect – for	Bydlím tady pět let.	I have lived here for five years.	Já mám žil tady po pět rok.
 g021	Present Perfect – since	Znám ji od roku 2015.	I have known her since 2015.	Já mám znal ona od rok 2015.
-g022	Present Perfect – just	Právě jsme přijeli.	We have just arrived.	My mám právě přijel.
+g022	Present Perfect – just	Právě jsme přijeli.	We have just arrived.	My máme právě přijeli.
 g023	Present Perfect – yet	Ještě jsem neobědval.	I have not had lunch yet.	Já mám ne měl oběd ještě.
 g024	Present Perfect Continuous – déšť	Celé ráno prší.	It has been raining all morning.	To mít byl pršící celý ráno.
 g025	Present Perfect Continuous – učení	Učím se anglicky už dva roky.	I have been learning English for two years.	Já mám byl učící se angličtina po dva rok.
@@ -67,20 +67,20 @@ g065	wish – přání (přítomnost)	Kéž bych měl víc času.	I wish I had m
 g066	wish – lítost (minulost)	Kéž bych byl zavolal.	I wish I had called.	Já přát já měl zavolal.
 g067	unless – ledaže	Pokud nezačneš hned, nestihneš to.	Unless you start now, you will not make it.	Ledaže ty začít teď, ty budeš ne stihnout to.
 g068	Reported speech – oznámení	Řekl, že je unavený.	He said that he was tired.	On řekl že on byl unavený.
-g069	Reported speech – otázka	Zeptala se, kde bydlím.	She asked where I lived.	Ona zeptal se kde já žil.
+g069	Reported speech – otázka	Zeptala se, kde bydlím.	She asked where I lived.	Ona zeptala se kde já žil.
 g070	Reported speech – příkaz	Řekla mi, abych počkal.	She told me to wait.	Ona řekla já k čekat.
 g071	Otázka na podmět (bez do)	Kdo ti to řekl?	Who told you that?	Kdo říct ty to?
 g072	Otázka na předmět (did)	Koho jsi včera viděl?	Who did you see yesterday?	Koho [did] ty vidět včera?
-g073	Question tag – dovětek	Je to těžké, že?	It is difficult, isn't it?	To je těžký, ne-je to?
+g073	Question tag – dovětek	Je to těžké, že?	It is difficult, isn't it?	To je těžké, ne-je to?
 g074	Nepřímá otázka	Víš, kde je nádraží?	Do you know where the station is?	Dělat ty vědět kde [the] nádraží je?
 g075	Never – Present Perfect	Nikdy jsem tam nebyl.	I have never been there.	Já mám nikdy byl tam.
 g076	Imperative – rozkaz, výzva	Zavři prosím dveře.	Please close the door.	Prosím zavřít [the] dveře.
 g077	Imperative – zápor	Nedotýkej se toho!	Do not touch that!	Dělat ne dotýkat se toho!
-g078	Let's – návrh	Pojďme do kina.	Let us go to the cinema.	Nech nás jít do [the] kino.
+g078	Let's – návrh	Pojďme do kina.	Let's go to the cinema.	Nech nás jít do [the] kino.
 g079	Gerund po slovese	Rád vařím.	I enjoy cooking.	Já užívat vaření.
 g080	Infinitiv po slovese	Chci se naučit plavat.	I want to learn to swim.	Já chtít k naučit se k plavat.
 g081	Infinitiv účelu	Šel jsem do obchodu koupit chleba.	I went to the shop to buy bread.	Já šel do [the] obchod k koupit chleba.
-g082	Gerund po předložce	Odešel, aniž by něco řekl.	He left without saying anything.	On odešel bez říkající cokoli.
+g082	Gerund po předložce	Odešel, aniž by něco řekl.	He left without saying anything.	On odešel bez říkání cokoli.
 g083	Comparative – krátká přídavná jména	Tenhle kufr je těžší než ten.	This suitcase is heavier than that one.	Tento kufr je těžší než ten jeden.
 g084	Comparative – dlouhá přídavná jména	Ten film je zajímavější než kniha.	The film is more interesting than the book.	[The] film je více zajímavý než [the] kniha.
 g085	Superlative – třetí stupeň	To je nejlepší restaurace ve městě.	It is the best restaurant in town.	To je [the] nejlepší restaurace v město.
@@ -94,7 +94,7 @@ g092	There is / there are – existence, výskyt	V pokoji jsou dvě židle.	Ther
 g093	some / any – nějaký, žádný	Nemáme žádné mléko.	We do not have any milk.	My dělat ne mít jakýkoli mléko.
 g094	many / much – otázka na počet	Kolik lidí tam bylo?	How many people were there?	Jak mnoho lidé byl tam?
 g095	Kauzativ – have + příčestí	Nechal jsem si ostříhat vlasy.	I had my hair cut.	Já měl můj vlasy ostříhaný.
-g096	be used to + gerund – být zvyklý	Jsem zvyklý vstávat brzy.	I am used to getting up early.	Já jsem zvyklý k vstávající brzy.
+g096	be used to + gerund – být zvyklý	Jsem zvyklý vstávat brzy.	I am used to getting up early.	Já jsem zvyklý k vstávání brzy.
 g097	Frázové sloveso (phrasal verb)	Vypni prosím světlo.	Please turn off the light.	Prosím otočit vypnuto [the] světlo.
 g098	Předložky času – on / at / in	Schůzka je v pondělí v devět ráno.	The meeting is on Monday at nine in the morning.	[The] schůzka je na pondělí v devět v [the] ráno.
 g099	Příslovce četnosti (always, often…)	Obvykle chodím spát v jedenáct.	I usually go to bed at eleven.	Já obvykle jít do postel v jedenáct.
@@ -104,6 +104,6 @@ p02	Člen – neurčitý × určitý	Koupil jsem auto. To auto je červené.	I b
 p03	Nepočitatelná podstatná jména	Potřebuju radu a nové informace.	I need some advice and new information.	Já potřebovat nějakou radu.sg a nové informace.sg.
 p04	Jednoduchý zápor	Nikdy nikomu nic neříká.	He never tells anyone anything.	On nikdy říkat-s komukoli cokoli.
 p05	Budoucnost po when a if	Až přijdeš domů, zavolej mi.	When you get home, call me.	Když ty přijít.pres domů, zavolej mi.
-p06	Make × do	Udělal jsem chybu a pak jsem udělal úkol.	I made a mistake and then I did my homework.	Já vyrobil jeden chyba a potom já udělal můj úkol.
+p06	Make × do	Udělal jsem chybu a pak jsem udělal úkol.	I made a mistake and then I did my homework.	Já vyrobil nějakou chybu a potom já udělal můj úkol.
 p07	Since × for	Bydlím tu od ledna, už tři měsíce.	I have lived here since January, for three months now.	Já mám bydlel tady od ledna, po tři měsíce teď.
 p08	Zájmeno pro věci	Kde je ta kniha? Je na stole.	Where is the book? It is on the table.	Kde je ta kniha? Ono je na tom stole.

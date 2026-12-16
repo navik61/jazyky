@@ -15,8 +15,8 @@ chyba.jazyk	Unknown language: %s (options: %s)
 chyba.stejny	The target language is your own language (%s). Choose another one or change yours with --z.
 chyba.prazdny	There are no words in the dictionary for %s → %s yet.
 chyba.zadna_neznama	You have no saved unknown words yet (%s).
-chyba.pocet	--count must be a positive whole number (given: '%s')
-chyba.pauza	--pause must be a number of seconds (given: '%s')
+chyba.pocet	--pocet must be a positive whole number (given: '%s')
+chyba.pauza	--pauza must be a number of seconds (given: '%s')
 preruseno	Interrupted.
 okno.bezi	Running in the translucent window ([q] in the window = quit).
 vyber.jazyk	What do you want to learn?

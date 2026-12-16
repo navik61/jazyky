@@ -27,7 +27,7 @@ be), *dal* (he gave) × *dál* (further).
 | ch | *ch* in Scottish "loch" | chleba (bread) |
 | h | breathy *h* | hora (mountain) |
 | j | *y* in "yes" | jak (how) |
-| ď ť ň | soft d, t, n (as in "Canyon") | ťuk, oko |
+| ď ť ň | soft d, t, n (as in "Canyon") | ďábel, ťuk, kůň |
 
 - **r** is always rolled. **l** is clear, never "dark".
 - Words may have **no vowel**: *prst* (finger), *krk* (neck), *vlk* (wolf).
@@ -377,7 +377,7 @@ school.)
 - **Short forms** (*se, si, mi, ti, ho, je, jsem, jsi, by*) go in the **second
   position**: *Dnes jsem se ho zeptal.* (Today I asked him.)
 - **Yes/no questions:** same word order, with rising intonation: *Mluvíš
-  česky?* Optional *Je to pravda?* / spoken *Že jo?* (right?) at the end.
+  česky?* Optional *…, ne?* / spoken *…, že jo?* (right?) at the end.
 - **Question words:** *kdo, co, kde, kdy, jak, proč, kolik, který, jaký,
   čí, kam, odkud.*
   - *kde* = where (location), **kam** = where to (direction), **odkud** =
@@ -393,7 +393,7 @@ Each clause is separated with a **comma** (Czech uses it strictly).
 | Conjunction | Meaning | Example |
 |-------------|---------|---------|
 | že | that | Vím, **že** je doma. |
-| aby | so that, to | Učím se, **aby** mluvil dobře. |
+| aby | so that, to | Učím se, **abych** mluvil dobře. |
 | protože | because | Zůstal jsem doma, **protože** pršelo. |
 | když | when, if | **Když** prší, zůstávám doma. |
 | jestli / zda | if, whether | Nevím, **jestli** přijde. |
@@ -425,6 +425,6 @@ Each clause is separated with a **comma** (Czech uses it strictly).
    (I am allowed or able to now).
 10. **Forgetting the comma** before *že, který, protože, aby*.
 11. **Thinking *vy* is plural only** – *vy* is also the polite singular.
-12. **Soft vs hard endings** – *s kamarádem* (hard) but *s přítelem* (soft).
-13. **Aspect** – *Včera jsem četl.* (was reading) × *Včera jsem přečetl.* (read
-    to the end).
+12. **Soft vs hard endings** – *s kamarádkou* (hard) but *s kolegyní* (soft).
+13. **Aspect** – *Včera jsem četl.* (was reading) × *Včera jsem to přečetl.*
+    (read to the end).

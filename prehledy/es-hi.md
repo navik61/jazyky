@@ -167,7 +167,8 @@ El hindi no tiene casos como el latín. En lugar de preposiciones usa
 | हम / ये / वे | हैं | थे | थीं |
 
 - **Un solo verbo** (*होना*) para *ser* y *estar*: *मैं छात्र हूँ.* (Soy
-  estudiante.) *वह घर पर है.* (Está en casa.) Se usa siempre en presente.
+  estudiante.) *वह घर पर है.* (Está en casa.) En presente no se omite (a
+  diferencia de otras lenguas).
 - **«Tener» no existe**: **मेरे पास** (junto a mí) + *है*: *मेरे पास एक कार है.*
   (Tengo un coche.) Familia: *मेरा एक भाई है.* (Tengo un hermano.)
 - **Sensaciones y estados** se dicen con **«a mí»** (como esp. *me duele*):
@@ -282,8 +283,8 @@ Raíz + **-ूँ / -े / -ो / -ें**: *मैं जाऊँ?* (¿Voy?) 
   (cuándo), *कैसे* (cómo), *क्यों* (por qué), *कितना / कितने* (cuánto /
   cuántos), *कौन-सा* (cuál).
 - **Negación**: **नहीं** antes del verbo: *मैं नहीं जाता.*; **मत** en
-  imperativo; **न** en escritura formal. En presente *है* suele omitirse: *वह घर
-  पर नहीं है.*
+  imperativo; **न** en escritura formal. En el presente habitual negativo el
+  auxiliar suele omitirse: *मैं नहीं जाता.* (pero: *वह घर पर नहीं है.*)
 - **Doble negación** correcta (como en español): *मैं किसी को नहीं जानता.* (No
   conozco a nadie.)
 
@@ -315,7 +316,8 @@ irregulares** (*ग्यारह, बारह, … बीस, इक्की
 - **कल = ayer y mañana**; el tiempo del verbo decide: *कल मैं गया था.* (ayer) ×
   *कल मैं जाऊँगा.* (mañana). *परसों* = anteayer / pasado mañana.
 - **Días**: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Ordinales**: *पहला, दूसरा, तीसरा*, luego **-वाँ**: *चौथा, पाँचवाँ*.
+- **Ordinales**: *पहला, दूसरा, तीसरा, चौथा* (y *छठा*), luego **-वाँ**: *पाँचवाँ,
+  सातवाँ*.
 
 ---
 

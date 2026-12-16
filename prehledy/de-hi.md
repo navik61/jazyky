@@ -279,10 +279,11 @@ kommen.) *अगर वह आए तो…* (Wenn er kommt, …)
   *कौन* (wer), *क्या* (was), *कहाँ* (wo, wohin), *कब* (wann), *कैसे* (wie),
   *क्यों* (warum), *कितना / कितने* (wie viel / viele), *कौन-सा* (welcher).
 - **Verneinung**: **नहीं** vor dem Verb: *मैं नहीं जाता.*; **मत** beim
-  Imperativ; **न** in der Schriftsprache. Im Präsens fällt *है* oft weg: *वह घर
-  पर नहीं है.*
-- **Doppelte Verneinung** ist korrekt: *मैं किसी को नहीं जानता.* (Ich kenne
-  niemanden.)
+  Imperativ; **न** in der Schriftsprache. Im Präsens fällt das Hilfsverb (*है,
+  हूँ …*) beim Habitualis oft weg: *मैं नहीं जाता.*, *वह नहीं जाता.* (Bei „sein“
+  bleibt es: *वह घर पर नहीं है.*)
+- **Kein eigenes Wort für „niemand“**: unbestimmtes Pronomen + **नहीं**: *मैं
+  किसी को नहीं जानता.* (Ich kenne niemanden, wörtl. „ich kenne jemanden nicht“.)
 
 ---
 
@@ -313,7 +314,8 @@ werden. 100 = *सौ*, 1 000 = *हज़ार*, 100 000 = *लाख*, 10 000
   था.* (gestern) × *कल मैं जाऊँगा.* (morgen). *परसों* = vorgestern /
   übermorgen.
 - **Tage**: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Ordnungszahlen**: *पहला, दूसरा, तीसरा*, dann **-वाँ**: *चौथा, पाँचवाँ*.
+- **Ordnungszahlen**: *पहला, दूसरा, तीसरा, चौथा*, dann **-वाँ**: *पाँचवाँ,
+  सातवाँ* (aber *छठा*).
 
 ---
 

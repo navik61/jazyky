@@ -284,8 +284,8 @@ grande*).
 - **Subordinata: verbo coniugato in fondo**: *Ich weiß, dass er **kommt**.*
 - **Cornice verbale (Satzklammer)**: *Ich **habe** gestern einen Film
   **gesehen**.*, *Ich **stehe** um 7 Uhr **auf**.*
-- **Ordine dei complementi**: tempo – modo – luogo (*TeKaMoLo*): *Ich fahre
-  morgen mit dem Zug nach Berlin.*
+- **Ordine dei complementi**: tempo – causa – modo – luogo (*TeKaMoLo*): *Ich
+  fahre morgen mit dem Zug nach Berlin.*
 - **Pronomi**: *Ich gebe es ihm* (accusativo prima del dativo); due nomi: *Ich
   gebe dem Mann das Buch.* (dativo prima dell'accusativo).
 - **Negazione**: **nicht** (verbo, aggettivo); **kein** (nome indeterminato).

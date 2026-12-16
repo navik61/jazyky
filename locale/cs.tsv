@@ -84,7 +84,7 @@ pomoc.bez_sumu	Bez tichého šumu na pozadí (drží BT reproduktor vzhůru)
 pomoc.intro	Před procvičováním %s s úvodní obrázek s hudbou, pak %s s pauza
 pomoc.sl	Slovosled: věty se slovosledem – tvůj jazyk, cílový jazyk, doslovný překlad (pro všech sedm mateřštin)
 sl.nazev	Slovosled
-sl.neni	Slovosled zatím není pro tvůj jazyk (%s) k dispozici – jen pro mateřštinu čeština, angličtina, němčina, francouzština, italština, španělština a ruština.
+sl.neni	Slovosled zatím není pro tvůj jazyk (%s) k dispozici – jen pro češtinu, angličtinu, němčinu, francouzštinu, italštinu, španělštinu a ruštinu.
 pomoc.gr	Gramatika: přehled gramatiky cílového jazyka po kapitolách (mateřština čeština nebo hindština)
 gr.nazev	Gramatika
 gr.neni	Přehledy gramatiky pro tento mateřský jazyk zatím nejsou (%s).

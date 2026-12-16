@@ -78,7 +78,7 @@ píší **za** podstatné jméno. To před nimi je v **šikmém tvaru** (kap. 2)
 | Postpozice | Význam | Příklad |
 |------------|--------|---------|
 | **ने** | podmět v minulých časech (viz kap. 8) | राम ने खाया |
-| **को** | 4. pád (komu, koho, **přímý předmět osob**) | राम को |
+| **को** | 3./4. pád (komu, koho, **přímý předmět osob**) | राम को |
 | **से** | z, od, s (čím), než | घर से, चाकू से |
 | **में** | v, do | घर में (v domě) |
 | **पर** | na, u, při | मेज़ पर (na stole) |
@@ -89,7 +89,7 @@ píší **za** podstatné jméno. To před nimi je v **šikmém tvaru** (kap. 2)
 | **के बाद / से पहले** | po / před | खाने के बाद |
 
 - **का / की / के** se řídí **vlastněnou** věcí, ne vlastníkem: *राम का भाई*
-  (m.), *राम की बहन* (f.), *राम के बच्चे* (m. pl.). Jako *mój/moja*:
+  (m.), *राम की बहन* (f.), *राम के बच्चे* (m. pl.). Jako *můj/moje*:
   *मेरा, मेरी, मेरे*.
 - Přímý předmět: **को** jen u **osob** a určených věcí: *मैं राम को देखता हूँ.*;
   neurčitá věc bez **को**: *मैं चाय पीता हूँ.*
@@ -229,7 +229,7 @@ Kmen + **-ऊँगा / -एगा / -ोगे / -ेंगे** (*ā → ī* 
 
 #### Rozkaz (podle úcty)
 - **तू**: kmen (*कर*); **तुम**: kmen + **-ो** (*करो*); **आप**: kmen + **-इए**
-  (*कीजिए*, *बैठिए*). Nepravidelné: *करना → कीजिए*, *देना → दीजिए*, *लेना →
+  (*बैठिए*, *बोलिए*). Nepravidelné: *करना → कीजिए*, *देना → दीजिए*, *लेना →
   लीजिए*, *पीना → पीजिए*.
 - **Zápor**: **मत** + sloveso: *मत जाओ!* (Nechoď!)
 
@@ -259,8 +259,10 @@ Kmen + **-ूँ / -े / -ो / -ें**: *मैं जाऊँ?* (Mám jít
   (co), *कहाँ* (kde, kam), *कब* (kdy), *कैसे* (jak), *क्यों* (proč), *कितना /
   कितने* (kolik), *कौन-सा* (který).
 - **Zápor**: **नहीं** před slovesem: *मैं नहीं जाता.*; **मत** u rozkazů; **न** v
-  knižní řeči. V přítomném čase se *है* často vynechá: *वह घर पर नहीं है.*
-- **Dvojitý zápor** jako v češtině: *मैं किसी को नहीं जानता.* (Nikoho neznám.)
+  knižní řeči. V záporném obvyklém přítomném čase se pomocné sloveso často
+  vynechá: *वह घर नहीं जाता.*
+- **Jen jeden zápor** (na rozdíl od češtiny): *मैं किसी को नहीं जानता.* (doslova
+  „Někoho neznám“ = Nikoho neznám.)
 
 ---
 
@@ -290,7 +292,8 @@ nepravidelná** (*ग्यारह, बारह, … बीस, इक्क�
 - **कल = včera i zítra**, význam je z času slovesa: *कल मैं गया था.* (včera) ×
   *कल मैं जाऊँगा.* (zítra). *परसों* = předevčírem / pozítří.
 - **Dny**: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Pořadí**: *पहला, दूसरा, तीसरा*, dále **-वाँ**: *चौथा, पाँचवाँ*.
+- **Pořadí**: *पहला, दूसरा, तीसरा*, *चौथा*, dále **-वाँ**: *पाँचवाँ* (výjimka
+  *छठा*).
 
 ---
 
@@ -312,4 +315,5 @@ nepravidelná** (*ग्यारह, बारह, … बीस, इक्क�
 11. **Šikmý pád** – ✗ *लड़का को* ✓ *लड़के को*; ✗ *बच्चा में* ✓ *बच्चे में*.
 12. **Neexistence „mít“** – ✗ *मैं एक कार हूँ* ✓ *मेरे पास एक कार है*.
 13. **Přejatá slova** – *स्कूल, स्टेशन, डॉक्टर* se čtou podle angličtiny; české
-    *ch* a *ř* v hindštině nejsou (*ख* je *kh*, ne *ch*).
+    *ř* v hindštině není; *ख* je přídechové *kh*, ne *ch* (hlásce *ch* odpovídá
+    jen *ख़* v přejatých slovech, např. *ख़बर*).

@@ -176,7 +176,7 @@ T.it = {
   "pocet": "Numero di parole",
   "pauza": "Pausa (s)",
   "zvuk": "Audio",
-  "zap": "attivo",
+  "zap": "attivato",
   "vyp": "disattivato",
   "ukaz": "Mostra la traduzione",
   "znam": "La so",

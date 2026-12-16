@@ -77,7 +77,7 @@ declare -A TTS_MODELY=(
 # Jazyky s hlasem edge-tts (přirozenější než Piper, potřebuje internet); bez něj Piper / espeak-ng
 declare -A TTS_EDGE=([cs]="cs-CZ-AntoninNeural" [hi]="hi-IN-SwaraNeural")
 
-# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru hi), fraze/<sada>-<cíl>.tsv (paralelní věty)
+# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru hi), fraze/<sada>-en.tsv (paralelní věty pro všechny dvojice)
 readonly ADRESAR_SLOVNIKU="$CESTA_SLOVNIKU/slovnik"
 readonly ADRESAR_FRAZI="$CESTA_SLOVNIKU/fraze"
 readonly ADRESAR_NEZNAMYCH="$CESTA_SLOVNIKU/neznama"
@@ -238,7 +238,8 @@ _sloupce() {
 }
 
 _soubor_frazi() {
-    printf '%s/%s-%s.tsv' "$ADRESAR_FRAZI" "$(_sada "$1")" "$(_kod "$1")"
+    # anglická sada slouží všem dvojicím: každý řádek má větu ve všech jazycích
+    printf '%s/%s-en.tsv' "$ADRESAR_FRAZI" "$(_sada "$1")"
 }
 
 # Načte věty cíle do FRAZE / FRAZE_PREKLAD (klíč = řádek slovníku; nejdřív _nacti_slovnik).

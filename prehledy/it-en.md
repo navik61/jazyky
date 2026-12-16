@@ -285,8 +285,10 @@ ausiliari e forme progressive:
   **preposizione** si usa sempre **-ing**: *before leaving, after eating*. E
   *look forward **to** seeing you* — *to* è una preposizione.
 - **Scopo:** *to* + infinito: *I went there **to** buy bread.* (*per comprare*)
-- **remember / stop / try**: *to* + infinito (futuro) × **-ing** (passato): *I
-  remembered to lock the door.* × *I remember locking it.*
+- **remember / forget**: *to* + infinito (azione da fare) × **-ing** (azione già
+  fatta); **stop to do** = fermarsi per fare × **stop doing** = smettere di
+  fare; **try to do** = cercare di fare × **try doing** = provare a fare (come
+  esperimento): *I remembered to lock the door.* × *I remember locking it.*
 
 ---
 
@@ -383,5 +385,5 @@ L'italiano ha spesso una preposizione **diversa**, o nessuna: *ascoltare* =
 11. **Ordine del complemento** – ✗ *I him see* ✓ *I see him.*
 12. **Pronuncia di *h*, *th*, *r*, vocali finali** – esercitatevi con *hat ×
     at*, *think × sink*, *right × light*; non pronunciate la **-e** finale.
-13. **Accento** – non sempre sulla penultima: *PHOtograph*, *PHOtographer*,
+13. **Accento** – non sempre sulla penultima: *PHOtograph*, *phoTOgrapher*,
     *photoGRAphic*.

@@ -6,7 +6,7 @@
 
 Il ceco si scrive quasi come si pronuncia. Ogni lettera si pronuncia, e
 **l'accento cade sempre sulla prima sillaba** (anche nelle preposizioni: *v
-Praze* = «vPrazè»).
+Praze* = «fPràze»).
 
 #### Vocali: brevi e lunghe
 Le vocali lunghe portano un trattino (*čárka*) e vanno davvero allungate:
@@ -162,11 +162,12 @@ Gli aggettivi **concordano** col nome in genere, numero **e** caso. Stanno
   frase: *Dám ti to.* (Te lo do.)
 
 #### Possessivi
-*můj, tvůj, náš, váš* si declinano come aggettivi. *jeho, její, jejich* non
-cambiano mai. **Il riflessivo *svůj*** si usa quando il possessore è il
-soggetto: *Vidím svého bratra.* (mio fratello) × *Vidím jeho bratra.* (il
-fratello di un altro). L'italiano *suo fratello* è ambiguo, il ceco distingue.
-Il possessivo **non prende l'articolo**.
+*můj, tvůj, náš, váš* si declinano come aggettivi. *jeho, jejich* non cambiano
+mai; *její* si declina come un aggettivo molle (*jejího, jejímu, její…*). **Il
+riflessivo *svůj*** si usa quando il possessore è il soggetto: *Vidím svého
+bratra.* (mio fratello) × *Vidím jeho bratra.* (il fratello di un altro).
+L'italiano *suo fratello* è ambiguo, il ceco distingue. Il possessivo **non
+prende l'articolo**.
 
 ---
 
@@ -405,7 +406,7 @@ Ogni proposizione è separata da una **virgola** (uso rigoroso, anche prima di
 | Congiunzione | Significato | Esempio |
 |--------------|-------------|---------|
 | že | che | Vím, **že** je doma. |
-| aby | affinché, per | Učím se, **aby** mluvil dobře. |
+| aby | affinché, per | Učím se, **abych** mluvil dobře. |
 | protože | perché | Zůstal jsem doma, **protože** pršelo. |
 | když | quando, se | **Když** prší, zůstávám doma. |
 | jestli / zda | se (interrogativo) | Nevím, **jestli** přijde. |

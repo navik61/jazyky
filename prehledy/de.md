@@ -31,8 +31,8 @@
 | Písmeno | Výslovnost | Příklad |
 |---------|-----------|---------|
 | ä | jako „é" | Männer |
-| ö | jako české „ö" (zakulacené „e") | schön |
-| ü | jako české „ü" | über |
+| ö | jako „e" vyslovené se zaokrouhlenými rty | schön |
+| ü | jako „i" vyslovené se zaokrouhlenými rty | über |
 | ß | ostré „ss" (po dlouhé samohlásce) | Straße, heiß |
 | ei | „aj" | nein, Stein |
 | ie | „í" | lieben, viel |
@@ -247,7 +247,7 @@ Vzor: **machen** (dělat)
 ### Silná slovesa — změna kmenové samohlásky
 V prézentu (2. a 3. os. sg.) a v préteritu dochází ke změně samohlásky.
 
-| Infinitiv | Préz. (er) | Prétéritum | Particip II |
+| Infinitiv | Préz. (er) | Préteritum | Particip II |
 |-----------|-----------|-----------|------------|
 | fahren | fährt | fuhr | gefahren |
 | laufen | läuft | lief | gelaufen |
@@ -312,7 +312,7 @@ Běžné oznamovací věty — popisuje realitu.
 | wir | infinitiv + wir | Kommen wir! |
 
 U slabých sloves: `mach! macht! machen Sie!`  
-Silná s přehláskou e→i: `gib! gebt! geben Sie!` (geben)
+Silná se změnou kmenové samohlásky e→i: `gib! gebt! geben Sie!` (geben)
 
 ### Konjunktiv I — nepřímá řeč
 Používá se při referování cizích výpovědí. Tvoří se z prézentního kmene + Konj.I
@@ -361,7 +361,7 @@ Koncovky Konj.II: `-e, -est, -e, -en, -et, -en`
 
 *Zdvořilé žádosti:*  
 `Könnten Sie mir helfen?` (Mohl byste mi pomoci?)  
-`Ich hätte gern einen Kaffee.` (Rád bych kávu.)  
+`Ich hätte gern einen Kaffee.` (Dal bych si kávu.)  
 `Würden Sie bitte warten?`
 
 *Přání:*  
@@ -614,7 +614,7 @@ odlučitelná předpona) **na konci věty**.
 ## 15. Vedlejší věty
 
 ### Základní pravidlo
-V vedlejší větě jde **časované sloveso na konec**.
+Ve vedlejší větě jde **časované sloveso na konec**.
 
 `Ich weiß, dass er kommt.`  
 `Weil ich müde bin, gehe ich schlafen.`
@@ -659,9 +659,9 @@ Obě slovesa jdou na konec, časované poslední:
 `..., weil er kommen **kann**.`  
 `..., weil er nicht kommen **konnte**.`
 
-V perfektu vedlejší věty s modálním — infinitiv na konec (Ersatzinfinitiv):  
-`..., weil er hat kommen **müssen**.` (hovorově)  
-Správně: `..., weil er kommen **musste**.` (préteritum)
+V perfektu vedlejší věty s modálním slovesem (Ersatzinfinitiv) stojí časované
+„haben“ před oběma infinitivy: `..., weil er hat kommen **müssen**.` (spisovně
+správně) Běžnější alternativa: `..., weil er kommen **musste**.` (préteritum)
 
 ---
 
@@ -739,7 +739,7 @@ Skloňují se jako přídavná jména: `am ersten Mai`, `der zweite Platz`
 ## 18. Časté chyby a úskalí
 
 ### Falešní přátelé (Falsche Freunde)
-| Německé slovo | Zdánlivý česky | Skutečný překlad |
+| Německé slovo | Zdánlivý význam | Skutečný překlad |
 |---------------|---------------|-----------------|
 | aktuell | aktuální ✓ ale pozor | současný, dnešní (ne „aktualizovaný") |
 | also | also = takže, tedy (ne „also = taky") | |
@@ -754,7 +754,7 @@ Skloňují se jako přídavná jména: `am ersten Mai`, `der zweite Platz`
   `Ich habe kein Auto.` / `Das ist kein Problem.`
 - `nicht` záporuje vše ostatní (slovesa, přídavná jména, příslovce, podst. jm. s
   urč. členem):  
-  `Ich komme nicht.` / `Das ist nicht gut.` / `Ich sehe nicht den Mann.`
+  `Ich komme nicht.` / `Das ist nicht gut.` / `Ich sehe den Mann nicht.`
 
 ### Wissen vs. Kennen
 - `wissen` = vědět (fakta, informace): `Ich weiß, dass er kommt.`
@@ -769,8 +769,8 @@ Skloňují se jako přídavná jména: `am ersten Mai`, `der zweite Platz`
 - `seit` = od (do přítomnosti, s prézem nebo préteritem): `Ich lerne seit drei
   Jahren Deutsch.`
 - `vor` = před (v minulosti): `Ich habe es vor drei Jahren gelernt.`
-- `vor ... her` = před ... (podtrhuje vzdálenost od teď): `Das war vor langer
-  Zeit.`
+- `... her sein` = už je to ... (podtrhuje vzdálenost od teď): `Das ist schon
+  drei Jahre her.`
 
 ### Als, Wie, Als ob
 - `als` v komparativu = než: `Er ist größer als ich.`
@@ -784,7 +784,7 @@ Skloňují se jako přídavná jména: `am ersten Mai`, `der zweite Platz`
 ### Genitiv přivlastnění u vlastních jmen
 Vlastní jméno + `-s` (bez apostrofu!):  
 `Marias Buch`, `Peters Auto`, `Goethes Gedichte`  
-Apostrof pouze pokud jméno končí na s/ß/z:  
+Apostrof pouze pokud jméno končí na s, ss, ß, x, z, tz nebo ce:  
 `Max' Buch` (ale hovorově: `das Buch von Max`)
 
 ---

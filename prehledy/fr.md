@@ -94,7 +94,7 @@ Nosovka se **neutvoří**, když za „n/m" následuje samohláska nebo další 
 | th, ph | „t", „f" | thé, photo |
 | -tion | „sjɔ̃" | nation, situation |
 | w | „v" (v přejatých slovech i „w") | wagon, week-end |
-| x | „ks" / „gz" / před koncovkou jako „z" | taxi, examen, deux ans |
+| x | „ks" / „gz" / při vázání jako „z" | taxi, examen, deux ans |
 
 Výjimky u `ill`: `ville`, `mille`, `tranquille`, `village` se čtou s „l".
 
@@ -172,7 +172,7 @@ Pravopisná pravidla, která Čechy často překvapují:
   (`un film français`).
 - Před `? ! ; :` se píše **mezera** (u uvozovek `« … »` také).
 - **Číslice**: tisíce se oddělují mezerou (`1 000`), desetinná místa čárkou.
-- Slovesné koncovky `-ent` (3. os. mn.) se **nevyslovuje**: `il parle` =
+- Slovesné koncovky `-ent` (3. os. mn.) se **nevyslovují**: `il parle` =
   `ils parlent`.
 
 ### Časté homofony
@@ -313,7 +313,7 @@ Předložky `à` a `de` se slučují s `le` a `les`:
 
 ### Dělivý člen (l'article partitif)
 
-Označuje **neurčité množství** nepočitatelných věcí (latka, jídlo, abstrakta):
+Označuje **neurčité množství** nepočitatelných věcí (látky, jídlo, abstrakta):
 `du` (m.), `de la` (ž.), `de l'` (před samohláskou).
 
 - `Je mange du pain.` — Jím chleba.
@@ -331,7 +331,7 @@ Srovnání tří členů:
 Po slovesech `aimer`, `adorer`, `détester`, `préférer` (obecný vkus) se
 dává **určitý** člen: `J'aime le chocolat.`
 
-### Člen po zápornosti a po množství
+### Člen po záporu a po výrazech množství
 
 Po záporu (ne… pas) a po výrazech množství se člen mění na **de** (`d'`
 před samohláskou):
@@ -396,9 +396,9 @@ Přídavné jméno, které je **barvou odvozenou od podstatného jména**
 
 ### Postavení
 
-Většina přídavných jmen stojí **za** podstatným jménem: `une voiture
-rouge`, `un homme intelligent`, `un livre intéressant` (barva, národnost,
-tvar, délka participií a přídavná jména s předložkovou vazbou — vždy za).
+Většina přídavných jmen stojí **za** podstatným jménem: `une voiture rouge`, `un
+homme intelligent`, `un livre intéressant` (barva, národnost, tvar, participia a
+přídavná jména s předložkovou vazbou — vždy za).
 
 Krátká a často užívaná přídavná jména stojí **před** podstatným jménem
 (pomůcka BAGS — Beauty, Age, Goodness, Size):
@@ -462,7 +462,7 @@ Tvoření příslovcí z přídavných jmen:
 |----------|---------|
 | ženský tvar + `-ment` | lent → lente → lentement; heureux → heureusement |
 | končí-li mužský tvar na samohlásku → `-ment` | vrai → vraiment, poli → poliment |
-| `-ent` → `-emment` [amɑ̃] | évident → évidemment, patient → patiemment (výjimka) |
+| `-ent` → `-emment` [amɑ̃] | évident → évidemment, patient → patiemment |
 | `-ant` → `-amment` [amɑ̃] | constant → constamment |
 | nepravidelné | bon → bien, mauvais → mal, gentil → gentiment, bref → brièvement |
 
@@ -480,7 +480,7 @@ příčestím u krátkých příslovcí (`Il a bien mangé.`, `Elle a déjà fin
 
 ### Osobní zájmena
 
-| | Podmět | Předmět přímý | Předmět nepřímý | Odlišný / důrazný |
+| | Podmět | Předmět přímý | Předmět nepřímý | Samostatný / důrazný |
 |---|--------|---------------|------------------|--------------------|
 | já | je (j') | me (m') | me (m') | moi |
 | ty | tu | te (t') | te (t') | toi |
@@ -501,7 +501,7 @@ příčestím u krátkých příslovcí (`Il a bien mangé.`, `Elle a déjà fin
   zde francouzsky. `On y va ?` — Jdeme tam? Sloveso je v 3. os. j. č.
 - **Tonické** (důrazné) tvary: po předložce (`avec moi`, `chez lui`), v
   odpovědi (`Qui est là ? — Moi.`), pro zdůraznění (`Moi, je pense que…`), po
-  `c'est` (`C'est moi.`), po `ne… que`, v srovnání (`plus grand que lui`).
+  `c'est` (`C'est moi.`), po `ne… que`, ve srovnání (`plus grand que lui`).
   Dále ve spojení více osob: `Elle et moi, nous partons.`
 
 ### Postavení předmětových zájmen
@@ -539,21 +539,21 @@ Pořadí několika zájmen před slovesem:
 - `Tu as des frères ? — J'en ai deux.` — Mám dva (z nich).
 - `Il revient de Paris. → Il en revient.` — Vrací se odtud.
 
-Při číslovce nebo kvantifikátoru **se `en` musí zopakovat**: `J'en ai trois.`
+Při číslovce nebo kvantifikátoru **se `en` musí použít**: `J'en ai trois.`
 (nikoli `J'ai trois.`). Po slovech `beaucoup`, `plusieurs`: `J'en ai
 beaucoup.`
 
 U osob se obvykle užívá `à lui / à elle`, ne `y`:
 
 - `Je pense à elle.` — Myslím na ni. (ne `J'y pense`, to by bylo o věci)
-- verbs s `à + tonické zájmeno`: `penser à`, `rêver à`, `faire attention à`,
+- slovesa s `à + tonické zájmeno`: `penser à`, `rêver à`, `faire attention à`,
   `s'intéresser à`.
 - `Je parle à Marie. → Je lui parle.` (nepřímý předmět — osoba)
 - `Il parle de Marie. → Il parle d'elle.` (u osob `de + tonické`)
 
 ### Zájmena a rozkazovací způsob
 
-V kladném rozkazu se zájmena postavují **za sloveso** se spojovníky a
+V kladném rozkazu se zájmena kladou **za sloveso** se spojovníky a
 `me/te` se mění na `moi/toi`: `Donne-le-moi.`, `Dis-lui.`, `Vas-y !`,
 `Parles-en.`, `Lève-toi.` V záporném rozkazu se zachovává běžné pořadí:
 `Ne me le donne pas.`, `N'y va pas.` (viz kapitola 10).
@@ -574,7 +574,7 @@ V kladném rozkazu se zájmena postavují **za sloveso** se spojovníky a
 Před ženským slovem začínajícím samohláskou se užije mužský tvar:
 `mon amie`, `ton école`, `son histoire`.
 
-Samostatná tvary se slučují s `à` a `de`: `au mien`, `du tien`.
+Samostatné tvary se slučují s `à` a `de`: `au mien`, `du tien`.
 `Ce livre est le mien.` — Tato kniha je moje.
 
 Při vyjadřování vlastnictví se často používá `à + tonické zájmeno`:
@@ -806,7 +806,7 @@ Viz kapitola 6. Užívá se pro přítomnost, obecné pravdy, a také:
   `J'habite ici depuis deux ans.` — Bydlím tady dva roky.
   `Il travaille depuis ce matin.` — Pracuje od rána.
 - **blízká budoucnost**: `Je pars demain.`
-- **vivantní vyprávění** (historické présent).
+- **živé vyprávění** (historické présent).
 
 Přítomný čas se překládá jak prostým, tak průběhovým způsobem; pro důraz na
 probíhání: `être en train de` + inf.: `Je suis en train de manger.` —
@@ -918,7 +918,7 @@ Další často: `faire` → `fit`, `venir` → `vint`, `voir` → `vit`,
 ### Futur simple (budoucí čas)
 
 Infinitiv (u `-re` bez `-e`) + koncovky `-ai, -as, -a, -ons, -ez, -ont`
-(tytéž jako présent slovesa `avoir`).
+(odvozené od présent slovesa `avoir`: ai, as, a, (av)ons, (av)ez, ont).
 
 | | parler | finir | vendre |
 |---|--------|-------|--------|
@@ -962,7 +962,7 @@ Futur pomocného slovesa + příčestí: `j'aurai fini`, `elle sera partie`.
 Děj dokončený před jiným budoucím dějem:
 
 `Quand j'aurai fini, je te téléphonerai.` — Až skončím, zavolám ti.
-`Demain à midi, il aura terminé.` — Zítra v poledne to dokončí.
+`Demain à midi, il aura terminé.` — Zítra v poledne to už bude mít hotové.
 
 ---
 
@@ -1245,8 +1245,8 @@ s podmětem) + (par / de + původce).
 
 | Čas | Příklad |
 |-----|---------|
-| présent | `La lettre est écrite par Marie.` — Dopis píše Marie. |
-| imparfait | `La maison était construite en 1950.` |
+| présent | `La lettre est écrite par Marie.` — Dopis je napsán Marií. |
+| imparfait | `La maison était construite en pierre.` |
 | passé composé | `La lettre a été écrite par Marie.` — Dopis byl napsán Marií. |
 | futur | `La maison sera vendue demain.` |
 | conditionnel | `Elle serait invitée.` |
@@ -1353,9 +1353,9 @@ République tchèque`.
 | dépendre de | | záviset na |
 | manquer de | | postrádat |
 
-Několik sloves s rozdílnou vazbou oproti češtině:
-`regarder la télé` — dívat se na televizi; `écouter la musique` — poslouchat
-hudbu; `aimer qn` — mít rád někoho; `plaire à qn` — líbit se (komu).
+Několik sloves s rozdílnou vazbou oproti češtině: `regarder la télé` — dívat se
+na televizi; `attendre le bus` — čekat na autobus; `répondre à une question` —
+odpovědět na otázku; `demander à qn` — zeptat se někoho.
 
 ---
 
@@ -1399,7 +1399,7 @@ hudbu; `aimer qn` — mít rád někoho; `plaire à qn` — líbit se (komu).
 
 ### Zápor jako podmět
 
-`personne`, `rien`, `aucun`, `jamais` mohou být podmětem; `ne` zůstává před
+`personne`, `rien`, `aucun` mohou být podmětem; `ne` zůstává před
 slovesem, `pas` se nepoužívá:
 
 - `Personne ne vient.` — Nikdo nepřijde.
@@ -1495,7 +1495,7 @@ slovosled, francouzština pevný.
 - `Marie mange une pomme.`
 - Přídavné jméno obvykle za podstatným (kap. 4).
 - Příslovce za časovaným slovesem: `Il parle bien.`
-- **Předmětová zájmena před slovesem** (narozdíl od podstatných jmen):
+- **Předmětová zájmena před slovesem** (na rozdíl od podstatných jmen):
   `Marie la mange.` (× `Marie mange la pomme.`)
 
 ### Zvýraznění
@@ -1511,15 +1511,15 @@ ai fait ça.` — To já jsem to udělal.
 
 ### Inverze podmětu
 
-Používá se v otázkách (kap. 16), v přímé řeči (`« Viens ! » dit-il.`),
-po některých příslovcích na začátku věty (písemně: `Peut-être
-viendra-t-il.`, `Ainsi parlait-il.`), a ve vedlejších větách po `que` při
-vynechání zájmenného podmětu v literární řeči.
+Používá se v otázkách (kap. 16), v přímé řeči (`« Viens ! » dit-il.`), po
+některých příslovcích na začátku věty (písemně: `Peut-être viendra-t-il.`,
+`Ainsi parlait-il.`), a ve vedlejších větách po `que`/`où` s podstatným jménem
+jako podmětem, zejména v psaném jazyce (`le livre que lit Marie`).
 
 ### Pořadí zájmen
 
-Viz kapitola 5. Několik předmětových zájmen: **me/te/se/nous/vous → le/la/les
-→ lui/leur → y → en**.
+Viz kapitola 5. Pořadí více předmětových zájmen: **me/te/se/nous/vous →
+le/la/les → lui/leur → y → en**.
 
 ### Složené časy a zápor
 
@@ -1528,7 +1528,7 @@ příčestí.
 
 ### Vedlejší věty
 
-V rozporu s němčinou **sloveso zůstává na druhém místě** (podmět + sloveso):
+Na rozdíl od němčiny **sloveso nejde na konec věty**, stojí za podmětem:
 `Je sais que tu es là.` Slovosled ve vedlejší větě je stejný jako ve větě
 hlavní.
 
@@ -1695,8 +1695,9 @@ pas faire de bruit.`
 ### Řadové
 
 - `premier / première` (1.), `deuxième` (nebo `second / seconde`), `troisième`,
-  `quatrième`, `cinquième`, … Tvoří se: základní číslovka + `-ième`
-  (`-e` zaniká; `cinq` → `cinquième`, `neuf` → `neuvième`).
+  `quatrième`, `cinquième`, … Tvoří se: základní číslovka + `-ième` (koncové
+  `-e` zaniká: `quatre` → `quatrième`, `onze` → `onzième`; dále `cinq` →
+  `cinquième`, `neuf` → `neuvième`).
 - `un` → `premier`; ostatní složené: `vingt et unième`, `trente et unième`.
 - `le XXIe siècle` — `le vingt et unième siècle`.
 
@@ -1738,7 +1739,7 @@ se chyby opakují.
 | velká písmena pro dny, měsíce | `lundi`, `mai`, `le français` | malým písmenem |
 | mezera před `?` `!` chybí | `Comment vas-tu ?` | typografie vyžaduje mezeru |
 
-Také se pozor na **zakončení -ent** u sloves: `ils parlent` [paʁl], ne
+Pozor také na **zakončení -ent** u sloves: `ils parlent` [paʁl], ne
 `[paʁlɑ̃]`.
 
 ### Rod a členy
@@ -1770,7 +1771,7 @@ V češtině lze říct `Jdu.`; ve francouzštině je povinný podmět:
 | Mám pravdu / nemám pravdu. | `J'ai raison / tort.` | |
 | Bolí mě hlava. | `J'ai mal à la tête.` | |
 | Je teplo. | `Il fait chaud.` | `Il est chaud.` |
-| Je dobře. | `Il fait beau.` | |
+| Je hezky. | `Il fait beau.` | |
 | Mám rád. | `J'aime…` | |
 
 Důležité: `avoir chaud` (mně je horko) × `il fait chaud` (je horko, počasí)
@@ -1783,8 +1784,8 @@ Důležité: `avoir chaud` (mně je horko) × `il fait chaud` (je horko, počas�
 - **il y a** = „před" (`il y a deux ans`) × **depuis** (od). Nezaměňovat.
 - **dans** × **en**: `Je pars dans deux jours.` (za dva dny) × `Il a fini
   en deux heures.` (za dvě hodiny, trvalo mu to).
-- **Futur po quand**: `Quand je viendrai`, česky „až přijdu" — český
-  přítomný čas se překládá francouzským futurem.
+- **Futur po quand**: `Quand je viendrai`, česky „až přijdu" — český budoucí čas
+  dokonavého slovesa (tvarem přítomný) se překládá francouzským futurem.
 - **si + futur/conditionnel**: nikdy (`Si tu viendras` je chyba).
 - **passé composé × imparfait**: vyjadřuje se *ohraničenost*, ne
   dokonavost. `Hier, j'ai travaillé.` × `Quand j'étais jeune, je

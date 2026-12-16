@@ -8,7 +8,7 @@ Spanisch wird **fast genau so gesprochen, wie es geschrieben wird**. Es gibt
 **fünf reine Vokale** und feste Konsonantenregeln. **Betonung**: Wörter auf
 **Vokal, -n, -s** werden auf der **vorletzten** Silbe betont (*casa, hablan,
 lunes*), Wörter auf **anderen Konsonanten** auf der **letzten** (*hablar,
-ciudad*); Ausnahmen trägt einen **Akzent** (´): *café, teléfono, está*.
+ciudad*); Ausnahmen tragen einen **Akzent** (´): *café, teléfono, está*.
 
 #### Vokale
 - **a e i o u** — rein und kurz, **ohne Diphthongierung** und **ohne
@@ -263,7 +263,7 @@ Drei Gruppen:
 | tener que | müssen | Tengo que irme. |
 | hay que | man muss | Hay que trabajar. |
 
-- Das Modalverb **bleibt konjugiert**, der zweite Verb im **Infinitiv**; die
+- Das Modalverb **bleibt konjugiert**, das zweite Verb im **Infinitiv**; die
   Objektpronomen können vor das erste oder an den Infinitiv: *Lo quiero ver /
   Quiero verlo.*
 
@@ -294,8 +294,9 @@ Drei Gruppen:
 ## 15. Satzbau
 
 - **SVO**, aber **freier**; Subjekt oft weggelassen: *Come una manzana.*
-- **Verb nicht an zweiter Stelle** wie im Deutschen; **keine Inversion** nach
-  Adverbien: *Hoy voy al cine.* (nicht ✗ *Hoy voy yo*).
+- **Verb nicht an zweiter Stelle** wie im Deutschen; **keine obligatorische
+  Inversion** nach Adverbien: *Hoy voy al cine.* (*Hoy voy yo* ist möglich,
+  betont aber das Subjekt: „heute gehe ICH“).
 - **Verb im Nebensatz** bleibt vorn: *Sé que estás aquí.*
 - **Pronomen** vor dem Verb, **hinter** Infinitiv / Gerundium / Imperativ.
 - **Adjektiv nach dem Nomen**.
@@ -322,10 +323,10 @@ Drei Gruppen:
 2. **Hilfsverb** – immer *haber*: ✗ *Soy ido* ✓ *He ido*.
 3. **Subjektpronomen setzen** – *Yo hablo* ist betont; *Hablo español*.
 4. **Persönliches *a*** – ✗ *Veo María* ✓ *Veo a María*.
-5. **Doppelte Verneinung** – ✗ *No veo etwas* ✓ *No veo nada*.
+5. **Doppelte Verneinung** – ✗ *No veo algo* ✓ *No veo nada*.
 6. **Falscher Artikel** – ✗ *Me gusta café* ✓ *Me gusta el café*; ✗ *la agua* ✓
    *el agua*.
-7. **por / para** – ✗ *Lo hago por ti trabajar* ✓ *Lo hago para trabajar*.
+7. **por / para** – ✗ *Estudio por aprender* ✓ *Estudio para aprender*.
 8. **b / v** – klingen gleich.
 9. **Alter** – *Tengo 20 años*, nicht ✗ *Soy 20 años*.
 10. **Konjunktiv** – ✗ *Quiero que vienes* ✓ *Quiero que vengas*.

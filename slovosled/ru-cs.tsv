@@ -1,7 +1,7 @@
 id	tvar	cs	ru	doslovne
 g001	Přítomný čas – 1. časování (-ать)	Pracuju každý den.	Я работаю каждый день.	Já pracovat každý.acc den.acc.
-g002	Přítomný čas – 2. časování (-ить)	Mluvím rusky.	Я говорю по-русски.	Já mluvit po_rusku.
-g003	Vynechané sloveso být – podstatné jméno	Jsem student.	Я студент.	Já [je] student.
+g002	Přítomný čas – 2. časování (-ить)	Mluvím rusky.	Я говорю по-русски.	Já mluvit po_rusky.
+g003	Vynechané sloveso být – podstatné jméno	Jsem student.	Я студент.	Já [jsem] student.
 g004	Vynechané sloveso být – přídavné jméno	Ten dům je velký.	Дом большой.	Dům [je] velký.
 g005	Vynechané sloveso být – místo	Ona je doma.	Она дома.	Ona [je] doma.
 g006	Mít – u меня есть	Mám sestru.	У меня есть сестра.	U já.gen je sestra.nom.
@@ -10,7 +10,7 @@ g008	Mít – bez есть	Mám nové auto.	У меня новая машина.
 g009	Přítomný čas – ты	Co děláš?	Что ты делаешь?	Co ty děláš.
 g010	Přítomný čas – změna kmene	Píšu dopis.	Я пишу письмо.	Já psát dopis.acc.
 g011	Nepravidelné sloveso – хотеть	Chci pít.	Я хочу пить.	Já chtít pít.
-g012	Nepravidelné sloveso – есть, пить	Jím chleba a piju čaj.	Я ем хлеб и пью чай.	Já jíst chléb.acc a já pít čaj.acc.
+g012	Nepravidelné sloveso – есть, пить	Jím chleba a piju čaj.	Я ем хлеб и пью чай.	Já jíst chléb.acc a pít čaj.acc.
 g013	Slovesa pohybu – určitá (jdu teď)	Teď jdu do práce.	Сейчас я иду на работу.	Teď já jít.det na práce.acc.
 g014	Slovesa pohybu – neurčitá (chodím)	Každý den chodím do práce.	Каждый день я хожу на работу.	Každý.acc den.acc já chodit.indet na práce.acc.
 g015	Slovesa pohybu – jet	Zítra jedu do Moskvy.	Завтра я еду в Москву.	Zítra já jet.det do Moskva.acc.
@@ -38,8 +38,8 @@ g036	Otázka – jak se jmenuješ	Jak se jmenuješ?	Как тебя зовут?	
 g037	Otázka – сколько	Kolik to stojí?	Сколько это стоит?	Kolik to stát?
 g038	Nominativ	Moje sestra je lékařka.	Моя сестра врач.	Můj.f sestra.nom [je] lékař.
 g039	Genitiv – přivlastnění	To je auto mého bratra.	Это машина моего брата.	To [je] auto můj.gen bratr.gen.
-g040	Genitiv – po нет	V městě není park.	В городе нет парка.	V město.loc není park.gen.
-g041	Genitiv – у	U Petra je auto.	У Петра есть машина.	U Petr.gen je auto.nom.
+g040	Genitiv – po нет	Ve městě není park.	В городе нет парка.	V město.loc není park.gen.
+g041	Genitiv – у	Petr má auto.	У Петра есть машина.	U Petr.gen je auto.nom.
 g042	Genitiv – без, из, от, до	Káva bez cukru.	Кофе без сахара.	Káva bez cukr.gen.
 g043	Genitiv – číslovky 2–4	Mám dva bratry a tři sestry.	У меня два брата и три сестры.	U já.gen dva bratr.gen.sg a tři sestra.gen.sg.
 g044	Genitiv – číslovky 5 a více	Mám pět knih.	У меня пять книг.	U já.gen pět kniha.gen.pl.
@@ -64,7 +64,7 @@ g062	Instrumentál – заниматься	Věnuju se sportu.	Я занимаю
 g063	Instrumentál – před, za, nad	Před domem je zahrada.	Перед домом сад.	Před dům.ins [je] zahrada.nom.
 g064	Lokál – в, на	Bydlím v Moskvě.	Я живу в Москве.	Já bydlet v Moskva.loc.
 g065	Lokál – о	Mluvíme o práci.	Мы говорим о работе.	My mluvit o práce.loc.
-g066	Lokál – na	Jsem na poště a v obchodě.	Я на почте и в магазине.	Já [je] na pošta.loc a v obchod.loc.
+g066	Lokál – na	Jsem na poště a v obchodě.	Я на почте и в магазине.	Já [jsem] na pošta.loc a v obchod.loc.
 g067	Lokál – koncovka -у	V lese je ticho.	В лесу тихо.	V les.loc ticho.
 g068	Množné číslo	Moji rodiče bydlí tady.	Мои родители живут здесь.	Můj.pl rodiče bydlet tady.
 g069	Shoda přídavných jmen v rodě	Nový dům, nová kniha, nové okno.	Новый дом, новая книга, новое окно.	Nový.m dům, nový.f kniha, nový.n okno.
@@ -91,7 +91,7 @@ g089	Rozkaz – vy	Zavřete prosím dveře.	Закройте дверь, пож�
 g090	Rozkaz – zápor	Nezavírej okno!	Не закрывай окно!	Ne zavírej.impf okno.acc!
 g091	Rozkaz – my	Pojďme!	Давай пойдём!	Dávej pojďme!
 g092	Modální – мочь	Můžu ti pomoct?	Могу я тебе помочь?	Moct já ty.dat pomoci.pf?
-g093	Modální – уметь × знать	Umím plavat a znám Moskvu.	Я умею плавать и знаю Москву.	Já umět plavat a já znát Moskva.acc.
+g093	Modální – уметь × знать	Umím plavat a znám Moskvu.	Я умею плавать и знаю Москву.	Já umět plavat a znát Moskva.acc.
 g094	Modální – должен	Musím odejít.	Я должен уйти.	Já povinen odejít.pf.
 g095	Modální – можно	Smím tady kouřit?	Здесь можно курить?	Tady možno kouřit?
 g096	Modální – нельзя	Tady se nesmí kouřit.	Здесь нельзя курить.	Tady nelze kouřit.
@@ -122,7 +122,7 @@ g120	Dokonavý vid – přijít	Přijdu zítra.	Я приду завтра.	Já 
 p01	Být v přítomném čase chybí	Můj bratr je inženýr.	Мой брат инженер.	Můj bratr inženýr.
 p02	U + genitiv místo mít	Mám nové auto.	У меня есть новая машина.	U mě je nový auto.
 p03	Minulý čas bez „jsem“	Byl jsem v kině.	Я был в кино.	Já byl v kino.
-p04	Zvratné -ся na konci	Učím se rusky.	Я учусь говорить по-русски.	Já učím-se mluvit po rusky.
+p04	Zvratné -ся na konci	Učím se mluvit rusky.	Я учусь говорить по-русски.	Já učím-se mluvit po rusky.
 p05	запомнить – zapamatovat si	Pamatuj si to číslo.	Запомни этот номер.	Zapamatuj tento číslo.
 p06	Falešný přítel „неделя“	Přijedu za týden.	Я приеду через неделю.	Já přijedu za týden.acc.
 p07	Číslovky 2–4	Mám dva bratry a pět sester.	У меня два брата и пять сестёр.	U mě dva bratr.gen.sg a pět sestra.gen.pl.

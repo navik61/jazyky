@@ -56,7 +56,7 @@ g054	Genitiv (2. Fall) – bez	Kaffee ohne Milch.	Káva bez mléka.	Kaffee ohne 
 g055	Genitiv – Menge	Ich hätte gern ein Glas Wasser.	Dal bych si sklenici vody.	(ich)-würde geben.pf mir.dat Glas.acc Wasser.gen.
 g056	Genitiv – Besitz	Das ist das Auto meines Bruders.	To je auto mého bratra.	Das ist Auto.nom meines.gen Bruder.gen.
 g057	Genitiv – z / do / od	Ich komme aus Prag.	Jsem z Prahy.	(ich)-bin aus Prag.gen.
-g058	Genitiv – Verneinung des Besitzes	Ich habe keine Zeit.	Nemám čas.	(ich)-nicht-habe Zeit.acc.
+g058	Akkusativ – Verneinung (nemít + Akkusativ)	Ich habe keine Zeit.	Nemám čas.	(ich)-nicht-habe Zeit.acc.
 g059	Genitiv – nach Zahl	Ich habe fünf Euro.	Mám pět eur.	(ich)-habe fünf Euro.gen.pl.
 g060	Dativ (3. Fall) – komu	Ich gebe meinem Bruder das Buch.	Dávám knihu bratrovi.	(ich)-gebe Buch.acc Bruder.dat.
 g061	Dativ – k	Ich gehe zum Arzt.	Jdu k doktorovi.	(ich)-gehe zu Arzt.dat.
@@ -73,7 +73,7 @@ g071	Lokativ – o	Wir sprechen über die Arbeit.	Mluvíme o práci.	(wir)-sprec
 g072	Lokativ – na	Das Buch liegt auf dem Tisch.	Kniha leží na stole.	Buch.nom liegt auf Tisch.loc.
 g073	Instrumental (7. Fall) – s	Ich gehe mit einem Freund ins Kino.	Jdu s kamarádem do kina.	(ich)-gehe mit Freund.ins in Kino.gen.
 g074	Instrumental – sein als	Er will Arzt werden.	Chce být doktorem.	(er)-will sein Arzt.ins.
-g075	Instrumental – Mittel	Ich fahre mit dem Zug.	Jezdím vlakem.	(ich)-fahre Zug.ins.
+g075	Instrumental – Mittel	Ich fahre mit dem Zug.	Jedu vlakem.	(ich)-fahre Zug.ins.
 g076	Instrumental – před / za / nad	Das Auto steht vor dem Haus.	Auto stojí před domem.	Auto.nom steht vor Haus.ins.
 g077	Zahlen 2–4	Ich habe zwei Brüder.	Mám dva bratry.	(ich)-habe zwei Bruder.acc.pl.
 g078	Zahlen ab 5 – Genitiv Plural	Im Zimmer sind fünf Leute.	V pokoji je pět lidí.	In Zimmer.loc ist fünf Leute.gen.pl.
@@ -87,7 +87,7 @@ g085	Superlativ	Das ist die schönste Stadt.	To je nejkrásnější město.	Das 
 g086	Superlativ – von allen	Er ist der beste von allen.	On je nejlepší ze všech.	Er ist beste aus allen.gen.
 g087	Reflexives Possessivpronomen – svůj	Ich nehme mein Buch.	Beru svou knihu.	(ich)-nehme eigene.reflexiv Buch.acc.
 g088	Nebensatz – dass	Er hat gesagt, dass er kommt.	Řekl, že přijde.	(er)-sagte.pf, dass (er)-wird-kommen.pf.
-g089	Nebensatz – aby	Ich will, dass du kommst.	Chci, abys přišel.	(ich)-will, damit-(du)-würdest kamst.pf.
+g089	Nebensatz – aby	Ich will, dass du kommst.	Chci, abys přišel.	(ich)-will, damit-(du) gekommen.pf.
 g090	Nebensatz – ob	Ich weiß nicht, ob er zu Hause ist.	Nevím, jestli je doma.	(ich)-nicht-weiß, ob (er)-ist zu-Hause.
 g091	Nebensatz – protože	Ich bleibe zu Hause, weil ich krank bin.	Zůstanu doma, protože jsem nemocný.	(ich)-bleibe.pf zu-Hause, weil (ich)-bin krank.
 g092	Nebensatz – když	Wenn es regnet, bleiben wir zu Hause.	Když prší, zůstaneme doma.	Wenn (es)-regnet, (wir)-bleiben.pf zu-Hause.
@@ -99,7 +99,7 @@ g097	Alter – Dativ	Ich bin dreißig Jahre alt.	Je mi třicet let.	Ist mir.dat 
 g098	Alter – Frage	Wie alt bist du?	Kolik je ti let?	Wie-viel ist dir.dat Jahre.gen.pl?
 g099	Uhrzeit – halb	Es ist halb vier.	Je půl čtvrté.	(es)-ist halb vierte.
 g100	Uhrzeit – Viertel	Es ist Viertel nach fünf.	Je čtvrt na šest.	(es)-ist Viertel auf sechs.
-g101	Uhrzeit – um	Der Film beginnt um acht Uhr.	Film začíná v osm hodin.	Film.nom beginnt in acht Stunde.gen.pl.
+g101	Uhrzeit – um	Der Film beginnt um acht Uhr.	Film začíná v osm hodin.	Film.nom beginnt in acht Stunden.gen.pl.
 g102	Datum – Genitiv	Heute ist der fünfte Mai.	Dnes je pátého května.	Heute ist fünfte.gen Mai.gen.
 g103	Datum – Frage	Den Wievielten haben wir heute?	Kolikátého je dnes?	Wievielten.gen ist heute?
 g104	Wochentage – v + Akkusativ	Am Montag arbeite ich.	V pondělí pracuju.	In Montag.acc (ich)-arbeite.
@@ -107,8 +107,8 @@ g105	Monate – v + Lokativ	Im Mai fahre ich nach Italien.	V květnu jedu do It�
 g106	Hilfsverb – být als Kopula	Das Wetter ist heute schön.	Počasí je dnes hezké.	Wetter.nom ist heute schön.n.
 g107	Fragesatz – kdo / co	Wer ist das? Was ist das?	Kdo je to? Co je to?	Wer.nom ist das? Was.nom ist das?
 g108	Besitz – mít	Ich habe einen Hund.	Mám psa.	(ich)-habe Hund.acc.
-g109	Besitz – u (Genitiv)	Bei mir ist alles in Ordnung.	U mě je všechno v pořádku.	Bei mir.gen ist alles in Ordnung.loc.
-g110	Verneinung – Genitiv bei Objekt	Ich sehe niemanden.	Nikoho nevidím.	Niemanden.acc (ich)-nicht-sehe.
+g109	Präposition u + Genitiv	Bei mir ist alles in Ordnung.	U mě je všechno v pořádku.	Bei mir.gen ist alles in Ordnung.loc.
+g110	Verneinung – doppelte Verneinung	Ich sehe niemanden.	Nikoho nevidím.	Niemanden.acc (ich)-nicht-sehe.
 g111	Konjunktion – a / ale	Ich möchte kommen, aber ich habe keine Zeit.	Chtěl bych přijít, ale nemám čas.	Wollte.m (ich)-würde kommen.pf, aber (ich)-nicht-habe Zeit.acc.
 g112	Höflichkeit – prosím / děkuji	Danke, bitte schön.	Děkuji, prosím.	(ich)-danke, bitte.
 p01	Keine Artikel	Ich habe einen Hund. Der Hund ist klein.	Mám psa. Ten pes je malý.	(ich)-habe Hund.acc. Der Hund ist klein.
@@ -116,6 +116,6 @@ p02	Weggelassenes Subjekt	Wir wohnen in Brno.	Bydlíme v Brně.	(wir)-wohnen in 
 p03	Doppelte Verneinung	Niemand weiß etwas.	Nikdo nic neví.	Niemand nichts nicht-weiß.
 p04	Reflexives se	Ich heiße Petr.	Jmenuji se Petr.	(ich)-nenne sich Petr.
 p05	Aspekt	Ich habe den Brief geschrieben.	Napsal jsem ten dopis.	Geschrieben.pf bin jener Brief.acc.
-p06	Alter – dativ	Ich bin zwanzig Jahre alt.	Je mi dvacet let.	Ist mir.dat zwanzig Jahre.gen.
+p06	Alter – Dativ	Ich bin zwanzig Jahre alt.	Je mi dvacet let.	Ist mir.dat zwanzig Jahre.gen.
 p07	Wortstellung: se an zweiter Stelle	Gestern bin ich früh zurückgekommen.	Včera jsem se vrátil brzy.	Gestern bin sich zurückgekehrt früh.
 p08	Zahlen ab fünf + Genitiv	Ich habe fünf Bücher.	Mám pět knih.	(ich)-habe fünf Bücher.gen.

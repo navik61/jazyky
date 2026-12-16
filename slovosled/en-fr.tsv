@@ -9,7 +9,7 @@ g007	Present Simple – question avec mot interrogatif	Quand le film commence-t-
 g008	Present Continuous – en ce moment	Je prépare le dîner en ce moment.	I am cooking dinner right now.	Je suis préparant dîner juste maintenant.
 g009	Present Continuous – situation temporaire	Cette semaine, je loge chez un ami.	I am staying with a friend this week.	Je suis logeant chez un ami cette semaine.
 g010	Present Continuous – futur prévu	Demain, je retrouve Pierre.	I am meeting Peter tomorrow.	Je suis retrouvant Pierre demain.
-g011	Present Continuous – question	Qu'est-ce que tu regardes ?	What are you looking at?	Quoi sont tu regardant ?
+g011	Present Continuous – question	Qu'est-ce que tu regardes ?	What are you looking at?	Quoi sont tu regardant à ?
 g012	Past Simple – action terminée	Hier, nous avons joué au football.	We played football yesterday.	Nous jouâmes football hier.
 g013	Past Simple – achat	La semaine dernière, j'ai acheté une voiture neuve.	I bought a new car last week.	Je achetai une neuve voiture semaine dernière.
 g014	Past Simple – négation	Je ne l'ai pas vu hier.	I did not see him yesterday.	Je [did] ne-pas voir lui hier.
@@ -22,7 +22,7 @@ g020	Present Perfect – for	J'habite ici depuis cinq ans.	I have lived here for
 g021	Present Perfect – since	Je la connais depuis 2015.	I have known her since 2015.	Je ai connu elle depuis 2015.
 g022	Present Perfect – just	Nous venons d'arriver.	We have just arrived.	Nous avons juste arrivé.
 g023	Present Perfect – yet	Je n'ai pas encore déjeuné.	I have not had lunch yet.	Je ai ne-pas eu déjeuner encore.
-g024	Present Perfect Continuous – durée	Il pleut depuis ce matin.	It has been raining all morning.	Il a été pleuvant tout matin.
+g024	Present Perfect Continuous – durée	Il pleut depuis ce matin.	It has been raining since this morning.	Il a été pleuvant depuis ce matin.
 g025	Present Perfect Continuous – for	J'apprends l'anglais depuis deux ans.	I have been learning English for two years.	Je ai été apprenant anglais pendant deux ans.
 g026	Past Perfect – antériorité	Quand je suis arrivé, le film avait déjà commencé.	When I arrived, the film had already started.	Quand je arrivai, le film avait déjà commencé.
 g027	Past Perfect – cause	Il a échoué parce qu'il n'avait pas étudié.	He failed because he had not studied.	Il échoua parce-que il avait ne-pas étudié.
@@ -44,7 +44,7 @@ g042	Passive – Present Continuous	On répare la route en ce moment.	The road i
 g043	Passive – complément d'agent (by)	Ce livre a été écrit par un auteur célèbre.	This book was written by a famous author.	Ce livre était écrit par un célèbre auteur.
 g044	Modal – can (capacité)	Je sais nager.	I can swim.	Je pouvoir nager.
 g045	Modal – could (capacité passée)	Enfant, je savais jouer du piano.	I could play the piano when I was a child.	Je pus jouer le piano quand je étais un enfant.
-g046	Modal – could (demande polie)	Pourrais-tu m'aider ?	Could you help me?	Pourrait tu aider moi ?
+g046	Modal – could (demande polie)	Pourrais-tu m'aider ?	Could you help me?	Pourrais tu aider moi ?
 g047	Modal – may (permission)	Puis-je poser une question ?	May I ask a question?	Puis je poser une question ?
 g048	Modal – might (possibilité)	Je téléphonerai peut-être ce soir.	I might call tonight.	Je pourrais appeler ce-soir.
 g049	Modal – must (obligation)	Aujourd'hui, je dois travailler.	I must work today.	Je devoir travailler aujourd'hui.

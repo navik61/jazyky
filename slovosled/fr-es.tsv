@@ -1,6 +1,6 @@
 id	tvar	es	fr	doslovne
 g001	Presente – verbos en -er	Hablo francés con mis amigos.	Je parle français avec mes amis.	Yo hablo francés con mis.pl amigos.
-g002	Presente – sin forma progresiva	Trabajo en este momento.	Je travaille en ce moment.	Yo trabajo en este momento.
+g002	Presente – sin forma progresiva	Estoy trabajando en este momento.	Je travaille en ce moment.	Yo trabajo en este momento.
 g003	Presente – verbos en -ir	Terminamos a las seis.	Nous finissons à six heures.	Nosotros terminamos a seis horas.
 g004	Presente – verbos en -re	Espero el autobús.	J'attends le bus.	Yo-espero el autobús.
 g005	Presente – être	Ella está muy cansada.	Elle est très fatiguée.	Ella está muy cansada.f.
@@ -12,7 +12,7 @@ g010	Presente – on (= nosotros)	Los domingos comemos en casa.	On mange à la m
 g011	Presente – tu × vous	Perdone, señor, ¿habla inglés?	Excusez-moi, monsieur, vous parlez anglais ?	Disculpe.formal, señor, usted.formal habla inglés ?
 g012	Elisión ante vocal	Amo la ciudad y conozco el hotel.	J'aime la ville et je connais l'hôtel.	J'-amo la ciudad y yo-conozco l'-hotel.
 g013	Artículo determinado – generalización	Me encanta el queso.	J'aime le fromage.	Yo-amo el queso.
-g014	Artículo determinado – generalización	Los niños necesitan el amor de sus padres.	Les enfants ont besoin de l'amour de leurs parents.	Los.pl niños tienen necesidad de-l'-amor de-sus.pl padres.
+g014	Artículo determinado – generalización	Los niños necesitan el amor de sus padres.	Les enfants ont besoin de l'amour de leurs parents.	Los.pl niños tienen necesidad de-l'-amor de sus.pl padres.
 g015	Artículo indeterminado	Tiene un perro y dos gatos.	Elle a un chien et deux chats.	Ella tiene un perro y dos gatos.
 g016	Artículo partitivo	Bebo agua.	Je bois de l'eau.	Yo bebo de-l'-agua.
 g017	Artículo partitivo	Comemos pan y queso.	Nous mangeons du pain et du fromage.	Nosotros comemos de-el pan y de-el queso.
@@ -21,15 +21,15 @@ g019	Contracción à + le = au	Voy al cine.	Je vais au cinéma.	Yo voy a-el cine
 g020	Contracción de + le = du	Vuelve del mercado.	Il revient du marché.	Él vuelve de-el mercado.
 g021	Contracción de + les = des	Hablo de los problemas de los niños.	Je parle des problèmes des enfants.	Yo hablo de-los.pl problemas de-los.pl niños.
 g022	Adjetivo – concordancia de género	Mi hermana es alta y mi hermano es alto.	Ma sœur est grande et mon frère est grand.	Mi.f hermana es alta.f y mi.m hermano es alto.m.
-g023	Adjetivo – concordancia en plural	Son casas antiguas grandes.	Ce sont de grandes maisons anciennes.	Esto son de grandes.pl casas.pl antiguas.pl.
-g024	Adjetivo – detrás del nombre	Busco un coche negro.	Je cherche une voiture noire.	Yo-busco un coche negro.
+g023	Adjetivo – concordancia en plural	Son casas grandes y antiguas.	Ce sont de grandes maisons anciennes.	Esto son de grandes.pl casas.pl antiguas.pl.
+g024	Adjetivo – detrás del nombre	Busco un coche negro.	Je cherche une voiture noire.	Yo busco un coche negro.
 g025	Adjetivo – delante del nombre	Es una bonita casa vieja.	C'est une belle vieille maison.	Esto-es una bonita vieja casa.
 g026	Adjetivo – el significado cambia con la posición	Mi antiguo jefe vive en una casa antigua.	Mon ancien patron habite dans une maison ancienne.	Mi ex jefe vive en una casa antigua.
-g027	Género – distinto del español	La luna es bonita hoy.	La lune est belle aujourd'hui.	La luna es bonita hoy.
+g027	Género – igual que en español	La luna es bonita hoy.	La lune est belle aujourd'hui.	La luna es bonita hoy.
 g028	Plural de los sustantivos	Los animales están en el jardín.	Les animaux sont dans le jardin.	Los.pl animales.pl están en el jardín.
 g029	Posesivo – concuerda con la cosa poseída	Marie quiere a su padre y a su madre.	Marie aime son père et sa mère.	Marie quiere su.m padre y su.f madre.
 g030	Posesivo – ¿su de él o de ella?	Paul está con su hermana, y Anna está con su hermano.	Paul est avec sa sœur, et Anna est avec son frère.	Paul está con su.f hermana, y Anna está con su.m hermano.
-g031	Posesivo – mon ante vocal	Mi amiga vive en Lyon.	Mon amie habite à Lyon.	Mon.m-ante-vocal amiga vive en Lyon.
+g031	Posesivo – mon ante vocal	Mi amiga vive en Lyon.	Mon amie habite à Lyon.	Mi.m-ante-vocal amiga vive en Lyon.
 g032	Sin genitivo en -s	Este es el libro de Marie.	C'est le livre de Marie.	Esto es el libro de Marie.
 g033	Demostrativos – ce / cet / cette	Este chico, este hotel y esta mujer están aquí.	Ce garçon, cet hôtel et cette femme sont ici.	Este.m chico, este.m-ante-vocal hotel y esta.f mujer están aquí.
 g034	C'est × il est	Es médico. Está cansado.	C'est un médecin. Il est fatigué.	Esto-es un médico. Él-está cansado.
@@ -57,7 +57,7 @@ g055	Passé composé – avoir	Ayer compré pan.	Hier, j'ai acheté du pain.	Aye
 g056	Passé composé – avoir, participio irregular	Vi esa película.	J'ai vu ce film.	Yo-he visto esa película.
 g057	Passé composé – être (movimiento)	Ayer fui a París.	Hier, je suis allé à Paris.	Ayer yo soy.être ido.m a París.
 g058	Passé composé – être, concordancia	Llegó ayer.	Elle est arrivée hier.	Ella es.être llegada.f ayer.
-g059	Passé composé – être, concordancia en plural	Mis amigas volvieron tarde.	Mes amies sont rentrées tard.	Las.f.pl mis.f.pl amigas son.être vueltas.f.pl tarde.
+g059	Passé composé – être, concordancia en plural	Mis amigas volvieron tarde.	Mes amies sont rentrées tard.	Mis.f.pl amigas son.être vueltas.f.pl tarde.
 g060	Passé composé – verbo reflexivo	Me levanté a las siete.	Je me suis levé à sept heures.	Yo me soy.être levantado.m a siete horas.
 g061	Passé composé – reflexivo, concordancia	Se despertó tarde.	Elle s'est réveillée tard.	Ella se es.être despertada.f tarde.
 g062	Passé composé – quedarse	Me quedé en casa.	Je suis resté à la maison.	Yo soy.être quedado.m en casa.
@@ -80,7 +80,7 @@ g078	Presente tras si	Si llueve, nos quedaremos en casa.	S'il pleut, nous rester
 g079	Conditionnel présent	Quisiera un café.	Je voudrais un café.	Yo querría.cond un café.
 g080	Conditionnel – si + imparfait	Si tuviera tiempo, viajaría.	Si j'avais le temps, je voyagerais.	Si yo-tuviera.impf el tiempo, yo viajaría.cond.
 g081	Conditionnel – petición cortés	¿Podría ayudarme, por favor?	Pourriez-vous m'aider, s'il vous plaît ?	Podrían.cond-ustedes ayudar-me, si ello les place ?
-g082	Conditionnel passé	Si lo hubiera sabido, habría venido.	Si j'avais su, je serais venu.	Si yo-hubiera.impf sabido, yo sería.cond venido.m.
+g082	Conditionnel passé	Si lo hubiera sabido, habría venido.	Si j'avais su, je serais venu.	Si yo-había.impf sabido, yo sería.cond venido.m.
 g083	Imperativo – tu	¡Ven aquí!	Viens ici !	Ven.imp aquí !
 g084	Imperativo – tu, verbos en -er (sin -s)	¡Habla despacio!	Parle lentement !	Habla.imp despacio !
 g085	Imperativo – vous	Siéntese, por favor.	Asseyez-vous, s'il vous plaît.	Siéntense.imp-ustedes, si ello les place.
@@ -90,14 +90,14 @@ g088	Imperativo – con pronombres	¡Dámelo!	Donne-le-moi !	Da.imp-lo-me !
 g089	Pronombres de objeto – le, la, les	Lo veo. La veo. Los veo.	Je le vois. Je la vois. Je les vois.	Yo lo veo. Yo la veo. Yo los veo.
 g090	Pronombres de objeto – delante del verbo	Lo sé.	Je le sais.	Yo lo sé.
 g091	Pronombres de objeto – lui, leur	Le doy un regalo.	Je lui donne un cadeau.	Yo le.lui doy un regalo.
-g092	Pronombres de objeto – con el passé composé	Lo compré ayer.	Je l'ai acheté hier.	Yo l'-he comprado ayer.
+g092	Pronombres de objeto – con el passé composé	Lo compré ayer.	Je l'ai acheté hier.	Yo lo-he comprado ayer.
 g093	Pronombres de objeto – delante del infinitivo	Quiero comprarlo.	Je veux l'acheter.	Yo quiero lo comprar.
 g094	Pronombre y	Voy allí mañana.	J'y vais demain.	Yo voy allí mañana.
 g095	Pronombre en – partitivo	¿Quieres café? Sí, quiero.	Tu veux du café ? Oui, j'en veux.	Tú quieres de-el café ? Sí, yo de-ello quiero.
 g096	Pronombre en – cantidad	Tengo tres.	J'en ai trois.	Yo de-ello tengo tres.
 g097	Pronombres – dos juntos	Se lo doy.	Je le lui donne.	Yo lo le doy.
 g098	Pronombres – y y en	Hay.	Il y en a.	Ello allí de-ello tiene.
-g099	Pronombres tónicos	Soy yo. Voy contigo.	C'est moi. Je viens avec toi.	Esto-es yo. Yo voy con ti.
+g099	Pronombres tónicos	Soy yo. Voy contigo.	C'est moi. Je viens avec toi.	Esto-es yo. Yo vengo con ti.
 g100	Preposiciones – à × de (lugar)	Vengo de París y voy a Lyon.	Je viens de Paris et je vais à Lyon.	Yo vengo de París y yo voy a Lyon.
 g101	Preposiciones – países	Vive en Francia, en Canadá y en Estados Unidos.	Il habite en France, au Canada et aux États-Unis.	Él vive en Francia, a-el Canadá y a-los.pl Estados Unidos.
 g102	Preposiciones – à + persona	Hablo con mi jefe.	Je parle à mon patron.	Yo hablo a mi jefe.
@@ -125,12 +125,12 @@ g123	Relativa – qui	El hombre que vive aquí es médico.	L'homme qui habite ic
 g124	Relativa – que	La película que vi era buena.	Le film que j'ai vu était bon.	La película que yo-he visto era buena.
 g125	Relativa – où	La ciudad donde nací es pequeña.	La ville où je suis né est petite.	La ciudad donde yo soy.être nacido.m es pequeña.
 g126	Relativa – dont	El libro del que hablo es viejo.	Le livre dont je parle est vieux.	El libro de-que yo-hablo es viejo.
-g127	Subjonctif – il faut que	Hay que volver.	Il faut que je rentre.	Ello-hace-falta que yo vuelva.subj.
+g127	Subjonctif – il faut que	Tengo que volver.	Il faut que je rentre.	Ello-hace-falta que yo vuelva.subj.
 g128	Subjonctif – vouloir que	Quiero que vengas.	Je veux que tu viennes.	Yo quiero que tú vengas.subj.
 g129	Subjonctif – bien que	Aunque está cansado, trabaja.	Bien qu'il soit fatigué, il travaille.	Aunque él esté.subj cansado, él trabaja.
 g130	Subjonctif – avant que	Me voy antes de que llegue.	Je pars avant qu'il arrive.	Yo me-voy antes que él llegue.subj.
-g131	Pasiva	La casa fue construida en 1900.	La maison a été construite en 1900.	La casa ha.être sido construida.f en-el 1900.
-g132	Pasiva – agente (par)	El libro fue escrito por un autor famoso.	Le livre a été écrit par un auteur célèbre.	El libro ha.être sido escrito por un autor famoso.
+g131	Pasiva	La casa fue construida en 1900.	La maison a été construite en 1900.	La casa ha.avoir sido construida.f en 1900.
+g132	Pasiva – agente (par)	El libro fue escrito por un autor famoso.	Le livre a été écrit par un auteur célèbre.	El libro ha.avoir sido escrito por un autor famoso.
 g133	On – impersonal	Aquí se habla francés.	Ici, on parle français.	Aquí on habla francés.
 g134	Conjunción – parce que	Me quedo porque estoy cansado.	Je reste parce que je suis fatigué.	Yo-me-quedo porque yo estoy cansado.
 g135	Estilo indirecto	Dice que viene.	Il dit qu'il vient.	Él dice que él viene.
@@ -148,7 +148,7 @@ g146	Jouer à × jouer de	Juega al fútbol y toca la guitarra.	Il joue au footba
 p01	Sujeto obligatorio	Vivimos en Madrid.	Nous habitons à Madrid.	Nosotros vivimos en Madrid.
 p02	Partitivo	Quiero agua.	Je veux de l'eau.	Yo quiero de la agua.
 p03	ne … pas	No entiendo.	Je ne comprends pas.	Yo no comprendo paso.
-p04	Edad y hambre – avoir	Tengo hambre.	J'ai faim.	Yo tengo hambre.
+p04	Hambre – avoir	Tengo hambre.	J'ai faim.	Yo tengo hambre.
 p05	Pasado con être	He llegado tarde.	Je suis arrivé tard.	Yo soy llegado tarde.
 p06	Pronombre antes del infinitivo	Quiero verlo.	Je veux le voir.	Yo quiero lo ver.
 p07	Futuro tras quand	Cuando llegues, llámame.	Quand tu arriveras, appelle-moi.	Cuando tú llegarás, llama-me.

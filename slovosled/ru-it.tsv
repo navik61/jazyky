@@ -11,7 +11,7 @@ g009	Copula zero – « questo è »	Questo è mio fratello.	Это мой бр�
 g010	У меня есть – possesso	Ho una sorella.	У меня есть сестра.	Presso me è sorella.
 g011	У меня нет + genitivo	Non ho tempo.	У меня нет времени.	Presso me non-è tempo.gen.
 g012	У меня – senza есть	Ho una macchina nuova.	У меня новая машина.	Presso me [è] nuova.f macchina.
-g013	У нас – possesso con genitivo	Non abbiamo soldi.	У нас нет денег.	Presso noi non-è denaro.gen.pl.
+g013	У нас нет + genitivo	Non abbiamo soldi.	У нас нет денег.	Presso noi non-è denaro.gen.pl.
 g014	Passato – genere di chi parla	Ero a casa. (uomo / donna)	Я был дома. Я была дома.	Io ero.m a-casa. Io ero.f a-casa.
 g015	Passato – concordanza col soggetto	Lei leggeva un libro e loro guardavano un film.	Она читала книгу, а они смотрели фильм.	Lei leggeva.f libro.acc, e loro guardavano.pl film.acc.
 g016	Futuro – быть	Domani sarò a casa.	Завтра я буду дома.	Domani io sarò.fut a-casa.
@@ -51,7 +51,7 @@ g049	Genitivo – dopo i numeri 2–4	Ho due fratelli e tre sorelle.	У меня
 g050	Genitivo – dopo i numeri 5+	Abbiamo cinque stanze.	У нас пять комнат.	Presso noi cinque stanza.gen.pl.
 g051	Genitivo – quantità	Voglio molta acqua.	Я хочу много воды.	Io voglio molto acqua.gen.
 g052	Genitivo – dopo preposizioni (для, от)	Questo regalo è per la mamma, da parte mia.	Этот подарок для мамы, от меня.	Questo regalo [è] per mamma.gen, da me.gen.
-g053	Dativo – complemento di termine	Regalo un regalo alla mamma.	Я дарю маме подарок.	Io regalo mamma.dat regalo.acc.
+g053	Dativo – complemento di termine	Faccio un regalo alla mamma.	Я дарю маме подарок.	Io regalo mamma.dat regalo.acc.
 g054	Dativo – « piacere »	Mi piace questo film.	Мне нравится этот фильм.	A-me.dat piace questo film.nom.
 g055	Dativo – « dovere »	Devo andare.	Мне надо идти.	A-me.dat [è]-necessario andare.det.
 g056	Dativo – età	Ho vent'anni.	Мне двадцать лет.	A-me.dat venti anni.gen.pl.
@@ -69,7 +69,7 @@ g067	Prepositivo – о	Parliamo di un film.	Мы говорим о фильме
 g068	Prepositivo – на (evento, attività)	Io sono a un concerto e lui è al lavoro.	Я на концерте, а он на работе.	Io [sono] su concerto.loc, e lui [è] su lavoro.loc.
 g069	Prepositivo – desinenza particolare -у	Sono a casa, in giardino.	Я дома, в саду.	Io [sono] a-casa, in giardino.loc.
 g070	в × на + accusativo (direzione)	Vado a scuola e alla stazione.	Я иду в школу и на вокзал.	Io vado.det in scuola.acc e su stazione.acc.
-g071	в × на – isole, regioni	Vado in Crimea e nel Caucaso.	Я еду на Крым и на Кавказ.	Io vado.det.veicolo su Crimea.acc e su Caucaso.acc.
+g071	в × на – isole, regioni	Vado in Crimea e nel Caucaso.	Я еду в Крым и на Кавказ.	Io vado.det.veicolo in Crimea.acc e su Caucaso.acc.
 g072	Dove × verso dove	Sono nel parco. Vado al parco.	Я в парке. Я иду в парк.	Io [sono] in parco.loc. Io vado.det in parco.acc.
 g073	Casi – preposizioni con due casi	Il libro è sul tavolo. Metto il libro sul tavolo.	Книга лежит на столе. Я кладу книгу на стол.	Libro.nom giace su tavolo.loc. Io metto libro.acc su tavolo.acc.
 g074	Plurale – nominativo	Gli studenti leggono libri.	Студенты читают книги.	Studenti.nom.pl leggono libri.acc.pl.
@@ -78,7 +78,7 @@ g076	Aggettivi – concordanza di genere	Una casa nuova, una macchina nuova, una
 g077	Aggettivi – concordanza di caso	Vedo una grande casa e abito in una grande casa.	Я вижу большой дом и живу в большом доме.	Io vedo grande.acc casa.acc e abito in grande.loc casa.loc.
 g078	Aggettivi – forma breve	Il negozio è chiuso.	Магазин закрыт.	Negozio [è] chiuso.breve.
 g079	Pronomi – casi	Lo vedo, le regalo un libro.	Я вижу его, я дарю ей книгу.	Io vedo lui.acc, io regalo lei.dat libro.acc.
-g080	Pronomi – н- dopo preposizione	Vado con lui e da lui.	Я иду с ним и к нему.	Io vado.det con lui.ins e presso lui.dat.
+g080	Pronomi – н- dopo preposizione	Vado con lui e da lui.	Я иду с ним и к нему.	Io vado.det con lui.ins e verso lui.dat.
 g081	Possessivi – свой	Amo la mia famiglia e lui ama la sua.	Я люблю свою семью, а он любит свою семью.	Io amo propria.acc famiglia.acc, e lui ama propria.acc famiglia.acc.
 g082	Possessivi – concordanza col posseduto	Questo è il mio libro e la mia casa.	Это моя книга и мой дом.	Questo [è] mia.f libro e mio.m casa.
 g083	Possessivi – его, её, их non cambiano	Sua madre e suo fratello abitano qui.	Его мама и её брат живут здесь.	Di-lui mamma e di-lei fratello abitano qui.
@@ -134,10 +134,10 @@ g132	Imperativo – negazione	Non fare tardi!	Не опаздывай!	Non fai-t
 g133	Cortesia	Grazie mille.	Большое спасибо.	Grande grazie.
 g134	Meteo	Nevica e fa freddo.	Идёт снег, и холодно.	Va neve, e [è]-freddo.
 p01	Articolo – assente in russo	Ho comprato un libro. Il libro è interessante.	Я купил книгу. Книга интересная.	Io comprai.pf.m libro.acc. Libro.nom [è] interessante.f.
-p02	« Chiamarsi » – verbo impersonale	Mi chiamo Luca e lei si chiama Maria.	Меня зовут Лука, а её зовут Мария.	A-me.acc chiamano Luca, e a-lei.acc chiamano Maria.
+p02	« Chiamarsi » – costruzione indefinito-personale (3ª pers. pl.)	Mi chiamo Luca e lei si chiama Maria.	Меня зовут Лука, а её зовут Мария.	A-me.acc chiamano Luca, e a-lei.acc chiamano Maria.
 p03	Ancora no × già – aspetto	Non ho ancora letto il libro, ma ho già visto il film.	Я ещё не читал эту книгу, но уже посмотрел фильм.	Io ancora non leggevo.impf.m questo libro.acc, ma già guardai.pf.m film.acc.
 p04	Parti della giornata – strumentale	La mattina lavoro e il pomeriggio studio.	Утром я работаю, а днём учусь.	Mattina.ins io lavoro, e pomeriggio.ins studio-mi.
-p05	Numero – singolare in italiano, plurale in russo (e viceversa)	Le informazioni sono utili e il denaro è sul tavolo.	Информация полезная, а деньги на столе.	Informazioni.sg [sono] utile.f, e denaro.pl [è] su tavolo.loc.
+p05	Numero – singolare in italiano, plurale in russo (e viceversa)	Le informazioni sono utili e il denaro è sul tavolo.	Информация полезная, а деньги на столе.	Informazione.sg [sono] utile.f, e denaro.pl [è] su tavolo.loc.
 p06	Genere – non coincide con l'italiano	È un grande problema e il tema è nuovo.	Это большая проблема, а тема новая.	Questo [è] grande.f problema.f, e tema.f [è] nuova.f.
 p07	Ordine delle parole – tema e rema	In banca lavora mia sorella.	В банке работает моя сестра.	In banca.loc lavora mia.f sorella.
 p08	Aspettare – accusativo × genitivo	Aspetto l'autobus e aspetto una risposta.	Я жду автобус и жду ответа.	Io aspetto autobus.acc e aspetto risposta.gen.

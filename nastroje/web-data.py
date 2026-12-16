@@ -4,7 +4,7 @@ web-data.py — data pro webovou verzi (web/) ze zdrojových tsv/md v repu.
 
 Data jsou rozdělená po jazycích (ne po párech), aby se u 8 jazyků neopakovala:
   data/slova/<jazyk>.json       {sada: {id: slovo}}
-  data/vety/<cíl>/<jazyk>.json  {id: věta}  (věty sady <cíl> v daném jazyce)
+  data/vety/<jazyk>.json        {id: věta}  (anglická sada vět, společná všem dvojicím)
   data/sl/<cíl>-<mateřština>.json  [[id, tvar, věta zdroje, věta cíle, doslovně], …]
   data/gr/<cíl>-<mateřština>.json  [[nadpis kapitoly, html], …]
   data/index.json               {"sl": [páry], "gr": [páry]}
@@ -38,11 +38,11 @@ def slova(jazyk):
             for sada in SADY}
 
 
-def vety(cil):
-    """{jazyk: {id: věta}} ze souborů fraze/<sada>-<cíl>.tsv."""
+def vety():
+    """{jazyk: {id: věta}} ze souborů fraze/<sada>-en.tsv."""
     vysledek = {j: {} for j in JAZYKY}
     for sada in SADY:
-        for r in tsv(ROOT / "fraze" / f"{sada}-{cil}.tsv"):
+        for r in tsv(ROOT / "fraze" / f"{sada}-en.tsv"):
             for j in JAZYKY:
                 if r.get(j):
                     vysledek[j][r["id"]] = r[j]
@@ -168,8 +168,8 @@ def main():
     index = {"sl": [], "gr": []}
     for j in JAZYKY:
         zapis(OUT / "slova" / f"{j}.json", slova(j))
-        for zdroj, data in vety(j).items():
-            zapis(OUT / "vety" / j / f"{zdroj}.json", data)
+    for j, data in vety().items():
+        zapis(OUT / "vety" / f"{j}.json", data)
     for cil in JAZYKY:
         for zdroj in JAZYKY:
             if cil == zdroj:

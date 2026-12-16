@@ -206,7 +206,7 @@ Dos conjugaciones:
 ## 8. El aspecto verbal
 
 Es la **diferencia principal** con el español (el español distingue
-*cantaba / canté* solo en el pasado). Casi cada verbo tiene dos formas:
+*cantaba / canté* solo en el pasado). Casi todos los verbos tienen dos formas:
 
 | imperfectivo (proceso, repetición) | perfectivo (resultado, una vez) |
 |------------------------------------|-----------------------------------|
@@ -283,8 +283,9 @@ Tema + **-л**; concuerda en **género y número**, **no en persona**:
   *Нет времени.*
 - **Doble negación** correcta (como en español): *Я никогда ничего не знаю.*
 - **Genitivo tras la negación**: *У меня нет книги.* (✗ *книга*).
-- **Preguntas**: **entonación** (*Ты читаешь?*) o **ли**: *Читаешь ли ты?* — no
-  cambia el orden. **No hay «¿» inicial.**
+- **Preguntas**: **entonación** (*Ты читаешь?*) o **ли**: *Читаешь ли ты?* — la
+  palabra interrogada pasa al principio y **ли** va detrás de ella. **No hay «¿»
+  inicial.**
 - **Palabras interrogativas**: *кто, что, где, куда, откуда, когда, почему,
   как, сколько, какой, чей*.
 
@@ -327,7 +328,7 @@ Tema + **-л**; concuerda en **género y número**, **no en persona**:
 5. **Aspecto** – ✗ *Я прочитал каждый день* ✓ *Я читал каждый день*.
 6. **Acento** – *замо́к* (cerradura) × *за́мок* (castillo).
 7. **Duro / blando** – *мат* ≠ *мать*; *брат* ≠ *брать*.
-8. **Falsos amigos** – *фабрика* = fábrica, *кабинет* = despacho,
+8. **Falsos amigos** – *фамилия* = apellido, *кабинет* = despacho,
    *артист* = actor, *корректный* = educado, *проспект* = avenida,
    *интеллигентный* = culto, *магазин* = tienda (≠ almacén: *склад*), *камера* =
    celda / cámara, *сюжет* = argumento.
@@ -335,4 +336,5 @@ Tema + **-л**; concuerda en **género y número**, **no en persona**:
 10. **Leer como letras latinas** – *в* = v, *н* = n, *р* = r, *с* = s, *у* = u:
     ✗ *pectopah* ✓ *ресторан*.
 11. **Vocales átonas** – *о* átona = «a»: *молоко* /malakó/.
-12. **Pronombre sujeto** – en ruso no se omite: *Я читаю.* (no ✗ *Читаю*).
+12. **Pronombre sujeto** – en ruso normalmente no se omite: *Я читаю.* (*Читаю*
+    solo en respuestas breves o en registro coloquial).

@@ -100,7 +100,7 @@ entspricht dem Deutschen **oft nicht**: *il sole* (die Sonne, m.), *la luna*
   Bedeutung kann sich ändern: *un grande uomo* (bedeutend) × *un uomo grande*
   (körperlich groß).
 - **bello, buono, grande** verkürzen sich wie der Artikel: *un bel libro, un
-  buon amico, un gran uomo*.
+  buon amico, un grand'uomo*.
 - **Komparativ**: *più … di / che*, *meno … di*, *(così) … come / quanto*.
   **Superlativ**: *il più bello*; **-issimo**: *bellissimo* (sehr schön).
   Unregelmäßig: *buono – migliore*, *cattivo – peggiore*, *bene – meglio*,
@@ -210,9 +210,10 @@ Drei Gruppen:
 
 ## 9. Futur und Konditional
 
-- **Futuro semplice**: Infinitiv ohne *-e* + *-ò, -ai, -à, -emo, -ete, -anno*:
-  *parlerò, crederò, dormirò*. Unregelmäßig: *essere → sarò, avere → avrò,
-  andare → andrò, fare → farò, venire → verrò*.
+- **Futuro semplice**: Infinitiv ohne *-e* (bei *-are*-Verben wird *-ar-* zu
+  *-er-*) + *-ò, -ai, -à, -emo, -ete, -anno*: *parlerò, crederò, dormirò*.
+  Unregelmäßig: *essere → sarò, avere → avrò, andare → andrò, fare → farò,
+  venire → verrò*.
 - **Vermutung**: *Sarà a casa.* (Er ist wohl zu Hause.)
 - **Konditional**: gleicher Stamm + *-ei, -esti, -ebbe, -emmo, -este, -ebbero*:
   *parlerei* (ich würde sprechen); *vorrei* = ich möchte.
@@ -323,7 +324,7 @@ Drei Gruppen:
 ## 17. Typische Fehler von Deutschsprachigen
 
 1. **Doppelkonsonanten nicht dehnen** – *pala* ≠ *palla*, *caro* ≠ *carro*.
-2. **Falsche Betonung** – *università* (letzte Silbe), nicht ✗ *universitàt*.
+2. **Falsche Betonung** – *università* (letzte Silbe), nicht ✗ *univèrsita*.
 3. **c / ch, g / gh** – *che* /ke/, *ci* /tʃi/, *chi* /ki/, *gi* /dʒi/.
 4. **Subjektpronomen setzen** – *Io sono stanco* ist betont; *Sono stanco*.
 5. **Falscher Artikel** – ✗ *il zio* ✓ *lo zio*; ✗ *un studente* ✓ *uno
@@ -338,5 +339,5 @@ Drei Gruppen:
     zurzeit (≠ eigentlich: *in realtà*), *eventualmente* = gegebenenfalls,
     *morbido* = weich, *sensibile* = empfindlich, *brav* ≠ *bravo* (tüchtig,
     gut).
-11. **„Man“** → *si*: *Si parla italiano.* (reflexive Passiv.)
+11. **„Man“** → *si*: *Si parla italiano.* (reflexives Passiv)
 12. **Höflichkeitsform** – *Lei*, nicht *voi*, im Singular: *Come sta?*

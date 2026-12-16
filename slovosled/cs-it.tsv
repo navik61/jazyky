@@ -56,7 +56,7 @@ g054	Genitivo (2º caso) – bez	Caffè senza latte.	Káva bez mléka.	Caffè se
 g055	Genitivo – quantità	Vorrei un bicchiere d'acqua.	Dal bych si sklenici vody.	(io)-darei.pf a-me.dat bicchiere.acc acqua.gen.
 g056	Genitivo – possesso	Questa è la macchina di mio fratello.	To je auto mého bratra.	Questo è macchina.nom di-mio.gen fratello.gen.
 g057	Genitivo – z / do / od	Vengo da Praga.	Jsem z Prahy.	(io)-sono da Praga.gen.
-g058	Genitivo – negazione del possesso	Non ho tempo.	Nemám čas.	(io)-non-ho tempo.acc.
+g058	Accusativo – negazione del possesso	Non ho tempo.	Nemám čas.	(io)-non-ho tempo.acc.
 g059	Genitivo – dopo un numero	Ho cinque euro.	Mám pět eur.	(io)-ho cinque euro.gen.pl.
 g060	Dativo (3º caso) – komu	Do il libro a mio fratello.	Dávám knihu bratrovi.	(io)-do libro.acc fratello.dat.
 g061	Dativo – k	Vado dal medico.	Jdu k doktorovi.	(io)-vado presso medico.dat.
@@ -72,22 +72,22 @@ g070	Locativo (6º caso) – v / na	Abito a Praga.	Bydlím v Praze.	(io)-abito a
 g071	Locativo – o	Parliamo del lavoro.	Mluvíme o práci.	(noi)-parliamo di lavoro.loc.
 g072	Locativo – na	Il libro è sul tavolo.	Kniha leží na stole.	Libro.nom giace su tavolo.loc.
 g073	Strumentale (7º caso) – s	Vado al cinema con un amico.	Jdu s kamarádem do kina.	(io)-vado con amico.ins a cinema.gen.
-g074	Strumentale – diventare	Vuole fare il medico.	Chce být doktorem.	(lui)-vuole essere medico.ins.
+g074	Strumentale – predicativo (essere)	Vuole fare il medico.	Chce být doktorem.	(lui)-vuole essere medico.ins.
 g075	Strumentale – mezzo	Viaggio in treno.	Jezdím vlakem.	(io)-viaggio treno.ins.
 g076	Strumentale – před / za / nad	La macchina è davanti alla casa.	Auto stojí před domem.	Macchina.nom sta davanti casa.ins.
 g077	Numeri 2–4	Ho due fratelli.	Mám dva bratry.	(io)-ho due fratello.acc.pl.
 g078	Numeri da 5 – genitivo plurale	Nella stanza ci sono cinque persone.	V pokoji je pět lidí.	In stanza.loc è cinque gente.gen.pl.
 g079	Numero uno – genere	Ho un fratello e una sorella.	Mám jednoho bratra a jednu sestru.	(io)-ho uno.acc fratello.acc e una.acc sorella.acc.
 g080	Numeri – due (genere)	Ho due sorelle e due fratelli.	Mám dvě sestry a dva bratry.	(io)-ho due.f sorella.acc.pl e due.m fratello.acc.pl.
-g081	Aggettivi – concordanza di genere	Un bel film, un bel libro, una bella città.	Dobrý film, dobrá kniha, dobré město.	Buono.m film, buona.f libro, buono.n città.
+g081	Aggettivi – concordanza di genere	Un bel film, un bel libro, una bella città.	Krásný film, krásná kniha, krásné město.	Bello.m film, bella.f libro, bello.n città.
 g082	Aggettivi – plurale	Sono belle città.	To jsou krásná města.	Questo sono belle.n.pl città.pl.
 g083	Comparativo	Questo film è migliore di quel libro.	Tento film je lepší než ta kniha.	Questo film.nom è migliore che quel libro.nom.
-g084	Comparativo – irregolare	Mio fratello è più vecchio di me.	Můj bratr je starší než já.	Mio fratello.nom è più-vecchio che io.nom.
+g084	Comparativo – suffisso -ší	Mio fratello è più vecchio di me.	Můj bratr je starší než já.	Mio fratello.nom è più-vecchio che io.nom.
 g085	Superlativo	È la città più bella.	To je nejkrásnější město.	Questo è la-più-bella città.
 g086	Superlativo – di tutti	È il migliore di tutti.	On je nejlepší ze všech.	Lui è il-migliore di tutti.gen.
 g087	Possessivo riflessivo – svůj	Prendo il mio libro.	Beru svou knihu.	(io)-prendo proprio.riflessivo libro.acc.
 g088	Subordinata – che	Ha detto che viene.	Řekl, že přijde.	(lui)-disse.pf, che (lui)-verrà.pf.
-g089	Subordinata – aby	Voglio che tu venga.	Chci, abys přišel.	(io)-voglio, affinché-(tu)-saresti venisti.pf.
+g089	Subordinata – aby	Voglio che tu venga.	Chci, abys přišel.	(io)-voglio, affinché-(tu)-saresti venuto.pf.
 g090	Subordinata – se (interrogativo)	Non so se è a casa.	Nevím, jestli je doma.	(io)-non-so, se (lui)-è a-casa.
 g091	Subordinata – perché	Resto a casa perché sono malato.	Zůstanu doma, protože jsem nemocný.	(io)-resterò.pf a-casa, perché (io)-sono malato.
 g092	Subordinata – quando	Quando piove, restiamo a casa.	Když prší, zůstaneme doma.	Quando (esso)-piove, (noi)-resteremo.pf a-casa.
@@ -104,11 +104,11 @@ g102	Data – genitivo	Oggi è il cinque maggio.	Dnes je pátého května.	Oggi 
 g103	Data – domanda	Quanti ne abbiamo oggi?	Kolikátého je dnes?	Quantesimo.gen è oggi ?
 g104	Giorni della settimana – v + accusativo	Il lunedì lavoro.	V pondělí pracuju.	In lunedì.acc (io)-lavoro.
 g105	Mesi – v + locativo	A maggio vado in Italia.	V květnu jedu do Itálie.	In maggio.loc (io)-vado in Italia.gen.
-g106	Verbo ausiliare – být come copula	Oggi il tempo è bello.	Počasí je dnes hezké.	Tempo.nom è oggi bello.n.
+g106	Copula – být	Oggi il tempo è bello.	Počasí je dnes hezké.	Tempo.nom è oggi bello.n.
 g107	Domanda – kdo / co	Chi è? Che cos'è?	Kdo je to? Co je to?	Chi.nom è questo ? Che.nom è questo ?
 g108	Possesso – mít	Ho un cane.	Mám psa.	(io)-ho cane.acc.
-g109	Possesso – u (genitivo)	Da me va tutto bene.	U mě je všechno v pořádku.	Presso me.gen è tutto in ordine.loc.
-g110	Negazione – genitivo dell'oggetto	Non vedo nessuno.	Nikoho nevidím.	Nessuno.acc (io)-non-vedo.
+g109	Preposizione u + genitivo	Da me va tutto bene.	U mě je všechno v pořádku.	Presso me.gen è tutto in ordine.loc.
+g110	Negazione – doppia negazione	Non vedo nessuno.	Nikoho nevidím.	Nessuno.acc (io)-non-vedo.
 g111	Congiunzione – a / ale	Vorrei venire, ma non ho tempo.	Chtěl bych přijít, ale nemám čas.	Voluto.m (io)-sarei venire.pf, ma (io)-non-ho tempo.acc.
 g112	Cortesia – prosím / děkuji	Grazie, prego.	Děkuji, prosím.	(io)-ringrazio, prego.
 p01	Niente articoli	Ho un gatto. Il gatto è nero.	Mám kočku. Ta kočka je černá.	(io)-ho gatto.acc. Quel gatto è nero.

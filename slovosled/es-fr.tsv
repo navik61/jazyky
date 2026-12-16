@@ -95,7 +95,7 @@ g093	Prépositions – en	J'habite en Espagne.	Vivo en España.	(je)-vis dans Es
 g094	Prépositions – con + mí/ti	Tu veux venir avec moi ?	¿Quieres venir conmigo?	(tu)-veux venir avec-moi.conmigo ?
 g095	Verbe + infinitif	J'aime lire.	Me gusta leer.	À-moi plaît lire.
 g096	Verbe + a + infinitif	J'apprends à nager.	Aprendo a nadar.	(j')-apprends à nager.
-g097	Verbe + de + infinitif	J'ai arrêté de fumer.	He dejado de fumar.	(je)-ai.pp laissé de fumer.
+g097	Verbe + de + infinitif	J'ai arrêté de fumer.	He dejado de fumar.	(je)-ai laissé.pp de fumer.
 g098	Tener que × hay que	Je dois partir et il faut travailler.	Tengo que irme y hay que trabajar.	(je)-ai que partir-me et y-a que travailler.
 g099	Poder	Puis-je entrer ?	¿Puedo entrar?	(je)-peux entrer ?
 g100	Saber × conocer	Je connais Madrid, mais je ne sais pas où il habite.	Conozco Madrid, pero no sé dónde vive.	(je)-connais.conocer Madrid, mais ne (je)-sais.saber où (il)-vit.
@@ -134,7 +134,7 @@ g132	Subjuntivo – antes de que	Je pars avant qu'il arrive.	Me voy antes de que
 g133	Passif – ser + participe	La maison a été construite en 1900.	La casa fue construida en 1900.	La maison fut.ser construite en 1900.
 g134	Passif – se	Ici, on parle espagnol.	Aquí se habla español.	Ici se parle espagnol.
 g135	Se impersonnel	En Espagne, on mange bien.	En España se come bien.	En Espagne se mange bien.
-g136	Se accidentel	Les clés me sont tombées.	Se me cayeron las llaves.	Se à-moi tombèrent les.f.pl clés.
+g136	Se accidentel	J'ai fait tomber les clés.	Se me cayeron las llaves.	Se à-moi tombèrent les.f.pl clés.
 g137	Conjonction – porque	Je reste parce que je suis fatigué.	Me quedo porque estoy cansado.	Me (je)-reste parce-que (je)-suis.estar fatigué.
 g138	Discours indirect	Il dit qu'il vient.	Dice que viene.	(il)-dit que (il)-vient.
 g139	Gérondif	J'écoute de la musique en travaillant.	Escucho música trabajando.	(j')-écoute musique travaillant.
@@ -145,4 +145,4 @@ p04	por × para	Merci pour ton aide, c'est pour ma mère.	Gracias por tu ayuda, 
 p05	A personnel	Je connais ton frère.	Conozco a tu hermano.	(je)-connais à ton frère.
 p06	Négation sans « pas »	Je ne vois rien.	No veo nada.	Non (je)-vois rien.
 p07	Pas de partitif	Je bois de l'eau et je mange du pain.	Bebo agua y como pan.	(je)-bois eau et (je)-mange pain.
-p08	« quand » + subjonctif	Quand tu arriveras, appelle-moi.	Cuando llegues, llámame.	Quand (tu)-arrives.subj, appelle-moi.
+p08	« cuando » + subjonctif	Quand tu arriveras, appelle-moi.	Cuando llegues, llámame.	Quand (tu)-arrives.subj, appelle-moi.

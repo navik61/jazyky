@@ -168,11 +168,11 @@ Van **delante** del sustantivo (como regla general).
   No se pegan al verbo como en *dámelo*.
 
 #### Posesivos
-*můj, tvůj, náš, váš* se declinan como adjetivos. *jeho, její, jejich* nunca
-cambian. **El reflexivo *svůj*** se usa cuando el poseedor es el sujeto:
-*Vidím svého bratra.* (mi propio hermano) × *Vidím jeho bratra.* (el hermano
-de otro). El español *su hermano* es ambiguo; el checo distingue. Los
-posesivos **no llevan artículo**.
+*můj, tvůj, náš, váš* se declinan como adjetivos. *jeho* y *jejich* nunca
+cambian; *její* se declina como adjetivo blando (*jejího, jejímu…*). **El
+reflexivo *svůj*** se usa cuando el poseedor es el sujeto: *Vidím svého bratra.*
+(mi propio hermano) × *Vidím jeho bratra.* (el hermano de otro). El español *su
+hermano* es ambiguo; el checo distingue. Los posesivos **no llevan artículo**.
 
 ---
 
@@ -190,7 +190,7 @@ principales**:
 | vy | děláte | mluvíte | pracujete |
 | oni | dělají | mluví | pracují |
 
-#### Irregulares: být (ser/estar) y mít (tener/haber)
+#### Irregulares: být (ser/estar) y mít (tener)
 | | být | mít |
 |---|-----|-----|
 | já | jsem | mám |
@@ -272,7 +272,7 @@ los verbos van por **parejas**.
   (hasta el final).
 - Prefijos típicos forman perfectivos: *na-, u-, pře-, za-, do-, vy-, s-*. Un
   prefijo suele cambiar también el sentido: *psát → popsat* (describir),
-  *vypsat* (escribir por completo).
+  *vypsat* (extraer por escrito, copiar; también gastar escribiendo).
 
 #### Verbos de movimiento
 | determinado (una dirección, ahora) | indeterminado (hábito, ida y vuelta) |
@@ -418,7 +418,7 @@ Cada oración se separa con una **coma** (uso estricto, también antes de *že*)
 | Conjunción | Significado | Ejemplo |
 |------------|-------------|---------|
 | že | que | Vím, **že** je doma. |
-| aby | para que, para | Učím se, **aby** mluvil dobře. |
+| aby | para que, para | Učím se, **abych** mluvil dobře. |
 | protože | porque | Zůstal jsem doma, **protože** pršelo. |
 | když | cuando, si | **Když** prší, zůstávám doma. |
 | jestli / zda | si (interrogativo) | Nevím, **jestli** přijde. |

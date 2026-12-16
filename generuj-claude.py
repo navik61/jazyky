@@ -8,11 +8,11 @@ generuj-claude.py — doplní slovník pojmů a vzorové věty přes Claude Batc
 
 Kroky (spouštěj v tomto pořadí, každý doplňuje jen to, co chybí):
   ./generuj-claude.py slova    # chybějící slova v slovnik/<sada>.tsv (sloupce cs de en it fr es ru hi)
-  ./generuj-claude.py vety     # věta ke každému pojmu v každém jazyce + překlady do ostatních 7
+  ./generuj-claude.py vety     # anglická věta ke každému pojmu + překlady do ostatních 7
 
 Volby:
   --sady obecne golf          které sady (výchozí obě)
-  --jazyky de es …            jen tyto cílové jazyky (vety) / doplňované jazyky (slova)
+  --jazyky de es …            cílové jazyky (vety, výchozí jen en) / doplňované jazyky (slova)
   --preklady en hi            (vety) překládat věty jen do těchto jazyků (výchozí všechny)
   --limit N                   max. pojmů na sadu a jazyk (zkouška)
   --model, --effort, --davka  model (výchozí Sonnet), úroveň uvažování, položek v jednom dotazu
@@ -215,7 +215,8 @@ def prace_vety(args) -> dict[tuple[str, str], list[dict]]:
     vysledek = {}
     for sada in args.sady:
         pojmy = nacti(SLOVNIK / f"{sada}.tsv")
-        for cil in args.jazyky or JAZYKY:
+        # aplikace i web čtou jen anglickou sadu (fraze/<sada>-en.tsv)
+        for cil in args.jazyky or ["en"]:
             vety = {z["id"]: z for z in nacti(soubor_vet(sada, cil))}
             polozky = []
             for p in pojmy:

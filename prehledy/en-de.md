@@ -160,7 +160,7 @@ The case shows the job of a noun in the sentence.
 | dürfen | may, be allowed | darf / darfst |
 | sollen | should, be told to | soll / sollst |
 | wollen | want | will / willst |
-| mögen, möchte | like, would like | mag, möchte |
+| mögen, möchte | like, would like | mag / magst; möchte / möchtest |
 
 - ***nicht dürfen*** = must not; ***nicht müssen*** = need not.
 - *ich will* means "I want", not "I will".

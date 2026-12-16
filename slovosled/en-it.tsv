@@ -22,7 +22,7 @@ g020	Present Perfect – for	Abito qui da cinque anni.	I have lived here for fiv
 g021	Present Perfect – since	La conosco dal 2015.	I have known her since 2015.	Io ho conosciuto lei da 2015.
 g022	Present Perfect – just	Siamo appena arrivati.	We have just arrived.	Noi abbiamo appena arrivato.
 g023	Present Perfect – yet	Non ho ancora pranzato.	I have not had lunch yet.	Io ho non avuto pranzo ancora.
-g024	Present Perfect Continuous – durata	Piove da stamattina.	It has been raining all morning.	Esso ha stato piovendo tutta mattina.
+g024	Present Perfect Continuous – durata	Piove da stamattina.	It has been raining since this morning.	Esso ha stato piovendo da questa mattina.
 g025	Present Perfect Continuous – for	Studio l'inglese da due anni.	I have been learning English for two years.	Io ho stato imparando inglese per due anni.
 g026	Past Perfect – anteriorità	Quando sono arrivato, il film era già cominciato.	When I arrived, the film had already started.	Quando io arrivai, il film aveva già cominciato.
 g027	Past Perfect – causa	È stato bocciato perché non aveva studiato.	He failed because he had not studied.	Lui fallì perché lui aveva non studiato.
@@ -44,7 +44,7 @@ g042	Passive – Present Continuous	La strada è in riparazione adesso.	The road
 g043	Passive – complemento d'agente (by)	Questo libro è stato scritto da un autore famoso.	This book was written by a famous author.	Questo libro era scritto da un famoso autore.
 g044	Modal – can (capacità)	So nuotare.	I can swim.	Io potere nuotare.
 g045	Modal – could (capacità passata)	Da bambino sapevo suonare il pianoforte.	I could play the piano when I was a child.	Io potei suonare il pianoforte quando io ero un bambino.
-g046	Modal – could (richiesta cortese)	Potresti aiutarmi?	Could you help me?	Potrebbe tu aiutare me ?
+g046	Modal – could (richiesta cortese)	Potresti aiutarmi?	Could you help me?	Potresti tu aiutare me?
 g047	Modal – may (permesso)	Posso fare una domanda?	May I ask a question?	Posso io fare una domanda ?
 g048	Modal – might (possibilità)	Forse telefono stasera.	I might call tonight.	Io potrei chiamare stasera.
 g049	Modal – must (obbligo)	Oggi devo lavorare.	I must work today.	Io dovere lavorare oggi.
@@ -75,8 +75,8 @@ g073	Question tag	È difficile, vero?	It is difficult, isn't it?	Esso è diffici
 g074	Domanda indiretta	Sai dov'è la stazione?	Do you know where the station is?	[Do] tu sapere dove la stazione è ?
 g075	Never	Non ci sono mai stato.	I have never been there.	Io ho mai stato là.
 g076	Imperativo – affermativo	Chiudi la porta, per favore.	Please close the door.	Per-favore chiudi la porta.
-g077	Imperativo – negativo	Non toccarlo!	Do not touch that!	[Do] non toccare quello !
-g078	Imperativo – let's	Andiamo al cinema.	Let us go to the cinema.	Lascia noi andare a il cinema.
+g077	Imperativo – negativo	Non toccarlo!	Do not touch it!	[Do] non toccare quello !
+g078	Imperativo – let's	Andiamo al cinema.	Let's go to the cinema.	Lascia noi andare a il cinema.
 g079	Gerundio dopo un verbo	Mi piace cucinare.	I enjoy cooking.	Io godere cucinando.
 g080	Infinito dopo un verbo	Voglio imparare a nuotare.	I want to learn to swim.	Io volere a imparare a nuotare.
 g081	Infinito di scopo	Sono andato al negozio per comprare il pane.	I went to the shop to buy bread.	Io andai a il negozio a comprare pane.
@@ -95,7 +95,7 @@ g093	Some / any	Non abbiamo latte.	We do not have any milk.	Noi [do] non avere a
 g094	How many / how much	Quante persone c'erano?	How many people were there?	Quanto molte persone erano là ?
 g095	Causativo – have something done	Mi sono fatto tagliare i capelli.	I had my hair cut.	Io ebbi i miei capelli tagliati.
 g096	Be used to	Sono abituato ad alzarmi presto.	I am used to getting up early.	Io sono abituato a alzandosi presto.
-g097	Verbo frasale	Spegni la luce, per favore.	Please turn off the light.	Per-favore girare spento la luce.
+g097	Verbo frasale	Spegni la luce, per favore.	Please turn off the light.	Per-favore gira spento la luce.
 g098	Preposizioni di tempo	La riunione è lunedì alle nove di mattina.	The meeting is on Monday at nine in the morning.	La riunione è su lunedì a nove in la mattina.
 g099	Preposizioni – at	Di solito vado a letto alle undici.	I usually go to bed at eleven.	Io di-solito andare a letto a undici.
 g100	Avverbi di frequenza	È sempre puntuale.	She is always on time.	Lei è sempre a tempo.
@@ -109,4 +109,4 @@ p04	« piacere » → like	Mi piace molto il tuo giardino.	I like your garden ve
 p05	« da » → for	Studio inglese da due anni.	I have been studying English for two years.	Io ho stato studiando inglese per due anni.
 p06	Domande con « do »	Che cosa mangi a colazione?	What do you eat for breakfast?	Che-cosa fai tu mangiare per colazione?
 p07	Falso amico « camera »	La mia camera è piccola.	My room is small.	Mia stanza è piccola.
-p08	Plurali invariabili in italiano	Ho bisogno di informazioni.	I need information.	Io ho-bisogno informazione.sg.
+p08	Nomi non numerabili in inglese	Ho bisogno di informazioni.	I need information.	Io ho-bisogno informazione.sg.

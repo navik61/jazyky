@@ -235,7 +235,7 @@ v cílovém jazyce, překlad v tvém jazyce a věta v cílovém jazyce.
 | `spolecne.sh` | sdílený kód (jazyky, slovník, TTS, věty, okno, nabídky, neznámá slovíčka); načítá se přes `source` |
 | `slovicka-view.py` | průhledné okno, nabídka a dialog intra (GTK4 + Pango), spouští se přes `uv run --script` |
 | `slovnik/obecne.tsv`, `slovnik/golf.tsv` | slovník pojmů – viz [Slovník pojmů](#slovník-pojmů) |
-| `fraze/<sada>-<jazyk>.tsv` | vzorové věty v cílovém jazyce a jejich překlady |
+| `fraze/<sada>-en.tsv` | vzorové věty ve všech jazycích (společné všem dvojicím) |
 | `slovosled/<cíl>-<zdroj>.tsv` | věty se slovosledem (`--sl`): věty a doslovný překlad (`en-cs.tsv`, `cs-en.tsv`, `de-cs.tsv`, `fr-cs.tsv`, `it-cs.tsv`, `es-cs.tsv`, `ru-cs.tsv`, `de-en.tsv`, `fr-en.tsv`, `it-en.tsv`, `es-en.tsv`, `ru-en.tsv`, `en-de.tsv`, `fr-de.tsv`, `it-de.tsv`, `es-de.tsv`, `ru-de.tsv`, `cs-de.tsv`, `cs-fr.tsv`, `en-fr.tsv`, `de-fr.tsv`, `it-fr.tsv`, `es-fr.tsv`, `ru-fr.tsv`, `cs-it.tsv`, `en-it.tsv`, `de-it.tsv`, `fr-it.tsv`, `es-it.tsv`, `ru-it.tsv`) |
 | `fraze/chybne.tsv` | věty označené klávesou `x` (vzniká sám) |
 | `locale/<kód>.tsv` | texty rozhraní (generuje `nastroje/texty-rozhrani.py`) |
@@ -291,12 +291,16 @@ Hlas Piper stáhni z https://huggingface.co/rhasspy/piper-voices (`.onnx` i
 
 ## Vzorové věty
 
-Ke každému pojmu je v každém cílovém jazyce vzorová věta s překladem do
-ostatních jazyků. V okně je pod slovíčkem (věta tyrkysově kurzívou, překlad do
-tvého jazyka šedě). Po slovíčku a překladu se přečte i věta.
+Ke každému pojmu je jedna anglická vzorová věta s překladem do všech ostatních
+jazyků a tuto sadu používají všechny dvojice (`fraze/<sada>-en.tsv`): cílová
+věta i její překlad se berou z téhož řádku. Starší sady
+`fraze/<sada>-<jazyk>.tsv` v repu zůstávají, ale nenačítají se. Protože věty
+vznikly překladem, část z nich (nejvýš asi třetina, přesné číslo zatím neznáme)
+používá místo procvičovaného slova jiné; najde to a navrhne opravu
+`nastroje/kontrola.py`. V okně je pod slovíčkem (věta tyrkysově kurzívou,
+překlad do tvého jazyka šedě). Po slovíčku a překladu se přečte i věta.
 
-Formát `fraze/<sada>-<cílový jazyk>.tsv` – paralelní věty: sloupec cílového
-jazyka je věta, ostatní její překlady:
+Formát `fraze/<sada>-en.tsv` – paralelní věty, sloupec pro každý jazyk:
 
 ```
 id	cs	de	en	it	fr	es	ru
@@ -316,8 +320,8 @@ duplicit) a v nápovědě se ukáže **✗ věta označena**:
 <sada>-<cíl>	<id>	<tvůj jazyk>	<věta>	<překlad>
 ```
 
-Opravu udělej ručně v `fraze/<sada>-<cíl>.tsv`, nebo nech opravit Claude („oprav
-věty z fraze/chybne.tsv“). Po opravě řádky z `chybne.tsv` smaž.
+Opravu udělej ručně v `fraze/<sada>-en.tsv` (sloupec cíle), nebo nech opravit
+Claude („oprav věty z fraze/chybne.tsv“). Po opravě řádky z `chybne.tsv` smaž.
 
 ### Generování přes Claude (`generuj-claude.py`)
 
@@ -327,7 +331,7 @@ Doplňuje jen to, co chybí – po přidání pojmů stačí spustit znovu. Pou�
 ```sh
 ./generuj-claude.py slova --nanecisto     # plán a odhad ceny, nic neodešle
 ./generuj-claude.py slova                 # 1. chybějící slova v pojmech
-./generuj-claude.py vety                  # 2. věty a jejich překlady do všech jazyků
+./generuj-claude.py vety                  # 2. anglické věty + překlady do všech jazyků
 ./generuj-claude.py vety --jazyky es --sady golf --limit 20   # jen část (zkouška)
 ./generuj-claude.py --stav                # stav odeslané dávky
 ```
@@ -570,17 +574,23 @@ pro učení hindštiny (`slovosled/hi-<zdroj>.tsv`) přeloží anglické věty z
 ```bash
 nastroje/kontrola.py --nanecisto    # plán a odhad ceny
 nastroje/kontrola.py --limit 2      # zkouška: 2 dotazy na každou část
-nastroje/kontrola.py                # vše + 2 % vzorových vět (~9 USD)
-nastroje/kontrola.py --vzorek 100   # i všechny vzorové věty (~85 USD)
+nastroje/kontrola.py                # vše + 2 % vzorových vět (~8 USD)
+nastroje/kontrola.py --vzorek 100   # i všechny vzorové věty (~13 USD)
 ```
 
 Kontroluje slovosled, přehledy, slovník, texty rozhraní a vzorové věty. Data
 nemění: nálezy (s důvodem česky) přidává do `kontrola/nalezy.tsv`. Volby:
 `--cast slovosled prehledy slovnik rozhrani fraze`, `--vzorek` (% vzorových vět,
-výchozí 2), `--model` (výchozí Opus), `--effort` (výchozí medium), `--limit`.
-Zkontrolované a nezměněné položky se znovu neposílají. Odhad počítá s výstupem
-30 % vstupu; po doběhnutí se vypíše skutečná spotřeba. Nálezy v `locale/*.tsv`
-opravuj v `nastroje/texty-rozhrani.py`.
+výchozí 2), `--model` (výchozí Opus), `--effort` (výchozí medium), `--limit`. Ze
+vzorových vět kontroluje jen anglickou sadu; u každého jazyka ověří i to, že
+věta obsahuje slovíčko, a jinak navrhne celou novou větu. Zkontrolované a
+nezměněné položky se znovu neposílají. Odhad počítá s výstupem 30 % vstupu; po
+doběhnutí se vypíše skutečná spotřeba. Nálezy v `locale/*.tsv` opravuj v
+`nastroje/texty-rozhrani.py`.
+
+Nálezy ze slovníku a vzorových vět zapíše `nastroje/zapracuj-nalezy.py`
+(napřed `--nanecisto`); co neprovede (bez návrhu, text nesedí, rozpor se
+slovníkem), uloží do `kontrola/nezapracovano.tsv`.
 
 ## Neznámá slovíčka
 
@@ -690,8 +700,7 @@ cd web && python3 -m http.server 8000     # pak http://localhost:8000
   nezkontroloval rodilý mluvčí).
 - **Co kde chybí:** tlačítka Slovosled a Gramatika se ukážou jen u dvojic,
   které pro ně mají data (slovosled všechny bez hindštiny, gramatika 8 dvojic).
-  U hindštiny jako cíle má věta překlad zatím jen do angličtiny.
-- **Data:** po jazycích v `web/data/` (asi 37 MB), prohlížeč stahuje jen
+- **Data:** po jazycích v `web/data/` (asi 8 MB), prohlížeč stahuje jen
   soubory zvolené dvojice.
 - **Režimy:** procvičování (Mezera = překlad, Enter = znám, `n` = neznám, `z` =
   znovu, `x` = chybná věta, `q` = konec; na dotyku velká tlačítka), pasivní
@@ -897,8 +906,8 @@ Aliasy jsou mimo projekt, v `~/dotfiles`. Pravidla oken pro niri nejsou potřeba
 
 ## Řešení problémů
 
-- **Věta se nezobrazuje** – pojem nemá větu v `fraze/<sada>-<cíl>.tsv` (`grep -F
-  'slovo' fraze/obecne-de.tsv`); doplní ji `./generuj-claude.py vety`.
+- **Věta se nezobrazuje** – pojem nemá větu v `fraze/<sada>-en.tsv` (`grep -F
+  'slovo' fraze/obecne-en.tsv`); doplní ji `./generuj-claude.py vety`.
 - **Pro dvojici nejsou žádná slova** – slovník pojmů ještě nemá doplněný jeden z
   jazyků: `./generuj-claude.py slova`.
 - **Rozhraní je anglicky, i když chci česky** – systém má `LANG=en_US…`; v

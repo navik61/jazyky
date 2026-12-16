@@ -189,9 +189,9 @@ El adjetivo **atributivo** precede al nombre y **concuerda**; el **predicativo**
   (*gesehen, gegangen*), **separable** *aufgestanden*, **inseparable sin ge-**
   (*verstanden*).
 - **Auxiliar *sein*** para verbos de **movimiento** y **cambio de estado**: *Ich
-  bin gegangen / gefahren / geblieben / geworden.* El resto *haben*. A
-  diferencia del español, los **reflexivos** también llevan *haben*: *Ich habe
-  mich gewaschen*.
+  bin gegangen / gefahren / geblieben / geworden.* El resto *haben*. Como en
+  español (*me he lavado*), los **reflexivos** llevan *haben*: *Ich habe mich
+  gewaschen*.
 - **Posición del participio: al final**: *Ich habe gestern einen Film
   gesehen.*
 - No hay diferencia entre pretérito indefinido e imperfecto: el **Präteritum**
@@ -282,8 +282,8 @@ El adjetivo **atributivo** precede al nombre y **concuerda**; el **predicativo**
 - **Subordinada: verbo conjugado al final**: *Ich weiß, dass er **kommt**.*
 - **Marco verbal (Satzklammer)**: *Ich **habe** gestern einen Film
   **gesehen**.*, *Ich **stehe** um 7 Uhr **auf**.*
-- **Orden de complementos**: tiempo – modo – lugar (*TeKaMoLo*): *Ich fahre
-  morgen mit dem Zug nach Berlin.*
+- **Orden de complementos**: tiempo – causa – modo – lugar (*TeKaMoLo*): *Ich
+  fahre morgen mit dem Zug nach Berlin.*
 - **Pronombres**: *Ich gebe es ihm* (acusativo antes del dativo); dos nombres:
   *Ich gebe dem Mann das Buch.* (dativo antes del acusativo).
 - **Negación**: **nicht** (verbo, adjetivo); **kein** (nombre indeterminado).
@@ -343,8 +343,8 @@ El adjetivo **atributivo** precede al nombre y **concuerda**; el **predicativo**
 9. **Hora** – *halb drei* = 2:30.
 10. **Palabras compuestas** – una sola palabra: *Handschuh, Zahnarzt,
     Bahnhofstraße*.
-11. **Falsos amigos** – *bekommen* = recibir (≠ llegar a ser: *werden*), *Gift*
-    = veneno, *Rock* = falda, *Chef* = jefe, *also* = así que, *Kind* = niño,
-    *Rente* = pensión, *Brief* = carta.
+11. **Falsos amigos** – *Gift* = veneno (≠ regalo: *Geschenk*), *Chef* = jefe (≠
+    cocinero: *Koch*), *Rente* = pensión (≠ renta: *Einkommen*), *Kurs* = curso
+    (≠ cursi), *Kompass*…
 12. **Pronunciación de *ch*, *ü*, *ö*, *r*, *sp-/st-*, *v*, *w*** – practique
     *ich × ach*, *Hütte × Hitze*, *schön × schon*, *Wasser × Vater*.

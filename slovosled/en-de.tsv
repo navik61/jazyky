@@ -43,7 +43,7 @@ g041	Passive – mit Modalverb	Das muss bis Freitag erledigt sein.	This must be 
 g042	Passive – Present Continuous	Die Straße wird gerade repariert.	The road is being repaired right now.	Der Straße ist seiend repariert genau jetzt.
 g043	Passive – Urheber (by)	Dieses Buch wurde von einem berühmten Autor geschrieben.	This book was written by a famous author.	Dieses Buch war geschrieben von ein berühmt Autor.
 g044	can – Fähigkeit	Ich kann schwimmen.	I can swim.	Ich können schwimmen.
-g045	could – Fähigkeit in der Vergangenheit	Als Kind konnte ich Klavier spielen.	I could play the piano when I was a child.	Ich konnte spielen der Klavier als ich war ein Kind.
+g045	could – Fähigkeit in der Vergangenheit	Als Kind konnte ich Klavier spielen.	I could play the piano when I was a child.	Ich konnte spielen das Klavier als ich war ein Kind.
 g046	could – höfliche Bitte	Könntest du mir helfen?	Could you help me?	Könnte du helfen mir?
 g047	may – Erlaubnis	Darf ich eine Frage stellen?	May I ask a question?	Dürfen ich stellen eine Frage?
 g048	might – Möglichkeit	Vielleicht rufe ich heute Abend an.	I might call tonight.	Ich könnte anrufen heute Abend.
@@ -76,7 +76,7 @@ g074	Indirekte Frage	Weißt du, wo der Bahnhof ist?	Do you know where the statio
 g075	Never – Present Perfect	Ich war noch nie dort.	I have never been there.	Ich habe nie gewesen dort.
 g076	Imperative – Aufforderung	Bitte schließ die Tür.	Please close the door.	Bitte schließen die Tür.
 g077	Imperative – Verneinung	Fass das nicht an!	Do not touch that!	[Do] nicht anfassen das!
-g078	Let's – Vorschlag	Lass uns ins Kino gehen.	Let us go to the cinema.	Lass uns gehen zu der Kino.
+g078	Let's – Vorschlag	Lass uns ins Kino gehen.	Let's go to the cinema.	Lass uns gehen zu das Kino.
 g079	Gerund nach Verb	Ich koche gern.	I enjoy cooking.	Ich genießen kochend.
 g080	Infinitiv nach Verb	Ich will schwimmen lernen.	I want to learn to swim.	Ich wollen zu lernen zu schwimmen.
 g081	Infinitiv des Zwecks	Ich ging in den Laden, um Brot zu kaufen.	I went to the shop to buy bread.	Ich ging zu der Laden zu kaufen Brot.
@@ -93,14 +93,14 @@ g091	Besitz ('s)	Das ist das Auto meines Bruders.	It is my brother's car.	Es ist
 g092	There is / there are	Im Zimmer stehen zwei Stühle.	There are two chairs in the room.	Dort sind zwei Stühle in das Zimmer.
 g093	some / any	Wir haben keine Milch.	We do not have any milk.	Wir [do] nicht haben irgendeine Milch.
 g094	many / much – Frage nach Anzahl	Wie viele Leute waren dort?	How many people were there?	Wie viele Leute waren dort?
-g095	Kausativ – have + Partizip	Ich habe mir die Haare schneiden lassen.	I had my hair cut.	Ich hatte mein Haare geschnitten.
+g095	Kausativ – have + Partizip	Ich habe mir die Haare schneiden lassen.	I had my hair cut.	Ich hatte mein Haar geschnitten.
 g096	be used to + Gerund	Ich bin es gewohnt, früh aufzustehen.	I am used to getting up early.	Ich bin gewohnt zu aufstehend früh.
 g097	Phrasal Verb	Mach bitte das Licht aus.	Please turn off the light.	Bitte drehen aus das Licht.
-g098	Zeitpräpositionen – on / at / in	Das Treffen ist am Montag um neun Uhr morgens.	The meeting is on Monday at nine in the morning.	Das Treffen ist an Montag um neun in der Morgen.
+g098	Zeitpräpositionen – on / at / in	Das Treffen ist am Montag um neun Uhr morgens.	The meeting is on Monday at nine in the morning.	Das Treffen ist an Montag um neun in dem Morgen.
 g099	Häufigkeitsadverbien	Normalerweise gehe ich um elf ins Bett.	I usually go to bed at eleven.	Ich normalerweise gehen zu Bett um elf.
 g100	Adverbien – Stellung nach to be	Sie ist immer pünktlich.	She is always on time.	Sie ist immer auf Zeit.
 g101	Artikel – Plural ohne Artikel	Katzen mögen Milch.	Cats like milk.	Katzen mögen Milch.
-g102	Artikel – the bei Einmaligem	Die Sonne geht im Osten auf.	The sun rises in the east.	Die Sonne aufgehen-s in der Osten.
+g102	Artikel – the bei Einmaligem	Die Sonne geht im Osten auf.	The sun rises in the east.	Die Sonne aufgehen-s in dem Osten.
 g103	Zählbar / unzählbar – much	Wir haben nicht viel Zeit.	We do not have much time.	Wir [do] nicht haben viel Zeit.
 p01	Present Perfect × Vergangenheit mit Zeitangabe	Ich habe ihn gestern gesehen.	I saw him yesterday.	Ich sah ihn gestern.
 p02	Verlaufsform	Was machst du gerade? Ich koche.	What are you doing? I am cooking.	Was bist du tuend? Ich bin kochend.

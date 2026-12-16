@@ -61,7 +61,7 @@ pravopisné podobě.
 | Р р | r | vibrující „r" (ne české „ř"): рука [ruká] |
 | С с | s | сок [sok] |
 | Т т | t | том [tom] |
-| У у | u | дом, ум [um] |
+| У у | u | ум [um] |
 | Ф ф | f | факт [fakt] |
 | Х х | ch | хлеб [chljep] |
 | Ц ц | c | цирк [cirk] — vždy tvrdé |
@@ -109,7 +109,7 @@ V ruštině se samohlásky **mimo přízvuk mění**. To je největší rozdíl 
 | Psáno | V nepřízvučné pozici | Příklad |
 |-------|----------------------|---------|
 | о | [a] (akání) | молоко́ [malakó], вода́ [vadá] |
-| а | [a], vzdálenější od přízvuku tlumeně [ə] | хорошо́ [charašó] |
+| а | [a], vzdálenější od přízvuku tlumeně [ə] | трава́ [travá] |
 | е, я po měkké souhlásce | zhruba [i] (ikání) | язы́к [jizýk], леса́ [lisá] |
 | о, а v poslední slabice a dále od přízvuku | tlumené [ə] | го́род [górət] |
 
@@ -158,7 +158,7 @@ hlas na slově, na které se ptáme (viz kapitolu 20).
 | Pohyb přízvuku | Příklad |
 |----------------|---------|
 | pevný na kmeni | кни́га, кни́ги, кни́гу |
-| pevný na koncovce | река́, реки́, реку́ |
+| pevný na koncovce | статья́, статьи́, статью́ |
 | pohyblivý | окно́ — о́кна; сло́во — слова́; нога́ — но́гу, но́ги |
 | u sloves | пишу́, пи́шешь, пи́шет, пи́шем, пи́шете, пи́шут |
 
@@ -213,7 +213,7 @@ Zvláštnosti:
 ### Zdrobněliny
 
 Mnoho ruských jmen se zdrobňuje: книга → книжка, дом → домик, мама → мамочка,
-Иван → Ваня. Rod zdrobněliny zůstává (dom m → домик m).
+Иван → Ваня. Rod zdrobněliny zůstává (дом m → домик m).
 
 ### Množné číslo — 1. pád
 
@@ -244,8 +244,8 @@ Pravopis: -и po г, к, х, ж, ч, ш, щ (книги, ножи, каранд�
 | время | времена | čas (ve smyslu „časy") |
 | ухо | уши | ucho |
 
-Po číslovkách 5 a výše se používá **человек** (*пять человек*), ale
-*несколько людей* (několik lidí).
+Po číslovkách 5 a výše a po slovech несколько, сколько se používá **человек**
+(*пять человек*, *несколько человек*), ale *много людей* (mnoho lidí).
 
 ### Jen množné číslo (pluralia tantum)
 
@@ -314,7 +314,8 @@ Koncovky se řídí rodem, číslem a skloňovacím typem.
 ### Akuzativ (винительный)
 
 - Přímý předmět: *Я читаю книгу.* (Čtu knihu.)
-- **Směr** s předložkami в, на, за, под, через, про: *Я иду в школу.*
+- **Směr** s předložkami в, на, за, под, через; dále s předložkou про (o): *Я
+  иду в школу.*
 - Doba trvání bez předložky: *Он работал весь день.* (Pracoval celý den.)
 - Čas v dnech týdne a hodinách: *в пятницу*, *в три часа*.
 - Pozor: u mužských životných a všech množných životných je akuzativ
@@ -372,7 +373,7 @@ Základem jsou tři skloňovací typy (mužský/střední, ženský na -а/-я,
 | Instr. | учителем | учителями |
 | Prep. | (об) учителе | (об) учителях |
 
-Podobně музей (m), день, словарь. Po ж, ч, ш, щ, ц: Gen. pl. **-ей** (нож →
+Podobně музей (m), день, словарь. Po ж, ч, ш, щ: Gen. pl. **-ей** (нож →
 ножей, врач → врачей); Instr. sg. **-ом** pod přízvukem (ножом, отцом), jinak
 **-ем** (товарищем, месяцем).
 
@@ -442,7 +443,7 @@ Podobně музей (m), день, словарь. Po ж, ч, ш, щ, ц: Gen. p
 | f. -ия | станция | станции | станции | станции |
 | n. -ие | здание | здания | зданию | здании |
 
-Prepozitiv na **-ии** (в здании, в станции, о Марии). Gen. pl. -ий:
+Prepozitiv na **-ии** (в здании, на станции, о Марии). Gen. pl. -ий:
 станций, зданий.
 
 ### Střední rod na -мя: время
@@ -461,8 +462,8 @@ Plurál: времена, времён, временам, времена, вре�
   mužských jmen: в лесу, в саду, на мосту, в углу, на полу, в шкафу, в
   аэропорту, на берегу, в году (ale *о лесе*).
 - **Partitivní genitiv -у/-ю** (hovorově): *кусок сыру*, *чашка чаю*.
-- **Gen. pl. mužský:** -ов (после твёрдой), -ев (после й), -ей (после мягкой
-  a шипящих): столов, музеев, учителей, ножей.
+- **Gen. pl. mužský:** -ов (po tvrdé souhlásce), -ев (po й), -ей (po měkké
+  souhlásce a sykavkách ж, ч, ш, щ): столов, музеев, учителей, ножей.
 - **Gen. pl. ženský a střední:** nulová koncovka (книг, окон), -ь (недель),
   -ей (дверей), -ий (зданий).
 
@@ -470,14 +471,14 @@ Plurál: времена, времён, временам, времена, вре�
 
 ## 6. Životnost
 
-Rod a pád Akk. se liší podle toho, zda jde o **životné** (osoby, zvířata) či
+Tvar akuzativu se liší podle toho, zda jde o **životné** (osoby, zvířata) či
 **neživotné**:
 
 | Skupina | Akuzativ | Příklad |
 |---------|----------|---------|
 | mužský singulár **životný** | = genitiv | Я вижу брата. |
 | mužský singulár **neživotný** | = nominativ | Я вижу стол. |
-| ženský singulár (životný i neživotný) | koncovka -у/-ю | Я вижу сестру, книгу. |
+| ženský singulár (životný i neživotný) | koncovka -у/-ю (typ -а/-я); u typu -ь = nominativ (дверь, мать) | Я вижу сестру, книгу. |
 | střední singulár | = nominativ | Я вижу окно. |
 | plurál **životný** (všechny rody) | = genitiv | Я вижу братьев, сестёр. |
 | plurál **neživotný** | = nominativ | Я вижу столы, книги. |
@@ -563,7 +564,7 @@ Používají se **jen jako přísudek**:
   интереснее.*
 - Dlouhý komparativ se skloňuje a bývá přívlastek: *более интересная книга*,
   *лучший друг*.
-- „**Než**": **чем** + jméno ve stejném pádě, nebo **genitiv** bez čем:
+- „**Než**": **чем** + jméno ve stejném pádě, nebo **genitiv** bez чем:
   *Он старше, чем я.* / *Он старше меня.* (jen po Nom. a Akk.)
 - „Mnohem": *гораздо*, *намного*: *гораздо лучше* (mnohem lépe/lepší).
 
@@ -621,7 +622,7 @@ V ruštině není člen. Neurčitost se vyjadřuje kontextem, slovosledem
 | Prep. | (обо) мне | (о) тебе | (о) нём | (о) ней | (о) нём | (о) нас | (о) вас | (о) них |
 
 - **н-** se přidává k tvarům 3. osoby (его, её, им, их...) **po
-  předložkách**: *у него*, *с ней*, *к ним*, *для неё* — ale **без н-**:
+  předložkách**: *у него*, *с ней*, *к ним*, *для неё* — ale **bez н-**:
   *его книга*, *благодаря ему*.
 - **Ты** × **вы:** ty = důvěrné (rodina, přátelé, děti), **вы** = zdvořilé a
   množné (píše se *Вы* s velkým písmenem v dopisech).
@@ -683,8 +684,8 @@ Skloňování **этот**: Gen. этого, этой, этого, этих; Dat
 
 - *Кто-то звонил.* (Někdo volal — je to fakt.)
 - *Позвони мне, когда что-нибудь узнаешь.* (cokoli)
-- Při skloňování se předložka vkládá doprostřed: *с кем-нибудь*, *о
-  ком-то*.
+- U zájmen s кое- se předložka vkládá doprostřed: *кое с кем*, *кое о чём*; u
+  -то/-нибудь stojí předložka před zájmenem: *с кем-нибудь*, *о ком-то*.
 
 ### Záporná
 
@@ -998,7 +999,7 @@ Některá slovesa mají stejný tvar pro oba vidy: *использовать*,
 ### Zápor
 
 - **Nedokonavý** zápor = děj neprobíhal / neděláš to obecně: *Я не читал
-  эту книгу.* (nečetl jsem — nevím, že ji máš).
+  эту книгу.* (nečetl jsem ji vůbec — děj vůbec neproběhl).
 - **Dokonavý** zápor = děj nebyl dokončen / výsledek nenastal: *Я не
   прочитал эту книгу.* (nedočetl).
 
@@ -1120,8 +1121,8 @@ koncovky):
     забывай!* Dokonavý záporný rozkaz = varování před nechtěným
     následkem: *Не упади!* (Ať nespadneš!)
 - **Pojďme, ať…:**
-  - *Давай(те)* + dok. budoucí 1. os. mn. č. nebo infinitiv: *Давай
-    пойдём!* / *Пойдём!* (Pojďme!) *Давайте начнём!* (Začněme!)
+  - *Давай(te)* + dok. budoucí 1. os. mn. č. (nebo samotný tvar 1. os. mn. č.):
+    *Давай пойдём!* / *Пойдём!* (Pojďme!) *Давайте начнём!* (Začněme!)
   - *Давай(те)* + nedok. inf.: *Давай читать!* (Pojďme číst.)
 - **Rozkaz 3. osoby:** **пусть** / **пускай** + 3. os.: *Пусть он придёт.*
   (Ať přijde.)
@@ -1206,7 +1207,7 @@ Další: **бежать** (бегу, бежишь... бегут) × **бегат
 
 ### Použití
 
-| Jednosměrné (idu právě teď) | Vícesměrné (obvykle, opakování) |
+| Jednosměrné (jdu právě teď) | Vícesměrné (obvykle, opakování) |
 |-----------------------------|----------------------------------|
 | *Я иду в школу.* (právě teď, na cestě) | *Я хожу в школу.* (chodím pravidelně) |
 | *Он едет в Москву.* (jede) | *Он ездит в Москву каждый месяц.* |
@@ -1297,7 +1298,7 @@ konci** (ne před slovesem):
 |-----|---------|
 | **vlastní zvratný** (sám sebe) | мыться, одеваться, умываться, бриться |
 | **vzájemný** | встречаться, обниматься, целоваться, видеться |
-| **bez předmětu / nepřechodný** | начаться (začít se), кончиться, вернуться, улыбаться |
+| **bez předmětu / nepřechodný** | начаться (začít), кончиться, вернуться, улыбаться |
 | **trpný** (viz kapitolu 17) | *Дом строится.* |
 | **vždy zvratné (reflexiva tantum)** | бояться, смеяться, нравиться, казаться, надеяться, трудиться |
 
@@ -1403,7 +1404,7 @@ Podmět přechodníku **musí být totožný** s podmětem hlavní věty:
 
 - *Читая книгу, он пил чай.* (Čta knihu, pil čaj.) = *Когда он читал
   книгу, он пил чай.*
-- *Прочитав письмо, она заплакала.* (Přečetši dopis, rozplakala se.)
+- *Прочитав письмо, она заплакала.* (Přečtši dopis, rozplakala se.)
 - *Вернувшись домой, я лёг спать.* (Vrátiv se domů, šel jsem spát.)
 - Čárkou se vždy odděluje: *Он ушёл, не сказав ни слова.* (Odešel,
   neřekl ani slovo.)
@@ -1427,7 +1428,8 @@ ekvivalent:
 | *Автор пишет книгу.* | *Книга пишется автором.* |
 | *Здесь продают хлеб.* | *Здесь продаётся хлеб.* |
 
-Původce se vyjadřuje **instrumentálem** (рабочими, автором), často vůbec.
+Původce se vyjadřuje **instrumentálem** (рабочими, автором), často se vůbec
+nevyjadřuje.
 
 ### 2. Krátké trpné příčestí (hlavně dokonavé, výsledek)
 
@@ -1532,8 +1534,8 @@ s tvarem 3. osoby množného čísla:
 
 ### Kde? × Kam? × Odkud?
 
-Předložky **в, на, за, под** (plus **над, перед** u Instr.) se pojí
-s různými pády podle toho, zda jde o **místo** nebo **směr**:
+Předložky **в, на, за, под** se pojí s různými pády podle toho, zda jde o
+**místo** nebo **směr** (над, перед se pojí vždy jen s instrumentálem):
 
 | Otázka | Pád | Příklad |
 |--------|-----|---------|
@@ -1626,8 +1628,8 @@ koexistují.
 
 ### Dvojitý zápor (двойное отрицание)
 
-Ruština, stejně jako čeština, **vyžaduje dvojí zápor**: zápor ve slovesu
-**není** vynecháno, jestliže je ve větě záporné zájmeno nebo příslovce.
+Ruština, stejně jako čeština, **vyžaduje dvojí zápor**: zápor u slovesa **není**
+vynechán, jestliže je ve větě záporné zájmeno nebo příslovce.
 
 | Rusky | Česky |
 |-------|-------|
@@ -1684,7 +1686,7 @@ nebo za jiný člen věty):
 
 - *Говоришь ли ты по-русски?* (Mluvíš rusky?) — knižnější, zdvořilé.
 - *Знаете ли вы, где вокзал?* (Víte, kde je nádraží?)
-- *Вчера ли он пришёл?* (Včera že přišel?)
+- *Вчера ли он пришёл?* (Přišel (opravdu) včera?)
 - Nepřímá otázka: *Я не знаю, придёт ли он.* (Nevím, zda přijde.)
 
 ### Tázací slova
@@ -1705,7 +1707,7 @@ nebo za jiný člen věty):
 | чей | čí | *Чей это дом?* |
 | сколько | kolik | *Сколько стоит?* |
 
-- **Почему** × **зачем:** *почему* ptá se na příčinu (z jakého důvodu);
+- **Почему** × **зачем:** *почему* se ptá na příčinu (z jakého důvodu);
   *зачем* na cíl (k čemu, pro jaký účel).
 - Tázací slovo stojí obvykle na **začátku věty**, ale slovosled není
   povinný: *Ты куда идёшь?* je hovorová varianta.
@@ -1746,7 +1748,7 @@ nová (to, na čem záleží) na konci.
 - **Přívlastek shodný** stojí před podstatným jménem: *новый дом*.
 - **Přívlastek neshodný** (Gen.) stojí za ním: *дом моего брата*, *книга
   учителя*.
-- **Příslovce** stojí před sloves nebo přídavným jménem: *очень хорошо*,
+- **Příslovce** stojí před slovesem nebo přídavným jménem: *очень хорошо*,
   *быстро идёт*.
 - **Nepřímý předmět** obvykle před přímým: *Я дал брату книгу.*
 - **Částice бы, ли, же** stojí hned po slově, ke kterému patří: *Я бы
@@ -1762,7 +1764,7 @@ nová (to, na čem záleží) na konci.
 | přírodní jevy | *Темнеет.* (Stmívá se.) *Светает.* (Svítá.) |
 | neurčitě osobní | *Мне позвонили.* |
 | nutnost, možnost | *Надо идти.* *Можно войти?* |
-| neosobní sloveso | *Меня тошнит.* *Мне нравится.* |
+| neosobní sloveso | *Меня тошнит.* *Мне не спится.* |
 
 ---
 
@@ -1819,8 +1821,9 @@ zavolám.)
 
 ### Vztažné věty: который
 
-**Который** (který) se shoduje s **vztažným slovem** v **rodě a čísle**,
-ale **pád** se řídí jeho **rolí ve vedlejší větě**:
+**Который** (který) se shoduje s **řídícím podstatným jménem** (ke kterému se
+vztahuje) v **rodě a čísle**, ale **pád** se řídí jeho **rolí ve vedlejší
+větě**:
 
 | Příklad | Rod/číslo od | Pád od |
 |---------|---------------|--------|
@@ -1835,7 +1838,7 @@ Další vztažná slova: **где** (kde), **куда** (kam), **откуда**,
 — po *тот, кто*), **что** (co — po *всё, что*, *то, что*): *Всё, что он
 сказал, правда.* (Všechno, co řekl, je pravda.)
 
-### Čтобы — více příkladů
+### Чтобы — více příkladů
 
 - Stejný podmět → infinitiv: *Я пришёл, чтобы помочь.*
 - Různé podměty → minulý tvar: *Я хочу, чтобы ты помог.*
@@ -1845,7 +1848,7 @@ Další vztažná slova: **где** (kde), **куда** (kam), **откуда**,
 
 ## 23. Nepřímá řeč
 
-V ruštině **neplatí posloupnost časů** (jako v angličtině nebo němčině).
+V ruštině **neplatí posloupnost časů** (na rozdíl od angličtiny).
 Čas citované věty se **zachovává** tak, jak byl v přímé řeči, z pohledu
 původního mluvčího.
 
@@ -1920,9 +1923,10 @@ jako přítomný (ne minulý, jako v angličtině). Mění se pouze **osoba**
 
 ### Člen neexistuje
 
-Ruština nemá **určitý ani neurčitý člen**. *Дом* = dům / ten dům / jeden
-dům — záleží na kontextu a slovosledu. Čech si často člen nepřipomíná,
-ale zato obtížně volí slovosled.
+Ruština nemá **určitý ani neurčitý člen**. *Дом* = dům / ten dům / jeden dům —
+záleží na kontextu a slovosledu. Čechovi člen nechybí (čeština ho také nemá),
+ruský slovosled je však třeba volit s ohledem na to, co je v textu nové a co
+známé.
 
 ### Sloveso „být" v přítomném čase
 
@@ -1955,7 +1959,7 @@ Neříká se *я имею*, ale **у меня есть**. Mít rád je *люби
 
 - **Dvojí zápor je nutný:** *Я ничего не знаю*, ne *Я ничего знаю*.
 - *Нет* + **genitiv**, ne nominativ: *нет времени*.
-- *Не* se piše zvlášť od slovesa: *не знаю* (ne *незнаю*).
+- *Не* se píše zvlášť od slovesa: *не знаю* (ne *незнаю*).
 
 ### Vid
 

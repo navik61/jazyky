@@ -33,9 +33,9 @@ s'ajoutent sous forme de **signes**. Il n'y a pas de majuscules ; les lettres
 | labiale | प *p* | फ *ph* | ब *b* | भ *bh* | म *m* |
 
 Autres : य *y*, र *r* (roulé, pointe de la langue ; **pas** le *r* français), ल
-*l*, व *v/w*, श *ch* (comme *chat*), ष *ṣ*, स *s*, ह *h* (**expiré**, ≠ *h*
-muet français) ; **ड़ ढ़** (*ṛ, ṛh*, *r* battu) ; **क़ ख़ ग़ ज़ फ़** (lettres
-pointées pour sons arabes/anglais : *q, x, ġ, z, f*).
+*l*, व *v/w*, श *ś* (comme *ch* de *chat*), ष *ṣ*, स *s*, ह *h* (**expiré**, ≠
+*h* muet français) ; **ड़ ढ़** (*ṛ, ṛh*, *r* battu) ; **क़ ख़ ग़ ज़ फ़**
+(lettres pointées pour sons arabes/anglais : *q, x, ġ, z, f*).
 
 - **Aspiration** : *ख* = *k* + souffle net (comme *k* anglais dans *kill*). Le
   français n'a **pas** d'occlusives aspirées et ne les distingue pas : *kal* ≠
@@ -122,8 +122,8 @@ Le hindi n'a pas de cas comme le latin. Au lieu de prépositions, il place des
 - **Comparaison** : *से* + forme de base : *राम मुझसे बड़ा है.* (Ram est plus
   âgé que moi.) Superlatif : *सबसे बड़ा* (le plus grand), *सबसे अच्छा*. **Pas de
   *plus / le plus***.
-- **Adverbes** souvent identiques à l'adjectif : *वह अच्छा गाता है.* (Il / Elle
-  chante bien.)
+- **Adverbes** souvent identiques à l'adjectif : *वह अच्छा गाता है.* (Il chante
+  bien.) / *वह अच्छा गाती है.* (Elle chante bien.)
 
 ---
 
@@ -247,9 +247,8 @@ Radical + **-ऊँगा / -एगा / -ोगे / -ेंगे** (*ā → �
 
 #### Impératif (selon le respect)
 - **तू** : radical (*कर*) ; **तुम** : radical + **-ो** (*करो*) ; **आप** :
-  radical
-  + **-इए** (*कीजिए*, *बैठिए*). Irréguliers : *करना → कीजिए*, *देना → दीजिए*,
-  *लेना → लीजिए*, *पीना → पीजिए*.
+  radical + **-इए** (*बैठिए*, *लिखिए*). Irréguliers : *करना → कीजिए*, *देना →
+  दीजिए*, *लेना → लीजिए*, *पीना → पीजिए*.
 - **Négatif** : **मत** + verbe : *मत जाओ!* (Ne pars pas !)
 
 #### Subjonctif
@@ -279,8 +278,8 @@ Radical + **-ूँ / -े / -ो / -ें** : *मैं जाऊँ?* (Dois-
   *कहाँ* (où), *कब* (quand), *कैसे* (comment), *क्यों* (pourquoi), *कितना /
   कितने* (combien), *कौन-सा* (quel).
 - **Négation** : **नहीं** avant le verbe : *मैं नहीं जाता.* ; **मत** à
-  l'impératif ; **न** à l'écrit soutenu. Au présent, *है* est souvent omis : *वह
-  घर पर नहीं है.* Un seul mot de négation, pas *ne … pas*.
+  l'impératif ; **न** à l'écrit soutenu. Au présent habituel, l'auxiliaire est
+  souvent omis : *वह नहीं जाता.* Un seul mot de négation, pas *ne … pas*.
 - **Double négation** correcte : *मैं किसी को नहीं जानता.* (Je ne connais
   personne.)
 
@@ -314,7 +313,8 @@ irréguliers** (*ग्यारह, बारह, … बीस, इक्क�
 - **कल = hier et demain** ; le temps du verbe décide : *कल मैं गया था.* (hier) ×
   *कल मैं जाऊँगा.* (demain). *परसों* = avant-hier / après-demain.
 - **Jours** : सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार.
-- **Ordinaux** : *पहला, दूसरा, तीसरा*, puis **-वाँ** : *चौथा, पाँचवाँ*.
+- **Ordinaux** : *पहला, दूसरा, तीसरा, चौथा, छठा* (irréguliers), sinon **-वाँ** :
+  *पाँचवाँ, सातवाँ*.
 
 ---
 

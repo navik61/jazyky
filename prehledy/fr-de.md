@@ -240,8 +240,8 @@ est grande*).
 
 - L'infinitif est **à la fin, sans *zu*** : *Ich muss heute arbeiten.*
 - **Pas de -t** à la 1re et 3e personne : *ich kann, er kann*.
-- **nicht müssen** = « ne pas devoir/avoir besoin », **nicht dürfen** =
-  « interdit ».
+- **nicht müssen** = « ne pas être obligé de / ne pas avoir besoin de », **nicht
+  dürfen** = « interdit ».
 - Au *Perfekt* : **double infinitif** : *Ich habe gehen müssen.* (ou plutôt
   *Präteritum* : *Ich musste gehen.*)
 
@@ -339,9 +339,10 @@ est grande*).
    Deutsch* (la langue) ; l'adjectif *deutsch* prend une minuscule.
 8. **Heure** – *halb drei* = 2 h 30.
 9. **Mots composés** – un seul mot : *Handschuh, Zahnarzt, Bahnhofstraße*.
-10. **Faux amis** – *bekommen* = recevoir (≠ devenir : *werden*), *Rock* =
-    jupe (≠ rock), *Gift* = poison, *Chef* = chef (de bureau), *Art* = sorte,
-    *also* = donc, *sensibel* = sensible, *Kind* = enfant.
+10. **Faux amis** – *bekommen* = recevoir (≠ devenir : *werden*), *Rock* = jupe
+    (≠ rock), *Gift* = poison, *Chef* = chef (de bureau), *Art* = sorte, *also*
+    = donc, *sensibel* = sensible (pas un faux ami : le sens est le même qu'en
+    français).
 11. **sein possessif** – *seine Mutter* = **sa** mère (à lui), mais *ihre
     Mutter* = sa mère (à elle) : on accorde avec le **possesseur**.
 12. **Coup de glotte et h** – prononcez *h* aspiré, ne l'oubliez pas : *Haus*.

@@ -15,8 +15,8 @@ chyba.jazyk	Langue inconnue : %s (choix : %s)
 chyba.stejny	La langue cible est ta propre langue (%s). Choisis-en une autre ou change la tienne avec --z.
 chyba.prazdny	Le dictionnaire ne contient pas encore de mots pour %s → %s.
 chyba.zadna_neznama	Tu n'as encore aucun mot inconnu enregistré (%s).
-chyba.pocet	--count doit être un entier positif (donné : '%s')
-chyba.pauza	--pause doit être un nombre de secondes (donné : '%s')
+chyba.pocet	--pocet doit être un entier positif (donné : '%s')
+chyba.pauza	--pauza doit être un nombre de secondes (donné : '%s')
 preruseno	Interrompu.
 okno.bezi	Fonctionne dans la fenêtre transparente ([q] dans la fenêtre = quitter).
 vyber.jazyk	Qu'est-ce que tu veux apprendre ?
@@ -46,8 +46,8 @@ w.oznaceno	signalée
 kolo.zacinam	▶ Début du tour %s
 kolo.slovicek	%s mots
 kolo.hotovo	✓ Tour terminé !
-kolo.znam	Sus : %s/%s
-kolo.neznam	Pas sus : %s/%s
+kolo.znam	Connus : %s/%s
+kolo.neznam	Inconnus : %s/%s
 kolo.opakovat	Répéter %s mots inconnus ?
 kolo.ano_ne	*[Entrée] oui* · [n] non
 kolo.ano_ne_term	[Entrée=oui / n=non]
@@ -80,7 +80,7 @@ pomoc.swap	D'abord ta langue, puis la langue étrangère
 pomoc.orig	D'abord la langue étrangère, puis la tienne (sans question)
 pomoc.neznama	Seulement les mots inconnus enregistrés
 pomoc.bez_frazi	Ne pas afficher ni lire les phrases d'exemple
-pomoc.bez_sumu	Sans léger bruit de fond (garde l'enceinte BT éveillée)
+pomoc.bez_sumu	Sans le léger bruit de fond (garde l'enceinte BT éveillée)
 pomoc.intro	Avant l'entraînement, %s s d'image avec musique, puis %s s de pause
 pomoc.sl	Ordre des mots : phrases avec l'ordre des mots – ta langue, langue cible, traduction mot à mot (pour les sept langues maternelles)
 sl.nazev	Ordre des mots

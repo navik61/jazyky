@@ -37,7 +37,7 @@ g035	Verneinung – non … niente	Ich sehe nichts.	Non vedo niente.	Nicht (ich)
 g036	Verneinung – non … mai	Er trinkt nie Wein.	Non beve mai vino.	Nicht (er)-trinkt nie Wein.
 g037	Verneinung – non … nessuno	Ich kenne hier niemanden.	Non conosco nessuno qui.	Nicht (ich)-kenne niemanden hier.
 g038	Verneinung – non … più	Sie wohnt nicht mehr hier.	Non abita più qui.	Nicht (sie)-wohnt mehr hier.
-g039	Verneinung – nessuno vor dem Verb	Niemand weiß es.	Nessuno sa.	Niemand weiß.
+g039	Verneinung – nessuno vor dem Verb	Niemand weiß es.	Nessuno lo sa.	Niemand es weiß.
 g040	Frage – nur Intonation	Wohnst du in Rom?	Abiti a Roma?	(du)-wohnst in Rom?
 g041	Frage – ohne Umstellung	Sprichst du Englisch?	Parli inglese?	(du)-sprichst Englisch?
 g042	Frage – Fragewort	Warum lachst du?	Perché ridi?	Warum (du)-lachst?
@@ -63,7 +63,7 @@ g061	Trapassato prossimo	Ich hatte schon gegessen, als sie ankam.	Avevo già man
 g062	Passato remoto	Dante wurde in Florenz geboren.	Dante nacque a Firenze.	Dante wurde-geboren.remote in Florenz.
 g063	Futuro semplice	Morgen arbeite ich zu Hause.	Domani lavorerò a casa.	Morgen (ich)-werde-arbeiten.fut zu Hause.
 g064	Futuro semplice – unregelmäßig	Am Montag werden wir Zeit haben.	Avremo tempo lunedì.	(wir)-werden-haben.fut Zeit Montag.
-g065	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	Dov'è Marco? Sarà a casa.	Wo-ist Marco? (er)-werde-sein.fut zu Hause.
+g065	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	Dov'è Marco? Sarà a casa.	Wo-ist Marco? (er)-wird-sein.fut zu Hause.
 g066	Futuro – nach quando	Wenn ich ankomme, rufe ich dich an.	Quando arriverò, ti chiamerò.	Wenn (ich)-werde-ankommen.fut, dich (ich)-werde-rufen.fut.
 g067	Präsens für die Zukunft	Ich fahre morgen ab.	Parto domani.	(ich)-fahre-ab morgen.
 g068	Stare per + Infinitiv	Ich bin gerade im Begriff auszugehen.	Sto per uscire.	(ich)-stehe für ausgehen.
@@ -76,7 +76,7 @@ g074	Condizionale passato	Wenn ich es gewusst hätte, wäre ich gekommen.	Se ave
 g075	Imperativ – tu	Komm her!	Vieni qui!	Komm hier!
 g076	Imperativ – Lei	Nehmen Sie bitte Platz.	Si accomodi, prego.	Sich.formal setze.formal, bitte.
 g077	Imperativ – noi	Gehen wir!	Andiamo!	Gehen-wir!
-g078	Imperativ – verneint (tu)	Mach dir keine Sorgen!	Non preoccuparti!	Nicht sorge-dich!
+g078	Imperativ – verneint (tu)	Mach dir keine Sorgen!	Non preoccuparti!	Nicht sorgen-dich!
 g079	Imperativ – mit Pronomen	Gib es mir!	Dammelo!	Gib-mir-es!
 g080	Imperativ – unregelmäßig	Geh weg und mach es jetzt!	Va' via e fallo adesso!	Geh weg und mach-es jetzt!
 g081	Objektpronomen – lo, la, li, le	Ich sehe ihn. Ich sehe sie. Ich sehe sie.	Lo vedo. La vedo. Li vedo.	Ihn (ich)-sehe. Sie.f (ich)-sehe. Sie.pl (ich)-sehe.
@@ -85,7 +85,7 @@ g083	Objektpronomen – gli, le	Ich gebe ihr ein Geschenk.	Le do un regalo.	Ihr 
 g084	Objektpronomen – zwei zusammen	Ich gebe es ihm.	Glielo do.	Ihm-es (ich)-gebe.
 g085	Objektpronomen – nach dem Infinitiv	Ich will ihn sehen.	Voglio vederlo.	(ich)-will sehen-ihn.
 g086	Pronomen ci	Ich gehe morgen dorthin.	Ci vado domani.	Dorthin (ich)-gehe morgen.
-g087	Pronomen ne	Willst du davon? Ja, ich will davon.	Ne vuoi? Sì, ne voglio.	Davon (du)-willst? Ja, davon (ich)-will.
+g087	Pronomen ne	Willst du etwas davon? Ja, ich will welche.	Ne vuoi? Sì, ne voglio.	Davon (du)-willst? Ja, davon (ich)-will.
 g088	Pronomen ne – Menge	Ich habe drei davon.	Ne ho tre.	Davon (ich)-habe drei.
 g089	Betonte Pronomen	Ich bin es. Ich komme mit dir.	Sono io. Vengo con te.	(ich)-bin ich. (ich)-komme mit dir.
 g090	Präpositionen – a × in	Ich wohne in Rom, in Italien.	Abito a Roma, in Italia.	(ich)-wohne an Rom, in Italien.
@@ -137,7 +137,7 @@ g135	Wortstellung – Adverbien	Ich esse oft Fisch.	Mangio spesso il pesce.	(ich
 p01	Weggelassenes Subjekt	Wir arbeiten heute nicht.	Oggi non lavoriamo.	Heute nicht (wir)-arbeiten.
 p02	Anderes Geschlecht	Die Sonne ist heiß.	Il sole è caldo.	Der.m Sonne ist heiß.
 p03	piacere	Ich mag Katzen.	Mi piacciono i gatti.	Mir gefallen die Katzen.
-p04	essere × haben	Ich habe in der Stadt gewohnt und bin dort geblieben.	Ho abitato in città e ci sono rimasto.	(ich)-habe gewohnt in Stadt und dort bin geblieben.
+p04	essere × avere	Ich habe in der Stadt gewohnt und bin dort geblieben.	Ho abitato in città e ci sono rimasto.	(ich)-habe gewohnt in Stadt und dort bin geblieben.
 p05	Verb nicht am Ende	Ich denke, dass du recht hast.	Penso che tu abbia ragione.	(ich)-denke dass du habest.subj Recht.
 p06	Possessiv mit Artikel	Mein Auto ist neu.	La mia macchina è nuova.	Die mein Auto ist neu.
 p07	Wetter mit fare	Es ist kalt.	Fa freddo.	(es)-macht Kälte.

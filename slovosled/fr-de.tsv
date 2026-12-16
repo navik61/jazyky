@@ -33,7 +33,7 @@ g031	Possessivum – mon vor Vokal	Meine Freundin wohnt in Lyon.	Mon amie habite
 g032	Kein Genitiv-s	Das ist Maries Buch.	C'est le livre de Marie.	Es-ist der.m Buch von Marie.
 g033	Demonstrativa – ce / cet / cette	Dieser Junge, dieses Hotel und diese Frau sind hier.	Ce garçon, cet hôtel et cette femme sont ici.	Dieser.m Junge, dieser.m Hotel und diese.f Frau sind hier.
 g034	C'est × il est	Das ist ein Arzt. Er ist müde.	C'est un médecin. Il est fatigué.	Es-ist ein Arzt. Er ist müde.
-g035	Verneinung – ne … pas	Ich mag den Kaffee nicht.	Je n'aime pas le café.	Ich nicht-liebe nicht der.m Kaffee.
+g035	Verneinung – ne … pas	Ich mag keinen Kaffee.	Je n'aime pas le café.	Ich nicht-liebe nicht der.m Kaffee.
 g036	Verneinung – ne … jamais	Er trinkt nie Wein.	Il ne boit jamais de vin.	Er nicht trinkt nie von Wein.
 g037	Verneinung – ne … rien	Ich sehe nichts.	Je ne vois rien.	Ich nicht sehe nichts.
 g038	Verneinung – ne … personne	Ich kenne hier niemanden.	Je ne connais personne ici.	Ich nicht kenne niemand hier.
@@ -96,7 +96,7 @@ g094	Pronomen y	Ich gehe morgen dorthin.	J'y vais demain.	Ich dorthin gehe morge
 g095	Pronomen en – Teilungsartikel	Willst du Kaffee? Ja, ich will welchen.	Tu veux du café ? Oui, j'en veux.	Du willst von-dem Kaffee? Ja, ich davon-will.
 g096	Pronomen en – Menge	Ich habe drei davon.	J'en ai trois.	Ich davon-habe drei.
 g097	Pronomen – zwei zusammen	Ich gebe es ihm.	Je le lui donne.	Ich es ihm gebe.
-g098	Pronomen – y und en	Es gibt davon.	Il y en a.	Es dort davon hat.
+g098	Pronomen – y und en	Es gibt welche.	Il y en a.	Es dort davon hat.
 g099	Betonte Pronomen	Ich bin's. Ich komme mit dir.	C'est moi. Je viens avec toi.	Es-ist mich. Ich komme mit dir.
 g100	Präpositionen – à × de (Ort)	Ich komme aus Paris und fahre nach Lyon.	Je viens de Paris et je vais à Lyon.	Ich komme von Paris und ich gehe zu Lyon.
 g101	Präpositionen – Länder	Er wohnt in Frankreich, in Kanada und in den USA.	Il habite en France, au Canada et aux États-Unis.	Er wohnt in Frankreich, zu-dem Kanada und zu-den.pl Staaten-Vereinigte.
@@ -109,8 +109,8 @@ g107	Verb + de + Infinitiv	Ich habe beschlossen abzureisen.	J'ai décidé de par
 g108	Devoir	Ich muss gehen.	Je dois partir.	Ich muss abreisen.
 g109	Savoir × connaître	Ich kenne Paris, aber ich weiß nicht, wo er wohnt.	Je connais Paris, mais je ne sais pas où il habite.	Ich kenne Paris, aber ich nicht weiß nicht wo er wohnt.
 g110	Il faut	Man muss arbeiten.	Il faut travailler.	Es muss arbeiten.
-g111	Plaire – Subjekt und Objekt vertauscht	Das gefällt mir.	Ça me plaît.	Das mich gefällt.
-g112	Manquer – Subjekt und Objekt vertauscht	Du fehlst mir.	Tu me manques.	Du mich fehlst.
+g111	Plaire – Subjekt und Objekt vertauscht	Das gefällt mir.	Ça me plaît.	Das mir gefällt.
+g112	Manquer – Subjekt und Objekt vertauscht	Du fehlst mir.	Tu me manques.	Du mir fehlst.
 g113	Il y a – Existenz	Es gibt ein Problem.	Il y a un problème.	Es dort hat ein.m Problem.
 g114	Il y a – „vor“ (zeitlich)	Ich bin vor zwei Tagen angekommen.	Je suis arrivé il y a deux jours.	Ich bin angekommen.pp es dort hat zwei Tage.
 g115	Depuis – Präsens	Ich wohne seit fünf Jahren hier.	J'habite ici depuis cinq ans.	Ich-wohne hier seit fünf Jahre.
@@ -147,9 +147,9 @@ g145	Wetter (faire)	Heute ist schönes Wetter.	Il fait beau aujourd'hui.	Es mach
 g146	Jouer à × jouer de	Er spielt Fußball und spielt Gitarre.	Il joue au football et il joue de la guitare.	Er spielt zu-dem Fußball und er spielt von die.f Gitarre.
 p01	Anderes Geschlecht	Der Mond ist schön.	La lune est belle.	Die.f Mond ist schön.f.
 p02	Verb bleibt vorn	Ich weiß, dass er krank ist.	Je sais qu'il est malade.	Ich weiß dass-er ist krank.
-p03	Teilungsartikel	Ich trinke Milch.	Je bois du lait.	Ich trinke etwas Milch.
+p03	Teilungsartikel	Ich trinke Milch.	Je bois du lait.	Ich trinke von-dem Milch.
 p04	ne … pas	Ich habe kein Auto.	Je n'ai pas de voiture.	Ich nicht-habe nicht von Auto.
 p05	Objektpronomen vor dem Verb	Ich rufe ihn morgen an.	Je l'appelle demain.	Ich ihn-anrufe morgen.
 p06	avoir × sein	Mir ist kalt.	J'ai froid.	Ich-habe kalt.
 p07	Passé composé mit être	Er ist früh angekommen.	Il est arrivé tôt.	Er ist angekommen früh.
-p08	tu × vous	Wie heißen Sie?	Comment vous appelez-vous ?	Wie Sie nennen-Sie-sich ?
+p08	tu × vous	Wie heißen Sie?	Comment vous appelez-vous ?	Wie sich nennen-Sie ?

@@ -3,8 +3,8 @@ c001	Present tense (přítomný čas) – 1st person	I work in a bank.	Pracuju v
 c002	Present tense – 3rd person	She lives in Prague.	Bydlí v Praze.	(She)-lives in Prague.loc.
 c003	Present tense – negation with ne-	I do not understand.	Nerozumím.	(I)-not-understand.
 c004	Present tense – question by intonation	Do you speak Czech?	Mluvíš česky?	(You)-speak Czech-ly?
-c005	Past tense (minulý čas) – masculine	I was at home yesterday. (muž)	Včera jsem byl doma.	Yesterday (I)-am was.m at-home.
-c006	Past tense – feminine	I was at home yesterday. (žena)	Včera jsem byla doma.	Yesterday (I)-am was.f at-home.
+c005	Past tense (minulý čas) – masculine	I was at home yesterday. (male speaker)	Včera jsem byl doma.	Yesterday (I)-am was.m at-home.
+c006	Past tense – feminine	I was at home yesterday. (female speaker)	Včera jsem byla doma.	Yesterday (I)-am was.f at-home.
 c007	Past tense – plural	We bought a car.	Koupili jsme auto.	Bought.pl (we)-are car.acc.
 c008	Past tense – 3rd person without the auxiliary verb	He read the book.	Přečetl tu knihu.	(He)-read.pf that book.acc.
 c009	Future (budoucí čas) – imperfective verb	Tomorrow I will work at home.	Zítra budu pracovat doma.	Tomorrow (I)-will work at-home.
@@ -54,7 +54,7 @@ c052	Numerals 5 and more – genitive plural	There are five people in the room.	
 c053	Numeral jeden (one) – gender agreement	I have one brother and one sister.	Mám jednoho bratra a jednu sestru.	(I)-have one.acc brother.acc and one.acc sister.acc.
 c054	Adjectives – gender agreement	A good film, a good book, a good city.	Dobrý film, dobrá kniha, dobré město.	Good.m film, good.f book, good.n city.
 c055	Comparative	This film is better than that book.	Tento film je lepší než ta kniha.	This film.nom is better than that book.nom.
-c056	Superlative	It is the most beautiful city.	Je to nejkrásnější město.	(It)-is it most-beautiful city.
+c056	Superlative	It is the most beautiful city.	Je to nejkrásnější město.	Is it most-beautiful city.
 c057	Reflexive possessive – svůj (one's own)	I am taking my book.	Beru svou knihu.	(I)-take own.reflexive book.acc.
 c058	Subordinate clause – že (that)	He said that he would come.	Řekl, že přijde.	(He)-said that (he)-will-come.
 c059	Subordinate clause – aby (so that)	I want you to come.	Chci, abys přišel.	(I)-want, so-that-(you) came.
@@ -89,7 +89,7 @@ c087	Relative clause – který (nominative)	The man who lives here is my uncle.
 c088	Relative clause – který (accusative)	The book that I am reading is good.	Kniha, kterou čtu, je dobrá.	Book.nom, which.f.acc (I)-read, is good.f.
 c089	Relative clause – co (what, that)	Tell me what you know.	Řekni mi, co víš.	Tell.imp me.dat, what.acc (you)-know.
 c090	Relative clause – kde (where)	The town where I live is small.	Město, kde bydlím, je malé.	Town.nom, where (I)-live, is small.n.
-c091	Irregular comparative – starý (old)	My brother is older than me.	Můj bratr je starší než já.	My brother.nom is older than I.nom.
+c091	Comparative – starý (old)	My brother is older than me.	Můj bratr je starší než já.	My brother.nom is older than I.nom.
 c092	Irregular comparative – hodně (a lot)	He has more money than I.	Má víc peněz než já.	(He)-has more money.gen.pl than I.nom.
 c093	Irregular comparative – špatný (bad)	The weather is worse today.	Dnes je počasí horší.	Today is weather.nom worse.
 c094	Irregular superlative – dobrý (good)	This is the best restaurant.	To je nejlepší restaurace.	This is best restaurant.nom.

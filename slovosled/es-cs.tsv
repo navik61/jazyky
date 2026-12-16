@@ -25,7 +25,7 @@ g023	Přídavné jméno – zkrácený tvar (buen)	Je to dobrý přítel.	Es un 
 g024	Přídavné jméno – zkrácený tvar (gran)	Je to velký muž.	Es un gran hombre.	(to)-je.ser [a] velký muž.
 g025	Přivlastňovací – před podstatným jménem	Můj otec a moje matka bydlí tady.	Mi padre y mi madre viven aquí.	Můj otec a můj matka bydlet tady.
 g026	Přivlastňovací – za podstatným jménem	Je to můj přítel.	Es un amigo mío.	(to)-je.ser [a] přítel můj.
-g027	Ukazovací zájmena – este, ese	Tato kniha je moje, ta tvoje.	Este libro es mío, ese es tuyo.	Tento kniha je.ser můj, tamten je.ser tvůj.
+g027	Ukazovací zájmena – este, ese	Tato kniha je moje, tamta je tvoje.	Este libro es mío, ese es tuyo.	Tento kniha je.ser můj, tamten je.ser tvůj.
 g028	Zápor – no	Nemluvím německy.	No hablo alemán.	Ne (já)-mluvit němčina.
 g029	Zápor – no … nada	Nic nevidím.	No veo nada.	Ne (já)-vidět nic.
 g030	Zápor – no … nunca	Nikdy nepiju kávu.	No bebo nunca café.	Ne (já)-pít nikdy káva.
@@ -46,13 +46,13 @@ g044	Pretérito indefinido – -er / -ir	Včera jsme jedli v restauraci.	Ayer co
 g045	Pretérito indefinido – ir / ser	Včera jsem šel do kina.	Ayer fui al cine.	Včera (já)-jít.pr do_[the] kino.
 g046	Pretérito indefinido – nepravidelný kmen	Včera jsem měl hodně práce.	Ayer tuve mucho trabajo.	Včera (já)-mít.pr mnoho práce.
 g047	Pretérito indefinido – změna kmene	Řekl mi pravdu.	Me dijo la verdad.	Já.dat (on)-říct.pr [the] pravda.
-g048	Pretérito imperfecto – zvyk	Dříve jsem bydlel v Madridu.	Vivía en Madrid.	(já)-bydlel.impf v Madrid.
+g048	Pretérito imperfecto – zvyk	Dříve jsem bydlel v Madridu.	Antes vivía en Madrid.	(já)-bydlel.impf v Madrid.
 g049	Pretérito imperfecto – popis	Bylo teplo a svítilo slunce.	Hacía calor y el sol brillaba.	(to)-dělat.impf teplo a [the] slunce svítit.impf.
 g050	Pretérito imperfecto – ser	Tehdy jsem byl mladý.	Entonces era joven.	Tehdy (já)-byl.impf.ser mladý.
 g051	Indefinido × imperfecto	Když jsem přišel, pršelo.	Cuando llegué, llovía.	Když (já)-přijít.pr, (to)-pršet.impf.
 g052	Pluscuamperfecto	Už jsem jedl, když jsi zavolal.	Ya había comido cuando llamaste.	Už (já)-měl.impf jedený když (ty)-zavolat.pr.
 g053	Futuro simple	Zítra budu pracovat.	Mañana trabajaré.	Zítra (já)-pracovat.fut.
-g054	Futuro simple – nepravidelný	Příští týden budu v Madridu.	La semana que viene estaré en Madrid.	[the] týden který přichází (já)-být.fut v Madrid.
+g054	Futuro simple – pravidelné (estar)	Příští týden budu v Madridu.	La semana que viene estaré en Madrid.	[the] týden který přichází (já)-být.fut v Madrid.
 g055	Futuro – domněnka	Teď asi spí.	Ahora estará durmiendo.	Teď (on)-být.fut spící.
 g056	Ir a + infinitiv	Budu cestovat do Madridu.	Voy a viajar a Madrid.	(já)-jít k cestovat do Madrid.
 g057	Presente místo budoucnosti	Zítra jedu do Madridu.	Mañana voy a Madrid.	Zítra (já)-jít do Madrid.
@@ -86,7 +86,7 @@ g084	Hay que + infinitiv	Je třeba spát.	Hay que dormir.	(to)-mít že spát.
 g085	Deber	Měl bys odpočívat.	Debes descansar.	(ty)-dlužit odpočívat.
 g086	Acabar de + infinitiv	Právě jsem dojedl.	Acabo de comer.	(já)-dokončit od jíst.
 g087	Volver a + infinitiv	Zase zavolal.	Volvió a llamar.	(on)-vrátit.pr k volat.
-g088	Saber × conocer	Umím plavat a znám Madrid.	Sé nadar y conozco Madrid.	(já)-vím plavat a (já)-znát Madrid.
+g088	Saber × conocer	Umím plavat a znám Madrid.	Sé nadar y conozco Madrid.	(já)-vědět plavat a (já)-znát Madrid.
 g089	Gustar – jednotné číslo	Líbí se mi ta kniha.	Me gusta el libro.	Já.dat (to)-líbí_se [the] kniha.
 g090	Gustar – množné číslo	Líbí se mi ty filmy.	Me gustan las películas.	Já.dat (to)-líbí_se.pl [the] filmy.
 g091	Doler	Bolí mě hlava.	Me duele la cabeza.	Já.dat (to)-bolet [the] hlava.

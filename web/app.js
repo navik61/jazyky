@@ -41,7 +41,7 @@ function nacti(cesta) {
 async function nactiSlova() {
   const [c, z] = [cil(), nast.zdroj];
   const [sc, sz, vc, vz] = await Promise.all(
-    [`slova/${c}`, `slova/${z}`, `vety/${c}/${c}`, `vety/${c}/${z}`].map(nacti));
+    [`slova/${c}`, `slova/${z}`, `vety/${c}`, `vety/${z}`].map(nacti));
   return Object.keys(sc).flatMap(sada => Object.entries(sc[sada]).filter(([id]) => sz[sada][id])
     .map(([id, slovo]) => [id, slovo, sz[sada][id], vc[id] || "", vz[id] || "", sada]));
 }

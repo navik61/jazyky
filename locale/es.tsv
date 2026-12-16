@@ -15,8 +15,8 @@ chyba.jazyk	Idioma desconocido: %s (opciones: %s)
 chyba.stejny	El idioma de destino es tu propio idioma (%s). Elige otro o cambia el tuyo con --z.
 chyba.prazdny	Todavía no hay palabras en el diccionario para %s → %s.
 chyba.zadna_neznama	Todavía no tienes palabras desconocidas guardadas (%s).
-chyba.pocet	--count debe ser un número entero positivo (indicado: '%s')
-chyba.pauza	--pause debe ser un número de segundos (indicado: '%s')
+chyba.pocet	--pocet debe ser un número entero positivo (indicado: '%s')
+chyba.pauza	--pauza debe ser un número de segundos (indicado: '%s')
 preruseno	Interrumpido.
 okno.bezi	Se ejecuta en la ventana transparente ([q] en la ventana = salir).
 vyber.jazyk	¿Qué quieres aprender?

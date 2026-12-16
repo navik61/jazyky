@@ -112,9 +112,9 @@ Wort mit seiner Aussprache.
 - Das **Subjekt ist immer nötig**: *It is raining.* (nicht ✗ *Is raining.*),
   *There is a book.*
 - *its* (Possessiv) hat **keinen Apostroph**; *it's* = *it is*.
-- Die Possessiva richten sich nach dem **Besitzer**, nicht nach dem Besitz:
-  *his mother, her father* (das Deutsche richtet sich nach dem Besitz:
-  *seine Mutter / sein Vater*).
+- Die Possessiva richten sich nach dem **Besitzer**, nicht nach dem Besitz: *his
+  mother, her father* (im Deutschen richtet sich zusätzlich die Endung nach dem
+  Besitz: *seine Mutter / sein Vater*).
 
 ---
 
@@ -225,7 +225,7 @@ Verlaufsformen:
   bei deutschem *würde*.
 - Mit *I / he / she / it* sagt man oft **were**: *If I were you…* (= *Wenn ich
   du wäre*).
-- Es gibt **kein** *Konjunktiv I / II* wie im Deutschen: die Zeitform ersetzt
+- Es gibt **keinen** *Konjunktiv I / II* wie im Deutschen: die Zeitform ersetzt
   ihn.
 - *wish* + Past: *I wish I had more time.* (Ich wünschte, ich hätte…)
 
@@ -279,8 +279,10 @@ Verlaufsformen:
   *look forward* ist eine **Präposition** → *-ing*: *I look forward to
   seeing you.*
 - **Zweck:** *to* + Infinitiv: *I went there **to** buy bread.* (*um … zu*)
-- **remember / stop / try**: *to* + Infinitiv (Zukunft) × **-ing**
-  (Vergangenheit): *I remembered to lock the door.* × *I remember locking it.*
+- **remember / forget**: *to* + Infinitiv (Zukunft) × **-ing** (Vergangenheit);
+  bei *stop* und *try* ändert sich die Bedeutung anders (*stop to smoke* =
+  anhalten, um zu rauchen; *try to do* = sich bemühen × *try doing* =
+  ausprobieren): *I remembered to lock the door.* × *I remember locking it.*
 
 ---
 
@@ -299,7 +301,7 @@ Verlaufsformen:
 #### Häufige Verbindungen
 *depend **on**, listen **to**, wait **for**, look **at**, afraid **of**,
 interested **in**, good **at**, married **to**, different **from**.*
-Das Deutsche hat oft **andere** Präposition: *warten auf* = *wait **for***,
+Das Deutsche hat oft **andere** Präpositionen: *warten auf* = *wait **for***,
 *denken an* = *think **of / about***.
 
 ---
@@ -327,7 +329,7 @@ Das Deutsche hat oft **andere** Präposition: *warten auf* = *wait **for***,
   here.* — **nicht** wie im Deutschen mit Verb am Ende.
 - Kein Komma vor *that* und *because*: *I think that it's true.*
 - **Relativsätze:** *who* (Person), *which* (Sache), *that* (beides), *whose*;
-  ohne Komma, wenn das Objekt: *The man (who) I saw…*
+  weglassbar, wenn es Objekt ist: *The man (who) I saw…*
 - **Indirekte Rede:** Zeit rückt zurück (*backshift*): *„I am tired“ → He said
   (that) he was tired.* *will → would, can → could, have done → had done.*
 - **Indirekte Frage:** **keine** Inversion, kein *do*: *He asked where I
@@ -367,7 +369,7 @@ Das Deutsche hat oft **andere** Präposition: *warten auf* = *wait **for***,
 10. **Doppelte Verneinung** – ✗ *I don't know nothing.* ✓ *I don't know
     anything.*
 11. **Pluralmarker bei nicht Zählbarem** – ✗ *informations* ✓ *information*.
-12. **Beide *you*** – es gibt kein *du/Sie*: den Unterschied macht der Ton
+12. **Nur ein *you*** – es gibt kein *du/Sie*: den Unterschied macht der Ton
     (*please, would you…*).
 13. **Aussprache von *th*, *w* und *r*** – üben Sie die Minimalpaare *think ×
     sink*, *wine × vine*, *right × light*.

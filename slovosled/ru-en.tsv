@@ -20,8 +20,8 @@ g018	Aspect – imperfective: process	I was reading a book all evening.	Я чи�
 g019	Aspect – perfective: result	I have read the book (finished it).	Я прочитал книгу.	I read-through.pf.m book.acc.
 g020	Aspect – imperfective: repeated	I wrote to him every day.	Я писал ему каждый день.	I wrote.impf.m him.dat every day.acc.
 g021	Aspect – perfective: one-off	Yesterday I wrote him a letter.	Вчера я написал ему письмо.	Yesterday I wrote.pf.m him.dat letter.acc.
-g022	Aspect – "what did you do?"	What were you doing yesterday?	Что ты делал вчера?	What you do.impf.m yesterday?
-g023	Aspect – perfective with "suddenly"	Suddenly the phone rang.	Вдруг зазвонил телефон.	Suddenly ring.pf.m phone.
+g022	Aspect – "what did you do?"	What were you doing yesterday?	Что ты делал вчера?	What you did.impf.m yesterday?
+g023	Aspect – perfective with "suddenly"	Suddenly the phone rang.	Вдруг зазвонил телефон.	Suddenly rang.pf.m phone.
 g024	Aspect – after "begin", "stop"	I started to work.	Я начал работать.	I began.m work.impf.
 g025	Aspect – negative imperative	Don't open the window!	Не открывай окно!	Not open.impf window.acc!
 g026	Aspect – positive imperative	Open the window, please.	Открой окно, пожалуйста.	Open.pf window.acc, please.
@@ -106,7 +106,7 @@ g104	Subordinate clause – что	I think that he is right.	Я думаю, чт
 g105	Subordinate clause – потому что	I'm staying at home because I'm ill.	Я остаюсь дома, потому что я болен.	I stay at-home, because I [am] ill.short.
 g106	Subordinate clause – когда	When I come home, I cook dinner.	Когда я прихожу домой, я готовлю ужин.	When I come.impf home, I cook dinner.acc.
 g107	Subordinate clause – если	If you want, let's go.	Если хочешь, пойдём.	If want, go.pf.we.
-g108	Relative clause – который	The man who lives here is a doctor.	Человек, который живёт здесь, врач.	Person, which.nom lives here, [is] doctor.
+g108	Relative clause – который	The man who lives here is a doctor.	Человек, который живёт здесь, — врач.	Person, which.nom lives here, [is] doctor.
 g109	Relative clause – который, other cases	The book I'm reading is interesting.	Книга, которую я читаю, интересная.	Book, which.acc.f I read, [is] interesting.f.
 g110	Reported speech – no tense shift	He said that he was working.	Он сказал, что работает.	He said.pf.m, that works.
 g111	Indirect question – ли	I don't know whether he is coming.	Я не знаю, придёт ли он.	I not know, come.pf.fut whether he.

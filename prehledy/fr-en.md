@@ -211,8 +211,9 @@ emploie des auxiliaires et des formes progressives :
 | **Simple Present** | horaire | *The train leaves at 8.* |
 
 - **Après *if / when / as soon as / before / after* pas de *will*** : *If it
-  rains, we'll stay home.* (✗ *If it will rain*). Le français a la même
-  logique (*S'il pleut, nous resterons*).
+  rains, we'll stay home.* (✗ *If it will rain*). Après *si*, le français a la
+  même logique (*S'il pleut, nous resterons*), mais **pas** après *quand / dès
+  que* : *Quand il viendra* = *When he comes* (✗ *When he will come*).
 - *shall* seulement dans *Shall we …? Shall I …?* (propositions).
 
 ---
@@ -283,8 +284,10 @@ emploie des auxiliaires et des formes progressives :
   **préposition** on a toujours **-ing** : *before leaving, after eating*. Et
   *look forward **to** seeing you* — *to* est une préposition.
 - **But :** *to* + infinitif : *I went there **to** buy bread.* (*pour acheter*)
-- **remember / stop / try** : *to* + infinitif (avenir) × **-ing** (passé) : *I
-  remembered to lock the door.* × *I remember locking it.*
+- **remember / forget** : *to* + infinitif (avenir) × **-ing** (passé) ;
+  **stop** : *to* + inf. (s'arrêter pour) × -ing (arrêter de) ; **try** : *to* +
+  inf. (s'efforcer de) × -ing (essayer pour voir) : *I remembered to lock the
+  door.* × *I remember locking it.*
 
 ---
 
@@ -302,10 +305,10 @@ emploie des auxiliaires et des formes progressives :
 
 #### Constructions courantes
 *depend **on**, listen **to**, wait **for**, look **at**, afraid **of**,
-interested **in**, good **at**, married **to**, different **from**.*
-Le français a souvent une **autre** préposition (*compter sur* = *count
-**on***), ou aucune (*écouter* = *listen **to***, *attendre* = *wait **for***,
-*regarder* = *look **at***).
+interested **in**, good **at**, married **to**, different **from**.* Le français
+a souvent une **autre** préposition (*dépendre de* = *depend **on***), ou aucune
+(*écouter* = *listen **to***, *attendre* = *wait **for***, *regarder* = *look
+**at***).
 
 ---
 

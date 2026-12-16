@@ -7,7 +7,7 @@ g005	Présent – haben	J'ai deux enfants.	Ich habe zwei Kinder.	Je ai deux enfa
 g006	Présent – changement de voyelle (a → ä)	Il va au travail en voiture.	Er fährt mit dem Auto zur Arbeit.	Il va.ä-t avec le.dat voiture à-le.dat travail.
 g007	Présent – changement de voyelle (e → i)	Elle lui donne un livre.	Sie gibt ihm ein Buch.	Elle donne.i-t à-lui.dat un livre.
 g008	Présent – changement de voyelle (e → ie)	Mon père lit le journal.	Mein Vater liest die Zeitung.	Mon père lit.ie-t le.acc journal.
-g009	Présent – pas de « do »	Parles-tu allemand ?	Sprichst du Deutsch?	Parle.i-s tu allemand ?
+g009	Présent – question par inversion (sans auxiliaire)	Parles-tu allemand ?	Sprichst du Deutsch?	Parle.i-s tu allemand ?
 g010	Présent – pas de « suis en train de »	Je suis en train de cuisiner.	Ich koche gerade.	Je cuisine justement.
 g011	Verbe séparable – proposition principale	Je me lève à sept heures.	Ich stehe um sieben Uhr auf.	Je me-tiens à sept heure en-haut.
 g012	Verbe séparable – question	Quand le train arrive-t-il ?	Wann kommt der Zug an?	Quand vient-t le train à ?
@@ -25,7 +25,7 @@ g023	Subordonnée – dass	Je pense qu'il a raison.	Ich denke, dass er recht hat
 g024	Subordonnée – wenn	S'il pleut, nous restons à la maison.	Wenn es regnet, bleiben wir zu Hause.	Si il pleut-t, restons nous à maison.
 g025	Subordonnée – obwohl	Bien qu'il soit fatigué, il travaille.	Obwohl er müde ist, arbeitet er.	Bien-que il fatigué est, travaille-t il.
 g026	Subordonnée – ob	Je ne sais pas si elle vient.	Ich weiß nicht, ob sie kommt.	Je sais ne-pas, si elle vient-t.
-g027	Subordonnée – verbe séparable à la fin	Je suis fatigué parce que je me lève tôt tous les jours.	Ich bin müde, weil ich jeden Tag früh aufstehe.	Je fatigué suis, parce-que je chaque.acc jour tôt en-haut-tiens.
+g027	Subordonnée – verbe séparable à la fin	Je suis fatigué parce que je me lève tôt tous les jours.	Ich bin müde, weil ich jeden Tag früh aufstehe.	Je suis fatigué, parce-que je chaque.acc jour tôt en-haut-suis-debout.
 g028	Subordonnée – proposition en premier	Quand je rentre à la maison, je cuisine.	Wenn ich nach Hause komme, koche ich.	Quand je vers maison viens, cuisine je.
 g029	Infinitif avec zu	J'ai oublié de lui téléphoner.	Ich habe vergessen, ihn anzurufen.	Je ai oublié, lui à-appeler.
 g030	Infinitif – um ... zu (but)	J'apprends l'allemand pour travailler en Allemagne.	Ich lerne Deutsch, um in Deutschland zu arbeiten.	Je apprends allemand, afin dans Allemagne à travailler.
@@ -49,7 +49,7 @@ g047	Verbe modal – können	Je sais nager.	Ich kann schwimmen.	Je peux nager.
 g048	Verbe modal – müssen	Tu dois aller chez le médecin.	Du musst zum Arzt gehen.	Tu dois à-le.dat médecin aller.
 g049	Verbe modal – dürfen	Puis-je ouvrir la fenêtre ?	Darf ich das Fenster öffnen?	Ai-le-droit je la.acc fenêtre ouvrir ?
 g050	Verbe modal – wollen	Nous voulons voyager en Italie.	Wir wollen nach Italien reisen.	Nous voulons vers Italie voyager.
-g051	Verbe modal – sollen	Tu dois boire plus d'eau.	Du sollst mehr Wasser trinken.	Tu dois-devoir plus eau boire.
+g051	Verbe modal – sollen	Tu dois boire plus d'eau.	Du sollst mehr Wasser trinken.	Tu dois plus eau boire.
 g052	Verbe modal – möchte	Je voudrais un café.	Ich möchte einen Kaffee.	Je voudrais un.acc café.
 g053	Verbe modal – négatif	Ici, tu n'as pas le droit de fumer.	Hier darfst du nicht rauchen.	Ici as-le-droit-s tu ne-pas fumer.
 g054	Impératif – du	Viens ici !	Komm her!	Viens ici !
@@ -69,7 +69,7 @@ g067	Datif – verbes (gefallen)	Ce film me plaît.	Der Film gefällt mir.	Le fi
 g068	Datif – Comment vas-tu ?	Comment vas-tu ?	Wie geht es dir?	Comment va-t il à-toi.dat ?
 g069	Deux objets – pronoms (accusatif avant datif)	Je le lui donne.	Ich gebe es ihm.	Je donne le.acc à-lui.dat.
 g070	Prépositions mixtes – où ? (datif)	Le livre est sur la table.	Das Buch liegt auf dem Tisch.	Le livre est-couché-t sur le.dat table.
-g071	Prépositions mixtes – où ? vers où ? (accusatif)	Je pose le livre sur la table.	Ich lege das Buch auf den Tisch.	Je pose le livre sur le.acc table.
+g071	Prépositions mixtes – vers où ? (accusatif)	Je pose le livre sur la table.	Ich lege das Buch auf den Tisch.	Je pose le livre sur le.acc table.
 g072	Prépositions mixtes – in (où ?)	Je suis dans la cuisine.	Ich bin in der Küche.	Je suis dans la.dat cuisine.
 g073	Prépositions mixtes – in (vers où ?)	Je vais dans la cuisine.	Ich gehe in die Küche.	Je vais dans la.acc cuisine.
 g074	Génitif – possession	C'est la voiture de mon frère.	Das ist das Auto meines Bruders.	Cela est la voiture de-mon.gen frère.gen.
@@ -87,8 +87,8 @@ g085	Superlatif – am ...sten	Cette ville est la plus belle.	Diese Stadt ist am
 g086	gern – lieber – am liebsten	Je bois volontiers du thé, mais je préfère le café.	Ich trinke gern Tee, aber lieber Kaffee.	Je bois volontiers thé, mais plus-volontiers café.
 g087	Relative – sujet	L'homme qui habite ici est mon oncle.	Der Mann, der hier wohnt, ist mein Onkel.	Le homme, qui ici habite-t, est mon oncle.
 g088	Relative – objet	Le film que j'ai vu était bien.	Der Film, den ich gesehen habe, war gut.	Le film, que.acc je ge-vu ai, était bon.
-g089	Subjonctif II – würde + infinitif	Je voyagerais plus si j'avais le temps.	Ich würde mehr reisen, wenn ich Zeit hätte.	Je voudrais plus voyager, si je temps avais.subj.
-g090	Subjonctif II – wäre	Si j'étais riche, j'achèterais une maison.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Si je riche serais.subj, voudrais je une maison acheter.
+g089	Subjonctif II – würde + infinitif	Je voyagerais plus si j'avais le temps.	Ich würde mehr reisen, wenn ich Zeit hätte.	Je deviendrais.subj plus voyager, si je temps avais.subj.
+g090	Subjonctif II – wäre	Si j'étais riche, j'achèterais une maison.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Si je riche serais.subj, deviendrais.subj je une maison acheter.
 g091	Subjonctif II – demande polie	Pourriez-vous m'aider ?	Könnten Sie mir helfen?	Pourraient.subj vous.formal à-moi.dat aider ?
 g092	Subjonctif II – souhait	J'aimerais avoir plus de temps.	Ich wünschte, ich hätte mehr Zeit.	Je souhaiterais.subj, je aurais.subj plus temps.
 g093	Discours indirect – Subjonctif I	Il a dit qu'il était malade.	Er sagte, er sei krank.	Il dit, il soit.subj malade.
@@ -101,12 +101,12 @@ g099	Adverbes pronominaux (da-)	Je m'en réjouis d'avance.	Ich freue mich darauf
 g100	Es gibt	Il y a un parc dans la ville.	In der Stadt gibt es einen Park.	Dans la.dat ville donne-t il un.acc parc.
 g101	Conjonction denn (sans inversion)	Je reste à la maison, car je suis fatigué.	Ich bleibe zu Hause, denn ich bin müde.	Je reste à maison, car je suis fatigué.
 g102	Ordre des mots – temps, manière, lieu	Demain, je vais à Berlin en train.	Ich fahre morgen mit dem Zug nach Berlin.	Je vais demain avec le.dat train vers Berlin.
-g103	Forme de politesse – Sie	Comment allez-vous, monsieur Müller ?	Wie geht es Ihnen, Herr Müller?	Comment va-t il vous.dat.formal, monsieur Müller ?
+g103	Forme de politesse – Sie	Comment allez-vous, monsieur Müller ?	Wie geht es Ihnen, Herr Müller?	Comment va-t-il vous.dat.formal, monsieur Müller ?
 g104	L'heure	Il est trois heures et quart.	Es ist Viertel nach drei.	Il est quart après trois.
 g105	Date – nombre ordinal	Aujourd'hui, nous sommes le trois mai.	Heute ist der dritte Mai.	Aujourd'hui est le troisième mai.
 g106	Nombres – 21 (unités avant dizaines)	J'ai vingt et un ans.	Ich bin einundzwanzig Jahre alt.	Je suis un-et-vingt ans âgé.
 g107	Verbe lassen	Je me fais couper les cheveux.	Ich lasse mir die Haare schneiden.	Je laisse à-moi.dat les.acc cheveux couper.
-g108	Verbe anfangen + zu	Il commence à pleuvoir.	Es fängt an zu regnen.	Il attrape.ä-t à à pleuvoir.
+g108	Verbe anfangen + zu	Il commence à pleuvoir.	Es fängt an zu regnen.	Il attrape en à pleuvoir.
 p01	Genre différent	La lune est belle ce soir.	Der Mond ist heute Abend schön.	Le.m lune est aujourd'hui soir beau.
 p02	Verbe en deuxième position	Demain, je vais à Vienne.	Morgen fahre ich nach Wien.	Demain vais je à Vienne.
 p03	Verbe à la fin	Je sais qu'il est malade.	Ich weiß, dass er krank ist.	Je sais, que il malade est.

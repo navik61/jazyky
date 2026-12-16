@@ -6,7 +6,7 @@
 
 Tschechisch wird fast genau so gesprochen, wie es geschrieben wird. Jeder
 Buchstabe wird ausgesprochen, und die **Betonung liegt immer auf der ersten
-Silbe** (auch bei Präpositionen: *v Praze* = „wPrase“).
+Silbe** (auch bei Präpositionen: *v Praze* = „fPrase“).
 
 #### Vokale: kurz und lang
 Lange Vokale tragen einen Strich (*čárka*) und müssen wirklich gedehnt werden:
@@ -165,10 +165,11 @@ Adjektive **stimmen** mit dem Substantiv in Genus, Numerus **und** Fall
   *Dám ti to.* (Ich gebe es dir.)
 
 #### Possessiva
-*můj, tvůj, náš, váš* werden wie Adjektive dekliniert. *jeho, její, jejich*
-ändern sich nie. **Reflexives *svůj*** steht, wenn der Besitzer das Subjekt
-ist: *Vidím svého bratra.* (meinen eigenen Bruder) × *Vidím jeho bratra.*
-(den Bruder eines anderen). Das Deutsche kennt diese Unterscheidung nicht.
+*můj, tvůj, náš, váš* werden wie Adjektive dekliniert. *jeho* und *jejich*
+ändern sich nie; *její* wird wie ein weiches Adjektiv dekliniert (*jejího,
+jejímu …*). **Reflexives *svůj*** steht, wenn der Besitzer das Subjekt ist:
+*Vidím svého bratra.* (meinen eigenen Bruder) × *Vidím jeho bratra.* (den Bruder
+eines anderen). Das Deutsche kennt diese Unterscheidung nicht.
 
 ---
 
@@ -378,12 +379,13 @@ aber **für alle Personen gleich** (nicht *mich/dich/uns*).
   (m.) und *dvě* (f., n.).
 - Nach **2, 3, 4** steht das Substantiv im **Nominativ Plural**: *dva psi, tři
   ženy, čtyři města*.
-- Nach **5 und mehr** steht das **Genitiv Plural**: *pět žen, šest psů, deset
+- Nach **5 und mehr** steht der **Genitiv Plural**: *pět žen, šest psů, deset
   let*.
 - **Zeit:** *Je jedna hodina. Jsou dvě hodiny. Je pět hodin.* **Alter:** *Je mi
   dvacet let.* (Dativ; wörtlich „es ist mir zwanzig Jahre“).
-- Zusammengesetzte Zahlen wie im Deutschen: *dvacet jedna* (einundzwanzig,
-  aber **ohne** Umkehr: erst die Zehner).
+- Zusammengesetzte Zahlen: *dvacet jedna* (einundzwanzig) – anders als im
+  Deutschen **ohne** Umkehr, erst die Zehner; daneben gibt es auch *jednadvacet*
+  wie im Deutschen.
 
 ---
 
@@ -415,7 +417,7 @@ Jeder Nebensatz wird durch ein **Komma** getrennt (streng wie im Deutschen).
 | Konjunktion | Bedeutung | Beispiel |
 |-------------|-----------|----------|
 | že | dass | Vím, **že** je doma. |
-| aby | damit, um zu | Učím se, **aby** mluvil dobře. |
+| aby | damit, um zu | Učím se, **abych** mluvil dobře. |
 | protože | weil | Zůstal jsem doma, **protože** pršelo. |
 | když | wenn, als | **Když** prší, zůstávám doma. |
 | jestli / zda | ob | Nevím, **jestli** přijde. |
@@ -449,5 +451,5 @@ Jeder Nebensatz wird durch ein **Komma** getrennt (streng wie im Deutschen).
 11. **Wortstellung des Deutschen übertragen** – das Verb nicht ans Ende des
     Nebensatzes stellen.
 12. **Perfekt mit „haben/sein“ nachbauen** – ✗ *mám dělal* ✓ *dělal jsem*.
-13. **Aspekt** – *Včera jsem četl.* (las) × *Včera jsem přečetl.* (zu Ende
-    gelesen).
+13. **Aspekt** – *Včera jsem četl.* (las) × *Včera jsem tu knihu přečetl.* (zu
+    Ende gelesen).

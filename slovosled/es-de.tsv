@@ -11,7 +11,7 @@ g009	Präsens – ir	Wir gehen zum Markt.	Vamos al mercado.	(Wir)-gehen zum Mark
 g010	Präsens – hacer	Was machst du heute Abend?	¿Qué haces esta noche?	Was (du)-machst diese Nacht?
 g011	Ausgelassenes Subjektpronomen	Sie wohnt in Sevilla und arbeitet in einer Bank.	Vive en Sevilla y trabaja en un banco.	(Sie)-wohnt in Sevilla und (sie)-arbeitet in einer.m Bank.
 g012	Subjektpronomen zur Betonung	Ich bezahle, nicht du.	Yo pago, no tú.	Ich bezahle, nicht du.
-g013	Tú × usted	Entschuldigen Sie, mein Herr, sprechen Sie Englisch?	Perdone, señor, ¿habla usted inglés?	Entschuldige.formal, Herr, ¿spricht.formal Sie.formal Englisch?
+g013	Tú × usted	Entschuldigen Sie, mein Herr, sprechen Sie Englisch?	Perdone, señor, ¿habla usted inglés?	Entschuldige.formal, Herr, spricht.formal Sie.formal Englisch?
 g014	Ser – Identität	Ich bin Lehrer.	Soy profesor.	(Ich)-bin.ser Lehrer.
 g015	Ser – Herkunft	Ich komme aus Mexiko.	Soy de México.	(Ich)-bin.ser aus Mexiko.
 g016	Ser – Uhrzeit	Es ist drei Uhr.	Son las tres.	(Sie)-sind.ser die.f.pl drei.
@@ -29,7 +29,7 @@ g027	Adjektiv – Angleichung im Geschlecht	Meine Schwester ist groß und mein B
 g028	Adjektiv – Angleichung im Plural	Das sind große, alte Häuser.	Son casas grandes y viejas.	(Sie)-sind.ser Häuser große.pl und alte.f.pl.
 g029	Adjektivstellung – nach dem Substantiv	Ich suche ein schwarzes Auto.	Busco un coche negro.	(Ich)-suche ein.m Auto schwarz.m.
 g030	Adjektiv – verkürzte Form (buen, gran)	Es ist ein gutes Buch und eine große Stadt.	Es un buen libro y una gran ciudad.	(Es)-ist.ser ein.m gut.m Buch und eine.f groß Stadt.
-g031	Plural der Substantive	Die Stunden sind freitags.	Las lecciones son los viernes.	Die.f.pl Lektionen sind.ser die.pl Freitage.
+g031	Plural der Substantive	Die Stunden sind freitags.	Las clases son los viernes.	Die.f.pl Stunden sind.ser die.pl Freitage.
 g032	Possessivpronomen – vor dem Substantiv	Mein Haus ist klein.	Mi casa es pequeña.	Mein Haus ist.ser klein.f.
 g033	Possessivpronomen – nur Anpassung an die Zahl	Marta und Pablo lieben ihren Sohn und ihre Töchter.	Marta y Pablo quieren a su hijo y a sus hijas.	Marta und Pablo lieben zu ihr Sohn und zu ihre.pl Töchter.
 g034	Possessivpronomen – de él / de ella	Ist das sein Buch oder ihr Buch?	¿Es el libro de él o de ella?	Ist.ser das Buch von ihm oder von ihr?
@@ -40,9 +40,9 @@ g038	Verneinung – no	Ich spreche kein Deutsch.	No hablo alemán.	Nicht (ich)-s
 g039	Verneinung – doppelte Verneinung	Ich sehe nichts.	No veo nada.	Nicht (ich)-sehe nichts.
 g040	Verneinung – no … nunca	Er trinkt nie Wein.	No bebe nunca vino.	Nicht (er)-trinkt nie Wein.
 g041	Verneinung – no … nadie	Ich kenne hier niemanden.	No conozco a nadie aquí.	Nicht (ich)-kenne zu niemandem hier.
-g042	Verneinung – nadie vor dem Verb	Niemand weiß es.	Nadie sabe.	Niemand weiß.
+g042	Verneinung – nadie vor dem Verb	Niemand weiß es.	Nadie lo sabe.	Niemand es weiß.
 g043	Persönliches a	Ich sehe María und ich sehe das Haus.	Veo a María y veo la casa.	(Ich)-sehe zu Maria und (ich)-sehe das Haus.
-g044	Persönliches a – kein Objekt Person	Ich suche meinen Freund und ich suche eine Arbeit.	Busco a mi amigo y busco un trabajo.	(Ich)-suche zu meinen Freund und (ich)-suche eine.m Arbeit.
+g044	Persönliches a – nicht bei Sachen	Ich suche meinen Freund und ich suche eine Arbeit.	Busco a mi amigo y busco un trabajo.	(Ich)-suche zu meinen Freund und (ich)-suche eine.m Arbeit.
 g045	Frage – Intonation	Wohnst du in Madrid?	¿Vives en Madrid?	¿(Du)-wohnst in Madrid?
 g046	Frage – Verb vor dem Subjekt	Spricht Marta Deutsch?	¿Habla Marta alemán?	¿Spricht Marta Deutsch?
 g047	Frage – Fragewort	Warum lachst du?	¿Por qué te ríes?	¿Für was dich (du)-lachst?
@@ -64,7 +64,7 @@ g062	Imperfecto × indefinido	Ich schlief, als du angerufen hast.	Dormía cuando
 g063	Pluscuamperfecto	Ich hatte schon gegessen, als sie ankam.	Ya había comido cuando ella llegó.	Schon (ich)-hatte.impf gegessen.pp als sie kam.pret.
 g064	Futuro simple	Morgen werde ich zu Hause arbeiten.	Mañana trabajaré en casa.	Morgen (ich)-arbeite.fut zu Hause.
 g065	Futuro simple – unregelmäßig	Am Montag werden wir Zeit haben.	Tendremos tiempo el lunes.	(Wir)-haben.fut Zeit den Montag.
-g066	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	¿Dónde está Marco? Estará en casa.	¿Wo ist.estar Marco? (Er)-sein.fut.estar zu Hause.
+g066	Futuro – Vermutung	Wo ist Marco? Er wird wohl zu Hause sein.	¿Dónde está Marco? Estará en casa.	¿Wo ist.estar Marco? (Er)-ist.fut.estar zu Hause.
 g067	Ir a + Infinitiv	Ich werde ihn morgen anrufen.	Voy a llamarlo mañana.	(Ich)-gehe zu anrufen-ihn morgen.
 g068	Präsens für die Zukunft	Ich fahre morgen ab.	Salgo mañana.	(Ich)-fahre-ab morgen.
 g069	Acabar de + Infinitiv	Ich bin gerade angekommen.	Acabo de llegar.	(Ich)-beende von ankommen.
@@ -77,7 +77,7 @@ g075	Bedingung – si + imperfecto de subjuntivo	Wenn ich Zeit hätte, würde ic
 g076	Condicional perfecto	Wenn ich es gewusst hätte, wäre ich gekommen.	Si lo hubiera sabido, habría venido.	Wenn es (ich)-hätte.subj gewusst.pp, (ich)-haben.cond gekommen.pp.
 g077	Imperativ – tú	Komm her!	¡Ven aquí!	Komm hier!
 g078	Imperativ – tú, regelmäßig	Sprich langsam!	¡Habla despacio!	Sprich langsam!
-g079	Imperativ – usted	Setzen Sie sich bitte.	Siéntese, por favor.	Setze.formal-dich, für Gefallen.
+g079	Imperativ – usted	Setzen Sie sich bitte.	Siéntese, por favor.	Setze.formal-sich, für Gefallen.
 g080	Imperativ – Verneinung	Mach dir keine Sorgen!	¡No te preocupes!	Nicht dich sorge.subj!
 g081	Imperativ – mit Pronomen	Gib es mir!	¡Dámelo!	Gib-mir-es!
 g082	Objektpronomen – lo, la, los, las	Ich sehe ihn. Ich sehe sie. Ich sehe sie.	Lo veo. La veo. Los veo.	Ihn (ich)-sehe. Sie (ich)-sehe. Sie.pl (ich)-sehe.
@@ -119,7 +119,7 @@ g117	Datum	Heute ist der erste Mai.	Hoy es el uno de mayo.	Heute ist.ser der ein
 g118	Komparativ – más … que	Sie ist größer als ich.	Ella es más alta que yo.	Sie ist.ser mehr groß.f als ich.
 g119	Komparativ – unregelmäßig	Dieser Wein ist besser und er singt besser.	Este vino es mejor y él canta mejor.	Dieser Wein ist.ser besser und er singt besser.
 g120	Superlativ	Es ist die schönste Stadt Spaniens.	Es la ciudad más bonita de España.	(Es)-ist.ser die.f Stadt mehr schön.f von Spanien.
-g121	Absoluter Superlativ (-ísimo)	Der Film ist wunderschön.	La película es hermosísima.	Der Film ist.ser schönst-ísima.
+g121	Absoluter Superlativ (-ísimo)	Der Film ist wunderschön.	La película es hermosísima.	Der Film ist.ser sehr-schön.f.
 g122	Gleichheit – tan … como	Er ist so groß wie sein Vater.	Es tan alto como su padre.	(Er)-ist.ser so groß wie sein Vater.
 g123	Adverbien auf -mente (nur das letzte)	Er spricht langsam und deutlich.	Habla lenta y claramente.	(Er)-spricht langsam und deutlich-mente.
 g124	Relativsatz – que	Der Mann, der hier wohnt, ist Arzt.	El hombre que vive aquí es médico.	Der Mann der wohnt hier ist.ser Arzt.

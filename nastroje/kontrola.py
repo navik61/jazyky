@@ -90,12 +90,19 @@ def pokyn(cast: str, soubor: Path) -> str:
                 + (f" in {N[jmeno]} (key, Czech original, translation)." if jmeno in N else
                    ". The file name or the keys show the language of each text.")
                 + " Keep placeholders, markup and key names unchanged.\n")
-    cil = jmeno.rsplit("-", 1)[1]
     return (
-        f"Example sentences for vocabulary words. Each entry has the word being practised and one "
-        f"sentence in several languages; the original is the {N[cil]} sentence ({cil}), the others are "
-        "its translations. Check that the original is correct and contains the word in the given sense, "
-        "and that each translation matches it and is correct. Some columns may be empty on purpose.\n")
+        "Example sentences for vocabulary words. Each entry has the dictionary word in every language "
+        "('words') and one sentence in the same languages; the original is the English sentence (en), the "
+        "others are its translations. The SAME sentence is shown to learners of every one of these "
+        "languages, so for each language check that the sentence is correct, natural (not a word-for-word "
+        "calque of English), matches the English one AND contains that language's dictionary word in the "
+        "given sense (any inflected form, conjugation or separated verb counts, including irregular forms "
+        "such as andare -> andiamo). A subject pronoun that the language naturally drops (e.g. Italian, "
+        "Spanish, Czech, Russian, Hindi) is NOT a missing word when the verb form expresses it: keep the "
+        "sentence and do not add the pronoun. If the word is missing or "
+        "replaced by a synonym, report it (zavaznost 'chyba') and give in 'navrh' the whole corrected "
+        "sentence using the word; 'pole' = language code, 'puvodne' = the whole current sentence. If the "
+        "word cannot be used naturally at all, say so in 'duvod' and leave 'navrh' empty.\n")
 
 
 def otisk(soubor: Path, text: str) -> str:
@@ -126,13 +133,15 @@ def polozky(cast: str, procent: float) -> list[tuple[Path, str, str]]:
         for s in sorted((ADRESAR / "slovnik").glob("*.tsv")):
             vysledek += [(s, i, t) for i, t in radky_tsv(s)]
     elif cast == "fraze":
-        for s in sorted((ADRESAR / "fraze").glob("*.tsv")):
-            sada, cil = s.stem.rsplit("-", 1)
+        # jen anglická sada: ostatní sady aplikace ani web nepoužívají
+        for s in sorted((ADRESAR / "fraze").glob("*-en.tsv")):
+            sada = s.stem.rsplit("-", 1)[0]
             slova = {z["id"]: z for z in gen.nacti(ADRESAR / "slovnik" / f"{sada}.tsv")}
             for i, t in radky_tsv(s):
                 if ve_vzorku(s, i, procent):
                     w = slova.get(i, {})
-                    vysledek.append((s, i, f"word: {w.get(cil, '?')} (cs: {w.get('cs', '?')}) | {t}"))
+                    slova_ = "; ".join(f"{j}={w[j]}" for j in gen.JAZYKY if w.get(j))
+                    vysledek.append((s, i, f"words: {slova_} | {t}"))
     elif cast == "prehledy":
         for s in sorted((ADRESAR / "prehledy").glob("*.md")):
             kapitoly = re.split(r"(?m)^(?=## )", s.read_text(encoding="utf-8"))

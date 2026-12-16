@@ -25,11 +25,11 @@ g023	Прилагательное – согласование по числу	�
 g024	Прилагательное – после существительного	Я ищу чёрную машину.	Je cherche une voiture noire.	(я)-ищу одну машину чёрную.
 g025	Прилагательное – перед существительным	Это красивый старый дом.	C'est une belle vieille maison.	То-есть один красивый старый дом.
 g026	Прилагательное – значение зависит от места	Мой бывший начальник живёт в старинном доме.	Mon ancien patron habite dans une maison ancienne.	Мой бывший начальник живёт в одном доме старинном.
-g027	Род – отличается от русского	Сегодня луна красивая.	La lune est belle aujourd'hui.	Та луна есть красивая сегодня.
+g027	Род – совпадает с русским	Сегодня луна красивая.	La lune est belle aujourd'hui.	Та луна есть красивая сегодня.
 g028	Множественное число существительных	Животные в саду.	Les animaux sont dans le jardin.	Те.pl животные.pl суть в тот сад.
 g029	Притяжательное – согласуется с предметом	Мари любит своего отца и свою мать.	Marie aime son père et sa mère.	Мари любит свой.m отец и свою.f мать.
 g030	Притяжательное – его или её?	Поль с сестрой, а Анна с братом.	Paul est avec sa sœur, et Anna est avec son frère.	Поль есть с его.f сестра, и Анна есть с её.m брат.
-g031	Притяжательное – mon перед гласной	Моя подруга живёт в Лионе.	Mon amie habite à Lyon.	Mon.m-перед-гласной подруга живёт в Лион.
+g031	Притяжательное – mon перед гласной	Моя подруга живёт в Лионе.	Mon amie habite à Lyon.	Мой.m-перед-гласной подруга живёт в Лион.
 g032	Нет генитива на -s	Это книга Мари.	C'est le livre de Marie.	То-есть тот книга из Мари.
 g033	Указательные – ce / cet / cette	Этот мальчик, этот отель и эта женщина здесь.	Ce garçon, cet hôtel et cette femme sont ici.	Этот.m мальчик, этот.m-перед-гласной отель и эта.f женщина суть здесь.
 g034	C'est × il est	Это врач. Он устал.	C'est un médecin. Il est fatigué.	То-есть один врач. Он-есть усталый.
@@ -72,7 +72,7 @@ g070	Imparfait × passé composé	Я спал, когда ты позвонил.
 g071	Imparfait – « мы обычно »	Мы каждое лето ездили на море.	Nous allions à la mer chaque été.	Мы ходили к тот море каждое лето.
 g072	Plus-que-parfait	Я уже поел, когда она пришла.	J'avais déjà mangé quand elle est arrivée.	Я-имел уже поел когда она есть пришла.f.
 g073	Futur proche (aller + инфинитив)	Я позвоню ему завтра.	Je vais l'appeler demain.	Я иду ему позвонить завтра.
-g074	Futur simple	Завтра я буду работать дома.	Demain, je travaillerai à la maison.	Завтра я работать.fut в дом.
+g074	Futur simple	Завтра я буду работать дома.	Demain, je travaillerai à la maison.	Завтра я работать.fut в тот дом.
 g075	Futur simple – неправильные формы	В понедельник у нас будет время.	Nous aurons le temps lundi.	Мы иметь.fut тот время понедельник.
 g076	Futur simple – неправильные формы (être, aller)	Она будет там, и я тоже пойду.	Elle sera là et j'irai aussi.	Она быть.fut там и я-пойти.fut тоже.
 g077	Futur simple – после quand	Когда я приеду, я тебе позвоню.	Quand j'arriverai, je t'appellerai.	Когда я-приеду.fut, я тебе позвоню.fut.
@@ -129,7 +129,7 @@ g127	Subjonctif – il faut que	Мне надо вернуться.	Il faut que 
 g128	Subjonctif – vouloir que	Я хочу, чтобы ты пришёл.	Je veux que tu viennes.	Я хочу чтобы ты приходишь.subj.
 g129	Subjonctif – bien que	Хотя он устал, он работает.	Bien qu'il soit fatigué, il travaille.	Хотя он есть.subj усталый, он работает.
 g130	Subjonctif – avant que	Я ухожу до того, как он придёт.	Je pars avant qu'il arrive.	Я ухожу до чтобы он приходит.subj.
-g131	Страдательный залог	Дом был построен в 1900 году.	La maison a été construite en 1900.	Тот дом имеет.être был построен.f в-тот 1900.
+g131	Страдательный залог	Дом был построен в 1900 году.	La maison a été construite en 1900.	Тот дом имеет.être был построен.f в 1900.
 g132	Страдательный залог – агент (par)	Книгу написал известный автор.	Le livre a été écrit par un auteur célèbre.	Тот книга имеет.être был написан от один автор известный.
 g133	On – безличное	Здесь говорят по-французски.	Ici, on parle français.	Здесь on говорит французский.
 g134	Союз – parce que	Я остаюсь, потому что устал.	Je reste parce que je suis fatigué.	Я-остаюсь потому-что я есть усталый.

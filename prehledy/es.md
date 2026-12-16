@@ -124,8 +124,9 @@ rod u podstatných jmen neexistuje (jen zájmena `lo`, `esto`, `eso`).
 
 - koncovka **-o**: `el libro`, `el gato`, `el amigo`
 - koncovky **-or**, **-aje**: `el color`, `el viaje`
-- jména z řečtiny na **-ma**: `el problema`, `el tema`, `el sistema`,
-  `el programa`, `el idioma`, `el día`, `el mapa`, `el clima`
+- jména z řečtiny na **-ma**: `el problema`, `el tema`, `el sistema`, `el
+  programa`, `el idioma`, `el clima` (zvlášť: `el día`, `el mapa` – mužský rod
+  na -a, ale nejde o řecká slova na -ma)
 - dny, měsíce, moře, řeky, hory, stromy
 
 **Typicky ženský rod:**
@@ -139,11 +140,11 @@ rod u podstatných jmen neexistuje (jen zájmena `lo`, `esto`, `eso`).
 
 | Slovo | Poznámka |
 |-------|----------|
-| la mano, la foto, la moto | ženský rod, přestože končí na -o (zkratky) |
+| la mano, la foto, la moto | ženský rod, přestože končí na -o (foto a moto jsou zkratky slov fotografía a motocicleta) |
 | el día, el mapa | mužský rod na -a |
 | la flor, la labor | ženský rod, přestože končí na -or |
 | el/la estudiante, el/la turista | rod se pozná podle členu |
-| el agua, el águila, el alma | před přízvučeným a- se použije **el**; ale ženský rod: `el agua fría`, `las aguas` |
+| el agua, el águila, el alma | před přízvučným a- se použije **el**; ale ženský rod: `el agua fría`, `las aguas` |
 | el mar / la mar | obě formy existují |
 
 **Tvoření ženského rodu u osob:**
@@ -295,7 +296,7 @@ Dvě podstatná jména různého rodu → přídavné jméno v mužském množn�
 | un **gran** hombre (velký, významný) | un hombre **grande** (velký vzrůstem) |
 | un **viejo** amigo (dlouholetý) | un amigo **viejo** (starý věkem) |
 | un **pobre** hombre (ubohý) | un hombre **pobre** (chudý) |
-| un **nuevo** coche (jiné, další) | un coche **nuevo** (zánovní) |
+| un **nuevo** coche (jiné, další) | un coche **nuevo** (zbrusu nový) |
 | **cierto** día (jakýsi) | un dato **cierto** (jistý, pravdivý) |
 | mi **antiguo** jefe (bývalý) | un edificio **antiguo** (starobylý) |
 
@@ -328,7 +329,7 @@ Dvě podstatná jména různého rodu → přídavné jméno v mužském množn�
   alto de la clase.` (Je nejvyšší ve třídě.)
 - **Absolutní** (-ísimo): `altísimo` (velmi vysoký), `riquísima`,
   `facilísimo` (z `fácil`), `larguísimo`.
-- **Hovorově**: `muy + příd.`: `muy alto`.
+- **Opisně**: `muy + příd.`: `muy alto`.
 
 ### Ukazovací zájmena a přídavná jména
 
@@ -471,8 +472,8 @@ U částí těla a oblečení se běžně používá **člen**, ne přivlastňov
 | **cuanto** | „vše, co“ | Todo cuanto tengo. |
 
 - `que` nikdy nevypouštíme (na rozdíl od angličtiny): `El libro que compré.`
-- Po předložce se `que` bez členu nepoužívá: `La casa en que vivo` je možné,
-  ale běžnější je `en la que` / `donde`.
+- Po předložce se `que` bez členu používá jen omezeně (hlavně po `en`, `de`,
+  `con`): `La casa en que vivo` je možné, ale běžnější je `en la que` / `donde`.
 
 ### Neurčitá zájmena
 
@@ -677,7 +678,7 @@ Obě slovesa znamenají „být“, ale mají jiné použití.
 
 | Použití | Příklad |
 |---------|---------|
-| **Pomocné sloveso** v složených časech | He comido. Había salido. |
+| **Pomocné sloveso** ve složených časech | He comido. Había salido. |
 | **Hay** = „je / jsou“ (existence, 3. os. j.) | Hay un libro en la mesa. Hay dos gatos. |
 | Další časy: había, hubo, habrá, habría | Había mucha gente. Habrá una fiesta. |
 | **Hay que** + inf. = „je třeba“ | Hay que estudiar. |
@@ -726,7 +727,7 @@ Použití:
 1. **Současný děj, zvyk**: `Trabajo en Praga.`
 2. **Obecná platnost**: `El agua hierve a 100 grados.`
 3. **Blízká budoucnost**: `Mañana voy a Madrid.`
-4. **Historické přítomné**: `En 1492 Colón llega a América.`
+4. **Historický přítomný čas**: `En 1492 Colón llega a América.`
 5. **Rozkaz** (důrazně): `Usted viene mañana.`
 
 ### Pretérito indefinido (pretérito perfecto simple) (minulý čas dokonavý)
@@ -780,9 +781,9 @@ leyeron`; `oír` → `oyó`; `construir` → `construyó`; `caer` → `cayó`.
 | traer | traj- | traje (ellos **trajeron**) |
 | conducir | conduj- | conduje |
 
-Použití: **ukončený děj**, děj s přesným časem, **posloupnost událostí**:
-`Ayer comí en un restaurante.` (Včera jsem jedl v restauraci.), `Llegué, vi,
-vencí.` (Přišel jsem, uviděl jsem, zvítězil jsem.)
+Použití: **ukončený děj**, děj s přesným časem, **posloupnost událostí**: `Ayer
+comí en un restaurante.` (Včera jsem jedl v restauraci.), `Vine, vi, vencí.`
+(Přišel jsem, uviděl jsem, zvítězil jsem.)
 
 Typické signální výrazy: `ayer`, `anoche`, `el año pasado`, `hace dos días`,
 `en 2010`, `de repente`, `una vez`.
@@ -869,7 +870,7 @@ Použití:
 **haber** (imperfecto) + **příčestí**: `había hablado, habías hablado,
 había hablado, habíamos hablado, habíais hablado, habían hablado.`
 
-Použití: děj **předcházející jiný děj v minulosti**:
+Použití: děj **předcházející jinému ději v minulosti**:
 `Cuando llegué, ya habían salido.` (Když jsem přišel, už odešli.)
 
 ### Opisné vazby (přehled)
@@ -1156,7 +1157,9 @@ se uvozuje předložkou **a**:
 **Další pravidla:**
 
 - `a + el → al`: `Veo al profesor.`
-- **Bez „a“** po `tener` (kromě vztahů): `Tengo dos hermanos.` a po `hay`.
+- **Bez „a“** po `tener` (i u příbuzných; „a“ jen výjimečně u konkrétní, citově
+  zdůrazněné osoby, např. `Tengo a mi madre enferma.`): `Tengo dos hermanos.` a
+  po `hay`.
 - **Bez „a“**, když jde o neurčitou osobu / typ: `Busco un médico.` (někoho,
   kdo je lékař) × `Busco al médico.` (konkrétního).
 - **S „a“**: `alguien`, `nadie`, `alguno`, `ninguno`, `quien`: `No veo a
@@ -1179,7 +1182,7 @@ Obě předložky mohou odpovídat českému „pro / za / kvůli“, ale mají
 | **Termín, lhůta** | Lo necesito para el lunes. (Potřebuji to na pondělí.) |
 | **Zaměstnavatel** | Trabajo para una empresa. |
 | **Mínění** | Para mí, es difícil. (Podle mě je to těžké.) |
-| **Srovnání, kontrast** | Para su edad, está muy bien. (Na svůj věk je velmi dobrý.) |
+| **Srovnání, kontrast** | Para su edad, está muy bien. (Na svůj věk je na tom velmi dobře / vypadá velmi dobře.) |
 | **Užití** | Una taza para café. (Šálek na kávu.) |
 | **Para + inf.** | para + infinitiv = „abych“ |
 
@@ -1418,7 +1421,7 @@ Neurčitý podmět: `Dicen que va a llover.` (Říká se / Říkají, že bude p
 | Vlastnictví | El libro de Juan. |
 | Materiál, obsah | una mesa de madera, una taza de café |
 | Téma | un libro de historia |
-| Příčina | Muero de risa. (Umírám smíchy.) |
+| Příčina | Me muero de risa. (Umírám smíchy.) |
 | Doba | de día, de noche |
 | **De** po superlativu | el más alto de la clase |
 
@@ -1526,7 +1529,7 @@ slovesem** se bez `no` obejde.
 | **en mi vida** (za celý život) | No lo he visto en mi vida. |
 
 > Po záporu a po `sin` se používají **záporná**, ne kladná neurčitá slova:
-> `sin nada`, `sin nadie` (aniž s kýmkoli).
+> `sin nada`, `sin nadie` (bez čehokoli, bez kohokoli).
 
 ### Odpovědi
 
@@ -1593,7 +1596,8 @@ Otazník se píše **na začátku i na konci** otázky: `¿Cómo te llamas?`
 ### Základní pořadí
 
 **Podmět – sloveso – předmět (SVO)**, ale španělština je **volnější** než
-angličtina, protože pády se projevují předložkami a koncovkami.
+angličtina, protože vztahy ve větě vyjadřují předložky (např. osobní „a“) a
+slovesné koncovky.
 
 - `Juan come una manzana.` (Juan jí jablko.)
 - `Una manzana come Juan.` (možné, ale expresivní)
@@ -1947,7 +1951,7 @@ viene`* → **`Nadie viene`** (záporné slovo před slovesem bez `no`).
 | *Quiero que vienes.* | **Quiero que vengas.** |
 | *Cuando llegarás, llámame.* | **Cuando llegues, llámame.** |
 | *Espero que tienes tiempo.* | **Espero que tengas tiempo.** |
-| *Si tendré tiempo...* | **Si tengo tiempo...** |
+| *Si tendré tiempo...* | **Si tengo tiempo...** (po si se užívá indikativ přítomného času, ne subjuntivo) |
 
 Čeština v budoucím čase užívá „až přijdeš“ (budoucí nebo přítomný čas) —
 španělština **subjuntivo**.
@@ -1961,7 +1965,7 @@ toda la tarde`* (uzavřený časový úsek).
 
 **9. Falešní přátelé**
 
-| Španělsky | Skutečný význam | Pozor (české podobné slovo) |
+| Španělsky | Skutečný význam | Pozor (podobné slovo v češtině nebo angličtině) |
 |-----------|-----------------|-----------------------------|
 | **embarazada** | těhotná | zahanbená = `avergonzada` |
 | **constipado** | nachlazený | zácpa = `estreñimiento` |
@@ -1972,7 +1976,7 @@ toda la tarde`* (uzavřený časový úsek).
 | **ropa** | oblečení | |
 | **sopa** | polévka | sopka = `volcán` |
 | **librería** | knihkupectví | knihovna = `biblioteca` |
-| **largo** | dlouhý | široký = `ancho` |
+| **largo** | dlouhý | velký = `grande` |
 | **pretender** | hodlat, usilovat | předstírat = `fingir` |
 
 **10. Pozor na výslovnost**
@@ -2033,7 +2037,7 @@ toda la tarde`* (uzavřený časový úsek).
 | **saber** × **conocer** | `Sé la verdad` / `Sé nadar` (vědět, umět) × `Conozco a Ana` / `Conozco Madrid` (znát osobu, místo) |
 | **pedir** × **preguntar** | `Pido un café` (žádat o něco) × `Pregunto la hora` (ptát se) |
 | **llevar** × **traer** | `Llevo el libro (allí)` (nést tam) × `Traigo el libro (aquí)` (nést sem) |
-| **ir** × **venir** | `Voy a tu casa` × `Vengo a tu casa` (k mluvčímu) |
+| **ir** × **venir** | `Voy a tu casa` × `Ven a mi casa` (k mluvčímu) |
 | **hacer** × **poner** | `Hago la comida` × `Pongo la mesa` |
 | **jugar** × **tocar** | `Juego al fútbol` (hrát hru) × `Toco la guitarra` (hrát na nástroj) |
 | **dejar** × **salir** | `Dejo el libro` (nechat) × `Salgo de casa` (odejít) |

@@ -45,7 +45,7 @@ g043	Passé composé – zvratné sloveso (être)	Vstal jsem v sedm.	Je me suis 
 g044	Passé composé – zůstat (être)	Zůstal jsem doma.	Je suis resté à la maison.	Já jsem zůstalý v [the] dům.
 g045	Passé composé – shoda s předmětem před slovesem	Klíče, které jsem ztratil, jsou tady.	Les clés que j'ai perdues sont ici.	[the] klíče které já mít ztracený.pl jsou tady.
 g046	Passé composé – zápor	Nic jsem neslyšel.	Je n'ai rien entendu.	Já ne mít nic slyšený.
-g047	Imparfait – zvyk v minulosti	Dříve jsem bydlel v Lyonu.	J'habitais à Lyon.	Já bydlel.impf v Lyon.
+g047	Imparfait – zvyk v minulosti	Dříve jsem bydlel v Lyonu.	Avant, j'habitais à Lyon.	Já bydlel.impf v Lyon.
 g048	Imparfait – popis	Bylo teplo a svítilo slunce.	Il faisait chaud et le soleil brillait.	To dělat.impf teplo a [the] slunce svítit.impf.
 g049	Imparfait – être	Tehdy jsem byl mladý.	J'étais jeune à l'époque.	Já byl.impf mladý v [the] doba.
 g050	Imparfait × passé composé	Když jsem přijel, pršelo.	Quand je suis arrivé, il pleuvait.	Když já jsem přijetý, to pršet.impf.
@@ -59,7 +59,7 @@ g057	Présent po si	Jestli bude pršet, zůstanu doma.	S'il pleut, je resterai �
 g058	Conditionnel présent	Chtěl bych kávu.	Je voudrais un café.	Já chtít.cond [a] káva.
 g059	Conditionnel – si + imparfait	Kdybych měl čas, cestoval bych.	Si j'avais le temps, je voyagerais.	Jestli já měl.impf [the] čas, já cestovat.cond.
 g060	Conditionnel – zdvořilá prosba	Mohl byste mi pomoci?	Pourriez-vous m'aider ?	Moct.cond-vy já pomoci?
-g061	Conditionnel passé	Kdybych to věděl, přišel bych.	Si j'avais su, je serais venu.	Jestli já měl.impf věděný, já být.cond přijetý.
+g061	Conditionnel passé	Kdybych to věděl, přišel bych.	Si j'avais su, je serais venu.	Jestli já měl.impf věděný, já být.cond přišlý.
 g062	Impératif – tykání	Pojď sem!	Viens ici !	Přijď sem!
 g063	Impératif – vykání	Zavřete prosím dveře.	Fermez la porte, s'il vous plaît.	Zavřít.vy [the] dveře, jestli to vy líbit.
 g064	Impératif – nous	Pojďme jíst!	Mangeons !	Jíst.my!
@@ -85,7 +85,7 @@ g083	Pouvoir	Můžu ti pomoct?	Je peux t'aider ?	Já moct ty pomoci?
 g084	Savoir × connaître	Umím plavat a znám Paříž.	Je sais nager et je connais Paris.	Já vědět plavat a já znát Paříž.
 g085	Il faut	Je třeba spát.	Il faut dormir.	To je_třeba spát.
 g086	Il y a – existence	Ve městě je park.	Il y a un parc dans la ville.	To tam mít [a] park v [the] město.
-g087	Il y a – před časem	Přijel jsem před dvěma hodinami.	Je suis arrivé il y a deux heures.	Já jsem přijetý to tam mít dva hodiny.
+g087	Il y a – před časem	Přijel jsem před dvěma hodinami.	Je suis arrivé il y a deux heures.	Já být přijelý to tam mít dva hodiny.
 g088	Depuis	Bydlím tady tři roky.	J'habite ici depuis trois ans.	Já bydlet tady od tři roky.
 g089	Venir de + infinitiv	Právě jsem dojedl.	Je viens de manger.	Já přicházet z jíst.
 g090	Être en train de	Právě vařím.	Je suis en train de cuisiner.	Já jsem v vlak z vařit.
@@ -116,8 +116,8 @@ g114	Číslovky – 70	To stojí sedmdesát eur.	Ça fait soixante-dix euros.	To
 g115	Avoir – věk	Je mi dvacet let.	J'ai vingt ans.	Já mít dvacet roky.
 g116	Avoir – pocity	Mám hlad a žízeň.	J'ai faim et soif.	Já mít hlad a žízeň.
 g117	Počasí (faire)	Dnes je zima.	Il fait froid aujourd'hui.	To dělat zima dnes.
-g118	Jouer à × jouer de	Hraju fotbal a hraju na klavír.	Je joue au football et je joue du piano.	Já hrát k_[the] fotbal a já hrát z_[the] klavír.
-g119	Slovosled – příslovce	Často chodím do kina.	Je vais souvent au cinéma.	Já jít často do_[the] kino.
+g118	Jouer à × jouer de	Hraju fotbal a hraju na klavír.	Je joue au football et je joue du piano.	Já hrát k_[ten] fotbal a já hrát z_[ten] klavír.
+g119	Slovosled – příslovce	Často chodím do kina.	Je vais souvent au cinéma.	Já jít často do_[ten] kino.
 p01	Člen – neurčitý × určitý	Mám kočku. Ta kočka je bílá.	J'ai un chat. Le chat est blanc.	Já-mám jeden kocour. Ten kocour je bílý.
 p02	Dělivý člen	Piju vodu a jím chléb.	Je bois de l'eau et je mange du pain.	Já piju trochu voda a já jím trochu chléb.
 p03	Povinný podmět	Prší a je zima.	Il pleut et il fait froid.	Ono prší a ono dělá zima.

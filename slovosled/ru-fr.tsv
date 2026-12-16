@@ -32,7 +32,7 @@ g030	Verbes de mouvement – ехать (en véhicule)	Nous allons à Moscou.	М
 g031	Verbes de mouvement – ездить	Je vais souvent à Moscou en train.	Я часто езжу в Москву на поезде.	Je souvent vais.indet.véhicule dans Moscou.acc sur train.loc.
 g032	Verbes de mouvement – passé, aller-retour	Je suis allé à Moscou. (et revenu)	Я ездил в Москву.	Je allai.indet.véhicule.m dans Moscou.acc.
 g033	Verbes de mouvement – avec préfixe (при-, у-)	Il est arrivé hier et il est reparti aujourd'hui.	Он приехал вчера и уехал сегодня.	Il arriva.pf.m hier et partit.pf.m aujourd'hui.
-g034	Verbes de mouvement – идти au futur	Demain, j'irai au cinéma.	Завтра я пойду в кино.	Demain je irai.pf.fut dans cinéma.
+g034	Verbes de mouvement – пойти au futur	Demain, j'irai au cinéma.	Завтра я пойду в кино.	Demain je irai.pf.fut dans cinéma.
 g035	Négation – не	Je ne comprends pas.	Я не понимаю.	Je ne comprends.
 g036	Négation – double négation	Je ne vois rien.	Я ничего не вижу.	Je rien ne vois.
 g037	Négation – никто	Personne ne sait.	Никто не знает.	Personne ne sait.
@@ -69,7 +69,7 @@ g067	Prépositionnel – о	Nous parlons d'un film.	Мы говорим о фи�
 g068	Prépositionnel – на (événement, activité)	Je suis à un concert, et lui est au travail.	Я на концерте, а он на работе.	Je [suis] sur concert.loc, et il [est] sur travail.loc.
 g069	Prépositionnel – terminaison particulière -у	Je suis à la maison, dans le jardin.	Я дома, в саду.	Je [suis] à-la-maison, dans jardin.loc.
 g070	в × на + accusatif (direction)	Je vais à l'école et à la gare.	Я иду в школу и на вокзал.	Je vais.det dans école.acc et sur gare.acc.
-g071	в × на – îles, régions	Je vais en Crimée et dans le Caucase.	Я еду на Крым и на Кавказ.	Je vais.det.véhicule sur Crimée.acc et sur Caucase.acc.
+g071	в × на – îles, régions	Je vais en Crimée et dans le Caucase.	Я еду в Крым и на Кавказ.	Je vais.det.véhicule dans Crimée.acc et sur Caucase.acc.
 g072	Où × vers où	Je suis dans le parc. Je vais au parc.	Я в парке. Я иду в парк.	Je [suis] dans parc.loc. Je vais.det dans parc.acc.
 g073	Cas – prépositions avec deux cas	Le livre est sur la table. Je pose le livre sur la table.	Книга лежит на столе. Я кладу книгу на стол.	Livre.nom est-couché sur table.loc. Je pose livre.acc sur table.acc.
 g074	Pluriel – nominatif	Les étudiants lisent des livres.	Студенты читают книги.	Étudiants.nom.pl lisent livres.acc.pl.
@@ -96,7 +96,7 @@ g094	Existence – есть	Il y a un parc près de la maison.	Рядом с д�
 g095	Existence – « il y a » avec lieu	Sur la table, il y a un chat.	На столе лежит кошка.	Sur table.loc est-couché chatte.
 g096	Heure – « à quelle heure ? »	Je me lève à sept heures.	Я встаю в семь часов.	Je lève-me dans sept heures.gen.pl.
 g097	Heure – « quelle heure est-il ? »	Il est trois heures et demie.	Сейчас половина четвёртого.	Maintenant moitié quatrième.gen.
-g098	Heure – jours de la semaine	Le lundi, je travaille.	В понедельник я работаю.	Dans lundi.acc je travaille.
+g098	Heure – jours de la semaine	Lundi, je travaille.	В понедельник я работаю.	Dans lundi.acc je travaille.
 g099	Heure – mois	En mai, il fait doux.	В мае тепло.	Dans mai.loc [est]-tiède.
 g100	Date	Aujourd'hui, nous sommes le premier mai.	Сегодня первое мая.	Aujourd'hui premier.nom mai.gen.
 g101	Temps – « pendant une heure » × « dans une heure »	J'ai lu pendant une heure. Je finirai dans une heure.	Я читал час. Я закончу через час.	Je lisais.impf heure.acc. Je finirai.pf à-travers heure.acc.
@@ -134,10 +134,10 @@ g132	Impératif – négation	Ne sois pas en retard !	Не опаздывай!	N
 g133	Politesse	Merci beaucoup.	Большое спасибо.	Grand merci.
 g134	Météo	Il neige et il fait froid.	Идёт снег, и холодно.	Va neige, et [est]-froid.
 p01	Article – absent en russe	J'ai acheté un livre. Le livre est intéressant.	Я купил книгу. Книга интересная.	Je achetai.pf.m livre.acc. Livre.nom [est] intéressant.f.
-p02	« S'appeler » – verbe impersonnel	Je m'appelle Paul et elle s'appelle Marie.	Меня зовут Поль, а её зовут Мари.	Moi.acc on-appelle Paul, et elle.acc on-appelle Marie.
+p02	« S'appeler » – tournure à sujet indéfini (3e pers. pl.)	Je m'appelle Paul et elle s'appelle Marie.	Меня зовут Поль, а её зовут Мари.	Moi.acc on-appelle Paul, et elle.acc on-appelle Marie.
 p03	Encore × déjà – aspect	Je n'ai pas encore lu le livre, mais j'ai déjà vu le film.	Я ещё не читал эту книгу, но уже посмотрел фильм.	Je encore ne lisais.impf.m ce livre.acc, mais déjà regardai.pf.m film.acc.
 p04	Moments de la journée – instrumental	Le matin je travaille et l'après-midi j'étudie.	Утром я работаю, а днём учусь.	Matin.ins je travaille, et après-midi.ins je étudie-me.
 p05	Nombre – singulier en français, pluriel en russe (et inversement)	L'argent est sur la table et les informations sont utiles.	Деньги на столе, а информация полезная.	Argent.pl [est] sur table.loc, et informations.sg [sont] utile.f.
 p06	Genre – ne coïncide pas avec le français	C'est un grand problème et le thème est nouveau.	Это большая проблема, а тема новая.	Ceci [est] grande.f problème.f, et thème.f [est] nouvelle.f.
-p07	Ordre des mots – thème et rhème	C'est ma sœur qui travaille à la banque.	В банке работает моя сестра.	Ceci-est ma.f sœur qui travaille à banque.loc.
+p07	Ordre des mots – thème et rhème	C'est ma sœur qui travaille à la banque.	В банке работает моя сестра.	Dans banque.loc travaille ma.f sœur.
 p08	Attendre – accusatif × génitif	J'attends le bus et j'attends une réponse.	Я жду автобус и жду ответа.	Je attends bus.acc et attends réponse.gen.

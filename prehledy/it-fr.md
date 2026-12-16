@@ -138,8 +138,8 @@ l'articolo.
 - **Riflessivo**: *me, te, se, nous, vous, se*: *Je me lave.*
 - **Relativi**: *qui* (soggetto), *que* (oggetto), *dont* (di cui), *où* (dove):
   *L'homme **que** je connais.*
-- **Possessivo con articolo?** In francese **niente articolo**: *mon père, ma
-  mère* (≠ italiano *il mio padre* / *mio padre*).
+- **Possessivo con articolo?** In francese **niente articolo**: *mon livre, ma
+  voiture* (≠ italiano *il mio libro*, *la mia macchina*).
 
 ---
 
@@ -230,7 +230,8 @@ Tre gruppi:
 - **Forma**: 3ª plurale del presente senza *-ent* + *-e, -es, -e, -ions, -iez,
   -ent*: *que je parle, que nous parlions*. Irregolari: *être → que je sois,
   avoir → que j'aie, aller → que j'aille, faire → que je fasse*.
-- Congiunzioni: *bien que, pour que, avant que, il faut que, afin que*.
+- Congiunzioni: *bien que, pour que, avant que, afin que* (e l'espressione *il
+  faut que*).
 - **Più semplice dell'italiano**: solo **presente** (e passato) si usa; non c'è
   il congiuntivo imperfetto nel parlato.
 - *Penso che sia* → *Je pense qu'il **est*** (indicativo!), ma *Je ne pense pas
@@ -326,8 +327,9 @@ Paul.* Nel passé composé sempre *être*: *Je **me suis** levé.*
 ## 16. Numeri e ora
 
 - **70–99**: *soixante-dix* (60 + 10), *quatre-vingts* (4 × 20),
-  *quatre-vingt-dix* (4 × 20 + 10). (Belgio / Svizzera: *septante, huitante,
-  nonante*.)
+  *quatre-vingt-dix* (4 × 20 + 10). (Belgio / Svizzera: *septante, nonante*;
+  *huitante* solo in alcuni cantoni svizzeri, in Belgio si dice
+  *quatre-vingts*.)
 - **Ora**: *Il est trois heures et quart.* (3:15), *et demie* (3:30), *moins le
   quart* (2:45).
 - **Data**: *le premier mai*, *le cinq mai* (numero cardinale; solo il primo

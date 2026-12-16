@@ -8,9 +8,9 @@ g006	Presente – avoir	Ho due fratelli.	J'ai deux frères.	Io-ho due fratelli.
 g007	Presente – aller	Andiamo al mercato.	Nous allons au marché.	Noi andiamo a-il mercato.
 g008	Presente – faire	Che cosa fai stasera?	Qu'est-ce que tu fais ce soir ?	Che cosa-che tu fai questa sera ?
 g009	Presente – vouloir, pouvoir	Voglio venire, ma non posso.	Je veux venir, mais je ne peux pas.	Io voglio venire, ma io non posso.
-g010	Presente – on (= noi)	La domenica mangiamo a casa.	On mange à la maison le dimanche.	On mangia a la casa la domenica.
-g011	Presente – tu × vous	Scusi, signore, parla inglese?	Excusez-moi, monsieur, vous parlez anglais ?	Scusate.formal, signore, voi.formal parlate inglese ?
-g012	Elisione davanti a vocale	Amo la città e conosco l'albergo.	J'aime la ville et je connais l'hôtel.	J'-amo la città e io-conosco l'-albergo.
+g010	Presente – on (= noi)	La domenica mangiamo a casa.	On mange à la maison le dimanche.	Si mangia a la casa la domenica.
+g011	Presente – tu × vous	Scusi, signore, parla inglese?	Excusez-moi, monsieur, vous parlez anglais ?	Scusate-mi.formal, signore, voi.formal parlate inglese ?
+g012	Elisione davanti a vocale	Amo la città e conosco l'albergo.	J'aime la ville et je connais l'hôtel.	Io-amo la città e io-conosco l'-albergo.
 g013	Articolo determinativo – generalizzazione	Amo il formaggio.	J'aime le fromage.	Io-amo il formaggio.
 g014	Articolo determinativo – generalizzazione	I bambini hanno bisogno dell'amore dei loro genitori.	Les enfants ont besoin de l'amour de leurs parents.	I.pl bambini hanno bisogno di-l'-amore di-i.pl loro.pl genitori.
 g015	Articolo indeterminativo	Ha un cane e due gatti.	Elle a un chien et deux chats.	Lei ha un cane e due gatti.
@@ -25,11 +25,11 @@ g023	Aggettivo – concordanza al plurale	Sono grandi case antiche.	Ce sont de g
 g024	Aggettivo – dopo il nome	Cerco una macchina nera.	Je cherche une voiture noire.	Io-cerco una macchina nera.
 g025	Aggettivo – prima del nome	È una bella vecchia casa.	C'est une belle vieille maison.	Questo-è una bella vecchia casa.
 g026	Aggettivo – il significato cambia con la posizione	Il mio ex capo abita in una casa antica.	Mon ancien patron habite dans une maison ancienne.	Mio ex capo abita in una casa antica.
-g027	Genere – diverso dall'italiano	La luna è bella oggi.	La lune est belle aujourd'hui.	La luna è bella oggi.
+g027	Genere – uguale all'italiano	La luna è bella oggi.	La lune est belle aujourd'hui.	La luna è bella oggi.
 g028	Plurale dei sostantivi	Gli animali sono in giardino.	Les animaux sont dans le jardin.	I.pl animali.pl sono in il giardino.
 g029	Possessivo – concorda con la cosa posseduta	Marie ama suo padre e sua madre.	Marie aime son père et sa mère.	Marie ama suo.m padre e sua.f madre.
 g030	Possessivo – suo di lui o di lei?	Paul è con sua sorella e Anna è con suo fratello.	Paul est avec sa sœur, et Anna est avec son frère.	Paul è con sua.f sorella, e Anna è con suo.m fratello.
-g031	Possessivo – mon davanti a vocale	La mia amica abita a Lione.	Mon amie habite à Lyon.	Mon.m-davanti-a-vocale amica abita a Lione.
+g031	Possessivo – mon davanti a vocale	La mia amica abita a Lione.	Mon amie habite à Lyon.	Mio.m-davanti-a-vocale amica abita a Lione.
 g032	Niente genitivo in -s	Questo è il libro di Marie.	C'est le livre de Marie.	Questo è il libro di Marie.
 g033	Dimostrativi – ce / cet / cette	Questo ragazzo, quest'albergo e questa donna sono qui.	Ce garçon, cet hôtel et cette femme sont ici.	Questo.m ragazzo, questo.m-davanti-a-vocale albergo e questa.f donna sono qui.
 g034	C'est × il est	È un medico. È stanco.	C'est un médecin. Il est fatigué.	Questo-è un medico. Lui-è stanco.
@@ -64,16 +64,16 @@ g062	Passé composé – rimanere	Sono rimasto a casa.	Je suis resté à la mais
 g063	Passé composé – concordanza con l'oggetto	Le chiavi che ho perso sono qui.	Les clés que j'ai perdues sont ici.	Le.f.pl chiavi che io-ho perse.f.pl sono qui.
 g064	Passé composé – negazione	Non ho ancora mangiato.	Je n'ai pas encore mangé.	Io non-ho non ancora mangiato.
 g065	Passé composé – niente passato remoto	Ho abitato a Lione nel 2010.	J'ai habité à Lyon en 2010.	Io-ho abitato a Lione in 2010.
-g066	Passé composé – due pronomi	Glielo ho dato.	Je le lui ai donné.	Io lo gli ho dato.
+g066	Passé composé – due pronomi	Gliel'ho dato.	Je le lui ai donné.	Io lo gli ho dato.
 g067	Imparfait – abitudine	Da piccolo giocavo fuori ogni giorno.	Quand j'étais petit, je jouais dehors tous les jours.	Quando io-ero piccolo, io giocavo fuori tutti.pl i.pl giorni.
 g068	Imparfait – descrizione	Pioveva e faceva freddo.	Il pleuvait et il faisait froid.	Esso pioveva e esso faceva freddo.
 g069	Imparfait – être	Ero a casa.	J'étais à la maison.	Io-ero a la casa.
 g070	Imparfait × passé composé	Dormivo quando hai chiamato.	Je dormais quand tu as appelé.	Io dormivo quando tu hai chiamato.
-g071	Imparfait – « solevamo »	Andavamo al mare ogni estate.	Nous allions à la mer chaque été.	Noi andavamo a la mare ogni estate.
+g071	Imparfait – abitudine	Andavamo al mare ogni estate.	Nous allions à la mer chaque été.	Noi andavamo a la mare ogni estate.
 g072	Plus-que-parfait	Avevo già mangiato quando è arrivata.	J'avais déjà mangé quand elle est arrivée.	Io-avevo già mangiato quando lei è arrivata.f.
 g073	Futur proche (aller + infinito)	Lo chiamo domani.	Je vais l'appeler demain.	Io vado lo chiamare domani.
 g074	Futur simple	Domani lavorerò a casa.	Demain, je travaillerai à la maison.	Domani io lavorerò.fut a casa.
-g075	Futur simple – irregolare	Lunedì avremo tempo.	Nous aurons le temps lundi.	Lunedì noi avremo.fut il tempo.
+g075	Futur simple – irregolare	Lunedì avremo tempo.	Nous aurons le temps lundi.	Noi avremo.fut il tempo lunedì.
 g076	Futur simple – irregolare (être, aller)	Lei sarà lì e andrò anch'io.	Elle sera là et j'irai aussi.	Lei sarà.fut lì e io-andrò.fut anche.
 g077	Futur simple – dopo quand	Quando arriverò, ti chiamerò.	Quand j'arriverai, je t'appellerai.	Quando io-arriverò.fut, io ti chiamerò.fut.
 g078	Presente dopo si	Se piove, resteremo a casa.	S'il pleut, nous resterons à la maison.	Se esso-piove, noi resteremo.fut a la casa.
@@ -113,7 +113,7 @@ g111	Plaire – soggetto e oggetto scambiati	Mi piace.	Ça me plaît.	Ciò mi pi
 g112	Manquer – soggetto e oggetto scambiati	Mi manchi.	Tu me manques.	Tu mi manchi.
 g113	Il y a – esistenza	C'è un problema.	Il y a un problème.	Esso ci-ha un problema.
 g114	Il y a – « fa » (tempo)	Sono arrivato due giorni fa.	Je suis arrivé il y a deux jours.	Io sono.être arrivato.m esso ci-ha due giorni.
-g115	Depuis – presente	Abito qui da cinque anni.	J'habite ici depuis cinq ans.	Io-abito qui dal cinque anni.
+g115	Depuis – presente	Abito qui da cinque anni.	J'habite ici depuis cinq ans.	Io-abito qui da cinque anni.
 g116	Depuis – da una data	Lavoro qui dal 2020.	Je travaille ici depuis 2020.	Io-lavoro qui dal 2020.
 g117	Venir de + infinito	Sono appena arrivato.	Je viens d'arriver.	Io vengo di arrivare.
 g118	Être en train de	Sto mangiando.	Je suis en train de manger.	Io-sono in treno di mangiare.

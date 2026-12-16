@@ -40,7 +40,7 @@
 |---|-------|--------|
 | पु. **-o** | el chico (लड़का) | los chic**os** |
 | स्त्री. **-a** | la chica (लड़की) | las chic**as** |
-| व्यंजन / **-e** | el libro, la clase | los libr**os**, las clas**es** |
+| व्यंजन / **-e** | el color, la clase | los color**es**, las clas**es** |
 
 - **-o → -os** (हिन्दी -ा → -े जैसा), **व्यंजन पर -es**: *el color → los
   colores*।
@@ -83,7 +83,7 @@
 - **-e / व्यंजन** पर समाप्त विशेषण दोनों लिंगों में एक: *grande, fácil*।
 - **स्थान**: अक्सर **संज्ञा के बाद** (हिन्दी के उलट): *un coche rojo* (लाल
   गाड़ी)। आम छोटे विशेषण पहले: *buen amigo, gran ciudad*।
-- **तुलना**: *más … que*, *menos … que*: *Él es más alto que yo.* (वह मुझसे ऊँचा
+- **तुलना**: *más … que*, *menos … que*: *Él es más alto que yo.* (वह मुझसे लंबा
   है।)
 
 ---
@@ -113,7 +113,7 @@
 
 ## 6. ser, estar और tener
 
-स्पेनिश में "होना" के **दो** क्रियाएँ हैं (हिन्दी में एक: *होना*):
+स्पेनिश में "होना" के लिए **दो** क्रियाएँ हैं (हिन्दी में एक: *होना*):
 
 | | ser | estar | tener (रखना) |
 |---|-----|-------|--------------|
@@ -182,7 +182,8 @@ ha, hemos, habéis, han।
 - **Futuro**: infinitive + *-é, -ás, -á, -emos, -éis, -án*: *Hablaré.* (मैं
   बोलूँगा।)
 - **ir a + infinitive** (बोलचाल): *Voy a comer.* (मैं खाने वाला हूँ।)
-- **Condicional**: *Quisiera un té.* (मुझे एक चाय चाहिए।) *Comería.* (मैं खाता।)
+- **Condicional**: *Querría un té.* (मुझे एक चाय चाहिए होगी / मैं एक चाय लेना
+  चाहूँगा।) *Comería.* (मैं खाता।)
 - **अगर … तो**: *Si tengo tiempo, voy.* (अगर समय हुआ, तो जाऊँगा।)
 - **कल**: *ayer* (बीता कल), *mañana* (आने वाला कल; और *mañana* = सुबह)।
 

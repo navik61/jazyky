@@ -2700,7 +2700,7 @@ Ověření bez očí nestačí: okno se spustilo na pozadí a nasnímalo se
 rozhodnutí: **data se nepíšou znovu**, `nastroje/web-data.py` je z
 `slovnik/*.tsv`, `fraze/`, `slovosled/` a `prehledy/*.md` převede do
 `web/data/`. Data jsou **po jazycích, ne po dvojicích**: `slova/<jazyk>.json` a
-`vety/<cíl>/<jazyk>.json`. Soubor pro každou z 56 dvojic by stejné věty opakoval
+`vety/<jazyk>.json`. Soubor pro každou z 56 dvojic by stejné věty opakoval
 pořád dokola; takhle si je `nactiSlova()` v prohlížeči spojí podle id ze čtyř
 souborů (stáhnou se souběžně přes `Promise.all`). Stejně jako `_nacti_slovnik`
 přeskočí pojmy, které nemají slovo v obou jazycích.
@@ -2726,6 +2726,18 @@ nálezů; data se nepřepisují. Ke každé zkontrolované položce se uloží o
 (SHA-1 souboru a textu) do `kontrola/hotovo.txt`, takže další spuštění pošle jen
 nové a změněné. Vzorek se nevybírá náhodně při spuštění, ale podle otisku id:
 stejné řádky tak patří do vzorku pokaždé a větší `--vzorek` menší obsahuje.
+
+Zapsání nálezů dělá `nastroje/zapracuj-nalezy.py`: nahradí text jen tehdy, když
+`puvodne` v datech přesně sedí, a slovník opraví dřív než věty, aby se nepoužil
+návrh postavený na starém slově.
+
+## 60e. Jedna sada vět pro všechny dvojice
+
+`fraze/<sada>-en.tsv` má na každém řádku tutéž větu ve všech jazycích, takže
+`_soubor_frazi` vrací vždy ji a `_sloupce` z ní vybere sloupec cíle a sloupec
+mateřštiny. Kontroluje se tak jedna sada místo osmi. Cena: překlad mohl místo
+procvičovaného slova použít synonymum, proto `kontrola.py` dostává slovíčko ve
+všech jazycích a chybějící hlásí s návrhem nové věty.
 
 ## 60. Cvičení k části 5
 

@@ -6,7 +6,7 @@
 
 Le tchèque s'écrit presque comme il se prononce. Chaque lettre se prononce, et
 **l'accent tonique tombe toujours sur la première syllabe** (même pour les
-prépositions : *v Praze* = « vPrazé »). Il n'y a pas d'accents graves ou
+prépositions : *v Praze* = « fpraze »). Il n'y a pas d'accents graves ou
 circonflexes comme en français : les signes ont d'autres valeurs.
 
 #### Voyelles : brèves et longues
@@ -74,7 +74,7 @@ des mots et les prépositions (*de, à, avec*) pour cela.
 |---|-----|----------|------|---------|
 | 1 | nominatif | kdo? co? (qui ? quoi ?) | sujet | **Žena** čte. (La femme lit.) |
 | 2 | génitif | koho? čeho? (de qui ?) | « de », sans, quantité | šálek **čaje** (une tasse de thé) |
-| 3 | datif | komu? čemu? (à qui ?) | complément indirect, « à » | Dám to **ženě**. (Je le donne à la femme.) |
+| 3 | datif | komu? čemu? (à qui ?) | complément indirect, « à » | Dám to **ženě**. (Je le donnerai à la femme.) |
 | 4 | accusatif | koho? co? (qui ? quoi ?) | complément direct | Vidím **ženu**. (Je vois la femme.) |
 | 5 | vocatif | oslovení (interpellation) | adresse | **Marie!** / **Pane Nováku!** |
 | 6 | locatif | o kom? o čem? (de qui ?) | seulement après préposition | v **Praze** (à Prague) |
@@ -153,7 +153,7 @@ Ils se placent **avant** le nom (contrairement au français habituel).
 | elle | ona | gén. jí / acc. ji | jí | jí |
 | nous | my | nás | nám | námi |
 | vous | vy | vás | vám | vámi |
-| ils / elles | oni / ony / ona | je / jich | jim | jimi |
+| ils / elles | oni / ony / ona | jich / je | jim | jimi |
 
 - **ty / vy :** comme *tu / vous*. *Ty* est familier (amis, famille, enfants).
   *Vy* est pour une personne qu'on ne connaît pas bien **et** pour plusieurs
@@ -163,14 +163,14 @@ Ils se placent **avant** le nom (contrairement au français habituel).
   indique la personne : *Jsem student.* (Je suis étudiant.) On ajoute *já*
   seulement pour insister (comme *moi, je…*).
 - Les formes courtes (*mi, ti, mu, ho, se*) se placent en **deuxième
-  position** : *Dám ti to.* (Je te le donne.)
+  position** : *Dám ti to.* (Je te le donnerai.)
 
 #### Possessifs
-*můj, tvůj, náš, váš* se déclinent comme des adjectifs. *jeho, její, jejich*
-ne changent jamais. **Le réfléchi *svůj*** s'emploie quand le possesseur est
-le sujet : *Vidím svého bratra.* (mon propre frère) × *Vidím jeho bratra.*
-(le frère de quelqu'un d'autre). Le français *son frère* est ambigu, le
-tchèque distingue.
+*můj, tvůj, náš, váš* se déclinent comme des adjectifs. *jeho* et *jejich* ne
+changent jamais ; *její* se décline comme un adjectif mou (*jejího, jejímu…*).
+**Le réfléchi *svůj*** s'emploie quand le possesseur est le sujet : *Vidím svého
+bratra.* (mon propre frère) × *Vidím jeho bratra.* (le frère de quelqu'un
+d'autre). Le français *son frère* est ambigu, le tchèque distingue.
 
 ---
 
@@ -400,9 +400,9 @@ mais **identiques à toutes les personnes** (pas de *me, te, nous*).
 - Les **formes courtes** (*se, si, mi, ti, ho, je, jsem, jsi, by*) vont en
   **deuxième position** : *Dnes jsem se ho zeptal.* (Aujourd'hui, je lui ai
   demandé.)
-- Les pronoms compléments se placent **avant** le verbe (comme en français) :
-  *Dám ti to.* Mais ils ne suivent pas l'ordre français *le/la/lui* : ordre
-  datif – accusatif.
+- Les pronoms compléments atones se placent en **deuxième position** dans la
+  phrase, souvent après le verbe (contrairement au français) : *Dám ti to.* Mais
+  ils ne suivent pas l'ordre français *le/la/lui* : ordre datif – accusatif.
 - **Questions oui/non :** même ordre, intonation montante : *Mluvíš česky?*
   Pas de *est-ce que* ; à la fin on peut ajouter *Že jo?* (n'est-ce pas ?).
 - **Mots interrogatifs :** *kdo, co, kde, kdy, jak, proč, kolik, který, jaký,
@@ -419,7 +419,7 @@ Chaque proposition est séparée par une **virgule** (usage strict).
 | Conjonction | Sens | Exemple |
 |-------------|------|---------|
 | že | que | Vím, **že** je doma. |
-| aby | pour que, pour | Učím se, **aby** mluvil dobře. |
+| aby | pour que, pour | Učím se, **abych** mluvil dobře. |
 | protože | parce que | Zůstal jsem doma, **protože** pršelo. |
 | když | quand, si | **Když** prší, zůstávám doma. |
 | jestli / zda | si (interrogatif) | Nevím, **jestli** přijde. |
@@ -453,5 +453,5 @@ Chaque proposition est séparée par une **virgule** (usage strict).
 10. **Oublier la virgule** devant *že, který, protože, aby*.
 11. **Chercher l'article** – ✗ « le » / « un » : le tchèque n'en a pas.
 12. **Calquer *il y a*** – ✗ *má* ✓ *je / jsou*.
-13. **Aspect** – *Včera jsem četl.* (je lisais) × *Včera jsem přečetl.* (j'ai
-    lu jusqu'au bout).
+13. **Aspect** – *Včera jsem četl.* (je lisais) × *Včera jsem přečetl knihu.*
+    (j'ai lu jusqu'au bout).

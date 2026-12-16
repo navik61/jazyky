@@ -1,6 +1,6 @@
 id	tvar	it	es	doslovne
 g001	Presente – verbi in -ar	Parlo spagnolo con i miei amici.	Hablo español con mis amigos.	(io)-parlo spagnolo con i.pl miei.pl amici.
-g002	Presente – niente forma progressiva	Lavoro in questo momento.	Trabajo en este momento.	(io)-lavoro in questo momento.
+g002	Presente – azione in corso espressa con il presente	Lavoro in questo momento.	Trabajo en este momento.	(io)-lavoro in questo momento.
 g003	Presente – verbi in -er	Mangiamo alle due.	Comemos a las dos.	(noi)-mangiamo a le.f.pl due.
 g004	Presente – verbi in -ir	Abita a Madrid.	Vive en Madrid.	(lui)-abita in Madrid.
 g005	Presente – cambio di radice e → ie	Voglio un caffè.	Quiero un café.	(io)-voglio.ie un caffè.
@@ -11,12 +11,12 @@ g009	Presente – ir	Andiamo al mercato.	Vamos al mercado.	(noi)-andiamo a-il me
 g010	Presente – hacer	Che cosa fai stasera?	¿Qué haces esta noche?	Che (tu)-fai questa notte ?
 g011	Pronome soggetto omesso	Abita a Siviglia e lavora in una banca.	Vive en Sevilla y trabaja en un banco.	(lui)-abita in Siviglia e (lui)-lavora in una banca.
 g012	Pronome soggetto per enfasi	Pago io, non tu.	Yo pago, no tú.	Io pago, non tu.
-g013	Tú × usted	Scusi, signore, parla inglese?	Perdone, señor, ¿habla usted inglés?	Perdona.formal, signore, (lui)-parla voi.formal inglese ?
+g013	Tú × usted	Scusi, signore, parla inglese?	Perdone, señor, ¿habla usted inglés?	Perdona.formal, signore, (Lei)-parla Lei.formal inglese ?
 g014	Ser – identità	Sono insegnante.	Soy profesor.	(io)-sono.ser professore.
-g015	Ser – origine	Sono del Messico.	Soy de México.	(io)-sono.ser di Messico.
+g015	Ser – origine	Vengo dal Messico.	Soy de México.	(io)-sono.ser di Messico.
 g016	Ser – ora	Sono le tre.	Son las tres.	(loro)-sono.ser le.f.pl tre.
 g017	Ser – qualità	Marta è intelligente.	Marta es inteligente.	Marta è.ser intelligente.
-g018	Estar – luogo	Le chiavi sono sul tavolo.	Las llaves están en la mesa.	Le.f.pl chiavi (loro)-stanno.estar su il tavolo.
+g018	Estar – luogo	Le chiavi sono sul tavolo.	Las llaves están en la mesa.	Le.f.pl chiavi (loro)-stanno.estar in la.f tavola.
 g019	Estar – stato	Sono stanco e la minestra è fredda.	Estoy cansado y la sopa está fría.	(io)-sto.estar stanco e la minestra sta.estar fredda.
 g020	Ser × estar – differenza di significato	Si annoia perché è noioso.	Está aburrido porque es aburrido.	(lui)-sta.estar annoiato perché (lui)-è.ser noioso.
 g021	Estar + gerundio	Sto leggendo un libro.	Estoy leyendo un libro.	(io)-sto.estar leggendo un libro.
@@ -31,7 +31,7 @@ g029	Posizione dell'aggettivo – dopo il nome	Cerco una macchina nera.	Busco un
 g030	Aggettivo – forma abbreviata (buen, gran)	È un buon libro e una grande città.	Es un buen libro y una gran ciudad.	(lui)-è un buon.apocope libro e una grande.apocope città.
 g031	Plurale dei sostantivi	Le lezioni sono i venerdì.	Las lecciones son los viernes.	Le.f.pl lezioni.pl sono i.m.pl venerdì.
 g032	Possessivo – davanti al nome	La mia casa è piccola.	Mi casa es pequeña.	Mia casa è piccola.
-g033	Possessivo – concorda solo col numero	Marta e Pablo amano il loro figlio e le loro figlie.	Marta y Pablo quieren a su hijo y a sus hijas.	Marta e Pablo amano a suo.sg figlio e a loro.pl figlie.
+g033	Possessivo – concorda solo col numero	Marta e Pablo amano il loro figlio e le loro figlie.	Marta y Pablo quieren a su hijo y a sus hijas.	Marta e Pablo amano a suo.sg figlio e a suoi.pl figlie.
 g034	Possessivo – de él / de ella	È il libro di lui o di lei?	¿Es el libro de él o de ella?	È il libro di lui o di lei ?
 g035	Genitivo – costruzione con de	Questo è il libro di María.	Este es el libro de María.	Questo è il libro di María.
 g036	Dimostrativo – este, ese	Mi piace questo, non quello.	Me gusta este, no ese.	A-me piace questo, non quello.
@@ -40,7 +40,7 @@ g038	Negazione – no	Non parlo tedesco.	No hablo alemán.	Non (io)-parlo tedesc
 g039	Negazione – doppia negazione	Non vedo niente.	No veo nada.	Non (io)-vedo niente.
 g040	Negazione – no … nunca	Non beve mai vino.	No bebe nunca vino.	Non (lui)-beve mai vino.
 g041	Negazione – no … nadie	Non conosco nessuno qui.	No conozco a nadie aquí.	Non (io)-conosco a nessuno qui.
-g042	Negazione – nadie davanti al verbo	Nessuno lo sa.	Nadie sabe.	Nessuno (lui)-sa.
+g042	Negazione – nadie davanti al verbo	Nessuno lo sa.	Nadie lo sabe.	Nessuno lo (lui)-sa.
 g043	A personale	Vedo María e vedo la casa.	Veo a María y veo la casa.	(io)-vedo a María e (io)-vedo la casa.
 g044	A personale – oggetto non persona	Cerco il mio amico e cerco un lavoro.	Busco a mi amigo y busco un trabajo.	(io)-cerco a mio amico e (io)-cerco un lavoro.
 g045	Domanda – intonazione	Abiti a Madrid?	¿Vives en Madrid?	(tu)-abiti in Madrid ?
@@ -71,13 +71,13 @@ g069	Acabar de + infinito	Sono appena arrivato.	Acabo de llegar.	(io)-finisco di
 g070	Estar a punto de	Sto per uscire.	Estoy a punto de salir.	(io)-sto.estar a punto di uscire.
 g071	Seguir + gerundio	Continuo a lavorare.	Sigo trabajando.	(io)-continuo lavorando.
 g072	Condicional	Vorrei un caffè.	Querría un café.	(io)-vorrei.cond un caffè.
-g073	Condicional – richiesta cortese	Potrebbe aiutarmi, per favore?	¿Podría ayudarme, por favor?	(lui)-potrebbe.cond aiutare-mi, per favore ?
+g073	Condicional – richiesta cortese	Potrebbe aiutarmi, per favore?	¿Podría ayudarme, por favor?	(Lei)-potrebbe.cond aiutare-mi, per favore ?
 g074	Condizione – si + presente	Se piove, resteremo a casa.	Si llueve, nos quedaremos en casa.	Se (esso)-piove, ci (noi)-resteremo.fut in casa.
 g075	Condizione – si + imperfecto de subjuntivo	Se avessi tempo, viaggerei.	Si tuviera tiempo, viajaría.	Se (io)-avessi.subj tempo, (io)-viaggerei.cond.
 g076	Condicional perfecto	Se l'avessi saputo, sarei venuto.	Si lo hubiera sabido, habría venido.	Se lo (io)-avessi.subj saputo, (io)-avrei.cond venuto.
 g077	Imperativo – tú	Vieni qui!	¡Ven aquí!	Vieni.imp qui !
 g078	Imperativo – tú, regolare	Parla piano!	¡Habla despacio!	Parla.imp piano !
-g079	Imperativo – usted	Si accomodi, prego.	Siéntese, por favor.	Siede.imp.formal-si, per favore.
+g079	Imperativo – usted	Si accomodi, prego.	Siéntese, por favor.	Sieda.imp.formal-si, per favore.
 g080	Imperativo – negazione	Non preoccuparti!	¡No te preocupes!	Non ti (tu)-preoccupi.subj !
 g081	Imperativo – con pronomi	Dammelo!	¡Dámelo!	Da.imp-mi-lo !
 g082	Pronomi oggetto – lo, la, los, las	Lo vedo. La vedo. Li vedo.	Lo veo. La veo. Los veo.	Lo (io)-vedo. La (io)-vedo. Li.m (io)-vedo.
@@ -118,7 +118,7 @@ g116	Ora	Sono le tre e mezza.	Son las tres y media.	(loro)-sono le.f.pl tre e me
 g117	Data	Oggi è il primo maggio.	Hoy es el uno de mayo.	Oggi è il.m uno di maggio.
 g118	Comparativo – más … que	Lei è più alta di me.	Ella es más alta que yo.	Lei è più alta che io.
 g119	Comparativo – irregolare	Questo vino è migliore e lui canta meglio.	Este vino es mejor y él canta mejor.	Questo vino è migliore e lui canta meglio.
-g120	Superlativo	È la città più bella della Spagna.	Es la ciudad más bonita de España.	(lui)-è la città più bella di Spagna.
+g120	Superlativo	È la città più bella della Spagna.	Es la ciudad más bonita de España.	(essa)-è la città più bella di Spagna.
 g121	Superlativo assoluto (-ísimo)	Il film è bellissimo.	La película es hermosísima.	Il.f film è bello-issimo.
 g122	Uguaglianza – tan … como	È alto come suo padre.	Es tan alto como su padre.	(lui)-è tanto alto come suo padre.
 g123	Avverbi in -mente (solo l'ultimo)	Parla lentamente e chiaramente.	Habla lenta y claramente.	(lui)-parla lenta e chiaramente.
@@ -145,4 +145,4 @@ p04	por × para	Grazie per il libro, è per mio padre.	Gracias por el libro, es 
 p05	A personale	Aspetto Marco.	Espero a Marco.	(io)-aspetto a Marco.
 p06	Falso amico « salir »	Esco di casa alle otto.	Salgo de casa a las ocho.	(io)-esco di casa a le otto.
 p07	Falso amico « burro »	Il burro è sul tavolo.	La mantequilla está en la mesa.	Il burro sta.estar in il tavolo.
-p08	Futuro dopo cuando	Quando arriverai, chiamami.	Cuando llegues, llámame.	Quando (tu)-arrivi.subj, chiamami.
+p08	Congiuntivo (non futuro) dopo cuando	Quando arriverai, chiamami.	Cuando llegues, llámame.	Quando (tu)-arrivi.subj, chiamami.

@@ -275,7 +275,7 @@ formas progresivas:
   a book.* (En español: *Me dieron un libro.*)
 - **Sin «se» pasivo**: *Aquí se habla inglés* = *English is spoken here.*
 - **Causativo:** *have + objeto + participio*: *I had my hair cut.*
-  (*Me corté el pelo / Me hicieron cortar el pelo.*)
+  (*Me corté el pelo / Me hice cortar el pelo.*)
 
 ---
 
@@ -292,8 +292,8 @@ formas progresivas:
 - A diferencia del español (*antes de salir, después de comer*), tras una
   **preposición** se usa siempre **-ing**: *before leaving, after eating*. Y
   *look forward **to** seeing you* — *to* es una preposición.
-- El **sujeto del infinitivo** no se marca: *I want him to come.* (Quiero que
-  venga.) — no hay subjuntivo.
+- El **sujeto del infinitivo** se expresa con un pronombre objeto: *I want him
+  to come.* (Quiero que venga.) — no hay subjuntivo.
 - **Finalidad:** *to* + infinitivo: *I went there **to** buy bread.* (*para
   comprar*)
 - **remember / stop / try**: *to* + infinitivo (futuro) × **-ing** (pasado): *I
@@ -325,8 +325,8 @@ a menudo tiene una preposición **distinta**, o ninguna: *escuchar* = *listen
 ## 15. Orden de las palabras y preguntas
 
 - **Orden fijo: sujeto – verbo – complemento** (SVO). No hay la libertad del
-  español: ✗ *Yesterday went I* ✓ *Yesterday I went*, y ✗ *Ha comido Marcos* →
-  *Marcos ate.*
+  español: ✗ *Yesterday went I* ✓ *Yesterday I went*, y *Ha comido Marcos* → ✓
+  *Marcos has eaten.*
 - **Adjetivo antes del sustantivo**, también los colores: *a red car* (✗ *a car
   red*).
 - **Lugar antes que tiempo**: *I went to Madrid last week.*

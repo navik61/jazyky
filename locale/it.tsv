@@ -15,8 +15,8 @@ chyba.jazyk	Lingua sconosciuta: %s (opzioni: %s)
 chyba.stejny	La lingua di destinazione è la tua lingua (%s). Scegline un'altra o cambia la tua con --z.
 chyba.prazdny	Non ci sono ancora parole nel dizionario per %s → %s.
 chyba.zadna_neznama	Non hai ancora parole sconosciute salvate (%s).
-chyba.pocet	--count deve essere un numero intero positivo (indicato: '%s')
-chyba.pauza	--pause deve essere un numero di secondi (indicato: '%s')
+chyba.pocet	--pocet deve essere un numero intero positivo (indicato: '%s')
+chyba.pauza	--pauza deve essere un numero di secondi (indicato: '%s')
 preruseno	Interrotto.
 okno.bezi	In esecuzione nella finestra trasparente ([q] nella finestra = fine).
 vyber.jazyk	Cosa vuoi imparare?
@@ -80,7 +80,7 @@ pomoc.swap	Prima la tua lingua, poi quella straniera
 pomoc.orig	Prima la lingua straniera, poi la tua (senza domanda)
 pomoc.neznama	Solo le parole sconosciute salvate
 pomoc.bez_frazi	Non mostrare né leggere le frasi di esempio
-pomoc.bez_sumu	Senza leggero rumore di fondo (tiene sveglio l'altoparlante BT)
+pomoc.bez_sumu	Senza il leggero rumore di fondo (tiene sveglio l'altoparlante BT)
 pomoc.intro	Prima dell'esercizio %s s di immagine con musica, poi %s s di pausa
 pomoc.sl	Ordine delle parole: frasi con l'ordine delle parole – la tua lingua, lingua di destinazione, traduzione parola per parola (per madrelingua di tutte e sette le lingue)
 sl.nazev	Ordine delle parole

@@ -46,7 +46,7 @@ l'**avant-dernière** syllabe (*casa, hablan, lunes*), les autres sur la
 ## 2. Noms : genre et pluriel
 
 Deux genres : **masculin** et **féminin** (comme le français). Le genre
-**diffère parfois** : *el mar* (la mer, m.), *el color* (la couleur, f.), *la
+**diffère parfois** : *el mar* (la mer, m.), *el color* (la couleur, m.), *la
 sal* (le sel, f.), *la leche* (le lait, f.), *la sangre* (le sang, f.), *la
 nariz* (le nez, f.).
 
@@ -232,8 +232,8 @@ Trois groupes :
 ## 11. La négation
 
 - **Simple : *no* avant le verbe** : *No hablo.* (une seule particule).
-- **Double négation** correcte : *No veo nada.* / *Nadie vino.* / *No he visto
-  a nadie.*
+- **Double négation** correcte : *No veo nada.* / *No vino nadie.* / *No he
+  visto a nadie.*
 - Autres : *nunca* (jamais), *nada* (rien), *nadie* (personne), *ningún*,
   *tampoco* (non plus), *ni … ni*.
 
@@ -331,7 +331,7 @@ Trois groupes :
    succès (≠ exit : *salida*), *embarazada* = enceinte, *constipado* = enrhumé,
    *sensible* = sensible / perceptible, *rato* = moment, *largo* = long (≠ large
    : *ancho*), *ropa* = vêtements (≠ robe : *vestido*), *burro* = âne, *subir* =
-   monter (≠ sortir : *salir*), *blando* = mou (≠ blond : *rubio*).
+   monter (≠ subir : *sufrir, padecer*), *blando* = mou (≠ blond : *rubio*).
 10. **Subjonctif** – ✗ *Quiero que vienes* ✓ *Quiero que vengas*.
 11. **por / para** – ✗ *Lo hago por trabajar* ✓ *Lo hago para trabajar*.
 12. **¿ ¡** – ne pas oublier le signe d'ouverture.

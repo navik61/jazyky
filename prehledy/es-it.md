@@ -34,8 +34,8 @@ escrito: *città, perché*) o en la antepenúltima (*telèfono*).
 | r | vibrante (como en «pero») | rosso |
 
 - **Las consonantes dobles** se pronuncian **largas**: *pala* × *palla*, *nono*
-  × *nonno*, *caro* × *carro*. En español solo *rr* y *ll/cc* se distinguen,
-  pero en italiano **todas** se alargan.
+  × *nonno*, *caro* × *carro*. En español solo se distingue *r* / *rr* (*pero* ×
+  *perro*), pero en italiano **todas** las consonantes dobles se alargan.
 - **No hay «j», «ñ», «ll», «ch» españolas**; *c + e* = «ch», **no** «z».
 - **b, d, g** no se suavizan entre vocales (≠ español *lado, lago*).
 - **Elisión y apóstrofo**: *l'amico, un'amica, dell'ora*.
@@ -172,8 +172,8 @@ Tres grupos:
 - **Irregulares**: *andare (vado, vai, va, andiamo, andate, vanno), fare
   (faccio), dire (dico), venire (vengo), potere (posso), volere (voglio), dovere
   (devo)*.
-- **Diptongación** del español (*puedo, quiero*) **no existe**: *posso,
-  voglio*.
+- En italiano la diptongación es **distinta** a la del español: *posso, voglio*
+  (≠ *puedo, quiero*), aunque existe en otros casos: *puoi, può, vieni, siedo*.
 
 ---
 
@@ -263,8 +263,8 @@ Tres grupos:
 | dovere | deber | Devo partire. |
 | sapere | saber | So nuotare. |
 
-- **En pasado** el auxiliar sigue al infinitivo: *Sono dovuto partire. Ho dovuto
-  mangiare.*
+- **En pasado** el auxiliar depende del infinitivo: *Sono dovuto partire. Ho
+  dovuto mangiare.*
 
 ---
 
@@ -307,7 +307,8 @@ Tres grupos:
   **veintiuno** = *ventuno*, *treinta y dos* = *trentadue*.
 - **Hora**: *Che ore sono? — Sono le tre e un quarto. — È l'una e mezza.*
 - **Fecha**: *il primo maggio, il cinque maggio*.
-- **Números** (*cento, mille*): *cento* sin *-to*; *mille* → *duemila*.
+- **Números** (*cento, mille*): *cento* es invariable (*duecento*, *centouno*);
+  *mille* → *duemila* (plural *-mila*).
 
 ---
 

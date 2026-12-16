@@ -7,7 +7,7 @@ g005	Presente – haben	Ho due figli.	Ich habe zwei Kinder.	Io ho due bambini.
 g006	Presente – cambio di vocale (a → ä)	Va al lavoro in macchina.	Er fährt mit dem Auto zur Arbeit.	Lui va.ä-t con il.dat macchina a-la.dat lavoro.
 g007	Presente – cambio di vocale (e → i)	Lei gli dà un libro.	Sie gibt ihm ein Buch.	Lei dà.i-t a-lui.dat un libro.
 g008	Presente – cambio di vocale (e → ie)	Mio padre legge il giornale.	Mein Vater liest die Zeitung.	Mio padre legge.ie-t il.acc giornale.
-g009	Presente – niente « do »	Parli tedesco?	Sprichst du Deutsch?	Parla.i-st tu tedesco ?
+g009	Presente – domanda con inversione	Parli tedesco?	Sprichst du Deutsch?	Parla.i-st tu tedesco ?
 g010	Presente – niente « sto facendo »	Sto cucinando.	Ich koche gerade.	Io cucino proprio-ora.
 g011	Verbo separabile – frase principale	Mi alzo alle sette.	Ich stehe um sieben Uhr auf.	Io sto a sette ora su.
 g012	Verbo separabile – domanda	Quando arriva il treno?	Wann kommt der Zug an?	Quando viene-t il treno a ?
@@ -16,10 +16,10 @@ g014	Verbo riflessivo (accusativo)	Mi vesto.	Ich ziehe mich an.	Io tiro me.acc s
 g015	Verbo riflessivo (dativo)	Mi lavo le mani.	Ich wasche mir die Hände.	Io lavo a-me.dat le.acc mani.
 g016	Ordine delle parole – verbo in seconda posizione	Domani vado al cinema.	Morgen gehe ich ins Kino.	Domani vado io in-il.acc cinema.
 g017	Ordine delle parole – inversione dopo l'avverbio	Oggi mangiamo la pizza.	Heute essen wir Pizza.	Oggi mangiamo noi pizza.
-g018	Domanda senza interrogativo	Vieni con noi?	Kommst du mit uns?	Vieni-s tu con noi.dat ?
-g019	Domanda con interrogativo	Dove abiti?	Wo wohnst du?	Dove abita-s tu ?
+g018	Domanda senza interrogativo	Vieni con noi?	Kommst du mit uns?	Viene-st tu con noi.dat ?
+g019	Domanda con interrogativo	Dove abiti?	Wo wohnst du?	Dove abita-st tu ?
 g020	Negazione – nicht	Oggi non vengo.	Ich komme heute nicht.	Io vengo oggi non.
-g021	Negazione – kein	Non ho tempo.	Ich habe keine Zeit.	Io ho nessun.acc tempo.
+g021	Negazione – kein	Non ho tempo.	Ich habe keine Zeit.	Io ho nessuna.acc tempo.
 g022	Subordinata – weil (verbo alla fine)	Resto a casa perché sono malato.	Ich bleibe zu Hause, weil ich krank bin.	Io resto a casa, perché io malato sono.
 g023	Subordinata – dass	Penso che abbia ragione.	Ich denke, dass er recht hat.	Io penso, che lui ragione ha.
 g024	Subordinata – wenn	Se piove, restiamo a casa.	Wenn es regnet, bleiben wir zu Hause.	Se esso piove-t, restiamo noi a casa.
@@ -36,7 +36,7 @@ g034	Perfetto – verbo irregolare	Ho mangiato un panino.	Ich habe ein Brötchen
 g035	Perfetto – verbo separabile	Mi ha chiamato ieri.	Sie hat mich gestern angerufen.	Lei ha me ieri a-ge-chiamato.
 g036	Perfetto – verbo inseparabile (senza ge-)	Ho ordinato un cellulare nuovo.	Ich habe ein neues Handy bestellt.	Io ho un nuovo.n cellulare ordinato.
 g037	Perfetto – verbo in -ieren	Ha studiato a Vienna.	Er hat in Wien studiert.	Lui ha in Vienna studiato.
-g038	Preterito – sein	Ieri ero a casa.	Gestern war ich zu Hause.	Ieri era io a casa.
+g038	Preterito – sein	Ieri ero a casa.	Gestern war ich zu Hause.	Ieri ero io a casa.
 g039	Preterito – haben	Non avevamo soldi.	Wir hatten kein Geld.	Noi avevamo nessun denaro.
 g040	Preterito – verbo modale	Dovevo lavorare.	Ich musste arbeiten.	Io dov-evo lavorare.
 g041	Preterito – verbo regolare	Visse a lungo in Spagna.	Er lebte lange in Spanien.	Lui viv-ette a-lungo in Spagna.
@@ -49,7 +49,7 @@ g047	Verbo modale – können	So nuotare.	Ich kann schwimmen.	Io posso nuotare.
 g048	Verbo modale – müssen	Devi andare dal medico.	Du musst zum Arzt gehen.	Tu devi a-il.dat medico andare.
 g049	Verbo modale – dürfen	Posso aprire la finestra?	Darf ich das Fenster öffnen?	Posso-lecito io la.acc finestra aprire ?
 g050	Verbo modale – wollen	Vogliamo viaggiare in Italia.	Wir wollen nach Italien reisen.	Noi vogliamo verso Italia viaggiare.
-g051	Verbo modale – sollen	Dovresti bere più acqua.	Du sollst mehr Wasser trinken.	Tu devi-dovere più acqua bere.
+g051	Verbo modale – sollen	Dovresti bere più acqua.	Du solltest mehr Wasser trinken.	Tu dovresti più acqua bere.
 g052	Verbo modale – möchte	Vorrei un caffè.	Ich möchte einen Kaffee.	Io vorrei un.acc caffè.
 g053	Verbo modale – negativo	Qui non puoi fumare.	Hier darfst du nicht rauchen.	Qui puoi-lecito-s tu non fumare.
 g054	Imperativo – du	Vieni qui!	Komm her!	Vieni qui !
@@ -69,7 +69,7 @@ g067	Dativo – verbi (gefallen)	Mi piace il film.	Der Film gefällt mir.	Il fil
 g068	Dativo – Come stai?	Come stai?	Wie geht es dir?	Come va-t esso a-te.dat ?
 g069	Due oggetti – pronomi (accusativo prima del dativo)	Glielo do.	Ich gebe es ihm.	Io do lo.acc a-lui.dat.
 g070	Preposizioni miste – dove? (dativo)	Il libro è sul tavolo.	Das Buch liegt auf dem Tisch.	Il libro giace-t su il.dat tavolo.
-g071	Preposizioni miste – dove? verso dove? (accusativo)	Metto il libro sul tavolo.	Ich lege das Buch auf den Tisch.	Io metto il libro su il.acc tavolo.
+g071	Preposizioni miste – verso dove? (accusativo)	Metto il libro sul tavolo.	Ich lege das Buch auf den Tisch.	Io metto il libro su il.acc tavolo.
 g072	Preposizioni miste – in (dove?)	Sono in cucina.	Ich bin in der Küche.	Io sono in la.dat cucina.
 g073	Preposizioni miste – in (verso dove?)	Vado in cucina.	Ich gehe in die Küche.	Io vado in la.acc cucina.
 g074	Genitivo – possesso	Questa è la macchina di mio fratello.	Das ist das Auto meines Bruders.	Questo è la macchina di-mio.gen fratello.gen.
@@ -87,8 +87,8 @@ g085	Superlativo – am ...sten	Questa città è la più bella.	Diese Stadt ist 
 g086	gern – lieber – am liebsten	Bevo volentieri tè, ma preferisco il caffè.	Ich trinke gern Tee, aber lieber Kaffee.	Io bevo volentieri tè, ma più-volentieri caffè.
 g087	Relativa – soggetto	L'uomo che abita qui è mio zio.	Der Mann, der hier wohnt, ist mein Onkel.	Il uomo, che qui abita-t, è mio zio.
 g088	Relativa – oggetto	Il film che ho visto era bello.	Der Film, den ich gesehen habe, war gut.	Il film, che.acc io ge-visto ho, era buono.
-g089	Congiuntivo II – würde + infinito	Viaggerei di più se avessi tempo.	Ich würde mehr reisen, wenn ich Zeit hätte.	Io vorrei più viaggiare, se io tempo avessi.subj.
-g090	Congiuntivo II – wäre	Se fossi ricco, comprerei una casa.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Se io ricco fossi.subj, vorrei io una casa comprare.
+g089	Congiuntivo II – würde + infinito	Viaggerei di più se avessi tempo.	Ich würde mehr reisen, wenn ich Zeit hätte.	Io diventerei.subj più viaggiare, se io tempo avessi.subj.
+g090	Congiuntivo II – wäre	Se fossi ricco, comprerei una casa.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Se io ricco fossi.subj, diventerei.subj io una casa comprare.
 g091	Congiuntivo II – richiesta cortese	Potrebbe aiutarmi?	Könnten Sie mir helfen?	Potrebbero.subj voi.formal a-me.dat aiutare ?
 g092	Congiuntivo II – desiderio	Vorrei avere più tempo.	Ich wünschte, ich hätte mehr Zeit.	Io desidererei.subj, io avessi.subj più tempo.
 g093	Discorso indiretto – Congiuntivo I	Ha detto di essere malato.	Er sagte, er sei krank.	Lui disse, lui sia.subj malato.

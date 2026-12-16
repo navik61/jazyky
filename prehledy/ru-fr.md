@@ -28,7 +28,7 @@
 - **Носовые гласные**: *n* **не произносится**: *bon* = /bɔ̃/.
 - **Безударные гласные не редуцируются** («о» остаётся «о» — как в слове
   *dormir*), в отличие от русского.
-- **Нет мягких согласных**, но перед *i* согласные произносятся твёрдо.
+- **Нет мягких согласных**: даже перед *i* согласные произносятся твёрдо.
 - **Ударение**: всегда на **последнем слоге** группы (в русском оно свободное).
 
 #### Согласные
@@ -101,8 +101,8 @@
 
 ## 4. Прилагательные
 
-- **Согласование** в роде и числе: *un grand homme, une grande femme, des
-  grands hommes*.
+- **Согласование** в роде и числе: *un grand homme, une grande femme, de grands
+  hommes*.
 - **Женский род** обычно **-e**: *petit → petite*; с удвоением: *bon → bonne*,
   *gros → grosse*, *-eux → -euse*, *-er → -ère*, *-if → -ive*.
 - **Место**: **обычно после** существительного (*une voiture rouge*); **перед**:
@@ -200,9 +200,10 @@
 | passé simple | только письменно | повествование |
 
 - **passé composé**: *J'ai mangé.* («Я поел».) *Je suis allé.* («Я пошёл».)
-- **être** с **глаголами движения** (*aller, venir, partir, arriver, entrer,
-  sortir, monter, descendre, naître, mourir, rester, tomber, retourner*) и
-  **всеми возвратными**: *Elle est partie. Je me suis lavé.* Иначе *avoir*.
+- **être** с **глаголами движения и изменения состояния** (*aller, venir,
+  partir, arriver, entrer, sortir, monter, descendre, naître, mourir, rester,
+  tomber, retourner*) и **всеми возвратными**: *Elle est partie. Je me suis
+  lavé.* Иначе *avoir*.
 - **Согласование причастия**: с *être* — с подлежащим: *Elle est allée. Ils sont
   partis.* С *avoir* — только если **прямое дополнение стоит перед глаголом**:
   *La lettre que j'ai écrite.*
@@ -235,7 +236,8 @@
 - **Форма**: 3-е лицо мн. числа без *-ent* + *-e, -es, -e, -ions, -iez, -ent*:
   *que je parle, que nous parlions*. Неправильные: *être → que je sois, avoir →
   que j'aie, aller → que j'aille, faire → que je fasse*.
-- Союзы: *bien que, pour que, avant que, il faut que, afin que*.
+- Союзы: *bien que, pour que, avant que, afin que*; также безличный оборот *il
+  faut que*.
 - В русском сослагательное = *бы*; во французском **subjonctif** — это
   **отдельное наклонение** с особыми окончаниями, и оно употребляется после
   определённых слов, а не для «нереального».
@@ -308,8 +310,8 @@ Paul.* В passé composé всегда *être*: *Je **me suis** levé.*
 
 - **Страны**: *en* + женский (*en France*), *au* + мужской (*au Canada*),
   *aux* + мн. (*aux États-Unis*).
-- **depuis + настоящее**: *J'habite ici **depuis** deux ans.* («Живу здесь два
-  года / с двух лет».)
+- **depuis + настоящее**: *J'habite ici **depuis** deux ans.* («Живу здесь уже
+  два года».)
 - **chez** = «у кого-то / к кому-то»: *chez moi* = у меня (дома).
 
 ---
@@ -332,8 +334,8 @@ Paul.* В passé composé всегда *être*: *Je **me suis** levé.*
 ## 16. Числа и время
 
 - **70–99**: *soixante-dix* (60 + 10), *quatre-vingts* (4 × 20),
-  *quatre-vingt-dix* (4 × 20 + 10). (Бельгия / Швейцария: *septante, huitante,
-  nonante*.)
+  *quatre-vingt-dix* (4 × 20 + 10). (Бельгия / Швейцария: *septante, nonante*;
+  *huitante* — только в части Швейцарии.)
 - **Время**: *Il est trois heures et quart.* (3:15), *et demie* (3:30), *moins
   le quart* (2:45). **Нет** русского «половина четвёртого».
 - **Дата**: *le premier mai*, *le cinq mai* (количественное число; только
@@ -357,8 +359,9 @@ Paul.* В passé composé всегда *être*: *Je **me suis** levé.*
 11. **Ложные друзья** – *magasin* = магазин (но ≠ «магазин» оружия: *chargeur*),
     *lecture* = чтение (≠ лекция: *cours*), *spectacle* = зрелище, *fabrique* =
     изготовляет (≠ фабрика: *usine*), *monnaie* = мелочь / валюта, *prétendre* =
-    утверждать (≠ претендовать), *sympathique* = симпатичный, *figure* = лицо,
-    *crème* = сливки / крем.
+    утверждать (≠ претендовать), *sympathique* = приятный, славный (≠
+    «симпатичный» внешне: *mignon*, *joli*), *figure* = лицо, *crème* = сливки /
+    крем.
 12. **Притяжательное** – согласуется с **предметом**: ✗ *Il aime son mère* ✓ *Il
     aime sa mère* (его мать; для «её мать» тоже *sa mère*).
 13. **si + условное** – ✗ *Si j'aurais* ✓ *Si j'avais.*

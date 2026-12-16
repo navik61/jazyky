@@ -142,8 +142,8 @@ Aprenda el nombre con su artículo.
 - **Reflexivo**: *me, te, se, nous, vous, se*: *Je me lave.*
 - **Relativos**: *qui* (sujeto), *que* (objeto), *dont* (del que), *où*
   (donde): *L'homme **que** je connais.*
-- **Posesivo sin artículo**: *mon père, ma mère* (≠ *mi padre*); ante vocal
-  *mon amie* (femenino con *mon*).
+- **Posesivo sin artículo**: *mon père, ma mère* (como *mi padre*, sin artículo;
+  ≠ italiano *il mio padre*); ante vocal *mon amie* (femenino con *mon*).
 
 ---
 
@@ -235,7 +235,8 @@ Tres grupos:
 - **Forma**: 3.ª persona plural del presente sin *-ent* + *-e, -es, -e, -ions,
   -iez, -ent*: *que je parle, que nous parlions*. Irregulares: *être → que je
   sois, avoir → que j'aie, aller → que j'aille, faire → que je fasse*.
-- Conjunciones: *bien que, pour que, avant que, il faut que, afin que*.
+- Conjunciones: *bien que, pour que, avant que, afin que* (y la expresión
+  impersonal *il faut que*).
 - **Más simple que el español**: solo **presente** (y pasado) en la lengua
   corriente; no hay imperfecto de subjuntivo oral.
 - *Creo que es* → *Je pense qu'il **est*** (indicativo), pero *No creo que
@@ -332,8 +333,8 @@ Paul.* En passé composé siempre *être*: *Je **me suis** levé.*
 ## 16. Números y hora
 
 - **70–99**: *soixante-dix* (60 + 10), *quatre-vingts* (4 × 20),
-  *quatre-vingt-dix* (4 × 20 + 10). (Bélgica / Suiza: *septante, huitante,
-  nonante*.)
+  *quatre-vingt-dix* (4 × 20 + 10). (Bélgica / Suiza: *septante, nonante*;
+  *huitante* solo en algunos cantones suizos.)
 - **Hora**: *Il est trois heures et quart.* (3:15), *et demie* (3:30), *moins le
   quart* (2:45). Se dice *Il est une heure* (la una), *Il est deux heures* (las
   dos).

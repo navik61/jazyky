@@ -21,7 +21,7 @@ g019	Přídavné jméno za podstatným jménem	Mám červené auto.	Ho una macch
 g020	Přídavné jméno před podstatným jménem	Je to krásný dům.	È una bella casa.	(to)-je [a] krásný.f dům.
 g021	Přivlastňovací – bez členu (rodina)	Můj otec a moje matka bydlí tady.	Mio padre e mia madre abitano qui.	Můj otec a můj matka bydlet tady.
 g022	Přivlastňovací – se členem	Moje auto je nové.	La mia macchina è nuova.	[the] můj auto je nový.
-g023	Ukazovací zájmena – questo, quello	Tato kniha je moje, ta tvoje.	Questo libro è mio, quello è tuo.	Tento kniha je můj, tamten je tvůj.
+g023	Ukazovací zájmena – questo, quello	Tato kniha je moje, tamta je tvoje.	Questo libro è mio, quello è tuo.	Tento kniha je můj, tamten je tvůj.
 g024	Zápor – non	Nemluvím německy.	Non parlo tedesco.	Ne (já)-mluvit němčina.
 g025	Zápor – non … niente	Nic nevidím.	Non vedo niente.	Ne (já)-vidět nic.
 g026	Zápor – non … mai	Nikdy nepiju kávu.	Non bevo mai caffè.	Ne (já)-pít nikdy káva.
@@ -50,7 +50,7 @@ g048	Futuro semplice – nepravidelné	Příští týden budu v Římě.	La sett
 g049	Futuro – domněnka	Teď asi spí.	Ora dormirà.	Teď (on)-spát.fut.
 g050	Futuro – po quando	Zavolám ti, až přijdu.	Ti chiamerò quando arriverò.	Ty.acc (já)-volat.fut když (já)-přijít.fut.
 g051	Presente místo budoucnosti	Zítra jedu do Říma.	Domani vado a Roma.	Zítra (já)-jít do Řím.
-g052	Stare per + infinitiv	Právě chci odejít.	Sto per uscire.	(já)-stát pro vyjít.
+g052	Stare per + infinitiv	Právě se chystám odejít.	Sto per uscire.	(já)-stát pro vyjít.
 g053	Stare + gerundio	Právě vařím.	Sto cucinando.	(já)-stát vařící.
 g054	Condizionale presente	Chtěl bych kávu.	Vorrei un caffè.	(já)-chtít.cond [a] káva.
 g055	Condizionale – zdvořilá prosba	Mohl byste mi pomoci?	Potrebbe aiutarmi?	(vy)-moct.cond pomoci-mi?

@@ -32,7 +32,7 @@ g030	Verbos de movimiento – ехать (en vehículo)	Vamos a Moscú.	Мы е�
 g031	Verbos de movimiento – ездить	A menudo voy a Moscú en tren.	Я часто езжу в Москву на поезде.	Yo a-menudo voy.indet.vehículo en Moscú.acc sobre tren.loc.
 g032	Verbos de movimiento – pasado, ida y vuelta	He estado en Moscú. (y he vuelto)	Я ездил в Москву.	Yo fui.indet.vehículo.m en Moscú.acc.
 g033	Verbos de movimiento – con prefijo (при-, у-)	Llegó ayer y se fue hoy.	Он приехал вчера и уехал сегодня.	Él llegó.pf.m ayer y partió.pf.m hoy.
-g034	Verbos de movimiento – идти en futuro	Mañana iré al cine.	Завтра я пойду в кино.	Mañana yo iré.pf.fut en cine.
+g034	Verbos de movimiento – пойти (futuro perfectivo)	Mañana iré al cine.	Завтра я пойду в кино.	Mañana yo iré.pf.fut en cine.
 g035	Negación – не	No entiendo.	Я не понимаю.	Yo no entiendo.
 g036	Negación – doble negación	No veo nada.	Я ничего не вижу.	Yo nada no veo.
 g037	Negación – никто	Nadie lo sabe.	Никто не знает.	Nadie no sabe.
@@ -51,7 +51,7 @@ g049	Genitivo – tras los números 2–4	Tengo dos hermanos y tres hermanas.	У
 g050	Genitivo – tras los números 5+	Tenemos cinco habitaciones.	У нас пять комнат.	Junto a-nosotros cinco habitación.gen.pl.
 g051	Genitivo – cantidad	Quiero mucha agua.	Я хочу много воды.	Yo quiero mucho agua.gen.
 g052	Genitivo – tras preposiciones (для, от)	Este regalo es para mamá, de parte mía.	Этот подарок для мамы, от меня.	Este regalo [es] para mamá.gen, de mí.gen.
-g053	Dativo – complemento indirecto	Le regalo un regalo a mamá.	Я дарю маме подарок.	Yo regalo mamá.dat regalo.acc.
+g053	Dativo – complemento indirecto	Le hago un regalo a mamá.	Я дарю маме подарок.	Yo regalo mamá.dat regalo.acc.
 g054	Dativo – « gustar »	Me gusta esta película.	Мне нравится этот фильм.	A-mí.dat gusta esta película.nom.
 g055	Dativo – « deber »	Tengo que irme.	Мне надо идти.	A-mí.dat [es]-necesario ir.det.
 g056	Dativo – edad	Tengo veinte años.	Мне двадцать лет.	A-mí.dat veinte años.gen.pl.
@@ -69,7 +69,7 @@ g067	Preposicional – о	Hablamos de una película.	Мы говорим о фи
 g068	Preposicional – на (evento, actividad)	Yo estoy en un concierto y él está en el trabajo.	Я на концерте, а он на работе.	Yo [estoy] sobre concierto.loc, y él [está] sobre trabajo.loc.
 g069	Preposicional – terminación especial -у	Estoy en casa, en el jardín.	Я дома, в саду.	Yo [estoy] en-casa, en jardín.loc.
 g070	в × на + acusativo (dirección)	Voy a la escuela y a la estación.	Я иду в школу и на вокзал.	Yo voy.det en escuela.acc y sobre estación.acc.
-g071	в × на – islas, regiones	Voy a Crimea y al Cáucaso.	Я еду на Крым и на Кавказ.	Yo voy.det.vehículo sobre Crimea.acc y sobre Cáucaso.acc.
+g071	в × на – islas, regiones	Voy a Crimea y al Cáucaso.	Я еду в Крым и на Кавказ.	Yo voy.det.vehículo en Crimea.acc y sobre Cáucaso.acc.
 g072	Dónde × adónde	Estoy en el parque. Voy al parque.	Я в парке. Я иду в парк.	Yo [estoy] en parque.loc. Yo voy.det en parque.acc.
 g073	Casos – preposiciones con dos casos	El libro está sobre la mesa. Pongo el libro sobre la mesa.	Книга лежит на столе. Я кладу книгу на стол.	Libro.nom yace sobre mesa.loc. Yo pongo libro.acc sobre mesa.acc.
 g074	Plural – nominativo	Los estudiantes leen libros.	Студенты читают книги.	Estudiantes.nom.pl leen libros.acc.pl.
@@ -95,8 +95,8 @@ g093	Impersonal – « se ve »	Desde aquí se ve el mar.	Отсюда видн�
 g094	Existencia – есть	Cerca de la casa hay un parque.	Рядом с домом есть парк.	Cerca con casa.ins hay parque.
 g095	Existencia – « hay » con lugar	Sobre la mesa hay un gato.	На столе лежит кошка.	Sobre mesa.loc yace gata.
 g096	Hora – « ¿a qué hora? »	Me levanto a las siete.	Я встаю в семь часов.	Yo levanto-me en siete horas.gen.pl.
-g097	Hora – « ¿qué hora es? »	Ahora son las tres y media.	Сейчас половина четвёртого.	Ahora mitad cuarta.gen.
-g098	Hora – días de la semana	Los lunes trabajo.	В понедельник я работаю.	En lunes.acc yo trabajo.
+g097	Hora – « ¿qué hora es? »	Ahora son las tres y media.	Сейчас половина четвёртого.	Ahora mitad cuarto.gen.
+g098	Hora – días de la semana	El lunes trabajo.	В понедельник я работаю.	En lunes.acc yo trabajo.
 g099	Hora – meses	En mayo hace calor.	В мае тепло.	En mayo.loc [es]-templado.
 g100	Fecha	Hoy es uno de mayo.	Сегодня первое мая.	Hoy primero.nom mayo.gen.
 g101	Tiempo – « durante una hora » × « dentro de una hora »	Leí durante una hora. Terminaré dentro de una hora.	Я читал час. Я закончу через час.	Yo leía.impf hora.acc. Yo terminaré.pf a-través hora.acc.

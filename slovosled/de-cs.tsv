@@ -4,8 +4,8 @@ g002	Präsens – 3. osoba (-t)	Moje sestra pracuje v nemocnici.	Meine Schwester
 g003	Präsens – sein	Jsem unavený.	Ich bin müde.	Já jsem unavený.
 g004	Präsens – haben	Mám dvě děti.	Ich habe zwei Kinder.	Já mít dva děti.
 g005	Präsens – změna kmenové samohlásky (a → ä)	Ona jezdí rychle.	Sie fährt schnell.	Ona jet-t rychle.
-g006	Präsens – změna kmenové samohlásky (e → i)	Ona čte knihu.	Sie liest ein Buch.	Ona číst-t [a].acc kniha.
-g007	Präsens – změna kmenové samohlásky (e → ie)	Vidím psa.	Ich sehe einen Hund.	Já vidět [a].acc pes.
+g006	Präsens – změna kmenové samohlásky (e → ie)	Ona čte knihu.	Sie liest ein Buch.	Ona číst-t [a].acc kniha.
+g007	Präsens – změna kmenové samohlásky (e → ie)	Vidí psa.	Er sieht einen Hund.	On vidět [a].acc pes.
 g008	Odlučitelné sloveso – hlavní věta	Vstávám v sedm.	Ich stehe um sieben Uhr auf.	Já stát v sedm hodina nahoru.
 g009	Odlučitelné sloveso – otázka	Kdy přijede vlak?	Wann kommt der Zug an?	Kdy přijít [the] vlak na?
 g010	Neodlučitelné sloveso	Rozumím ti.	Ich verstehe dich.	Já rozumět ty.acc.
@@ -88,11 +88,11 @@ g086	Konjunktiv II – würde + infinitiv	Kdybych měl čas, šel bych do kina.	
 g087	Konjunktiv II – wäre	Kdybych byl bohatý, koupil bych dům.	Wenn ich reich wäre, würde ich ein Haus kaufen.	Když já bohatý byl_by, stal_by já [a].acc dům koupit.
 g088	Konjunktiv II – zdvořilá prosba	Mohl byste mi pomoci?	Könnten Sie mir helfen?	Moct_by vy já.dat pomoci?
 g089	Konjunktiv II – přání	Kéž bych měl víc času.	Ich wünschte, ich hätte mehr Zeit.	Já přát_si.pt, já víc čas měl_by.
-g090	Nepřímá řeč – Konjunktiv I	Řekl, že je nemocný.	Er sagte, er sei krank.	On řekl, on byl.konj nemocný.
+g090	Nepřímá řeč – Konjunktiv I	Řekl, že je nemocný.	Er sagte, er sei krank.	On řekl, on je.konj nemocný.
 g091	Passiv – přítomný čas	Dům se staví.	Das Haus wird gebaut.	[the] dům stává_se postavený.
 g092	Passiv – Präteritum	Dům byl postaven v roce 1900.	Das Haus wurde 1900 gebaut.	[the] dům stal_se 1900 postavený.
 g093	Zustandspassiv	Obchod je zavřený.	Das Geschäft ist geschlossen.	[the] obchod je zavřený.
-g094	Neosobní man	Tady se mluví německy.	Hier spricht man Deutsch.	Tady mluví man němčina.
+g094	Neosobní man	Tady se mluví německy.	Hier spricht man Deutsch.	Tady mluví člověk němčina.
 g095	Slovesa s předložkou	Čekám na autobus.	Ich warte auf den Bus.	Já čekat na [the].acc autobus.
 g096	Zájmenné příslovce (da-)	Těším se na to.	Ich freue mich darauf.	Já těšit se.acc na_to.
 g097	Es gibt	Ve městě je park.	In der Stadt gibt es einen Park.	V [the].dat město dává to [a].acc park.
@@ -107,8 +107,8 @@ g105	Sloveso anfangen + zu	Začíná pršet.	Es fängt an zu regnen.	To začín�
 p01	Rod se liší od češtiny	Ta dívka má to nejlepší kolo.	Das Mädchen hat das beste Fahrrad.	To.n děvče má to nejlepší kolo.
 p02	Sloveso na druhém místě	Zítra jedu do Prahy.	Morgen fahre ich nach Prag.	Zítra jedu já do Prahy.
 p03	Odlučitelná předpona	Vstávám v šest hodin.	Ich stehe um sechs Uhr auf.	Já stojím v šest hodin nahoru.
-p04	Vazba es ist mir	Je mi zima.	Mir ist kalt.	Mně je zima.
-p05	Jeden zápor	Nikdo nikdy nic neví.	Niemand weiß jemals etwas.	Nikdo ví kdy něco.
+p04	Vazba mir ist	Je mi zima.	Mir ist kalt.	Mně je zima.
+p05	Jeden zápor	Nikdo nikdy nic neví.	Niemand weiß jemals etwas.	Nikdo ví někdy něco.
 p06	Povolání bez členu	Můj otec je učitel.	Mein Vater ist Lehrer.	Můj otec je učitel.
 p07	Čas – půl osmé × halb acht	Vlak jede v půl osmé.	Der Zug fährt um halb acht.	Ten vlak jede v půl osmé.
 p08	Zvratnost se liší	Učím se německy a hraju si.	Ich lerne Deutsch und ich spiele.	Já učím němčinu a já hraju.

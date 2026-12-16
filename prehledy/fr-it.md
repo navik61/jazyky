@@ -95,7 +95,7 @@ fiore* (la fleur, f.), *la mano* (la main : féminin malgré *-o*).
   change : *un grande uomo* (grand homme) × *un uomo grande* (homme de grande
   taille).
 - **bello, buono, grande** s'abrègent comme l'article : *un bel libro, un buon
-  amico, un gran uomo*.
+  amico, un grand'uomo (ou un grande uomo)*.
 - **Comparatif** : *più … di / che*, *meno … di*, *(così) … come / quanto*.
   **Superlatif** : *il più bello* ; **-issimo** : *bellissimo* (très beau).
   Irréguliers : *buono – migliore*, *cattivo – peggiore*, *bene – meglio*,
@@ -206,9 +206,9 @@ Trois groupes :
 
 ## 9. Futur et conditionnel
 
-- **Futuro semplice** : infinitif sans *-e* + *-ò, -ai, -à, -emo, -ete, -anno* :
-  *parlerò, crederò, dormirò*. Irréguliers : *essere → sarò, avere → avrò,
-  andare → andrò, fare → farò, venire → verrò*.
+- **Futuro semplice** : infinitif sans *-e* (et *-are* → *-er-*) + *-ò, -ai, -à,
+  -emo, -ete, -anno* : *parlerò, crederò, dormirò*. Irréguliers : *essere →
+  sarò, avere → avrò, andare → andrò, fare → farò, venire → verrò*.
 - **Probabilité** : *Sarà a casa.* (Il doit être à la maison.)
 - **Conditionnel** : même radical + *-ei, -esti, -ebbe, -emmo, -este, -ebbero* :
   *parlerei* ; *vorrei* = je voudrais.
@@ -266,8 +266,8 @@ Trois groupes :
 | dovere | devoir | Devo partire. |
 | sapere | savoir | So nuotare. |
 
-- **Au passé** l'auxiliaire suit l'infinitif : *Sono dovuto partire. Ho dovuto
-  mangiare.*
+- **Au passé** l'auxiliaire dépend de l'infinitif : *Sono dovuto partire. Ho
+  dovuto mangiare.*
 
 ---
 
@@ -319,7 +319,8 @@ Trois groupes :
 2. **Nasaliser les voyelles** – ✗ *bene* /bɛ̃/ ✓ /bɛne/ (toutes prononcées).
 3. **Doubles consonnes** – *pala* ≠ *palla*, *caro* ≠ *carro*.
 4. **Accent** – avant-dernière syllabe, pas la dernière.
-5. **Pronom sujet** – inutile : *Sono stanco* (pas ✗ *Io sono stanco*).
+5. **Pronom sujet** – généralement omis : *Sono stanco* (*Io sono stanco*
+   seulement pour insister ou contraster).
 6. **Mauvais article** – ✗ *il zio* ✓ *lo zio* ; ✗ *un studente* ✓ *uno
    studente*.
 7. **essere / avere** – *Sono andato*, ✗ *Ho andato*.

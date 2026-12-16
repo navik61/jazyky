@@ -4,7 +4,7 @@ g002	Präsens – keine Verlaufsform	Ich lese gerade ein Buch.	Я сейчас �
 g003	1. × 2. Konjugation (живёт × говорит)	Er spricht Russisch und sie wohnt in Moskau.	Он говорит по-русски, а она живёт в Москве.	Er spricht auf-Russisch, und sie wohnt in Moskau.loc.
 g004	Präsens – Objekt vor dem Verb (мы, вас)	Wir kennen Sie gut.	Мы хорошо вас знаем.	Wir gut euch.acc kennen.
 g005	Präsens – ты × вы	Entschuldigung, sprechen Sie Englisch?	Извините, вы говорите по-английски?	Entschuldigen.formal, ihr.formal sprecht auf-Englisch?
-g006	Nullkopula – kein „sein“ im Präsens	Ich bin Student.	Я студент.	Ich [ist] Student.
+g006	Nullkopula – kein „sein“ im Präsens	Ich bin Student.	Я студент.	Ich [bin] Student.
 g007	Nullkopula – Adjektive	Das Wetter ist heute gut.	Сегодня хорошая погода.	Heute [ist] gute.f Wetter.
 g008	Nullkopula – Ort	Das Buch ist auf dem Tisch.	Книга на столе.	Buch.f [ist] auf Tisch.loc.
 g009	Nullkopula – „das ist“	Das ist mein Bruder.	Это мой брат.	Dies [ist] mein.m Bruder.
@@ -32,7 +32,7 @@ g030	Bewegungsverben – ехать (mit Fahrzeug)	Wir fahren nach Moskau.	Мы 
 g031	Bewegungsverben – ездить	Ich fahre oft mit dem Zug nach Moskau.	Я часто езжу в Москву на поезде.	Ich oft fahre.indet in Moskau.acc auf Zug.loc.
 g032	Bewegungsverben – Vergangenheit, Hin und zurück	Ich war in Moskau (und bin zurück).	Я ездил в Москву.	Ich fuhr.indet.m in Moskau.acc.
 g033	Bewegungsverben – mit Präfix (при-, у-)	Er ist gestern angekommen und heute abgereist.	Он приехал вчера и уехал сегодня.	Er an-fuhr.pf.m gestern und weg-fuhr.pf.m heute.
-g034	Bewegungsverben – идти im Futur	Morgen gehe ich ins Kino.	Завтра я пойду в кино.	Morgen ich los-gehen.pf.fut in Kino.
+g034	Bewegungsverben – пойти im Futur	Morgen gehe ich ins Kino.	Завтра я пойду в кино.	Morgen ich los-gehen.pf.fut in Kino.
 g035	Verneinung – не	Ich verstehe nicht.	Я не понимаю.	Ich nicht verstehe.
 g036	Verneinung – doppelte Verneinung	Ich sehe nichts.	Я ничего не вижу.	Ich nichts.gen nicht sehe.
 g037	Verneinung – никто	Niemand weiß es.	Никто не знает.	Niemand nicht weiß.
@@ -69,7 +69,7 @@ g067	Präpositiv – о	Wir sprechen über den Film.	Мы говорим о фи
 g068	Präpositiv – на (Ereignis, Tätigkeit)	Ich bin im Konzert und er ist bei der Arbeit.	Я на концерте, а он на работе.	Ich [bin] auf Konzert.loc, und er [ist] auf Arbeit.loc.
 g069	Präpositiv – besondere Endung -у	Ich bin zu Hause, im Garten.	Я дома, в саду.	Ich [bin] zu-Hause, in Garten.loc.
 g070	в × на + Akkusativ (Richtung)	Ich gehe zur Schule und zum Bahnhof.	Я иду в школу и на вокзал.	Ich gehe.det in Schule.acc und auf Bahnhof.acc.
-g071	в × на – Inseln, Gebiete	Ich fahre auf die Krim und in den Kaukasus.	Я еду на Крым и на Кавказ.	Ich fahre.det auf Krim.acc und auf Kaukasus.acc.
+g071	в × на – Inseln, Gebiete	Ich fahre auf die Krim und in den Kaukasus.	Я еду в Крым и на Кавказ.	Ich fahre.det in Krim.acc und auf Kaukasus.acc.
 g072	Wo × wohin	Ich bin im Park. Ich gehe in den Park.	Я в парке. Я иду в парк.	Ich [bin] in Park.loc. Ich gehe.det in Park.acc.
 g073	Kasus – Präpositionen mit zwei Fällen	Das Buch liegt auf dem Tisch. Ich lege das Buch auf den Tisch.	Книга лежит на столе. Я кладу книгу на стол.	Buch liegt auf Tisch.loc. Ich lege Buch.acc auf Tisch.acc.
 g074	Plural – Nominativ	Die Studenten lesen Bücher.	Студенты читают книги.	Studenten.pl lesen Bücher.pl.
@@ -111,7 +111,7 @@ g109	Nebensatz – что	Ich denke, dass er recht hat.	Я думаю, что о
 g110	Nebensatz – потому что	Ich bleibe zu Hause, weil ich krank bin.	Я остаюсь дома, потому что я болен.	Ich bleibe zu-Hause, weil ich [bin] krank.short.
 g111	Nebensatz – когда	Wenn ich nach Hause komme, koche ich das Abendessen.	Когда я прихожу домой, я готовлю ужин.	Wenn ich komme.impf nach-Hause, ich koche Abendessen.acc.
 g112	Nebensatz – если	Wenn du willst, gehen wir.	Если хочешь, пойдём.	Wenn willst, gehen.pf.we.
-g113	Relativsatz – который	Der Mann, der hier wohnt, ist Arzt.	Человек, который живёт здесь, врач.	Mensch, welcher.nom wohnt hier, [ist] Arzt.
+g113	Relativsatz – который	Der Mann, der hier wohnt, ist Arzt.	Человек, который живёт здесь, — врач.	Mensch, welcher.nom wohnt hier, [ist] Arzt.
 g114	Relativsatz – который, andere Fälle	Das Buch, das ich lese, ist interessant.	Книга, которую я читаю, интересная.	Buch, welche.acc.f ich lese, [ist] interessante.f.
 g115	Indirekte Rede – keine Zeitverschiebung	Er sagte, dass er arbeitet.	Он сказал, что работает.	Er sagte.pf.m, dass arbeitet.
 g116	Indirekte Frage – ли	Ich weiß nicht, ob er kommt.	Я не знаю, придёт ли он.	Ich nicht weiß, kommen.pf.fut ob er.
@@ -120,7 +120,7 @@ g118	Fragen – Fragewörter	Wo arbeitest du und was machst du?	Где ты ра
 g119	Komparativ – -ее	Dieses Buch ist interessanter als jenes.	Эта книга интереснее той.	Dieses Buch [ist] interessanter jenes.gen.
 g120	Komparativ – чем	Moskau ist größer als Kasan.	Москва больше, чем Казань.	Moskau [ist] größer, als Kasan.
 g121	Komparativ – unregelmäßig	Heute ist es besser als gestern.	Сегодня лучше, чем вчера.	Heute [ist] besser, als gestern.
-g122	Superlativ – самый	Das ist die schönste Stadt.	Это самый красивый город.	Dies [ist] allerschönster.m Stadt.
+g122	Superlativ – самый	Das ist die schönste Stadt.	Это самый красивый город.	Dies [ist] meiste.m schöne.m Stadt.
 g123	Adverbien	Er spricht gut und schnell Russisch.	Он говорит по-русски хорошо и быстро.	Er spricht auf-Russisch gut und schnell.
 g124	Zahlwörter – Geschlecht von „eins“, „zwei“	ein Buch, zwei Bücher, drei Bücher	одна книга, две книги, три книги	eine.f Buch, zwei.f Buch.gen, drei Buch.gen.
 g125	Passiv – kurzes Partizip	Das Buch ist auf Russisch geschrieben.	Книга написана по-русски.	Buch [ist] geschrieben.short.f auf-Russisch.

@@ -66,7 +66,8 @@ entspricht dem Deutschen **oft nicht**: *le soleil* (die Sonne, m.), *la lune*
 | feminin | -tion, -té, -ure, -esse, -e | la nation, la liberté, la voiture |
 
 - **Plural**: **-s** (stumm!): *le livre → les livres*; *-eau → -eaux*, *-al →
-  -aux* (*cheval → chevaux*), *-ail → -aux*.
+  -aux* (*cheval → chevaux*), *-ail → -ails* (nur einige Ausnahmen auf *-aux*:
+  *travail → travaux*).
 - Im Gesprochenen unterscheidet man den Plural **nur am Artikel**: *le livre /
   les livres* klingt gleich bis auf *le / les*.
 
@@ -94,7 +95,7 @@ entspricht dem Deutschen **oft nicht**: *le soleil* (die Sonne, m.), *la lune*
 
 ## 4. Adjektive
 
-- **Angleichung** in Genus und Zahl: *un grand homme, une grande femme, des
+- **Angleichung** in Genus und Zahl: *un grand homme, une grande femme, de
   grands hommes*.
 - **Feminin** meist **-e**: *petit → petite*; Doppelungen: *bon → bonne*, *gros
   → grosse*, *-eux → -euse*, *-er → -ère*, *-if → -ive*.
@@ -195,8 +196,8 @@ Drei Gruppen:
   *La lettre que j'ai écrite.*
 - **imparfait × passé composé**: *Il pleuvait (Hintergrund) quand je suis
   sorti (Ereignis).* — das Deutsche sagt beides mit Präteritum/Perfekt.
-- Im Alltag nimmt man **nur** das passé composé: *J'ai vu* = *ich habe / sah
-  gesehen*; das passé simple (*je vis*) ist literarisch.
+- Im Alltag nimmt man **nur** das passé composé: *J'ai vu* = *ich habe gesehen /
+  ich sah*; das passé simple (*je vis*) ist literarisch.
 
 ---
 
@@ -221,7 +222,8 @@ Drei Gruppen:
 - **Form**: 3. Pers. Plural des Präsens ohne *-ent* + *-e, -es, -e, -ions, -iez,
   -ent*: *que je parle, que nous parlions*. Unregelmäßig: *être → que je sois,
   avoir → que j'aie, aller → que j'aille, faire → que je fasse*.
-- Konjunktionen: *bien que, pour que, avant que, il faut que, afin que*.
+- Konjunktionen: *bien que, pour que, avant que, afin que* (sowie Ausdrücke wie
+  *il faut que*).
 - Der Konjunktiv ist im Französischen **viel häufiger** als im Deutschen und
   **nicht mit der indirekten Rede verbunden** (*Er sagt, er sei krank* →
   *Il dit qu'il est malade.* — Indikativ).
@@ -317,12 +319,12 @@ Paul.* Im passé composé immer *être*: *Je **me suis** levé.*
 
 - **70–99** werden aus *soixante* + 10–19 und *quatre-vingts* + … gebildet:
   *soixante-dix* (70), *quatre-vingts* (80), *quatre-vingt-dix* (90).
-  (Belgien / Schweiz: *septante, huitante / nonante*.)
+  (Belgien: *septante, nonante*; Schweiz: *septante, huitante, nonante*.)
 - **Uhrzeit**: *Il est trois heures et quart.* (3:15), *et demie* (3:30),
   *moins le quart* (2:45). Anders als im Deutschen ist es **nicht** *halb vier*.
 - **Datum**: *le premier mai*, *le cinq mai* (Kardinalzahl, nur der erste
   Tag ist *premier*).
-- **Zahlen unter Substantiven**: *deux livres, trois amis*.
+- **Zahlen vor Substantiven**: *deux livres, trois amis*.
 
 ---
 
@@ -340,7 +342,7 @@ Paul.* Im passé composé immer *être*: *Je **me suis** levé.*
 9. **Falsche Freunde** – *rester* = bleiben (≠ rasten), *rentrer* = nach Hause
    gehen, *actuellement* = zurzeit (≠ eigentlich: *en fait*), *éventuellement*
    = gegebenenfalls, *sensible* = empfindlich, *la jupe* = Rock (≠ *le rock*),
-   *un chef* = Chef / Küchenchef, *le Gymnase* ≠ Gymnasium.
+   *un chef* = Chef / Küchenchef, *le gymnase* ≠ Gymnasium.
 10. **Doppelte Verneinung** – *Je ne vois rien* (korrekt) × *Ich sehe nichts*.
 11. **si + Konditional** – ✗ *Si j'aurais* ✓ *Si j'avais.*
 12. **Possessiv** – *son livre* = sein **oder** ihr Buch (richtet sich nach

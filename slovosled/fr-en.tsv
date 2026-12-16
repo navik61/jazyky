@@ -18,7 +18,7 @@ g016	Partitive article	I'm drinking (some) water.	Je bois de l'eau.	I drink of t
 g017	Partitive article	We are eating (some) bread and (some) cheese.	Nous mangeons du pain et du fromage.	We eat of-the bread and of-the cheese.
 g018	Partitive after negation (de)	I don't have any money.	Je n'ai pas d'argent.	I not-have not of-money.
 g019	Contraction à + le = au	I'm going to the cinema.	Je vais au cinéma.	I go to-the cinema.
-g020	Contraction de + le = du	He's coming back from the market.	Il revient du marché.	He come-back from-the market.
+g020	Contraction de + le = du	He's coming back from the market.	Il revient du marché.	He comes-back from-the market.
 g021	Contraction de + les = des	I'm talking about the children's problems.	Je parle des problèmes des enfants.	I speak of-the problems of-the children.
 g022	Adjective agreement – gender	My sister is tall and my brother is tall.	Ma sœur est grande et mon frère est grand.	My.f sister is tall.f and my.m brother is tall.m.
 g023	Adjective agreement – plural	These are big, old houses.	Ce sont de grandes maisons anciennes.	This are of big.f.pl houses old.f.pl.
@@ -101,7 +101,7 @@ g099	Verb + à + infinitive	I'm learning to swim.	J'apprends à nager.	I-learn t
 g100	Verb + de + infinitive	I've decided to leave.	J'ai décidé de partir.	I-have decided.pp of leave.
 g101	Devoir	I have to leave.	Je dois partir.	I must leave.
 g102	Savoir × connaître	I know Paris, but I don't know where he lives.	Je connais Paris, mais je ne sais pas où il habite.	I know Paris, but I not know not where he lives.
-g103	Il faut	You have to work.	Il faut travailler.	It must work.
+g103	Il faut	You have to work.	Il faut travailler.	It is-necessary work.
 g104	Il y a – existence	There is a problem.	Il y a un problème.	It there has a.m problem.
 g105	Il y a – ago	I arrived two days ago.	Je suis arrivé il y a deux jours.	I am arrived.pp it there has two days.
 g106	Depuis – present tense	I have been living here for five years.	J'habite ici depuis cinq ans.	I-live here since five years.

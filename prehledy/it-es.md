@@ -12,7 +12,7 @@ hanno l'**accento scritto** (´): *café, teléfono, está*.
 
 #### Vocali
 - **a e i o u** — pure e brevi, come in italiano.
-- **Dittonghi**: *ai, ei, oi, au, eu, ie, ue*: *bueno, tiene, ciudad*.
+- **Dittonghi**: *ai, ei, oi, au, eu, ie, ue, iu*: *bueno, tiene, ciudad*.
 - **ü** solo in *güe, güi* (*pingüino*): la *u* si pronuncia.
 
 #### Consonanti
@@ -44,9 +44,9 @@ hanno l'**accento scritto** (´): *café, teléfono, está*.
 ## 2. Sostantivi: genere e plurale
 
 Due generi: **maschile** e **femminile** (come in italiano). Il genere
-**coincide quasi sempre**, ma non sempre: *el mar* (il mare, m.), *la leche*
-(il latte, f.), *la sangre* (il sangue, f.), *la sal* (il sale, f.), *el color*
-(il colore, m.), *el problema* (il problema, m.), *la mano* (la mano, f.).
+**coincide quasi sempre**, ma non sempre: *el mar* (il mare, m.), *la leche* (il
+latte, f.), *la sangre* (il sangue, f.), *la sal* (il sale, f.), *la flor* (f.;
+it. *il fiore*, m.), *la nariz* (f.; it. *il naso*, m.).
 
 | Terminazione | Genere | Esempio |
 |--------------|--------|---------|
@@ -144,8 +144,8 @@ Due generi: **maschile** e **femminile** (come in italiano). Il genere
 | ellos | son | están | han | tienen |
 
 - **Due verbi «essere»**: ***ser*** (identità, natura, origine: *Soy italiano.
-  Es alto. Es de Roma.*) × ***estar*** (stato, luogo: *Estoy cansado. Estamos
-  en Madrid.*). In italiano *essere* e *stare* **non** corrispondono: *Come
+  Es alto. Es de Roma.*) × ***estar*** (stato, luogo: *Estoy cansado. Estamos en
+  Madrid.*). In italiano *essere* e *stare* **non** corrispondono sempre: *Come
   stai?* = *¿Cómo estás?*
 - ***tener*** = avere; età e sensazioni: *Tengo 20 años. Tengo hambre / frío /
   miedo.* (come in italiano).
@@ -289,7 +289,8 @@ Tre gruppi:
   María.* (l'italiano non lo ha).
 - **por × para**: *por* = causa / luogo di passaggio / durata, *para* = scopo /
   destinatario / scadenza.
-- **hace + tempo** = fa: *Vivo aquí hace dos años.* (it. *da due anni*).
+- **hace + tempo** = fa: *Llegué hace dos años.* (it. *due anni fa*); *Vivo aquí
+  desde hace dos años.* (it. *da due anni*).
 
 ---
 
@@ -325,7 +326,7 @@ Tre gruppi:
 6. **Possessivo con articolo** – ✗ *el mi libro* ✓ *mi libro*.
 7. **Articolo** – una sola forma al maschile: ✗ *lo estudiante* ✓ *el
    estudiante*; ✗ *il libro* ✓ *el libro*.
-8. **Dittongazione** – ✗ *podo* ✓ *puedo*; ✗ *volo* ✓ *quiero*.
+8. **Dittongazione** – ✗ *podo* ✓ *puedo*; ✗ *quero* ✓ *quiero*.
 9. **b / v** – stesso suono.
 10. **Falsi amici** – *burro* = asino (≠ burro: *mantequilla*), *salir* = uscire
     (≠ salire: *subir*), *largo* = lungo (≠ largo: *ancho*), *caldo* = brodo

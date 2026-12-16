@@ -30,14 +30,14 @@ g028	Past Perfect Continuous	Estaba cansado porque había estado trabajando todo
 g029	Future – will (decisión espontánea)	Espera, te ayudo yo.	Wait, I will help you.	Espera, yo voluntad ayudar a-ti.
 g030	Future – will (predicción)	Mañana lloverá.	It will rain tomorrow.	Ello voluntad llover mañana.
 g031	Future – will (negación)	No tardará mucho.	It will not take long.	Ello voluntad no tomar largo.
-g032	Future – be going to (intención)	El año que viene voy a aprender alemán.	I am going to learn German next year.	Yo estoy yendo a aprender alemán año próximo.
+g032	Future – be going to (intención)	El año que viene voy a aprender alemán.	I am going to learn German next year.	Yo estoy yendo a aprender alemán próximo año.
 g033	Future – be going to (señal evidente)	Mira esas nubes. Va a llover.	Look at those clouds. It is going to rain.	Mira esas nubes. Ello está yendo a llover.
 g034	Future Continuous	Mañana a las ocho estaré durmiendo.	I will be sleeping at eight tomorrow.	Yo voluntad estar durmiendo a ocho mañana.
 g035	Future Perfect	Para el viernes lo habré terminado.	I will have finished it by Friday.	Yo voluntad haber terminado ello para viernes.
 g036	Future Perfect Continuous	En junio llevaré diez años trabajando en la empresa.	In June I will have been working at the company for ten years.	En junio yo voluntad haber estado trabajando en la empresa por diez años.
 g037	Passive – presente	En esa fábrica se fabrican coches.	Cars are made in that factory.	Coches son hechos en esa fábrica.
 g038	Passive – pasado	El puente fue construido en 1900.	The bridge was built in 1900.	El puente era construido en 1900.
-g039	Passive – Present Perfect	Todas las entradas ya se han vendido.	All the tickets have already been sold.	Todas las entradas han ya estado vendidas.
+g039	Passive – Present Perfect	Todas las entradas ya se han vendido.	All the tickets have already been sold.	Todas las entradas han ya sido vendidas.
 g040	Passive – futuro	Los resultados se anunciarán mañana.	The results will be announced tomorrow.	Los resultados voluntad ser anunciados mañana.
 g041	Passive – modal	Esto debe hacerse antes del viernes.	This must be done by Friday.	Esto debe ser hecho para viernes.
 g042	Passive – Present Continuous	La carretera se está reparando ahora mismo.	The road is being repaired right now.	La carretera está siendo reparada justo ahora.
@@ -80,21 +80,21 @@ g078	Imperativo – let's	Vamos al cine.	Let us go to the cinema.	Deja nosotros 
 g079	Gerundio tras un verbo	Disfruto cocinando.	I enjoy cooking.	Yo disfrutar cocinando.
 g080	Infinitivo tras un verbo	Quiero aprender a nadar.	I want to learn to swim.	Yo querer a aprender a nadar.
 g081	Infinitivo de finalidad	Fui a la tienda a comprar pan.	I went to the shop to buy bread.	Yo fui a la tienda a comprar pan.
-g082	Gerundio tras preposición	Se fue sin decir nada.	He left without saying anything.	Él dejó sin diciendo algo.
+g082	Gerundio tras preposición	Se fue sin decir nada.	He left without saying anything.	Él se-fue sin diciendo algo.
 g083	Comparativo – corto	Esta maleta pesa más que aquella.	This suitcase is heavier than that one.	Esta maleta es pesado-er que aquella una.
 g084	Comparativo – largo	La película es más interesante que el libro.	The film is more interesting than the book.	La película es más interesante que el libro.
 g085	Superlativo	Es el mejor restaurante de la ciudad.	It is the best restaurant in town.	Ello es el mejor restaurante en ciudad.
 g086	As … as	Es tan alto como su padre.	He is as tall as his father.	Él es tan alto como su padre.
 g087	Too	Es demasiado caro.	It is too expensive.	Ello es demasiado caro.
 g088	Enough	No tengo suficiente dinero.	I do not have enough money.	Yo [do] no tener suficiente dinero.
-g089	Relativa – who	El hombre que está allí es mi profesor.	The man who is standing there is my teacher.	El hombre quien está estando allí es mi profesor.
+g089	Relativa – who	El hombre que está allí es mi profesor.	The man who is standing there is my teacher.	El hombre quien está de-pie allí es mi profesor.
 g090	Relativa – which	El libro que estoy leyendo es genial.	The book which I am reading is great.	El libro que yo estoy leyendo es genial.
 g091	Genitivo sajón	Es el coche de mi hermano.	It is my brother's car.	Ello es mi hermano-'s coche.
 g092	There is / there are	Hay dos sillas en la habitación.	There are two chairs in the room.	Allí son dos sillas en la habitación.
 g093	Some / any	No tenemos leche.	We do not have any milk.	Nosotros [do] no tener ninguna leche.
 g094	How many / how much	¿Cuánta gente había?	How many people were there?	Cuánto muchas personas eran allí ?
 g095	Causativo – have something done	Me hice cortar el pelo.	I had my hair cut.	Yo tuve mi pelo cortado.
-g096	Be used to	Estoy acostumbrado a levantarme temprano.	I am used to getting up early.	Yo estoy acostumbrado a levantándose temprano.
+g096	Be used to	Estoy acostumbrado a levantarme temprano.	I am used to getting up early.	Yo estoy acostumbrado a levantándome temprano.
 g097	Verbo con partícula	Apaga la luz, por favor.	Please turn off the light.	Por-favor girar apagado la luz.
 g098	Preposiciones de tiempo	La reunión es el lunes a las nueve de la mañana.	The meeting is on Monday at nine in the morning.	La reunión es en lunes a nueve en la mañana.
 g099	Preposiciones – at	Normalmente me acuesto a las once.	I usually go to bed at eleven.	Yo normalmente ir a cama a once.
@@ -108,5 +108,5 @@ p03	Edad y sensaciones con «to be»	Tengo veinte años y tengo frío.	I am twen
 p04	«Gustar» × «like»	Me gustan los perros.	I like dogs.	Yo gusto perros.
 p05	Orden adjetivo + nombre	Tiene una casa blanca muy grande.	She has a very big white house.	Ella tiene una muy grande blanca casa.
 p06	Preguntas con «do»	¿Dónde trabaja tu padre?	Where does your father work?	¿Dónde hace tu padre trabajar?
-p07	«Make» × «do»	Hice un error y después hice los deberes.	I made a mistake and then I did my homework.	Yo fabriqué un error y entonces yo hice mi deberes.
+p07	«Make» × «do»	Cometí un error y después hice los deberes.	I made a mistake and then I did my homework.	Yo fabriqué un error y entonces yo hice mi deberes.
 p08	Falso amigo «actually»	En realidad no lo sé.	Actually, I don't know.	Realmente, yo hago-no saber.

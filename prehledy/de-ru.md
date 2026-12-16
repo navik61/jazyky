@@ -47,7 +47,8 @@ frei und wird **nicht** geschrieben; sie bestimmt die Aussprache der Vokale.
 
 #### Betonung und Vokalreduktion
 - **Betonte Vokale** werden deutlich gesprochen; **unbetontes о** klingt wie
-  **a**: *молоко* /malakó/. Unbetontes *е, я* wird wie **i**: *язык* /jizýk/.
+  **a**: *молоко* /malakó/. Unbetontes *е, я* wird wie **i** ausgesprochen:
+  *язык* /jizýk/.
 - **Weich und hart**: Konsonanten vor **е, ё, и, ю, я, ь** sind **weich**
   (palatalisiert): *нет* /njet/ × *нэт*; *мат* (hart) × *мать* (weich).
 - **Stimmhafte Konsonanten am Wortende** werden **stimmlos**: *хлеб* /chljép/,
@@ -225,7 +226,7 @@ Formen:
 - **Futur**: unvollendet **буду + Infinitiv** (*Я буду читать.*), vollendet
   **Präsensform** (*Я прочитаю.* = ich werde es auslesen).
 - **Präfixe** bilden die vollendete Form: *про-, на-, с-, по-, при-, у-, вы-*.
-  (Auch deutsch: *schreiben → beschreiben*.)
+  (Vgl. deutsch: *essen → aufessen*, ohne echten Aspekt.)
 - **Das vollendete Präsens** bedeutet **Zukunft**: *Завтра я напишу письмо.*
 
 #### Bewegungsverben
@@ -286,8 +287,9 @@ Stamm + **-л**; richtet sich nach **Genus und Zahl**, **nicht Person**:
 - **Doppelte Verneinung** ist **richtig**: *Я никогда ничего не знаю.* (Ich
   weiß nie etwas.)
 - **Genitiv nach Verneinung**: *У меня нет книги.* (nicht ✗ *книга*).
-- **Fragen**: **Intonation** (*Ты читаешь?*) oder **ли**: *Читаешь ли ты?* —
-  Wortstellung bleibt.
+- **Fragen**: **Intonation** (*Ты читаешь?*) oder **ли**: *Читаешь ли ты?* — bei
+  der Intonationsfrage bleibt die Wortstellung; bei **ли** steht das erfragte
+  Wort am Satzanfang, gefolgt von ли.
 - **Fragewörter**: *кто, что, где, куда, откуда, когда, почему, как, сколько,
   какой, чей*.
 

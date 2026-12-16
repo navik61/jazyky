@@ -68,7 +68,7 @@ nezná, proto je to klasické úskalí.
 
 | Jednoduchá | Dvojitá |
 |------------|---------|
-| pena (peří, bolest) | penna (pero) |
+| pena (trest, bolest, žal) | penna (pero) |
 | caro (milý, drahý) | carro (vůz) |
 | sete (žízeň) | sette (sedm) |
 | nono (devátý) | nonno (dědeček) |
@@ -77,8 +77,8 @@ nezná, proto je to klasické úskalí.
 ### Přízvuk a diakritika
 
 - Přízvuk je většinou na předposlední slabice: `ca-sa`, `par-LA-re`,
-  `ami-CI`.
-- Na třetí od konce: `TE-le-fo-no`, `ABI-ta-no` (3. os. mn. č. sloves:
+  `a-MI-ci`.
+- Na třetí od konce: `te-LE-fo-no`, `A-bi-ta-no` (3. os. mn. č. sloves:
   `parlano` = PAR-la-no, `scrivono` = SCRI-vo-no).
 - Psaný přízvuk (gravis) se píše jen na poslední slabice (`città`, `caffè`,
   `perché`, `più`, `può`, `università`) a u jednoslabičných slov k rozlišení
@@ -164,7 +164,7 @@ Pozor: `amico → amici`, `medico → medici`, `greco → greci`, ale `amica →
 amiche`, `lago → laghi`, `fuoco → fuochi`; u -co/-go se tvar nedá odvodit
 spolehlivě, ověř ve slovníku.
 
-**Nepravidelná a nemá-li-se-měnit:**
+**Nepravidelná a neměnná:**
 
 - Neměnná: slova na přízvučnou samohlásku (`città, caffè, università`),
   jednoslabičná (`re → i re`), cizí slova (`il film → i film`, `lo sport →
@@ -210,8 +210,8 @@ následujícího slova** (nemusí to být podstatné jméno).
 Příklady: `il libro – i libri`, `lo studente – gli studenti`, `lo zio – gli
 zii`, `l'amico – gli amici`, `la casa – le case`, `l'amica – le amiche`.
 
-Pozor: člen se mění podle následujícího slova: `il libro`, ale `il bel
-libro`, `lo studente`, ale `il bravo studente`.
+Pozor: člen se mění podle následujícího slova: `l'amico`, ale `il caro amico`,
+`lo studente`, ale `il bravo studente`.
 
 ### Neurčitý člen
 
@@ -284,7 +284,7 @@ Přídavné jméno se shoduje s podstatným jménem v rodě a čísle.
 | -o | alto | alta | alti | alte |
 | -e | grande | grande | grandi | grandi |
 
-- Řídká barevná přídavná jména jsou neměnná: `rosa`, `viola`, `blu`,
+- Některá barevná přídavná jména jsou neměnná: `rosa`, `viola`, `blu`,
   `marrone` (ale `arancione`, `arancioni`).
 - Přídavná jména na -co/-go/-ca/-ga mění pravopis jako podstatná jména:
   `ricco → ricchi`, `lungo → lunghi`, `simpatica → simpatiche`.
@@ -610,7 +610,8 @@ piaccio, piaci, piace, piacciamo, piacete, piacciono`.
 ### Stare, essere a c'è
 
 - `stare` = být (stav, zdraví), zůstávat: `Come stai?`, `Sto bene.`, `Sto a
-  casa.`; `stare per + inf.` = být na odchodu, „chystat se": `Sto per uscire.`
+  casa.`; `stare per + inf.` = právě se chystat (něco udělat), „chystat se":
+  `Sto per uscire.`
 - `essere` = být (podstata, vlastnost): `Sono stanco.`
 - `c'è`, `ci sono` = je, jsou (existence): `C'è un problema.`, `Ci sono due
   libri.` (Slovesný tvar se shoduje s následujícím jménem.)
@@ -665,7 +666,7 @@ piaccio, piaci, piace, piacciamo, piacete, piacciono`.
 | spendere | speso | vincere | vinto |
 | accendere | acceso | tradurre | tradotto |
 
-**Který pomocný sloveso?**
+**Které pomocné sloveso?**
 
 - **Essere** mají: slovesa pohybu a stavu bez předmětu (`andare, venire,
   arrivare, partire, entrare, uscire, tornare, salire, scendere, cadere`),
@@ -722,7 +723,7 @@ quando sono uscito (dokončený děj).`
 
 `avere`/`essere` v imperfektu + příčestí: `Avevo mangiato.`, `Ero partito.`
 Děj, který proběhl **před** jiným minulým dějem: `Quando sono arrivato, lui
-era già uscito.` (Když jsem přišel, on už byl odešel.)
+era già uscito.` (Když jsem přišel, on už odešel / už byl pryč.)
 
 ### Passato remoto (dávno minulý čas)
 
@@ -1587,7 +1588,7 @@ s posunem času:
 - Různý podmět: `che + congiuntivo imperfetto`: `Voleva che io aspettassi.`
 - Nejistota nebo názor: `Ha detto che pensava che fosse tardi.`
 - Slovesa referování: `dire, chiedere, rispondere, domandare, raccontare,
-  spiegare, annunciare, rispondere`.
+  spiegare, annunciare`.
 
 ---
 
@@ -1673,8 +1674,8 @@ Dvojitou souhlásku **musíš** protáhnout.
 volí **první hláska následujícího slova**: `lo studente`, ale `il bravo
 studente`; `gli amici`, ale `i bravi amici`.
 
-**3. Rody odlišné od češtiny.** `il sale` (sůl), `il latte` (mléko), `la
-notte` (noc); `il problema` (mužské!). Učte se se členem.
+**3. Rody odlišné od češtiny.** `il sale` (sůl), `il latte` (mléko), `il fiore`
+(květina); `il problema` (mužské!). Učte se se členem.
 
 **4. Přivlastňovací zájmena se členem.** `il mio libro` (ne *mio libro*),
 ale `mia madre` bez členu.
@@ -1708,7 +1709,7 @@ u infinitivu a imperativu připojená. Pořadí `me lo`, `glielo` (nepřímý p�
 přímým, změna `mi → me`).
 
 **13. Piacere.** `Mi piace il libro`, `Mi piacciono i libri`; neříká se *io
-piaccio il libro*. Podmět vět je to, co se líbí.
+piaccio il libro*. Podmětem věty je to, co se líbí.
 
 **14. Předložky.** Italské slovesné vazby nesedí s českými pády:
 `aspettare` (bez předl.) = čekat na, `cercare` (bez) = hledat, `pensare a`

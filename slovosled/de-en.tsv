@@ -49,7 +49,7 @@ g047	Modal verb – können	I can swim.	Ich kann schwimmen.	I can swim.
 g048	Modal verb – müssen	You have to go to the doctor.	Du musst zum Arzt gehen.	You must to-the.dat doctor go.
 g049	Modal verb – dürfen	May I open the window?	Darf ich das Fenster öffnen?	May I the.acc window open?
 g050	Modal verb – wollen	We want to travel to Italy.	Wir wollen nach Italien reisen.	We want to Italy travel.
-g051	Modal verb – sollen	You should drink more water.	Du sollst mehr Wasser trinken.	You shall more water drink.
+g051	Modal verb – sollen	You are supposed to drink more water.	Du sollst mehr Wasser trinken.	You shall more water drink.
 g052	Modal verb – möchte	I would like a coffee.	Ich möchte einen Kaffee.	I would-like a.acc coffee.
 g053	Modal verb – negative	You must not smoke here.	Hier darfst du nicht rauchen.	Here may-st you not smoke.
 g054	Imperative – du	Come here!	Komm her!	Come here!
@@ -106,12 +106,12 @@ g104	Telling time	It is a quarter past three.	Es ist Viertel nach drei.	It is qu
 g105	Date – ordinal number	Today is the third of May.	Heute ist der dritte Mai.	Today is the third May.
 g106	Numbers – 21 (units before tens)	I am twenty-one years old.	Ich bin einundzwanzig Jahre alt.	I am one-and-twenty years old.
 g107	Verb lassen	I am having my hair cut.	Ich lasse mir die Haare schneiden.	I let myself.dat the.acc hair cut.
-g108	Verb anfangen + zu	It is starting to rain.	Es fängt an zu regnen.	It catch.ä-t on to rain.
+g108	Verb anfangen + zu	It is starting to rain.	Es fängt an zu regnen.	It catches on to rain.
 p01	False friend "bekommen"	I am getting a present.	Ich bekomme ein Geschenk.	I get a.n present.
 p02	Verb second	Today I am working at home.	Heute arbeite ich zu Hause.	Today work I at home.
 p03	Verb at the end	I think that he is right.	Ich glaube, dass er recht hat.	I believe, that he right has.
 p04	No continuous	She is reading the newspaper now.	Sie liest jetzt die Zeitung.	She reads now the newspaper.
-p05	"I am cold"	I am cold and I feel bad.	Mir ist kalt und mir ist schlecht.	To-me.dat is cold and to-me.dat is bad.
+p05	"I am cold"	I am cold and I feel sick.	Mir ist kalt und mir ist schlecht.	To-me.dat is cold and to-me.dat is bad.
 p06	Perfect for past events	Yesterday I saw a film.	Gestern habe ich einen Film gesehen.	Yesterday have I a.acc film seen.
 p07	"since" → seit + present	I have known her for five years.	Ich kenne sie seit fünf Jahren.	I know her since five years.
 p08	"like doing" → gern	I like swimming.	Ich schwimme gern.	I swim gladly.
