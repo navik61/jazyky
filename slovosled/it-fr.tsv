@@ -134,3 +134,11 @@ g132	Conjonction – perché	Je reste parce que je suis fatigué.	Resto perché 
 g133	Discours indirect	Il dit qu'il vient.	Dice che viene.	(il)-dit que (il)-vient.
 g134	Gérondif	J'écoute de la musique en travaillant.	Ascolto musica lavorando.	(j')-écoute musique travaillant.
 g135	Ordre des mots – adverbes	Je mange souvent du poisson.	Mangio spesso il pesce.	(je)-mange souvent le poisson.
+p01	Sujet omis	Nous partons demain.	Partiamo domani.	(nous)-partons demain.
+p02	Article avec possessif	Mon ami est là.	Il mio amico è qui.	Le mon ami est ici.
+p03	essere avec les modaux	J'ai dû partir.	Sono dovuto partire.	(je)-suis dû partir.
+p04	piacere	J'aime ce film.	Mi piace questo film.	Me plaît ce film.
+p05	Stare + gérondif	Je suis en train de cuisiner.	Sto cucinando.	(je)-reste cuisinant.
+p06	Pas de « ne … pas »	Je ne sais pas.	Non so.	Non (je)-sais.
+p07	si + subjonctif imparfait	Si j'avais le temps, je viendrais.	Se avessi tempo, verrei.	Si (j')-eusse.subj temps, (je)-viendrais.
+p08	Faux ami « salire »	Il monte dans le train.	Sale sul treno.	(il)-monte sur-le train.

@@ -116,3 +116,11 @@ g114	Gerundio	Čtu při jídle.	Leggo mangiando.	(já)-číst jedouc.
 g115	Zdvořilost – Lei	Jak se jmenujete?	Come si chiama?	Jak se (vy)-nazývat?
 g116	Zvratné sloveso – chiamarsi	Jak se jmenuješ?	Come ti chiami?	Jak ty.se (ty)-nazývat?
 g117	Slovosled – příslovce	Často chodím do kina.	Vado spesso al cinema.	(já)-jít často do_[the] kino.
+p01	Člen – neurčitý × určitý	Vidím dům. Ten dům je velký.	Vedo una casa. La casa è grande.	Vidím jeden dům. Ten dům je velký.
+p02	Věk – avere	Je mi padesát let.	Ho cinquant'anni.	Mám padesát let.
+p03	Piacere – obrácená vazba	Mám rád zmrzlinu.	Mi piace il gelato.	Mně líbí-se ta zmrzlina.
+p04	Minulost s essere	Šla jsem pěšky.	Sono andata a piedi.	Jsem šla.f na nohy.
+p05	Člen u přivlastnění	Moje kniha a moje matka.	Il mio libro e mia madre.	Ten můj kniha a můj matka.
+p06	C'è × ci sono	V parku je pes a dvě děti.	Nel parco c'è un cane e ci sono due bambini.	V-tom park tam-je jeden pes a tam jsou dvě děti.
+p07	Jednoduchý × dvojitý zápor	Nikdo nepřišel.	Non è venuto nessuno.	Ne je přišel nikdo.
+p08	Budoucnost jako domněnka	Teď bude asi pět hodin.	Saranno le cinque.	Budou ty pět.

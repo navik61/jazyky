@@ -111,3 +111,11 @@ g109	Possesso – u (genitivo)	Da me va tutto bene.	U mě je všechno v pořádk
 g110	Negazione – genitivo dell'oggetto	Non vedo nessuno.	Nikoho nevidím.	Nessuno.acc (io)-non-vedo.
 g111	Congiunzione – a / ale	Vorrei venire, ma non ho tempo.	Chtěl bych přijít, ale nemám čas.	Voluto.m (io)-sarei venire.pf, ma (io)-non-ho tempo.acc.
 g112	Cortesia – prosím / děkuji	Grazie, prego.	Děkuji, prosím.	(io)-ringrazio, prego.
+p01	Niente articoli	Ho un gatto. Il gatto è nero.	Mám kočku. Ta kočka je černá.	(io)-ho gatto.acc. Quel gatto è nero.
+p02	Soggetto omesso	Siamo stanchi.	Jsme unavení.	(noi)-siamo stanchi.
+p03	Doppia negazione	Non viene mai nessuno.	Nikdy nikdo nechodí.	Mai nessuno non-viene.
+p04	I casi	Penso a mia sorella.	Myslím na sestru.	(io)-penso a sorella.acc.
+p05	Verbo riflessivo se	Mi chiamo Luca.	Jmenuji se Lukáš.	(io)-chiamo si Luca.
+p06	Aspetto	Ho finito il lavoro.	Dodělal jsem práci.	Finito.pf sono lavoro.acc.
+p07	« piacere » → mít rád	Mi piace la musica.	Mám rád hudbu.	Ho caro musica.acc.
+p08	Posizione di « se »	Ieri mi sono svegliato tardi.	Včera jsem se probudil pozdě.	Ieri sono si svegliato.pf tardi.

@@ -130,3 +130,11 @@ g128	Imperative – negative	Don't be late!	Не опаздывай!	Not be-late
 g129	Greetings and politeness	Thank you very much.	Большое спасибо.	Big.n thanks.
 g130	Weather	It is snowing and it is cold.	Идёт снег, и холодно.	Goes.det snow, and cold.
 g131	Word order – free	The dog bit the man. (Emphasis: it was the dog that bit the man.)	Собака укусила человека. Человека укусила собака.	Dog.nom bit.pf.f person.acc. Person.acc bit.pf.f dog.nom.
+p01	No articles	I see a house. The house is old.	Я вижу дом. Дом старый.	I see house.acc. House old.
+p02	No "to be"	My sister is a doctor.	Моя сестра врач.	My sister doctor.
+p03	"have" → у меня	I have a question.	У меня есть вопрос.	At me.gen is question.
+p04	Aspect	I wrote the letter yesterday.	Вчера я написал письмо.	Yesterday I wrote.pf letter.acc.
+p05	Double negative	Nobody says anything.	Никто ничего не говорит.	Nobody nothing.gen not says.
+p06	Liking with dative	I like this song.	Мне нравится эта песня.	To-me.dat pleases this song.
+p07	Motion verbs	I go to work by car.	Я езжу на работу на машине.	I travel.habit to work.acc on car.loc.
+p08	Age with dative	I am twenty-five.	Мне двадцать пять лет.	To-me.dat twenty five years.gen.

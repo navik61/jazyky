@@ -195,7 +195,7 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--bez-frazi`, `--no-phrases` | do not show or read example sentences | both |
 | `--bez-sumu`, `--no-noise` | no quiet background noise (see [Background sound](#background-sound)) | both |
 | `--sl`, `sl`, `--slovosled`, `--word-order` | word order instead of words, see [Word order](#word-order---sl) (en ↔ cs for now) | interactive |
-| `gr`, `--gr`, `--grammar`, `-g` | grammar overview of the target language by chapter, see [Grammar](#grammar-gr) (Czech native speakers only) | standalone |
+| `gr`, `--gr`, `--grammar`, `-g` | grammar overview of the target language by chapter, see [Grammar](#grammar-gr) (written in your native language, `--z`) | standalone |
 | `--intro`, `intro` | intro picture with music before practice (see [Intro](#intro---intro)) | both |
 | `--vsechna`, `--all`, `-a` | go through the whole dictionary | passive |
 | `--pocet N`, `--count N`, `-n N` | number of words (default 30) | passive |
@@ -367,14 +367,11 @@ gloss), for Spanish speakers (`cs-es.tsv`, `en-es.tsv`, `de-es.tsv`,
 `fr-es.tsv`, `it-es.tsv`, `ru-es.tsv`, 103–146 sentences, Spanish labels and
 gloss) and for Russian speakers (`cs-ru.tsv`, `en-ru.tsv`, `de-ru.tsv`,
 `fr-ru.tsv`, `it-ru.tsv`, `es-ru.tsv`, 103–154 sentences, Russian labels and
-gloss in Cyrillic). All seven native languages are now covered. The Russian
-pairs (`es-ru`, `fr-ru`, `it-ru`, `ru-es`, `ru-fr`, `ru-it`) also have 8 extra
-sentences `p01`–`p08` with contrasts specific to the pair (articles, noun gender
-and number, *to be called* (звать), *to know*, *still × already*; for Russian as
-target also instrumental for parts of the day, topic–comment word order,
-*ждать* + acc. × gen.). To add another language create
-`slovosled/<target>-<source>.tsv` with the same columns – `--sl` finds it
-automatically.
+gloss in Cyrillic). All seven native languages are now covered. All 42 pairs
+also have 8 extra sentences `p01`–`p08` with contrasts specific to the pair
+(e.g. articles, noun gender, *ser × estar*, age, *to like*, negation, false
+friends). To add another language create `slovosled/<target>-<source>.tsv` with
+the same columns – `--sl` finds it automatically.
 
 **Notation in the word-by-word line:** `[the]`, `[a]`, `[did]` = word
 without an equivalent in your language; `works-s`-style suffixes and `a-b` =
@@ -401,15 +398,15 @@ in Czech (`--z cs`, files `prehledy/<code>.md`) or, for Hindi native speakers
 (`--z hi`), grammar of en, cs, de, fr, it, es, ru explained in **Hindi**
 (examples in the target): `jaz gr de --z hi` (files `prehledy/hi-<target>.md`;
 `hi-en` 16 chapters, the others 13–14) and, for English native speakers (`--z
-en`), Czech grammar written in English: `jaz gr cs --z en` (file
-`prehledy/en-cs.md`, 18 chapters) and for German, French, Italian, Spanish and
-Russian native speakers (`--z de|fr|it|es|ru`, targets the other four of the
-five plus `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`; files
-`prehledy/<source>-<target>.md` (Hindi too: `jaz gr hi --z de`, `prehledy/hi.md`
-for Czech speakers), 14–18 chapters, written in the learner's language with
-contrasts and false friends); all written from memory, only spot-checked;
-otherwise it prints a message. With `--z`, the interface language follows your
-native language unless you pass `-l`. Another pair = a new file
+en`), grammar of cs, de, fr, it, es, ru, hi written in English: `jaz gr cs --z
+en` (files `prehledy/en-<target>.md`, 14–18 chapters) and for German, French,
+Italian, Spanish and Russian native speakers (`--z de|fr|it|es|ru`, targets the
+other four of the five plus `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`;
+files `prehledy/<source>-<target>.md` (Hindi too: `jaz gr hi --z de`,
+`prehledy/hi.md` for Czech speakers), 14–18 chapters, written in the learner's
+language with contrasts and false friends); all written from memory, only
+spot-checked; otherwise it prints a message. With `--z`, the interface language
+follows your native language unless you pass `-l`. Another pair = a new file
 `prehledy/<source>-<target>.md`.
 
 The overview is split into **chapters** (logical units such as “Articles”,

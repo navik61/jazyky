@@ -192,7 +192,7 @@ ln -s ~/Projects/Jazyky/slovicka-pasivni.sh ~/.local/bin/slovicka-pasivni
 | `--bez-sumu`, `--no-noise` | bez tichého šumu na pozadí (viz [Zvuk na pozadí](#zvuk-na-pozadí)) | oba |
 | `--intro`, `intro` | před procvičováním úvodní obrázek s hudbou (viz [Intro](#intro---intro)) | oba |
 | `--sl`, `sl`, `--slovosled`, `--word-order` | slovosled místo slovíček, viz [Slovosled](#slovosled---sl) (cs → 6 jazyků, en → cs/de/fr/it/es/ru, de/fr/it → ostatní jazyky, ru-cs…) | interaktivní |
-| `gr`, `--gr`, `--gramatika`, `-g` | přehled gramatiky cílového jazyka po kapitolách, viz [Gramatika](#gramatika-gr) (jen mateřština čeština) | samostatně |
+| `gr`, `--gr`, `--gramatika`, `-g` | přehled gramatiky cílového jazyka po kapitolách, viz [Gramatika](#gramatika-gr) (v jazyce studenta, `--z`) | samostatně |
 | `--vsechna`, `--all`, `-a` | projít celý slovník | pasivní |
 | `--pocet N`, `--count N`, `-n N` | počet slovíček (výchozí 30) | pasivní |
 | `--pauza N`, `--pause N`, `-p N` | pauza mezi slovíčky v sekundách, i desetinná (výchozí 3) | pasivní |
@@ -464,12 +464,9 @@ mateřském jazyce, věta v cílovém, doslovný překlad):
   `es-ru.tsv` (147) – totéž pro rusky mluvící: stejná témata jako u párů pro
   francouzštinu a italštinu, štítky tvarů španělsky / rusky, doslovný překlad do
   španělštiny / ruštiny (u ruského zdroje cyrilicí; značky jako u ostatních
-  párů). Tím jsou pokryty všech sedm mateřštin. Páry s ruštinou (`es-ru`,
-  `fr-ru`, `it-ru`, `ru-es`, `ru-fr`, `ru-it`) mají navíc 8 vět `p01`–`p08` s
-  kontrasty typickými pro danou dvojici (členy, rod a číslo podstatných jmen,
-  *jmenovat se* (звать), *znát*, *ještě × už*, u ruštiny jako cíle i
-  instrumentál denních dob, slovosled téma × réma, *ждать* + akuz. × gen.).
-  Ostatní páry mají jen společná témata cílového jazyka.
+  párů). Tím jsou pokryty všech sedm mateřštin. Všech 42 párů má navíc 8 vět
+  `p01`–`p08` s kontrasty typickými pro danou dvojici (např. členy, rod
+  podstatných jmen, *ser × estar*, věk, *líbit se*, zápor, falešní přátelé).
 - `cs-en.tsv` – čeština pro anglicky mluvící (106 vět): časy, vid (dokonavý ×
   nedokonavý), kondicionál, rozkaz, zvratná slovesa, slovesa pohybu, modální a
   neosobní konstrukce, **všech sedm pádů** (po několika příkladech), číslovky,
@@ -516,8 +513,8 @@ pro mateřštinu **čeština** (`--z cs`, přehledy `prehledy/<kód>.md`) a
 **hindština** (`--z hi`, cíle en, cs, de, fr, it, es, ru: `jaz gr de --z hi`,
 soubory `prehledy/hi-<cíl>.md` – gramatika pro hindsky mluvící psaná
 **hindsky**, v cíli jen příklady; `hi-en` 16 kapitol, ostatní 13–14),
-**angličtina** (`--z en`, jen čeština: `jaz gr cs --z en`, soubor
-`prehledy/en-cs.md` – česká gramatika psaná anglicky, 18 kapitol) a **němčina,
+**angličtina** (`--z en`, cíle cs, de, fr, it, es, ru, hi: `jaz gr cs --z en`,
+soubory `prehledy/en-<cíl>.md` psané anglicky, 14–18 kapitol) a **němčina,
 francouzština, italština, španělština, ruština** (`--z de|fr|it|es|ru`, cíle
 všech pět + `cs`, `en`: `jaz gr cs --z de`, `jaz gr fr --z ru`; soubory
 `prehledy/<zdroj>-<cíl>.md`; cílem je i hindština (`jaz gr hi --z de`,

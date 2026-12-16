@@ -102,3 +102,11 @@ g100	Adverbien – Stellung nach to be	Sie ist immer pünktlich.	She is always o
 g101	Artikel – Plural ohne Artikel	Katzen mögen Milch.	Cats like milk.	Katzen mögen Milch.
 g102	Artikel – the bei Einmaligem	Die Sonne geht im Osten auf.	The sun rises in the east.	Die Sonne aufgehen-s in der Osten.
 g103	Zählbar / unzählbar – much	Wir haben nicht viel Zeit.	We do not have much time.	Wir [do] nicht haben viel Zeit.
+p01	Present Perfect × Vergangenheit mit Zeitangabe	Ich habe ihn gestern gesehen.	I saw him yesterday.	Ich sah ihn gestern.
+p02	Verlaufsform	Was machst du gerade? Ich koche.	What are you doing? I am cooking.	Was bist du tuend? Ich bin kochend.
+p03	„since“ und „for“	Ich wohne seit drei Jahren hier.	I have lived here for three years.	Ich habe gewohnt hier für drei Jahre.
+p04	Falscher Freund „become“	Ich bekomme ein neues Fahrrad.	I am getting a new bike.	Ich bin bekommend ein neues Fahrrad.
+p05	Wortstellung nach Zeitangabe	Morgen besuche ich meine Oma.	Tomorrow I will visit my grandma.	Morgen ich werde besuchen meine Oma.
+p06	Nebensatz ohne Verb am Ende	Ich weiß, dass er heute arbeitet.	I know that he is working today.	Ich weiß, dass er ist arbeitend heute.
+p07	„must not“ × „need not“	Du musst nicht kommen, aber du darfst nicht lügen.	You don't have to come, but you must not lie.	Du tust-nicht haben zu kommen, aber du darfst nicht lügen.
+p08	Unzählbare Substantive	Die Informationen sind sehr nützlich.	The information is very useful.	Die Information.sg ist sehr nützlich.

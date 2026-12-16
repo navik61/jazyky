@@ -145,3 +145,11 @@ g143	Avoir – Empfindungen	Ich habe Hunger und mir ist kalt.	J'ai faim et j'ai 
 g144	Avoir – Schmerzen	Ich habe Kopfschmerzen.	J'ai mal à la tête.	Ich-habe Schmerz zu der.f Kopf.
 g145	Wetter (faire)	Heute ist schönes Wetter.	Il fait beau aujourd'hui.	Es macht schön heute.
 g146	Jouer à × jouer de	Er spielt Fußball und spielt Gitarre.	Il joue au football et il joue de la guitare.	Er spielt zu-dem Fußball und er spielt von die.f Gitarre.
+p01	Anderes Geschlecht	Der Mond ist schön.	La lune est belle.	Die.f Mond ist schön.f.
+p02	Verb bleibt vorn	Ich weiß, dass er krank ist.	Je sais qu'il est malade.	Ich weiß dass-er ist krank.
+p03	Teilungsartikel	Ich trinke Milch.	Je bois du lait.	Ich trinke etwas Milch.
+p04	ne … pas	Ich habe kein Auto.	Je n'ai pas de voiture.	Ich nicht-habe nicht von Auto.
+p05	Objektpronomen vor dem Verb	Ich rufe ihn morgen an.	Je l'appelle demain.	Ich ihn-anrufe morgen.
+p06	avoir × sein	Mir ist kalt.	J'ai froid.	Ich-habe kalt.
+p07	Passé composé mit être	Er ist früh angekommen.	Il est arrivé tôt.	Er ist angekommen früh.
+p08	tu × vous	Wie heißen Sie?	Comment vous appelez-vous ?	Wie Sie nennen-Sie-sich ?

@@ -118,3 +118,11 @@ g116	Avoir – pocity	Mám hlad a žízeň.	J'ai faim et soif.	Já mít hlad a �
 g117	Počasí (faire)	Dnes je zima.	Il fait froid aujourd'hui.	To dělat zima dnes.
 g118	Jouer à × jouer de	Hraju fotbal a hraju na klavír.	Je joue au football et je joue du piano.	Já hrát k_[the] fotbal a já hrát z_[the] klavír.
 g119	Slovosled – příslovce	Často chodím do kina.	Je vais souvent au cinéma.	Já jít často do_[the] kino.
+p01	Člen – neurčitý × určitý	Mám kočku. Ta kočka je bílá.	J'ai un chat. Le chat est blanc.	Já-mám jeden kocour. Ten kocour je bílý.
+p02	Dělivý člen	Piju vodu a jím chléb.	Je bois de l'eau et je mange du pain.	Já piju trochu voda a já jím trochu chléb.
+p03	Povinný podmět	Prší a je zima.	Il pleut et il fait froid.	Ono prší a ono dělá zima.
+p04	Zápor ne … pas	Nic nevím.	Je ne sais rien.	Já ne vím nic.
+p05	Věk – avoir	Je mi dvacet let.	J'ai vingt ans.	Já-mám dvacet let.
+p06	Passé composé se être	Šla jsem domů.	Je suis rentrée à la maison.	Já jsem vrátila.f k ten dům.
+p07	Stýskat se – manquer	Chybíš mi.	Tu me manques.	Ty mně chybíš.
+p08	Budoucnost po quand	Až přijdeš, zavolej.	Quand tu arriveras, appelle.	Když ty přijdeš.fut, zavolej.

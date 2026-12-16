@@ -107,3 +107,11 @@ g105	Fecha – número ordinal	Hoy es el tres de mayo.	Heute ist der dritte Mai.
 g106	Números – 21 (unidad antes de la decena)	Tengo veintiún años.	Ich bin einundzwanzig Jahre alt.	Yo soy uno-y-veinte años viejo.
 g107	Verbo lassen	Me hago cortar el pelo.	Ich lasse mir die Haare schneiden.	Yo dejo a-mí.dat el.acc pelo cortar.
 g108	Verbo anfangen + zu	Empieza a llover.	Es fängt an zu regnen.	Ello toma.ä-t arriba a llover.
+p01	Género distinto	El sol brilla y la luna también.	Die Sonne scheint und der Mond auch.	La.f sol brilla y el.m luna también.
+p02	Verbo en segunda posición	Mañana voy a Berlín.	Morgen fahre ich nach Berlin.	Mañana voy yo a Berlín.
+p03	Verbo al final	No salgo porque llueve.	Ich gehe nicht aus, weil es regnet.	Yo voy no fuera, porque ello llueve.
+p04	Sujeto obligatorio	Trabajo mucho.	Ich arbeite viel.	Yo trabajo mucho.
+p05	«Gustar» × «gern»	Me gusta bailar.	Ich tanze gern.	Yo bailo con-gusto.
+p06	Verbo separable	Te llamo por la noche.	Ich rufe dich am Abend an.	Yo llamo te.acc en-la tarde a.
+p07	«Haber» → es gibt	Hay un parque cerca.	Es gibt einen Park in der Nähe.	Ello da un.acc parque en la cercanía.
+p08	Profesión sin artículo	Mi hermana es médica.	Meine Schwester ist Ärztin.	Mi hermana es médica.

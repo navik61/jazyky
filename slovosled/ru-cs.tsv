@@ -119,3 +119,11 @@ g117	Zvratné sloveso – vzájemné	Vídáme se každý týden.	Мы видим
 g118	Slovosled – volný	Dnes večer jdu do kina.	Сегодня вечером я иду в кино.	Dnes večer.ins já jít do kino.
 g119	Slovesa pohybu s předponou	Vcházím do domu a vycházím z domu.	Я вхожу в дом и выхожу из дома.	Já vcházet do dům.acc a já vycházet z dům.gen.
 g120	Dokonavý vid – přijít	Přijdu zítra.	Я приду завтра.	Já přijít.pf.fut zítra.
+p01	Být v přítomném čase chybí	Můj bratr je inženýr.	Мой брат инженер.	Můj bratr inženýr.
+p02	U + genitiv místo mít	Mám nové auto.	У меня есть новая машина.	U mě je nový auto.
+p03	Minulý čas bez „jsem“	Byl jsem v kině.	Я был в кино.	Já byl v kino.
+p04	Zvratné -ся na konci	Učím se rusky.	Я учусь говорить по-русски.	Já učím-se mluvit po rusky.
+p05	запомнить – zapamatovat si	Pamatuj si to číslo.	Запомни этот номер.	Zapamatuj tento číslo.
+p06	Falešný přítel „неделя“	Přijedu za týden.	Я приеду через неделю.	Já přijedu za týden.acc.
+p07	Číslovky 2–4	Mám dva bratry a pět sester.	У меня два брата и пять сестёр.	U mě dva bratr.gen.sg a pět sestra.gen.pl.
+p08	Pohyb – jít × jet	Jedu do práce a pak jdu domů.	Я еду на работу, а потом иду домой.	Já jedu na práce, a potom jdu domů.

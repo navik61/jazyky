@@ -133,3 +133,11 @@ g131	Imperativ – „soll er“	Er soll kommen.	Пусть он придёт.	S
 g132	Imperativ – Verneinung	Komm nicht zu spät!	Не опаздывай!	Nicht verspäte-dich.impf!
 g133	Höflichkeit	Vielen Dank.	Большое спасибо.	Großes.n Danke.
 g134	Wetter	Es schneit und es ist kalt.	Идёт снег, и холодно.	Geht.det Schnee, und kalt.
+p01	Keine Artikel	Ich habe einen Brief. Der Brief ist lang.	У меня есть письмо. Письмо длинное.	Bei mir ist Brief. Brief lang.
+p02	Kein „sein“ im Präsens	Er ist Student.	Он студент.	Er Student.
+p03	„haben“ → у меня	Ich habe eine Schwester.	У меня есть сестра.	Bei mir.gen ist Schwester.
+p04	Wortstellung frei	Heute arbeite ich nicht.	Сегодня я не работаю.	Heute ich nicht arbeite.
+p05	Aspekt	Ich habe das Buch gelesen.	Я прочитал книгу.	Ich las.pf Buch.acc.
+p06	Doppelte Verneinung	Niemand weiß etwas.	Никто ничего не знает.	Niemand nichts.gen nicht weiß.
+p07	Verben der Bewegung	Ich fahre nach Moskau.	Я еду в Москву.	Ich fahre.veh nach Moskau.acc.
+p08	Alter im Dativ	Ich bin dreißig Jahre alt.	Мне тридцать лет.	Mir.dat dreißig Jahre.gen.

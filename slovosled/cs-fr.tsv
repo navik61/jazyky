@@ -111,3 +111,11 @@ g109	Possession – u (génitif)	Chez moi, tout va bien.	U mě je všechno v po�
 g110	Négation – génitif de l'objet	Je ne vois personne.	Nikoho nevidím.	Personne.acc (je)-ne-vois.
 g111	Conjonction – a / ale	J'aimerais venir, mais je n'ai pas le temps.	Chtěl bych přijít, ale nemám čas.	Voulait.m (je)-serais venir.pf, mais (je)-ne-ai temps.acc.
 g112	Politesse – prosím / děkuji	Merci, je vous en prie.	Děkuji, prosím.	(je)-remercie, je-prie.
+p01	Pas d'articles	J'ai un chat. Le chat dort.	Mám kočku. Ta kočka spí.	(j')-ai chat.acc. Ce chat dort.
+p02	Sujet omis	Nous sommes contents.	Jsme spokojení.	(nous)-sommes contents.
+p03	Double négation	Je ne fais jamais rien.	Nikdy nic nedělám.	Jamais rien ne-(je)-fais.
+p04	Les cas	Je parle avec mon frère.	Mluvím s bratrem.	(je)-parle avec frère.ins.
+p05	Verbe pronominal se	Je m'appelle Marie.	Jmenuji se Marie.	(je)-nomme se Marie.
+p06	Aspect	J'ai lu tout le livre.	Přečetl jsem celou knihu.	Lu.pf suis entier livre.acc.
+p07	Âge au datif	J'ai trente ans.	Je mi třicet let.	Est à-moi.dat trente ans.gen.
+p08	Place de « se »	Ce matin, je me suis réveillé tôt.	Dnes ráno jsem se probudil brzy.	Aujourd'hui matin suis se réveillé tôt.

@@ -134,3 +134,11 @@ g132	Konjunktion – perché	Ich bleibe, weil ich müde bin.	Resto perché sono 
 g133	Indirekte Rede	Er sagt, dass er kommt.	Dice che viene.	(er)-sagt dass (er)-kommt.
 g134	Gerundium	Ich höre bei der Arbeit Musik.	Ascolto musica lavorando.	(ich)-höre Musik arbeitend.
 g135	Wortstellung – Adverbien	Ich esse oft Fisch.	Mangio spesso il pesce.	(ich)-esse oft den Fisch.
+p01	Weggelassenes Subjekt	Wir arbeiten heute nicht.	Oggi non lavoriamo.	Heute nicht (wir)-arbeiten.
+p02	Anderes Geschlecht	Die Sonne ist heiß.	Il sole è caldo.	Der.m Sonne ist heiß.
+p03	piacere	Ich mag Katzen.	Mi piacciono i gatti.	Mir gefallen die Katzen.
+p04	essere × haben	Ich habe in der Stadt gewohnt und bin dort geblieben.	Ho abitato in città e ci sono rimasto.	(ich)-habe gewohnt in Stadt und dort bin geblieben.
+p05	Verb nicht am Ende	Ich denke, dass du recht hast.	Penso che tu abbia ragione.	(ich)-denke dass du habest.subj Recht.
+p06	Possessiv mit Artikel	Mein Auto ist neu.	La mia macchina è nuova.	Die mein Auto ist neu.
+p07	Wetter mit fare	Es ist kalt.	Fa freddo.	(es)-macht Kälte.
+p08	da + Präsens	Ich lerne seit einem Jahr Italienisch.	Studio italiano da un anno.	(ich)-lerne Italienisch seit ein Jahr.

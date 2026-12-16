@@ -107,3 +107,11 @@ g105	Data – numero ordinale	Oggi è il tre maggio.	Heute ist der dritte Mai.	O
 g106	Numeri – 21 (unità prima delle decine)	Ho ventun anni.	Ich bin einundzwanzig Jahre alt.	Io sono uno-e-venti anni vecchio.
 g107	Verbo lassen	Mi faccio tagliare i capelli.	Ich lasse mir die Haare schneiden.	Io lascio a-me.dat i.acc capelli tagliare.
 g108	Verbo anfangen + zu	Comincia a piovere.	Es fängt an zu regnen.	Esso prende.ä-t su a piovere.
+p01	Genere diverso	Il sole splende e la luna pure.	Die Sonne scheint und der Mond auch.	La.f sole splende e il.m luna anche.
+p02	Verbo in seconda posizione	Stasera guardo un film.	Heute Abend sehe ich einen Film.	Oggi sera guardo io un.acc film.
+p03	Verbo alla fine	Credo che lui abbia ragione.	Ich glaube, dass er recht hat.	Io credo, che lui ragione ha.
+p04	Soggetto obbligatorio	Piove.	Es regnet.	Esso piove.
+p05	« mi piace » → gern	Mi piace cucinare.	Ich koche gern.	Io cucino volentieri.
+p06	Participio alla fine	Ho comprato il pane stamattina.	Ich habe heute Morgen das Brot gekauft.	Io ho oggi mattina il pane comprato.
+p07	« ho fame » → Ich habe Hunger	Ho fame e ho freddo.	Ich habe Hunger und mir ist kalt.	Io ho fame e a-me.dat è freddo.
+p08	Verbo separabile	Mi alzo presto.	Ich stehe früh auf.	Io sto presto su.

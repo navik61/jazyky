@@ -138,3 +138,11 @@ g136	Zufälliges se	Mir sind die Schlüssel heruntergefallen.	Se me cayeron las 
 g137	Konjunktion – porque	Ich bleibe, weil ich müde bin.	Me quedo porque estoy cansado.	Mich (ich)-bleibe weil (ich)-bin.estar müde.m.
 g138	Indirekte Rede	Er sagt, dass er kommt.	Dice que viene.	(Er)-sagt dass (er)-kommt.
 g139	Gerundium	Ich höre Musik beim Arbeiten.	Escucho música trabajando.	(Ich)-höre Musik arbeitend.
+p01	ser × estar	Er ist Arzt und heute ist er krank.	Es médico y hoy está enfermo.	(er)-ist.ser Arzt und heute ist.estar krank.
+p02	Verbstellung	Ich glaube, dass er morgen kommt.	Creo que viene mañana.	(ich)-glaube dass (er)-kommt morgen.
+p03	Geschlecht anders	Die Sonne scheint und der Mond auch.	El sol brilla y la luna también.	Der.m Sonne scheint und die.f Mond auch.
+p04	«gern» → gustar	Ich lese gern.	Me gusta leer.	Mir gefällt lesen.
+p05	por × para	Danke für die Blumen, sie sind für meine Mutter.	Gracias por las flores, son para mi madre.	Danke wegen die Blumen, (sie)-sind für meine Mutter.
+p06	Personales a	Ich sehe meinen Lehrer.	Veo a mi profesor.	(ich)-sehe zu mein Lehrer.
+p07	hay × estar	Es gibt eine Bank, die Bank ist dort.	Hay un banco, el banco está allí.	Es-gibt ein Bank, die Bank ist.estar dort.
+p08	Negation doppelt	Ich sehe niemanden.	No veo a nadie.	Nicht (ich)-sehe zu niemand.

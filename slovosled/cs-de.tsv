@@ -111,3 +111,11 @@ g109	Besitz – u (Genitiv)	Bei mir ist alles in Ordnung.	U mě je všechno v po
 g110	Verneinung – Genitiv bei Objekt	Ich sehe niemanden.	Nikoho nevidím.	Niemanden.acc (ich)-nicht-sehe.
 g111	Konjunktion – a / ale	Ich möchte kommen, aber ich habe keine Zeit.	Chtěl bych přijít, ale nemám čas.	Wollte.m (ich)-würde kommen.pf, aber (ich)-nicht-habe Zeit.acc.
 g112	Höflichkeit – prosím / děkuji	Danke, bitte schön.	Děkuji, prosím.	(ich)-danke, bitte.
+p01	Keine Artikel	Ich habe einen Hund. Der Hund ist klein.	Mám psa. Ten pes je malý.	(ich)-habe Hund.acc. Der Hund ist klein.
+p02	Weggelassenes Subjekt	Wir wohnen in Brno.	Bydlíme v Brně.	(wir)-wohnen in Brünn.loc.
+p03	Doppelte Verneinung	Niemand weiß etwas.	Nikdo nic neví.	Niemand nichts nicht-weiß.
+p04	Reflexives se	Ich heiße Petr.	Jmenuji se Petr.	(ich)-nenne sich Petr.
+p05	Aspekt	Ich habe den Brief geschrieben.	Napsal jsem ten dopis.	Geschrieben.pf bin jener Brief.acc.
+p06	Alter – dativ	Ich bin zwanzig Jahre alt.	Je mi dvacet let.	Ist mir.dat zwanzig Jahre.gen.
+p07	Wortstellung: se an zweiter Stelle	Gestern bin ich früh zurückgekommen.	Včera jsem se vrátil brzy.	Gestern bin sich zurückgekehrt früh.
+p08	Zahlen ab fünf + Genitiv	Ich habe fünf Bücher.	Mám pět knih.	(ich)-habe fünf Bücher.gen.

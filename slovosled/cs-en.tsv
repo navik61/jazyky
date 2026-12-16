@@ -105,3 +105,11 @@ c103	Modal verb – umět (can, know how to)	I can swim.	Umím plavat.	(I)-know-
 c104	Modal verb – mít (should)	You should rest.	Měl bys odpočívat.	Had.m (you)-would rest.
 c105	Subordinate clause – protože (because)	I am staying at home because I am ill.	Zůstávám doma, protože jsem nemocný.	(I)-stay at-home, because (I)-am ill.m.
 c106	Subordinate clause – když (when)	When it rains, I stay at home.	Když prší, zůstávám doma.	When (it)-rains, (I)-stay at-home.
+p01	No articles	I have a cat. The cat is black.	Mám kočku. Ta kočka je černá.	(I)-have cat.acc. That cat is black.
+p02	Dropped subject	We are tired.	Jsme unavení.	(we)-are tired.pl.
+p03	Double negative	I never see anyone.	Nikdy nikoho nevidím.	Never nobody.acc (I)-not-see.
+p04	Reflexive se	My name is John.	Jmenuji se Jan.	(I)-call myself Jan.
+p05	Aspect	I was reading a book, and then I finished it.	Četl jsem knihu a pak jsem ji přečetl.	Read.impf am book.acc and then am it read.pf.
+p06	Feelings with dative	I am cold.	Je mi zima.	Is to-me.dat cold.
+p07	Clitic in second position	Yesterday I went home early.	Včera jsem šel domů brzy.	Yesterday am went.m home early.
+p08	Numbers from five	I have five brothers.	Mám pět bratrů.	(I)-have five brothers.gen.

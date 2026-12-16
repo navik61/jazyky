@@ -145,3 +145,11 @@ g143	Avoir – sensaciones	Tengo hambre y tengo frío.	J'ai faim et j'ai froid.	
 g144	Avoir – dolores	Me duele la cabeza.	J'ai mal à la tête.	Yo-tengo mal a la cabeza.
 g145	Tiempo atmosférico (faire)	Hoy hace buen tiempo.	Il fait beau aujourd'hui.	Ello hace bueno hoy.
 g146	Jouer à × jouer de	Juega al fútbol y toca la guitarra.	Il joue au football et il joue de la guitare.	Él juega a-el fútbol y él juega de la guitarra.
+p01	Sujeto obligatorio	Vivimos en Madrid.	Nous habitons à Madrid.	Nosotros vivimos en Madrid.
+p02	Partitivo	Quiero agua.	Je veux de l'eau.	Yo quiero de la agua.
+p03	ne … pas	No entiendo.	Je ne comprends pas.	Yo no comprendo paso.
+p04	Edad y hambre – avoir	Tengo hambre.	J'ai faim.	Yo tengo hambre.
+p05	Pasado con être	He llegado tarde.	Je suis arrivé tard.	Yo soy llegado tarde.
+p06	Pronombre antes del infinitivo	Quiero verlo.	Je veux le voir.	Yo quiero lo ver.
+p07	Futuro tras quand	Cuando llegues, llámame.	Quand tu arriveras, appelle-moi.	Cuando tú llegarás, llama-me.
+p08	«Hay» → il y a	Hay un problema.	Il y a un problème.	Ello allí ha un problema.

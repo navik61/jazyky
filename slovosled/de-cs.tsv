@@ -104,3 +104,11 @@ g102	Datum – řadová číslovka	Dnes je pátého května.	Heute ist der fünf
 g103	Číslovky – 21 (jednotky před desítkami)	Je mi jednadvacet.	Ich bin einundzwanzig Jahre alt.	Já jsem jedna_a_dvacet rok starý.
 g104	Sloveso lassen	Nechám se ostříhat.	Ich lasse mir die Haare schneiden.	Já nechat já.dat [the].acc vlasy stříhat.
 g105	Sloveso anfangen + zu	Začíná pršet.	Es fängt an zu regnen.	To začíná k pršet.
+p01	Rod se liší od češtiny	Ta dívka má to nejlepší kolo.	Das Mädchen hat das beste Fahrrad.	To.n děvče má to nejlepší kolo.
+p02	Sloveso na druhém místě	Zítra jedu do Prahy.	Morgen fahre ich nach Prag.	Zítra jedu já do Prahy.
+p03	Odlučitelná předpona	Vstávám v šest hodin.	Ich stehe um sechs Uhr auf.	Já stojím v šest hodin nahoru.
+p04	Vazba es ist mir	Je mi zima.	Mir ist kalt.	Mně je zima.
+p05	Jeden zápor	Nikdo nikdy nic neví.	Niemand weiß jemals etwas.	Nikdo ví kdy něco.
+p06	Povolání bez členu	Můj otec je učitel.	Mein Vater ist Lehrer.	Můj otec je učitel.
+p07	Čas – půl osmé × halb acht	Vlak jede v půl osmé.	Der Zug fährt um halb acht.	Ten vlak jede v půl osmé.
+p08	Zvratnost se liší	Učím se německy a hraju si.	Ich lerne Deutsch und ich spiele.	Já učím němčinu a já hraju.

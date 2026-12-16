@@ -111,3 +111,11 @@ g109	Posesión – u (genitivo)	Por mi parte todo va bien.	U mě je všechno v p
 g110	Negación – genitivo del objeto	No veo a nadie.	Nikoho nevidím.	Nadie.acc (yo)-no-veo.
 g111	Conjunción – a / ale	Quisiera venir, pero no tengo tiempo.	Chtěl bych přijít, ale nemám čas.	Querido.m (yo)-sería venir.pf, pero (yo)-no-tengo tiempo.acc.
 g112	Cortesía – prosím / děkuji	Gracias, de nada.	Děkuji, prosím.	(yo)-agradezco, por-favor.
+p01	Sin artículos	Tengo un perro. El perro es grande.	Mám psa. Ten pes je velký.	Tengo perro.acc. Ese perro es grande.
+p02	Ser y estar → být	Soy médico y estoy en casa.	Jsem lékař a jsem doma.	Soy médico y estoy en-casa.
+p03	Doble negación	Nunca veo a nadie.	Nikdy nikoho nevidím.	Nunca a-nadie.acc no-veo.
+p04	Casos	Doy un libro a mi madre.	Dávám mamince knihu.	Doy mamá.dat libro.acc.
+p05	Reflexivo se	Me llamo Ana.	Jmenuji se Anna.	Llamo se Anna.
+p06	Aspecto	Escribí la carta entera.	Napsal jsem celý dopis.	Escrito.pf soy entera carta.acc.
+p07	Sensaciones con dativo	Tengo calor.	Je mi horko.	Es me.dat calor.
+p08	Posición de se	Ayer me desperté tarde.	Včera jsem se probudil pozdě.	Ayer soy se despertado.pf tarde.

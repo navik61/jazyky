@@ -107,3 +107,11 @@ g105	Date – nombre ordinal	Aujourd'hui, nous sommes le trois mai.	Heute ist de
 g106	Nombres – 21 (unités avant dizaines)	J'ai vingt et un ans.	Ich bin einundzwanzig Jahre alt.	Je suis un-et-vingt ans âgé.
 g107	Verbe lassen	Je me fais couper les cheveux.	Ich lasse mir die Haare schneiden.	Je laisse à-moi.dat les.acc cheveux couper.
 g108	Verbe anfangen + zu	Il commence à pleuvoir.	Es fängt an zu regnen.	Il attrape.ä-t à à pleuvoir.
+p01	Genre différent	La lune est belle ce soir.	Der Mond ist heute Abend schön.	Le.m lune est aujourd'hui soir beau.
+p02	Verbe en deuxième position	Demain, je vais à Vienne.	Morgen fahre ich nach Wien.	Demain vais je à Vienne.
+p03	Verbe à la fin	Je sais qu'il est malade.	Ich weiß, dass er krank ist.	Je sais, que il malade est.
+p04	Place de l'infinitif	Je veux acheter un nouveau vélo.	Ich will ein neues Fahrrad kaufen.	Je veux un.n nouveau vélo acheter.
+p05	« on » → man	On parle allemand ici.	Hier spricht man Deutsch.	Ici parle on allemand.
+p06	« depuis » → seit	J'attends depuis une heure.	Ich warte seit einer Stunde.	Je attends depuis une.dat heure.
+p07	Verbe séparable	Le film commence à huit heures.	Der Film fängt um acht Uhr an.	Le film prend à huit heures en.
+p08	« avoir froid » → mir ist kalt	J'ai froid.	Mir ist kalt.	À-moi.dat est froid.

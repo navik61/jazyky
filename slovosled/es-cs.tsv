@@ -129,3 +129,11 @@ g127	Infinitiv po předložce	Před jídlem si myju ruce.	Antes de comer, me lav
 g128	Slovosled – příslovce	Často chodím do kina.	Voy al cine a menudo.	(já)-jít do_[the] kino často.
 g129	Zdvořilost – usted	Jak se jmenujete?	¿Cómo se llama usted?	Jak se (vy)-nazývat vy?
 g130	Tykání – estar	Jak se máš?	¿Cómo estás?	Jak (ty)-jsi.estar?
+p01	Ser × estar – vlastnost a stav	Můj bratr je milý, ale dnes je unavený.	Mi hermano es simpático, pero hoy está cansado.	Můj bratr je.ser milý, ale dnes je.estar unavený.
+p02	Člen – neurčitý × určitý	Vidím psa. Ten pes je černý.	Veo un perro. El perro es negro.	Vidím jeden pes. Ten pes je.ser černý.
+p03	Jmenovat se	Jak se jmenuješ? Jmenuju se Eva.	¿Cómo te llamas? Me llamo Eva.	Jak se.2sg voláš? Se.1sg volám Eva.
+p04	Por × para	Děkuji za dárek, je pro mámu.	Gracias por el regalo, es para mi madre.	Díky za ten dárek, je.ser pro můj matka.
+p05	Gustar – obrácená vazba	Mám rád knihy.	Me gustan los libros.	Mně líbí-se.3pl ty knihy.
+p06	Osobní a u předmětu	Hledám svou sestru.	Busco a mi hermana.	Hledám k moje sestra.
+p07	Jednoduchá minulost × perfektum	Dnes jsem jedl rybu, včera maso.	Hoy he comido pescado, ayer comí carne.	Dnes mám snědeno rybu, včera jedl-jsem maso.
+p08	Věk – tener	Je mi třicet let.	Tengo treinta años.	Mám třicet let.

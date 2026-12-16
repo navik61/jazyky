@@ -102,3 +102,11 @@ g100	Avverbi di frequenza	È sempre puntuale.	She is always on time.	Lei è semp
 g101	Articolo – plurale generale	I gatti amano il latte.	Cats like milk.	Gatti piacere latte.
 g102	Articolo – verità generale	Il sole sorge a est.	The sun rises in the east.	Il sole sorgere-s in l'est.
 g103	Much / many	Non abbiamo molto tempo.	We do not have much time.	Noi [do] non avere molto tempo.
+p01	Present Perfect × passato con data	L'ho visto ieri.	I saw him yesterday.	Io vidi lui ieri.
+p02	Soggetto obbligatorio	Piove e fa freddo.	It is raining and it is cold.	Esso è piovendo e esso è freddo.
+p03	Età con « to be »	Ho vent'anni e ho sonno.	I am twenty years old and I am sleepy.	Io sono venti anni vecchio e io sono assonnato.
+p04	« piacere » → like	Mi piace molto il tuo giardino.	I like your garden very much.	Io gradisco tuo giardino molto tanto.
+p05	« da » → for	Studio inglese da due anni.	I have been studying English for two years.	Io ho stato studiando inglese per due anni.
+p06	Domande con « do »	Che cosa mangi a colazione?	What do you eat for breakfast?	Che-cosa fai tu mangiare per colazione?
+p07	Falso amico « camera »	La mia camera è piccola.	My room is small.	Mia stanza è piccola.
+p08	Plurali invariabili in italiano	Ho bisogno di informazioni.	I need information.	Io ho-bisogno informazione.sg.
