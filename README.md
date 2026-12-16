@@ -261,9 +261,11 @@ id	cs	de	en	it	fr	es	ru
 o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 ```
 
-- Dvě sady: `obecne` (~5 000 pojmů: základní slovesa, dům, město, jídlo, tělo,
+- Dvě sady: `obecne` (~4 600 pojmů: základní slovesa, dům, město, jídlo, tělo,
   práce, ekonomika, technika, příroda, pocity, ustálená spojení) a `golf` (~1
-  500 pojmů golfové terminologie). Golfová sada se vybírá klíčem `<kód>_golf`.
+  400 pojmů golfové terminologie). Golfová sada se vybírá klíčem `<kód>_golf`.
+- Zdvojené pojmy (stejný význam pod dvěma `id`) jsou sloučené; dvojice
+  zrušeného a ponechaného `id` je v `nastroje/sloucene-pojmy.tsv`.
 - Varianty se oddělují `/` a čtou se zvlášť (`la clé / la clef`). Poznámky v
   závorce upřesňují význam.
 - Pojem, kterému chybí slovo v tvém nebo cílovém jazyce, se při procvičování

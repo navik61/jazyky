@@ -268,9 +268,11 @@ id	cs	de	en	it	fr	es	ru
 o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 ```
 
-- Two sets: `obecne` (general, ~5,000 concepts: basic verbs, home, town, food,
+- Two sets: `obecne` (general, ~4,600 concepts: basic verbs, home, town, food,
   body, work, economy, technology, nature, feelings, set phrases) and `golf`
-  (~1,500 golf terms). The golf set is selected with `<code>_golf`.
+  (~1,400 golf terms). The golf set is selected with `<code>_golf`.
+- Duplicate concepts (one meaning under two ids) are merged; the removed and
+  kept ids are listed in `nastroje/sloucene-pojmy.tsv`.
 - Variants are separated by `/` and read separately (`la clé / la clef`). Notes
   in parentheses clarify the meaning.
 - A concept missing the word in your or the target language is skipped during

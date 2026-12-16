@@ -22,7 +22,7 @@ g00020	kopec	der Hügel	the hill	la collina	la colline	la colina	холм	पह
 g00021	údolí	das Tal	the valley	la valle	la vallée	el valle	долина	घाटी
 g00022	prohlubeň / kotlina	die Senke	the hollow	la depressione	la dépression	la depresión	впадина	गड्ढा / खोखल
 g00023	golfový míček	der Golfball	the golf ball	la pallina da golf	la balle de golf	la pelota de golf	мяч для гольфа	गोल्फ की गेंद
-g00024	hůl (golfová)	der Schläger	the club	la mazza	le club	el palo	клюшка	गोल्फ क्लब
+g00024	hůl	der Schläger	the club	la mazza	le club	el palo	клюшка	गोल्फ क्लब
 g00025	železo (hole)	das Eisen	the iron	il ferro	le fer	el hierro	айрон	आयरन
 g00026	dřevo (hole)	das Holz	the wood	il legno	le bois	la madera	вуд	वुड
 g00027	driver	der Driver	the driver	il driver	le driver	el driver	драйвер	ड्राइवर
@@ -86,7 +86,6 @@ g00084	číst green	das Grün lesen	to read the green	leggere il green	lire le g
 g00085	linie / čtení	die Linie	the line	la linea	la ligne	la línea	линия	रेखा / पठन
 g00086	sklon / klesání	das Gefälle	the slope	la pendenza	la pente	la pendiente	уклон	ढलान
 g00087	přepadání (čtení greenu)	der Break	the break	la caduta	la chute	la caída	перепад	ढलाव
-g00088	zalomení (putt)	der Break	the break	il break	le break	el break	брейк	ब्रेक
 g00089	pozice míčku	die Ballposition	the ball position	la posizione della pallina	la position de la balle	la posición de la bola	позиция мяча	गेंद की स्थिति
 g00090	lie / pozice míčku v trávě	das Lie	the lie	il lie	le lie	el lie	лай	लाइ / घास में गेंद की स्थिति
 g00091	dobré lie	das gute Lie / gutes Lie	a good lie	un buon lie	un bon lie	un buen lie	хороший лай	अच्छा लाइ
@@ -149,7 +148,6 @@ g00147	tenká rána / bladed	der Thin Shot	a thin shot / bladed	un colpo magro	u
 g00148	shank	der Shank	a shank	uno shank	un shank	un shank	шенк	शैंक
 g00149	šlápnutí vedle	der Luftschlag	a whiff	un colpo a vuoto	un coup dans le vide	un golpe en falso	промах мимо мяча	गेंद से चूकना
 g00150	mimo hřiště (OB)	das Aus	out of bounds	fuori limite	hors limites	fuera de límites	аут	आउट ऑफ बाउंड्स
-g00151	mimo hřiště	Out of Bounds	out of bounds	fuori limite	hors limites	fuera de límites	аут	आउट ऑफ बाउंड्स
 g00152	žluté kolíky (vodní překážka)	die gelben Pfähle	yellow stakes	paletti gialli	piquets jaunes	estacas amarillas	жёлтые колышки	पीले खूंटे
 g00153	červené kolíčky (boční překážka)	die roten Pfähle	red stakes	paletti rossi	piquets rouges	estacas rojas	красные колышки	लाल खूंटे
 g00154	bílé označení (OB)	die weiße Markierung	white markings	segnali bianchi	marques blanches	marcas blancas	белая разметка	सफेद निशान
@@ -190,7 +188,6 @@ g00188	míček je v jamce	Der Ball ist im Loch	The ball is in the hole	La pallin
 g00189	Zapíchnuto!	Eingelocht!	Holed out!	Imbucata!	Dans le trou !	¡Embocada!	В лунку!	होल में!
 g00190	to byl birdie	Das war ein Birdie	That was a birdie	Era un birdie	C'était un birdie	Fue un birdie	Это был берди	वह बर्डी था
 g00191	to byl eagle	Das war ein Eagle	That was an eagle	Era un eagle	C'était un eagle	Fue un eagle	Это был игл	वह ईगल था
-g00192	hole in one!	Hole in One!	Hole in one!	Buca in uno!	Trou en un !	¡Hoyo en uno!	Хол-ин-уан!	होल इन वन!
 g00193	gratulace!	Herzlichen Glückwunsch!	Congratulations!	Congratulazioni!	Félicitations !	¡Felicidades!	Поздравляю!	बधाई हो!
 g00194	Dobře uděláno!	Gut gemacht!	Well done!	Ben fatto!	Bien joué !	¡Bien hecho!	Молодец!	शाबाश!
 g00195	kolik ran?	Wie viele Schläge?	How many strokes?	Quanti colpi?	Combien de coups ?	¿Cuántos golpes?	Сколько ударов?	कितने शॉट?
@@ -271,7 +268,6 @@ g00269	cvičný bunker	der Übungsbunker	the practice bunker	il bunker di pratic
 g00270	žluté tee (dámské / seniorské)	das gelbe Tee	the yellow tees	i tee gialli	les départs jaunes	las salidas amarillas	жёлтые ти	पीला टी
 g00271	červené tee (dámské)	das rote Tee	the red tees	i tee rossi	les départs rouges	las salidas rojas	красные ти	लाल टी
 g00272	bílé tee	das weiße Tee	the white tees	i tee bianchi	les départs blancs	las salidas blancas	белые ти	सफेद टी
-g00273	žluté tee	das gelbe Tee	the yellow tees	i tee gialli	les départs jaunes	las salidas amarillas	жёлтые ти	पीला टी
 g00274	modré tee	das blaue Tee	the blue tees	i tee blu	les départs bleus	las salidas azules	синие ти	नीला टी
 g00275	černé tee (championship)	das schwarze Tee	the black tees	i tee neri	les départs noirs	las salidas negras	чёрные ти	काला टी
 g00276	tee značení	die Teemarkierung	the tee marker	il segnatee	le marqueur de départ	la marca de salida	разметка ти	टी मार्कर
@@ -281,7 +277,6 @@ g00279	označení 150 metrů	die 150-Meter-Markierung	the 150-metre marker	il se
 g00280	course handicap	das Platzhandicap	the course handicap	il course handicap	le handicap de parcours	el hándicap de campo	гандикап поля	कोर्स हैंडीकैप
 g00281	slope	der Slope	the slope	lo slope	le slope	el slope	слоуп	स्लोप
 g00282	course rating	das Course Rating	the course rating	il course rating	le course rating	el course rating	курс-рейтинг	कोर्स रेटिंग
-g00283	playing handicap	die Spielvorgabe	the playing handicap	l'handicap di gioco	le handicap de jeu	el hándicap de juego	игровой гандикап	प्लेइंग हैंडीकैप
 g00284	netto skóre	der Nettoscore	the net score	il punteggio netto	le score net	el resultado neto	нетто-результат	नेट स्कोर
 g00285	brutto skóre	der Bruttoscore	the gross score	il punteggio lordo	le score brut	el resultado bruto	брутто-результат	ग्रॉस स्कोर
 g00286	diferenční skóre	das Score-Differential	the differential / the score differential	il differenziale / il differenziale di punteggio	le différentiel	el diferencial	дифференциал	अंतर स्कोर
@@ -607,7 +602,6 @@ g00605	vyhlášení výsledků	die Siegerehrung	the awards ceremony	la premiazio
 g00606	vítěz	der Sieger	the winner	il vincitore	le vainqueur	el ganador	победитель	विजेता
 g00607	vítězka	die Siegerin	the winner (female)	la vincitrice	la vainqueure	la ganadora	победительница	महिला विजेता
 g00608	gratulace k vítězství	Herzlichen Glückwunsch zum Sieg	Congratulations on your win	Congratulazioni per la vittoria	Félicitations pour la victoire	Felicidades por la victoria	Поздравляю с победой	जीत की बधाई
-g00609	dobře zahráno	gut gespielt	well played	ben giocato	bien joué	bien jugado	хорошо сыграно	अच्छा खेला
 g00610	statečně zahráno	tapfer gespielt	bravely played	giocato con coraggio	joué avec courage	jugado con valentía	смело сыграно	बहादुरी से खेला
 g00611	to bylo těsné	das war knapp	that was close	c'è mancato poco	c'était serré	ha sido por poco	это было близко	मुकाबला बहुत कड़ा था
 g00612	příště	beim nächsten Mal	next time	la prossima volta	la prochaine fois	la próxima vez	в следующий раз	अगली बार
@@ -644,8 +638,6 @@ g00642	relaxovat	entspannen	relax	rilassarsi	se détendre	relajarse	рассла
 g00643	setkávat se s přáteli	Freunde treffen	meet friends	incontrare gli amici	retrouver des amis	quedar con amigos	встречаться с друзьями	दोस्तों से मिलना
 g00644	společenská hra	das gesellige Spiel	the social game	il gioco sociale	le jeu social	el juego social	игра для общения	सामाजिक खेल
 g00645	golf je celoživotní hra	Golf ist ein lebenslanges Spiel	golf is a lifelong game		le golf est un jeu pour la vie			गोल्फ जीवन भर का खेल है
-g00646	startovní úhel	der Startwinkel	the launch angle	l'angolo di partenza	l'angle de lancement	el ángulo de salida	угол вылета	लॉन्च एंगल
-g00647	spin / otáčky	die Spin-Rate	the spin rate	il tasso di spin	le taux de spin	la tasa de spin	скорость вращения	स्पिन दर
 g00648	rozptyl / odchylka	die Streuung	the dispersion	la dispersione	la dispersion	la dispersión	разброс	बिखराव
 g00649	smash faktor	der Smash-Faktor	the smash factor	il fattore smash	le facteur smash	el factor smash	смэш-фактор	स्मैश फैक्टर
 g00650	úhel náběhu	der Angriffswinkel	the attack angle	l'angolo di attacco	l'angle d'attaque	el ángulo de ataque	угол атаки	अटैक एंगल
@@ -682,8 +674,6 @@ g00680	upravené brutto skóre	das bereinigte Brutto-Ergebnis	the adjusted gross
 g00681	netto double bogey	Netto-Doppelbogey	net double bogey	netto doppio bogey	double bogey net	doble bogey neto	нетто дубль-богги	नेट डबल बोगी
 g00682	golfová aplikace	die Golf-App	the golf app	l'applicazione golf	l'application de golf	la aplicación de golf	гольф-приложение	गोल्फ ऐप
 g00683	nahrát skóre	die Runde einreichen	submit a score	inviare il punteggio	soumettre la carte	enviar la tarjeta	отправить счёт	स्कोर जमा करना
-g00684	zasažená fairways (%)	Fairways getroffen	fairways hit	fairways colpiti	fairways touchés	calles acertadas	попадания в фервей	फेयरवे हिट (%)
-g00685	greeny v regulaci (%)	Greens in Regulation	greens in regulation	green in regolazione	greens en régulation	greens en regulación	грины в регуляции	ग्रीन इन रेगुलेशन (%)
 g00686	blízkost k jamce	die Nähe zur Fahne	proximity to hole	la vicinanza alla buca	la proximité du trou	la proximidad al hoyo	близость к лунке	होल से निकटता
 g00687	vysoká dráha letu	hohe Flugkurve	a high ball flight	traiettoria alta	la trajectoire haute	la trayectoria alta	высокая траектория	ऊँचा उड़ान पथ
 g00688	nízká dráha letu	niedrige Flugkurve	a low ball flight	traiettoria bassa	la trajectoire basse	la trayectoria baja	низкая траектория	नीचा उड़ान पथ
@@ -790,7 +780,6 @@ g00788	herbicid	das Herbizid	the herbicide	l'erbicida	l'herbicide	el herbicida	�
 g00789	plevel	das Unkraut	the weed	l'erbaccia	la mauvaise herbe	la maleza	сорняк	खरपतवार
 g00790	péče o green	die Grünpflege	green care	la cura del green	l'entretien du green	el cuidado del green	уход за грином	ग्रीन की देखभाल
 g00791	měřit rychlost greenu	die Grüngeschwindigkeit messen	measure the green speed	misurare la velocità del green	mesurer la vitesse du green	medir la velocidad del green	измерять скорость грина	ग्रीन की गति मापना
-g00792	stimpmeter	das Stimpmeter	the stimpmeter	lo stimpmeter	le stimpmètre	el stimpmeter	стимпметр	स्टिम्पमीटर
 g00793	měnit polohy jamek	die Lochpositionen wechseln	change the hole positions	cambiare le posizioni delle buche	changer les positions des trous	cambiar las posiciones de los hoyos	менять позиции лунок	होल की स्थिति बदलना
 g00794	přesouvat tee značky	die Teemarkierungen versetzen	move the tee markers	spostare i marker del tee	déplacer les repères de départ	mover las marcas de salida	переносить маркеры ти	टी मार्कर खिसकाना
 g00795	hřiště je zavřeno	der Platz ist geschlossen	the course is closed	il campo è chiuso	le parcours est fermé	el campo está cerrado	поле закрыто	कोर्स बंद है
@@ -1007,37 +996,27 @@ g01005	bunker / písková překážka	der Bunker	the bunker	il bunker	le bunker	
 g01006	písková překážka (AmE)	die Sandfalle	the sand trap	la trappola di sabbia	le piège de sable	la trampa de arena	песчаная ловушка	सैंड ट्रैप
 g01007	boční překážka	das seitliche Hindernis	the lateral hazard	l'ostacolo laterale	l'obstacle latéral	el obstáculo lateral	боковое препятствие	पार्श्विक बाधा
 g01008	trestná oblast (nová pravidla)	der Strafbereich	the penalty area	l'area di penalità	la zone de pénalité	el área de penalización	штрафная зона	दंड क्षेत्र
-g01009	rybník	der Teich	the pond	lo stagno	l'étang	el estanque	пруд	तालाब
 g01010	keř / křoviny	der Busch	the bush	il cespuglio	le buisson	el arbusto	куст	झाड़ी
 g01011	násep	der Damm	the embankment	la scarpata	le talus	el terraplén	насыпь	तटबंध
-g01012	prohlubeň / díra	die Senke	the hollow	la depressione	la dépression	la hondonada	впадина	गड्ढा
-g01013	železo	das Eisen	the iron	il ferro	le fer	el hierro	железо	आयरन
-g01014	hybrid	das Hybrid	the hybrid	l'ibrido	l'hybride	el híbrido	гибрид	हाइब्रिड
 g01015	bag / taška	die Tasche	the bag	la sacca	le sac	la bolsa	бэг	बैग
-g01016	vozík (ruční)	der Trolley	the trolley	il carrello	le chariot	el carro	тележка	ट्रॉली
 g01017	golfový vozík (motorový)	das Golfcart	the buggy / the golf cart	il golf cart	la voiturette	el buggy	гольф-кар	गोल्फ कार्ट
 g01018	pitch markovátko	die Pitchgabel	the pitch repairer	il riparatore di pitch	la fourchette à pitch	el reparapiques	вилка для питч-марок	पिच रिपेयरर
 g01019	spiky / tretry	die Golfschuhe	the spikes	gli spikes	les spikes	los spikes	шипы	गोल्फ जूते
 g01020	na par / rovno	Par	level par	pari	par	par	пар	पार
 g01021	odpal / drive	der Abschlag	the drive	il drive	le drive	el drive	драйв	ड्राइव
 g01022	přístřel	der Annäherungsschlag	the approach shot	il colpo di avvicinamento	le coup d'approche	el golpe de aproximación	подход	अप्रोच शॉट
-g01023	zapíchnout / dokončit jamku	einlochen	to hole out	imbucare	terminer le trou	embocar	закончить лунку	होल आउट करना
 g01024	vlajka	die Fahne	the flag	la bandiera	le drapeau	la bandera	флаг	झंडा
 g01025	pin / tyčka	der Flaggenstock	the flagstick / pin	la bandierina / il pin	le drapeau	la bandera	флагшток	पिन / ध्वजदंड
-g01026	linie puttu	die Linie	the line	la linea	la ligne	la línea	линия	पट की रेखा
 g01027	lie / pozice míčku	die Lage	the lie	il lie	le lie	el lie	лай	लाई
 g01028	těsné lie	die knappe Lage	a tight lie	un lie stretto / il lie stretto	un lie serré	un lie apretado	плотный лай	कसा हुआ लाई
-g01029	divot / vykopaný drn	das Divot	the divot	il divot	le divot	el divot	дивот	डिवॉट
 g01030	pitchmark / dopadová stopa	das Pitchmark	the pitch mark	il segno di pitch	la marque de pitch	la marca de impacto	питч-марка	पिच मार्क
 g01031	backswing	der Rückschwung	the backswing	il backswing	le backswing	el backswing	бэксвинг	बैकस्विंग
 g01032	follow-through	der Durchschwung	the follow-through	il follow-through	le follow-through	el follow-through	фоллоу-тру	फॉलो-थ्रू
 g01033	grip / uchopení	der Griff	the grip	la presa	le grip	el grip	хват	ग्रिप
-g01034	adresa (příprava na ránu)	die Ansprechposition	the address	l'address	l'adresse	el address	стойка	एड्रेस
 g01035	otevřená plocha	offene Schlagfläche	open face	faccia aperta	face ouverte	cara abierta	открытая плоскость	खुला फेस
 g01036	zavřená plocha	geschlossene Schlagfläche	closed face	faccia chiusa	face fermée	cara cerrada	закрытая плоскость	बंद फेस
 g01037	čtvercová plocha	gerade Schlagfläche	square face	faccia quadrata	face carrée	cara cuadrada	прямая плоскость	सीधा फेस
 g01038	tenká rána	der dünne Schlag	a thin shot	il colpo sottile	un coup mince	un golpe flojo	тонкий удар	पतला शॉट
-g01039	šlápnutí vedle / mišung	der Luftschlag	a whiff	il colpo a vuoto	un coup dans le vide	un golpe en falso	промах	खाली स्विंग
 g01040	červené kolíky (boční překážka)	rote Pfähle	red stakes	paletti rossi	piquets rouges	estacas rojas	красные колышки	लाल खूंटियां
 g01041	bílé kolíky / linie (OB)	die weißen Pfosten / Linie	white stakes	i paletti bianchi / la linea	les piquets blancs / la ligne	las estacas blancas / la línea	белые колышки / линия	सफेद खूंटे / रेखा
 g01042	pravidla	die Regeln	the rules	le regole	les règles	las reglas	правила	नियम
@@ -1045,41 +1024,28 @@ g01043	pravidla golfu	die Golfregeln	the rules of golf	le regole del golf	les r�
 g01044	čtyřka / fourball	der Vierer / der Fourball	a fourball	il fourball	le fourball	el fourball	фурбол	फोरबॉल
 g01045	sólový hráč	der Einzelspieler	a singles player	il giocatore singolo	le joueur en solo	el jugador individual	одиночный игрок	अकेला खिलाड़ी
 g01046	hrací partner	der Spielpartner	the playing partner	il compagno di gioco	le partenaire de jeu	el compañero de juego	партнёр по игре	खेल साथी
-g01047	mohu projít?	Darf ich durchspielen?	May I play through?	Posso passare?	Puis-je passer ?	¿Puedo pasar?	Можно пройти?	क्या मैं आगे निकल सकता हूँ?
-g01048	promiňte!	Entschuldigung!	Sorry!	Mi scusi!	Pardon !	¡Perdón!	Простите!	क्षमा करें!
 g01049	jak daleko je to?	Wie weit ist es?	How far is it?	Quanto manca?	C'est à quelle distance ?	¿Qué distancia hay?	Сколько до цели?	कितनी दूरी है?
 g01050	dropovat míček	den Ball droppen	to drop the ball	droppare la pallina	dropper la balle	dropar la bola	дропнуть мяч	गेंद ड्रॉप करना
-g01051	ranger	der Ranger	the ranger	il ranger	le ranger	el ranger	рейнджер	रेंजर
 g01052	starter	der Starter	the starter	lo starter	le starter	el starter	стартер	स्टार्टर
 g01053	opravte prosím pitchmarky	Bitte Pitchmarken reparieren	Please repair your pitch marks	Per favore ripari i segni di pitch	Veuillez réparer les pitchs	Por favor, repare las marcas de pitch	Пожалуйста, исправляйте питчмарки	कृपया पिच मार्क ठीक करें
-g01054	golfový instruktor	der Golflehrer	the golf instructor	l'istruttore di golf	le professeur de golf	el instructor de golf	инструктор по гольфу	गोल्फ प्रशिक्षक
-g01055	driving range	die Driving Range	the driving range	il driving range	le practice	el campo de prácticas	драйвинг-рейндж	ड्राइविंग रेंज
-g01056	žluté tee (přední)	die gelben Abschläge	the yellow tees	i tee gialli	les départs jaunes	las salidas amarillas	жёлтые ти	पीले टी
 g01057	označení 150 yardů	die 150-Yard-Markierung	the 150-yard marker	il segnale dei 150 yard	le repère des 150 yards	la marca de 150 yardas	отметка 150 ярдов	150 गज का निशान
 g01058	slope rating	das Slope Rating	the slope rating	lo slope rating	le slope rating	el slope rating	слоуп-рейтинг	स्लोप रेटिंग
 g01059	stableford bodování	die Stableford-Wertung	Stableford scoring	il punteggio Stableford	le décompte Stableford	la puntuación Stableford	подсчёт по Стейблфорду	स्टेबलफोर्ड स्कोरिंग
-g01060	body	die Punkte	points	i punti	les points	los puntos	очки	अंक
 g01061	výsledky	die Ergebnisse	the results	i risultati	les résultats	los resultados	результаты	परिणाम
 g01062	slabý / lehký	schwach / leicht	weak / light	debole / leggero	faible / léger	débil / ligero	слабый / лёгкий	कमज़ोर / हल्का
-g01063	siréna	die Sirene	the siren	la sirena	la sirène	la sirena	сирена	सायरन
-g01064	dobrý den (odpoledne)	Guten Tag	Good afternoon	Buon pomeriggio	Bon après-midi	Buenas tardes	Добрый день	शुभ दोपहर
 g01065	hodně štěstí	Viel Glück	Good luck	Buona fortuna	Bonne chance	Buena suerte	Удачи	शुभकामनाएँ
-g01066	19. jamka (bar)	das 19. Loch	the 19th hole	la buca 19	le 19e trou	el hoyo 19	19-я лунка	19वां होल
 g01067	hřiště je krásné	Der Platz ist wunderschön	The course is beautiful	Il campo è bellissimo	Le parcours est magnifique	El campo es precioso	Поле прекрасное	कोर्स बहुत सुंदर है
 g01068	hřiště je náročné	Der Platz ist anspruchsvoll	The course is challenging	Il campo è difficile	Le parcours est difficile	El campo es exigente	Поле сложное	कोर्स चुनौतीपूर्ण है
 g01069	máte handicapový průkaz?	Haben Sie einen Handicap-Ausweis?	Do you have a handicap certificate?	Ha il tesserino di handicap?	Avez-vous un certificat de handicap ?	¿Tiene licencia de hándicap?	У вас есть гандикап-карта?	क्या आपके पास हैंडिकैप प्रमाणपत्र है?
 g01070	golfová členská karta	die Golf-Mitgliedskarte	the golf membership card	la tessera del club	la carte de membre	el carné de socio	членская карта клуба	गोल्फ सदस्यता कार्ड
 g01071	průkaz handicapu	der Handicap-Ausweis	the handicap certificate	il tesserino di handicap	le certificat de handicap	el certificado de hándicap	гандикап-карта	हैंडिकैप प्रमाणपत्र
-g01072	greenfee	das Greenfee	the green fee	il green fee	le green fee	el green fee	грин-фи	ग्रीन फी
 g01073	čekejte dokud není dráha volná	Bitte warten, bis das Fairway frei ist	please wait until the fairway is clear	attendere finché il fairway è libero	attendez que le fairway soit libre	espere hasta que la calle esté libre	подождите, пока фервей освободится	फेयरवे खाली होने तक प्रतीक्षा करें
-g01074	pijte vodu	Wasser trinken	drink water	beva dell'acqua	buvez de l'eau	beba agua	пейте воду	पानी पिएँ
 g01075	úpal / úžeh	der Hitzschlag	heatstroke	il colpo di sole	le coup de chaleur	la insolación	тепловой удар	लू लगना
 g01076	přibližně sto yardů	ungefähr hundert Yards	approximately one hundred yards	circa cento yard	environ cent yards	unas cien yardas	примерно сто ярдов	लगभग सौ गज
 g01077	mluvím trochu anglicky	Ich spreche ein wenig Englisch	I speak a little English	Parlo un po' di inglese	Je parle un peu anglais	Hablo un poco de inglés	Я немного говорю по-английски	मैं थोड़ी अंग्रेज़ी बोलता हूँ
 g01078	mohl/a byste to zopakovat?	Könnten Sie das wiederholen?	Could you repeat that?	Può ripetere per favore?	Pourriez-vous répéter ?	¿Podría repetirlo?	Не могли бы вы повторить?	क्या आप दोहरा सकते हैं?
 g01079	nemluvím anglicky	Ich spreche kein Englisch	I don't speak English	Non parlo inglese	Je ne parle pas anglais	No hablo inglés	Я не говорю по-английски	मैं अंग्रेज़ी नहीं बोलता
 g01080	není zač / prosím	Gern geschehen	You're welcome	Prego	De rien	De nada	Пожалуйста	आपका स्वागत है
-g01081	s radostí / rádo se stalo	Gern geschehen	My pleasure	Con piacere	Avec plaisir	Con gusto	С удовольствием	खुशी से
 g01082	dynamický loft	der dynamische Loft	the dynamic loft	il loft dinamico	le loft dynamique	el loft dinámico	динамический лофт	डायनामिक लॉफ्ट
 g01083	dráha hole	der Schlagweg	the club path	la traiettoria della mazza	la trajectoire du club	la trayectoria del palo	траектория клюшки	क्लब पथ
 g01084	face k dráze	die Schlagfläche zum Schlagweg	the face to path	la faccia rispetto alla traiettoria	la face par rapport à la trajectoire	la cara respecto a la trayectoria	фейс к траектории	फेस टू पाथ
@@ -1088,14 +1054,10 @@ g01086	dokončení švihu	das Finish	the finish	il finale	le finish	el final del
 g01087	osa spinu	die Spinachse	the spin axis	l'asse di rotazione	l'axe de rotation	el eje de giro	ось вращения	स्पिन अक्ष
 g01088	křivka zprava doleva (draw/hook)	die Kurve von rechts nach links	a right-to-left curve	la curva da destra a sinistra	la courbe de droite à gauche	la curva de derecha a izquierda	кривая справа налево	दाएं से बाएं वक्र
 g01089	křivka zleva doprava (fade/slice)	die Kurve von links nach rechts	a left-to-right curve	la curva da sinistra a destra	la courbe de gauche à droite	la curva de izquierda a derecha	кривая слева направо	बाएं से दाएं वक्र
-g01090	sweet spot / střed hole	der Sweet Spot	the sweet spot	lo sweet spot	le sweet spot	el punto dulce	свит-спот	स्वीट स्पॉट
-g01091	násada hole	der Schaft	the shaft	lo shaft	le manche	la varilla	шафт	क्लब शाफ्ट
 g01092	lie úhel hole	der Lie-Winkel	the lie angle	l'angolo di lie	l'angle de lie	el ángulo de lie	угол лай	लाई कोण
 g01093	úhel plochy	der Schlagflächenwinkel	the face angle	l'angolo della faccia	l'angle de face	el ángulo de la cara	угол плоскости клюшки	फेस कोण
 g01094	offset	der Offset	offset	l'offset	l'offset	el offset	оффсет	ऑफसेट
 g01095	hmotnost hlavy	das Kopfgewicht	the head weight	il peso della testa	le poids de la tête	el peso de la cabeza	вес головки	हेड का वजन
-g01096	blade (svalnatá záda)	das Blade	blade	il blade	le blade	el blade	блейд	ब्लेड
-g01097	bounce (sand wedge)	der Bounce	the bounce	il bounce	le bounce	el bounce	баунс	बाउंस
 g01098	grind (tvarování sole)	der Grind	the grind	il grind	le grind	el grind	гринд	ग्राइंड
 g01099	insert (putter)	das Insert	the insert	l'insert	l'insert	el inserto	вставка	इन्सर्ट
 g01100	frézování plochy	die Schlagflächenfräsung	face milling	la fresatura della faccia	le fraisage de la face	el fresado de la cara	фрезеровка плоскости	फेस मिलिंग
@@ -1108,13 +1070,10 @@ g01106	fitovací sezení	die Fitting-Sitzung	the fitting session	la sessione di 
 g01107	z prodejny (standardní)	von der Stange	off the shelf	di serie	de série	de serie	стандартный	रेडीमेड
 g01108	na míru vyrobené	maßgefertigt	custom built	su misura	sur mesure	a medida	сделанный на заказ	अनुकूलित
 g01109	golfová násada	der Golfschaft	the golf shaft	lo shaft da golf	le manche de golf	la varilla de golf	гольф-шафт	गोल्फ शाफ्ट
-g01110	povrch míčku (cover)	die Ballhülle	the cover	il cover	la couverture	la cubierta	оболочка мяча	गेंद का आवरण
 g01111	uretan povrch	die Urethanhülle	urethane cover	il cover in uretano	la couverture en uréthane	la cubierta de uretano	уретановая оболочка	यूरेथेन आवरण
 g01112	surlyn povrch	die Surlynhülle	surlyn cover	il cover in surlyn	la couverture en surlyn	la cubierta de surlyn	оболочка из сурлина	सर्लिन आवरण
 g01113	čtyřdílný míček	der vierteilige Ball	a four-piece ball	la palla a quattro strati	la balle à quatre couches	la bola de cuatro capas	четырёхслойный мяч	चार परत वाली गेंद
-g01114	světový handicap systém (WHS)	das Welt-Handicap-System	the World Handicap System	il World Handicap System	le système mondial de handicap	el Sistema Mundial de Hándicap	Всемирная система гандикапа	विश्व हैंडीकैप प्रणाली
 g01115	výpočet podmínek hry (PCC)	die Spielbedingungsberechnung	the playing conditions calculation	il calcolo delle condizioni di gioco	le calcul des conditions de jeu	el cálculo de condiciones de juego	расчёт условий игры	खेल परिस्थिति गणना
-g01116	netto double bogey (maximum na jamce)	das Netto-Doppelbogey	net double bogey	il doppio bogey netto	le double bogey net	el doble bogey neto	нетто дабл-богги	नेट डबल बोगी
 g01117	výjimečné skóre	das außergewöhnliche Ergebnis	exceptional score	il punteggio eccezionale	le score exceptionnel	la puntuación excepcional	исключительный результат	असाधारण स्कोर
 g01118	měkký strop (handicap)	die weiche Obergrenze	a soft cap	il soft cap	le plafond souple	el límite blando	мягкий предел	सॉफ्ट कैप
 g01119	pevný strop (handicap)	die harte Obergrenze	a hard cap	il hard cap	le plafond strict	el límite duro	жёсткий предел	हार्ड कैप
@@ -1131,22 +1090,17 @@ g01129	strokes gained putting	Strokes Gained Putting	strokes gained putting	stro
 g01130	strokes gained approach	Strokes Gained Approach	strokes gained approach	strokes gained approach	strokes gained approach	strokes gained approach	строукс гейнд аппроуч	स्ट्रोक्स गेन्ड अप्रोच
 g01131	strokes gained z odpaliště	Strokes Gained Off the Tee	strokes gained off the tee	strokes gained off the tee	strokes gained off the tee	strokes gained off the tee	страйкс гейнд с ти	स्ट्रोक्स गेन्ड टी से
 g01132	strokes gained kolem greenu	Strokes Gained Around the Green	strokes gained around the green	strokes gained around the green	strokes gained around the green	strokes gained around the green	страйкс гейнд вокруг грина	स्ट्रोक्स गेन्ड ग्रीन के आसपास
-g01133	sand save procento (%)	die Sand-Save-Quote	sand save percentage	la percentuale di sand save	le pourcentage de sand save	el porcentaje de sand save	процент сэнд сейвов	सैंड सेव प्रतिशत
 g01134	tvar rány	die Schlagform	the shot shape	la forma del colpo	la trajectoire du coup	la forma del golpe	форма удара	शॉट का आकार
 g01135	pronikavá dráha letu	die durchdringende Flugbahn	a penetrating ball flight	la traiettoria penetrante	la trajectoire pénétrante	la trayectoria penetrante	пробивная траектория полёта	भेदक गेंद उड़ान
 g01136	vliv větru	der Windeinfluss	the wind effect	l'effetto del vento	l'effet du vent	el efecto del viento	влияние ветра	हवा का प्रभाव
 g01137	o jednu hůl více	einen Schläger mehr	one club more	un bastone in più	un club de plus	un palo más	на одну клюшку больше	एक क्लब अधिक
 g01138	o dvě hole více	zwei Schläger mehr	two clubs more	due bastoni in più	deux clubs de plus	dos palos más	на две клюшки больше	दो क्लब अधिक
 g01139	yardage book / knížka vzdáleností	das Yardage Book	the yardage book	lo yardage book	le carnet de distances	el libro de distancias	книга дистанций	यार्डेज बुक
-g01140	pin sheet (poloha jamky)	das Pin Sheet	the pin sheet	il pin sheet	la feuille de positions de drapeau	la hoja de banderas	расположение лунок	पिन शीट
 g01141	Sunday pin (nejtěžší poloha)	die Sunday Pin	Sunday pin	la Sunday pin	le drapeau du dimanche	la bandera de domingo	воскресная позиция флага	संडे पिन
 g01142	stimp hodnota	der Stimp-Wert	stimp reading	il valore stimp	la valeur stimp	el valor stimp	значение стимпа	स्टिम्प मान
 g01143	zrnité greeny	die körnigen Grüns	grainy greens	i green con grana	les greens granuleux	los greens con grano	зернистые грины	दानेदार ग्रीन
-g01144	zrno (směr trávy)	die Grain	the grain	la grana	le grain	el grano	направление травы	घास की दिशा
 g01145	oblast kolem greenu	der Chipping-Bereich	the chipping area	l'area di chipping	la zone de chip	el área de chip	зона чиппинга	चिपिंग क्षेत्र
 g01146	chip z okraje greenu	vom Grünrand chippen	chipping from the fringe	il chip dal fringe	chipper depuis la frange	el chip desde el fringe	чип с края грина	फ्रिंज से चिप
-g01147	up and down (chip + putt)	das Up and Down	the up and down	l'up and down	le up and down	el up and down	ап энд даун	अप एंड डाउन
-g01148	sand save (z bunkeru)	der Sand Save	the sand save	il sand save	le sand save	el sand save	сэнд сейв	सैंड सेव
 g01149	scramble (zachránit par z problémů)	der Scramble	the scramble	lo scramble	le scramble	el scramble	скрэмбл	स्क्रैम्बल
 g01150	proměnit putt	den Putt lochen	making the putt	imbucare il putt	réussir le putt	embocar el putt	забить патт	पुट डालना
 g01151	minout putt	den Putt verfehlen	missing the putt	sbagliare il putt	rater le putt	fallar el putt	промахнуться паттом	पुट चूकना
@@ -1156,9 +1110,7 @@ g01154	zvedněte to (gimme)	Nehmen Sie ihn auf	pick it up	raccoglila	ramassez-la
 g01155	v délce kůže (gimme)	in Lederlänge	in the leather	nella lunghezza del cuoio	dans la longueur du cuir	en el largo del cuero	в длине кожи	चमड़े की लंबाई में
 g01156	remíza na birdie	Halbierung mit Birdie	halved with birdies	pareggiata con birdie	égalité sur un birdie	empate con birdie	ничья с бёрди	बर्डी पर बराबरी
 g01157	o dvě jamky vpředu	zwei Löcher vorn	two up	due buche avanti	deux trous d'avance	dos hoyos arriba	впереди на две лунки	दो होल आगे
-g01158	dormie (matchplay)	Dormie	dormie	dormie	dormie	dormie	дорми	डॉर्मी
 g01159	vyhrál na 19. jamce (playoff)	am 19. Loch gewonnen	won at the 19th	vinto alla 19	gagné au 19e	ganó en el 19	выиграл на 19-й лунке	19वें होल पर जीता
-g01160	sudden death / náhlá smrt	der Sudden Death	sudden death	il sudden death	la mort subite	la muerte súbita	внезапная смерть	सडन डेथ
 g01161	playoff / rozehrávka	das Stechen	a playoff	lo spareggio	le playoff	el desempate	плей-офф	प्लेऑफ
 g01162	první extra jamka	das erste Extraloch	the first extra hole	la prima buca supplementare	le premier trou supplémentaire	el primer hoyo extra	первая дополнительная лунка	पहला अतिरिक्त होल
 g01163	soutěž na vlajku	der Fahnenwettbewerb	the pin flag competition	la gara della bandiera	la compétition du drapeau	la competición de bandera	турнир с флажком	झंडा प्रतियोगिता
@@ -1183,10 +1135,7 @@ g01181	startovací domek	das Starterhäuschen	the starter hut	la capanna dello s
 g01182	nepromokavé kalhoty	die wasserdichte Hose	the waterproof trousers	i pantaloni impermeabili	le pantalon imperméable	los pantalones impermeables	непромокаемые брюки	वाटरप्रूफ पैंट
 g01183	pláštěnka bagu	die Regenhaube	the rain cover	la protezione per la sacca	la housse de pluie	el cubre bolsa de lluvia	дождевик для бага	बैग रेन कवर
 g01184	chladicí taška	die Kühltasche	the cool bag	la borsa termica	le sac isotherme	la bolsa nevera	сумка-холодильник	कूलर बैग
-g01185	powerbank	die Powerbank	the power bank	il powerbank	la batterie externe	la batería externa	пауэрбанк	पावर बैंक
 g01186	náplast	das Pflaster	the plaster	il cerotto	le pansement	la tirita	пластырь	पट्टी
-g01187	stabilita core / trupu	die Rumpfstabilität	core stability	la stabilità del core	la stabilité du tronc	la estabilidad del core	стабильность кора	कोर स्थिरता
-g01188	akceptování výsledku	die Akzeptanz	acceptance	l'accettazione	l'acceptation	la aceptación	принятие результата	परिणाम स्वीकार करना
 g01189	hrát na birdie	auf Birdie spielen	go for the birdie	andare per il birdie	jouer pour le birdie	ir a por el birdie	играть на бёрди	बर्डी के लिए खेलना
 g01190	snížit tep	den Puls senken	slow the heart rate	abbassare il battito	ralentir le pouls	reducir el pulso	снизить пульс	नाड़ी धीमी करना
 g01191	skórovací zóna (100y a blíže)	die Scoringzone	the scoring zone	la zona di scoring	la zone de scoring	la zona de scoring	скоринговая зона	स्कोरिंग ज़ोन
@@ -1212,7 +1161,6 @@ g01210	hrát vítr	den Wind spielen	playing the wind	giocare col vento	jouer ave
 g01211	číst podmínky	die Bedingungen lesen	reading the conditions	leggere le condizioni	lire les conditions	leer las condiciones	читать условия	परिस्थितियाँ पढ़ना
 g01212	mokré podmínky	die nassen Bedingungen	the wet conditions	le condizioni bagnate	les conditions humides	las condiciones húmedas	влажные условия	गीली परिस्थितियाँ
 g01213	suché podmínky	die trockenen Bedingungen	the dry conditions	le condizioni asciutte	les conditions sèches	las condiciones secas	сухие условия	सूखी परिस्थितियाँ
-g01214	těsné lie (krátká tráva)	die enge Lage	the tight lie	il lie rasato	la balle sur herbe rase	la bola en lie ajustado	плотное лежание	कसी लाई
 g01215	nadýchané lie (dlouhá tráva)	die lockere Lage	the fluffy lie	il lie soffice	la balle sur herbe haute	la bola en lie esponjoso	пушистое лежание	फूली हुई लाई
 g01216	lie ze svahu dolů	die Lage am Gefälle	the downhill lie	il lie in discesa	la balle en descente	el lie cuesta abajo	лежание под уклон	ढलान की ओर लाई
 g01217	lie do svahu	die Lage am Hang bergauf	the uphill lie	il lie in salita	la balle en montée	el lie cuesta arriba	лежание в горку	चढ़ाई की ओर लाई
@@ -1294,7 +1242,6 @@ g01292	poznávat nové přátele	neue Freunde finden	making new friends	fare nuo
 g01293	golfová komunita	die Golfgemeinschaft	the golf community	la comunità del golf	la communauté du golf	la comunidad del golf	гольф-сообщество	गोल्फ समुदाय
 g01294	krátká hra	das kurze Spiel	the short game	il gioco corto	le petit jeu	el juego corto	короткая игра	छोटा खेल
 g01295	dlouhá hra	das lange Spiel	the long game	il gioco lungo	le grand jeu	el juego largo	длинная игра	लंबा खेल
-g01296	přiblížení	der Annäherungsschlag	the approach	l'avvicinamento	l'approche	el approach	удар на подходе	अप्रोच शॉट
 g01297	bod kontaktu	der Kontaktpunkt	the contact point	il punto di contatto	le point de contact	el punto de contacto	точка контакта	संपर्क बिंदु
 g01298	údržba holí	die Schlägerpflege	club maintenance	la manutenzione dei bastoni	l'entretien des clubs	el mantenimiento de los palos	уход за клюшками	क्लब रखरखाव
 g01299	výměna gripů	der Griffwechsel	regripping	la sostituzione delle impugnature	le changement de grips	el cambio de grips	замена грипов	ग्रिप बदलना
@@ -1357,19 +1304,14 @@ g01355	pravidlová kniha	das Regelbuch	the rules book	il libro delle regole	le l
 g01356	rozhodnutí k pravidlům	die Regelentscheidungen	the decisions on the rules	le decisioni sulle regole	les décisions sur les règles	las decisiones sobre las reglas	решения по правилам	नियमों पर निर्णय
 g01357	duch hry	der Geist des Spiels	the spirit of the game	lo spirito del gioco	l'esprit du jeu	el espíritu del juego	дух игры	खेल की भावना
 g01358	definice	die Definition	the definition	la definizione	la définition	la definición	определение	परिभाषा
-g01359	úder (definice v pravidlech)	der Schlag (Regeldefinition)	the stroke	il colpo (definizione regole)	le coup (définition des règles)	el golpe (definición de reglas)	удар (определение правил)	स्ट्रोक
 g01360	míček ve hře	der Ball im Spiel	the ball in play	la pallina in gioco	la balle en jeu	la bola en juego	мяч в игре	खेल में गेंद
 g01361	oblast odpaliště	der Abschlagsbereich	the teeing area	l'area di partenza	la zone de départ	el área de salida	зона стартовой площадки	टी एरिया
 g01362	obecná oblast	das Gelände	the general area	l'area generale	la zone générale	el área general	общая зона	सामान्य क्षेत्र
 g01363	putting green	das Putting Green	the putting green	il putting green	le green	el putting green	грин	पटिंग ग्रीन
-g01364	trestná oblast	das Strafgebiet	the penalty area	l'area di penalità	la zone à pénalité	el área de penalización	штрафная зона	पेनल्टी क्षेत्र
-g01365	bunker (dle pravidel)	der Bunker (Regeln)	bunker	il bunker (definizione regole)	le bunker (règles)	el bunker (reglas)	бункер (правила)	बंकर (नियमों के अनुसार)
 g01366	pin / tyčka (dle pravidel)	die Flagge / der Flaggenstock	the flagstick	l'asta della bandiera	le drapeau / le piquet	la bandera / el asta	флагшток	फ्लैगस्टिक / पिन
 g01367	pravidla vybavení	die Ausrüstungsregeln	the equipment rules	le regole sull'attrezzatura	les règles sur l'équipement	las reglas de equipamiento	правила об экипировке	उपकरण नियम
 g01368	maximum 14 holí	maximal 14 Schläger	a maximum of 14 clubs	il massimo di 14 bastoni	maximum 14 clubs	máximo 14 palos	максимум 14 клюшек	अधिकतम 14 क्लब
 g01369	přidávání holí během kola	Schläger während der Runde hinzufügen	adding clubs during a round	aggiungere bastoni durante il giro	ajouter des clubs pendant le tour	añadir palos durante la vuelta	добавлять клюшки во время раунда	राउंड के दौरान क्लब जोड़ना
-g01370	skóre (dle pravidel)	das Ergebnis (Regeln)	the score	il punteggio (definizione regole)	le score (règles)	el resultado (reglas)	счёт (правила)	स्कोर (नियमों के अनुसार)
-g01371	marker (skórkarta)	der Zähler (Scorekarte)	the marker (scorecard)	il marker (scheda)	le marqueur (carte de score)	el marcador (tarjeta)	маркер (скоркарта)	मार्कर
 g01372	spoluhráč	der Mitspieler	the fellow competitor	il compagno di competizione	le partenaire de jeu	el compañero de competición	партнёр по игре	सह-खिलाड़ी
 g01373	soupeř (matchplay)	der Gegner	the opponent	l'avversario	l'adversaire	el oponente	соперник	प्रतिद्वंद्वी
 g01374	pravidla pro caddieho	die Caddie-Regeln	the caddie rules	le regole per il caddie	les règles pour le caddie	las reglas para el caddie	правила для кедди	कैडी के नियम
@@ -1381,33 +1323,21 @@ g01379	stát na linii puttu	auf der Puttlinie stehen	standing astride the line	s
 g01380	odpaliště / tee	der Abschlag / das Tee	the tee	il tee	le départ / le tee	el tee / la salida	ти / стартовая площадка	टी
 g01381	odpal / start	der Abschlag / der Start	the tee shot / the start	la partenza	le départ	la salida	старт / первый удар	शुरुआत / टी शॉट
 g01382	písečná překážka	das Sandhindernis	the sand trap	la trappola di sabbia	le piège de sable	la trampa de arena	песчаная ловушка	रेत का बंकर
-g01383	hůl (klub)	der Schläger	the club	il bastone	le club	el palo	клюшка	क्लब
 g01384	tee (kolíček)	das Tee (Stift)	the tee (peg)	il tee (piolo)	le tee (cheville)	el tee (soporte)	ти (колышек)	टी (खूंटी)
-g01385	dohrát jamku (dostat míček do jamky)	einlochen	to hole out	imbucare	rentrer le putt	embocar	загнать в лунку	होल आउट करना
-g01386	zarovnání	die Ausrichtung	the alignment	l'allineamento	l'alignement	la alineación	выравнивание	संरेखण
-g01387	tučná rána (fat shot)	der fette Schlag	the fat shot	un colpo grasso	le coup gras	el golpe gordo	жирный удар	फैट शॉट
-g01388	tenká rána (thin)	der dünne Schlag	the thin shot	un colpo sottile	le coup maigre	el golpe fino	тонкий удар	थिन शॉट
 g01389	bílé kolíky (OB)	weiße Pfosten (Aus)	white stakes (OB)	paletti bianchi	piquets blancs (hors limites)	estacas blancas (fuera de límites)	белые колышки (аут)	सफेद खूंटे (आउट ऑफ बाउंड्स)
 g01390	Skvělá rána!	Toller Schlag!	Great shot!	Ottimo colpo!	Beau coup !	¡Gran golpe!	Отличный удар!	शानदार शॉट!
 g01391	Fantastické!	Fantastisch!	Fantastic!	Fantastico!	Fantastique !	¡Fantástico!	Фантастика!	शानदार!
 g01392	Skvěle!	Bravo!	Well done!	Bravo!	Bravo !	¡Bravo!	Браво!	बहुत बढ़िया!
 g01393	strokeplay	das Zählspiel	stroke play	lo strokeplay	le stroke play	el juego por golpes	строк-плей	स्ट्रोक प्ले
 g01394	výsledková tabule / pořadí	die Rangliste	the leaderboard	la classifica	le classement	la clasificación	таблица результатов	लीडरबोर्ड
-g01395	členství / předplatné	die Mitgliedschaft	the membership	l'abbonamento	l'abonnement	la suscripción	членство	सदस्यता
 g01396	mluvíte italsky?	Sprechen Sie Italienisch?	Do you speak Italian?	Parla italiano?	Parlez-vous italien ?	¿Habla italiano?	Вы говорите по-итальянски?	क्या आप इतालवी बोलते हैं?
 g01397	mluvím trochu italsky	Ich spreche ein bisschen Italienisch	I speak a little Italian	Parlo un po' di italiano	Je parle un peu italien	Hablo un poco de italiano	Я немного говорю по-итальянски	मैं थोड़ी इतालवी बोलता हूँ
 g01398	nemluvím italsky	Ich spreche kein Italienisch	I don't speak Italian	Non parlo italiano	Je ne parle pas italien	No hablo italiano	Я не говорю по-итальянски	मैं इतालवी नहीं बोलता
-g01399	do kopce / nahoru	bergauf	uphill	in salita	en montée	cuesta arriba	в гору	चढ़ाई / ऊपर
-g01400	z kopce / dolů	bergab	downhill	in discesa	en descente	cuesta abajo	под гору	ढलान / नीचे
 g01401	potřebujete pomoc?	Brauchen Sie Hilfe?	Do you need help?	Ha bisogno di aiuto?	Avez-vous besoin d'aide ?	¿Necesita ayuda?	Вам нужна помощь?	क्या आपको मदद चाहिए?
 g01402	jsem v pořádku, díky	Mir geht es gut, danke	I'm fine, thanks	Sto bene, grazie	Ça va, merci	Estoy bien, gracias	Я в порядке, спасибо	मैं ठीक हूँ, धन्यवाद
 g01403	kde je první pomoc?	Wo ist die Erste Hilfe?	Where is first aid?	Dov'è il pronto soccorso?	Où est le poste de premiers secours ?	¿Dónde están los primeros auxilios?	Где первая помощь?	प्राथमिक चिकित्सा कहाँ है?
-g01404	komprese (tvrdost míčku)	die Kompression	the compression	la compressione	la compression	la compresión	компрессия	कंप्रेशन
-g01405	sand save %	Sand-Save-Quote	sand save percentage	percentuale di salvataggio dalla sabbia	pourcentage de sauvetage du bunker	porcentaje de salvadas de bunker	процент сэйвов из бункера	सैंड सेव प्रतिशत
-g01406	zrno trávy	die Grasmaserung	the grain	il grain	le grain	el grano de la hierba	направление роста травы	घास की दिशा
 g01407	vysoká rána	der hohe Schlag	the high shot	il colpo alto	le coup haut	el golpe alto	высокий удар	ऊँचा शॉट
 g01408	nízká rána	der flache Schlag	the low shot	il colpo basso	le coup bas	el golpe bajo	низкий удар	नीचा शॉट
-g01409	punch shot (nízká rána do větru)	der Punchschlag	the punch shot	il colpo punch	le coup punch	el golpe punch	панч-удар	पंच शॉट
 g01410	kreativní rána	der kreative Schlag	the creative shot	il colpo creativo	le coup créatif	el golpe creativo	креативный удар	रचनात्मक शॉट
 g01411	riskovat	ein Risiko eingehen	take a risk	correre un rischio	prendre un risque	arriesgar	рисковать	जोखिम उठाना
 g01412	strategie	die Strategie	the strategy	la strategia	la stratégie	la estrategia	стратегия	रणनीति
@@ -1434,19 +1364,10 @@ g01432	integrita v golfu	die Integrität im Golf	integrity in golf	l'integrità 
 g01433	odpovědnost hráče	die Verantwortung des Spielers	the player's responsibility	la responsabilità del giocatore	la responsabilité du joueur	la responsabilidad del jugador	ответственность игрока	खिलाड़ी की जिम्मेदारी
 g01434	potěšení z golfu	die Freude am Golf	the enjoyment of golf	il piacere del golf	le plaisir du golf	el placer del golf	удовольствие от гольфа	गोल्फ का आनंद
 g01435	golf jako životní styl	Golf als Lebensstil	golf as a lifestyle	il golf come stile di vita	le golf comme mode de vie	el golf como estilo de vida	гольф как образ жизни	जीवनशैली के रूप में गोल्फ
-g01436	twilight golf	das Twilight-Golf	twilight golf	il golf al tramonto	le golf au crépuscule	el golf al atardecer	сумеречный гольф	ट्वाइलाइट गोल्फ
-g01437	golfová sukně	der Golfrock	the golf skirt	la gonna da golf	la jupe de golf	la falda de golf	юбка для гольфа	गोल्फ स्कर्ट
-g01438	skórovací zóna	die Scoring-Zone	the scoring zone	la zona di scoring	la zone de scoring	la zona de scoring	скоринговая зона	स्कोरिंग ज़ोन
-g01439	nadýchané lie	der weiche Lie	the fluffy lie	il lie soffice	le lie moelleux	el lie esponjoso	пышный лай	फूली हुई लाई
 g01440	boční lie	der seitliche Lie	the sidehill lie	il lie laterale	le lie latéral	el lie lateral	боковой лай	ढलान वाली लाई
-g01441	bezpečná oblast	der sichere Bereich	the safe area	l'area di sicurezza	la zone de sécurité	la zona segura	безопасная зона	सुरक्षित क्षेत्र
-g01442	nejbezpečnější rána	der sicherste Schlag	the percentage shot	il colpo più sicuro	le coup le plus sûr	el golpe más seguro	самый безопасный удар	सबसे सुरक्षित शॉट
-g01443	splash shot	der Splash-Schlag	the splash shot	il colpo splash	le coup splash	el golpe splash	сплэш-удар	स्प्लैश शॉट
 g01444	sportovní duch	der sportliche Geist	sportsmanship	lo spirito sportivo	l'esprit sportif	el espíritu deportivo	спортивный дух	खेल भावना
 g01445	golf jako vášeň	Golf als Leidenschaft	golf as a passion	il golf come passione	le golf comme passion	el golf como pasión	гольф как страсть	जुनून के रूप में गोल्फ
 g01446	golf na celý život	Golf fürs ganze Leben	golf for life	il golf per tutta la vita	le golf pour toute la vie	el golf para toda la vida	гольф на всю жизнь	जीवन भर का गोल्फ
-g01447	waggle	der Waggle	the waggle	il waggle	le waggle	el waggle	вагл	वैगल
-g01448	základy	die Grundlagen	the fundamentals	i fondamentali	les fondamentaux	los fundamentos	основы	बुनियादी बातें
 g01449	rozhodnutí	die Entscheidung	a decision	una decisione	une décision	una decisión	решение	निर्णय
 g01450	golf v Itálii	Golf in Italien	golf in Italy	il golf in Italia	le golf en Italie	el golf en Italia	гольф в Италии	इटली में गोल्फ
 g01451	profesionální golf	das Profigolf	professional golf	il golf professionistico	le golf professionnel	el golf profesional	профессиональный гольф	पेशेवर गोल्फ
@@ -1457,12 +1378,9 @@ g01455	dámský golf	das Damengolf	women's golf	il golf femminile	le golf fémin
 g01456	golf pro tělesně postižené	Golf für Menschen mit Behinderung	golf for disabled players	il golf per disabili	le golf handisport	el golf para discapacitados	гольф для инвалидов	विकलांग खिलाड़ियों के लिए गोल्फ
 g01457	adaptivní golf	das adaptive Golf	adaptive golf	il golf adattivo	le golf adapté	el golf adaptado	адаптивный гольф	अनुकूलित गोल्फ
 g01458	golf je pro každého	Golf ist für alle da	golf is for everyone	il golf è per tutti	le golf est pour tous	el golf es para todos	гольф для всех	गोल्फ सबके लिए है
-g01459	R&A	der R&A	the R&A	il Royal and Ancient (R&A)	le R&A	el R&A	R&A	आर एंड ए
-g01460	USGA	die USGA	the USGA	l'USGA	l'USGA	la USGA	USGA	यूएसजीए
 g01461	pin (dle pravidel)	die Flaggenstange (Regeldefinition)	the flagstick (rules definition)	la bandierina (definizione regole)	le drapeau (définition règles)	la bandera (definición reglas)	флагшток (определение правил)	फ्लैगस्टिक
 g01462	golf pro začátečníky	Golf für Anfänger	golf for beginners	il golf per principianti	le golf pour débutants	el golf para principiantes	гольф для начинающих	शुरुआती खिलाड़ियों के लिए गोल्फ
 g01463	golf pro pokročilé	Golf für Fortgeschrittene	golf for advanced players	il golf per avanzati / il golf per giocatori avanzati	le golf pour avancés	el golf para avanzados	гольф для продвинутых	उन्नत खिलाड़ियों के लिए गोल्फ
-g01464	golfové lekce	die Golfstunden	golf lessons	le lezioni di golf	les cours de golf	las clases de golf	уроки гольфа	गोल्फ पाठ
 g01465	golf v zimě	Golf im Winter	golf in winter	il golf in inverno	le golf en hiver	el golf en invierno	гольф зимой	सर्दियों में गोल्फ
 g01466	golf v létě	Golf im Sommer	golf in summer	il golf in estate	le golf en été	el golf en verano	гольф летом	गर्मियों में गोल्फ
 g01467	noční kolo (s nočními míčky)	die Nachtrunde	the night round	il giro notturno	le tour de nuit	la vuelta nocturna	ночной раунд	रात्रि राउंड
@@ -1497,8 +1415,6 @@ g01495	36-jamkové hřiště	der 36-Loch-Platz	the 36-hole course	il campo a 36 
 g01496	polorough / semirough	das Semirough	the semi-rough	il semirough	le semi-rough	el semirough	семи-раф	सेमी-रफ
 g01497	čekací zóna	die Wartezone	the waiting area	la zona di attesa	la zone d'attente	la zona de espera	зона ожидания	प्रतीक्षा क्षेत्र
 g01498	označení hřiště	die Platzmarkierung	the course markings	la segnaletica del campo	le balisage du parcours	la señalización del campo	разметка поля	कोर्स चिह्न
-g01499	místní pravidla (hřiště)	die Platzregeln	the local rules	le regole locali	les règles locales	las reglas locales	местные правила	स्थानीय नियम
-g01500	slope koeficient	das Slope Rating	the slope rating	lo slope rating	le slope rating	el slope rating	слоуп-рейтинг	स्लोप रेटिंग
 g01501	par hřiště	das Platzpar	the course par	il par del campo	le par du parcours	el par del campo	пар поля	कोर्स पार
 g01502	celková délka	die Gesamtlänge	the total length	la lunghezza totale	la longueur totale	la longitud total	общая длина	कुल लंबाई
 g01503	z championship odpaliště	vom Meisterschaftsabschlag	from the championship tees	dai tee di campionato	depuis les départs championnat	desde las salidas de campeonato	с чемпионских ти	चैंपियनशिप टी से

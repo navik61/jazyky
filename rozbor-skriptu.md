@@ -2739,6 +2739,12 @@ mateřštiny. Kontroluje se tak jedna sada místo osmi. Cena: překlad mohl mís
 procvičovaného slova použít synonymum, proto `kontrola.py` dostává slovíčko ve
 všech jazycích a chybějící hlásí s návrhem nové věty.
 
+## 60f. Sloučené pojmy
+
+Zdvojená hesla (stejný význam pod dvěma id) se slučují na nižší id; zrušený
+řádek mizí ze `slovnik/` i `fraze/` a dvojice starého a nového id je v
+`nastroje/sloucene-pojmy.tsv`, aby šla přenést i uložená neznámá slovíčka.
+
 ## 60. Cvičení k části 5
 
 <details><summary><b>1. Nový jazyk: polština</b></summary>
