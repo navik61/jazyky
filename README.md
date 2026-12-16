@@ -714,7 +714,8 @@ cd web && python3 -m http.server 8000     # pak http://localhost:8000
   (`sw.js`).
 - **Zvuk:** Web Speech API. Hlasy závisí na prohlížeči a systému – v Chrome na
   Linuxu chybí například čeština; bez hlasu aplikace poběží tiše a upozorní na
-  to. Windows a Chromebook jsou netestované.
+  to. Windows a Chromebook jsou netestované. Lomítko mezi variantami
+  (`málo/trochu`) se nečte, hlas udělá jen krátkou pauzu.
 - **Linux bez zvuku:** Firefox a Zen berou hlasy ze `speech-dispatcher`. Pro
   každý jazyk v něm musí být hlas (`spd-say -L` je vypíše, u Piperu řádek
   `AddVoice` v modulu). Po změně `pkill speech-dispatcher` a restart

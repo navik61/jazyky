@@ -61,7 +61,8 @@ const maHlas = j => hlasy.some(h => h.lang.toLowerCase().startsWith(j));
 function mluv(text, jazyk) {
   return new Promise(hotovo => {
     if (!nast.zvuk || !("speechSynthesis" in window) || !text || !maHlas(jazyk)) return hotovo();
-    const u = new SpeechSynthesisUtterance(text);
+    // „/“ (málo/trochu) by hlas přečetl jako „lomeno“ → čárka = krátká pauza
+    const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, ", "));
     u.lang = HLAS[jazyk];
     const h = hlasy.find(x => x.lang.replace("_", "-").toLowerCase() === HLAS[jazyk].toLowerCase())
            || hlasy.find(x => x.lang.toLowerCase().startsWith(jazyk));

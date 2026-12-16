@@ -652,8 +652,7 @@ cd web && python3 -m http.server 8000     # then http://localhost:8000
   interface is in the native language (`web/i18n.js`; other than Czech and
   English not checked by a native speaker).
 - **Gaps:** the Word order and Grammar buttons appear only for pairs that have
-  data (word order: all without Hindi; grammar: 8 pairs). With Hindi as the
-  target, sentences are translated only into English so far.
+  data (word order: all without Hindi; grammar: 8 pairs).
 - **Data:** split by language in `web/data/` (about 8 MB); the browser
   downloads only the files of the chosen pair.
 - **Modes:** practice (Space = translation, Enter = I know it, `n` = don't know,
@@ -666,7 +665,8 @@ cd web && python3 -m http.server 8000     # then http://localhost:8000
   offline after the first visit (`sw.js`).
 - **Sound:** Web Speech API. Voices depend on the browser and the system –
   Chrome on Linux has no Czech voice, for example; without a voice the app runs
-  silently and says so. Windows and Chromebook are untested.
+  silently and says so. Windows and Chromebook are untested. The slash between
+  variants (`a / b`) is not read aloud, the voice just pauses briefly.
 - **No sound on Linux:** Firefox and Zen take voices from `speech-dispatcher`,
   which needs a voice for each language (`spd-say -L` lists them; with Piper,
   an `AddVoice` line in the module). After a change run
