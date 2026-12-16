@@ -396,6 +396,20 @@ No new sentences are invented: existing ones are translated (Hindi speakers:
 `slovosled/<target>-hi.tsv`; learning Hindi: `slovosled/hi-<source>.tsv`).
 Pair-specific `p01`–`p08` are skipped.
 
+### Proofreading the content with Opus
+
+```bash
+nastroje/kontrola.py --nanecisto    # plan and cost estimate
+nastroje/kontrola.py --limit 2      # trial: 2 requests per part
+nastroje/kontrola.py                # everything + 2% of example sentences (~$9)
+nastroje/kontrola.py --vzorek 100   # all example sentences too (~$85)
+```
+
+Checks sentence-order files, grammar overviews, dictionary, interface texts and
+example sentences. It never edits the data: findings (reasons in Czech) are
+appended to `kontrola/nalezy.tsv`. Items already checked and unchanged are not
+sent again.
+
 ## Grammar (`gr`)
 
 ```bash

@@ -5,6 +5,9 @@ __pycache__/
 fraze/.claude-batch.json
 slovosled/.claude-batch-hi.json
 
+# Nálezy a stav kontroly obsahu (nastroje/kontrola.py)
+kontrola/
+
 # Dočasné soubory při atomickém zápisu
 *.tmp
 

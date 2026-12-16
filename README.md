@@ -565,6 +565,23 @@ nastroje/slovosled-hi.py               # všechno, co chybí (asi 1–2 USD)
 pro učení hindštiny (`slovosled/hi-<zdroj>.tsv`) přeloží anglické věty z
 `en-cs.tsv`. Párové `p01`–`p08` vynechává. Výstup po překladu zkontroluj.
 
+### Kontrola obsahu modelem Opus
+
+```bash
+nastroje/kontrola.py --nanecisto    # plán a odhad ceny
+nastroje/kontrola.py --limit 2      # zkouška: 2 dotazy na každou část
+nastroje/kontrola.py                # vše + 2 % vzorových vět (~9 USD)
+nastroje/kontrola.py --vzorek 100   # i všechny vzorové věty (~85 USD)
+```
+
+Kontroluje slovosled, přehledy, slovník, texty rozhraní a vzorové věty. Data
+nemění: nálezy (s důvodem česky) přidává do `kontrola/nalezy.tsv`. Volby:
+`--cast slovosled prehledy slovnik rozhrani fraze`, `--vzorek` (% vzorových vět,
+výchozí 2), `--model` (výchozí Opus), `--effort` (výchozí medium), `--limit`.
+Zkontrolované a nezměněné položky se znovu neposílají. Odhad počítá s výstupem
+30 % vstupu; po doběhnutí se vypíše skutečná spotřeba. Nálezy v `locale/*.tsv`
+opravuj v `nastroje/texty-rozhrani.py`.
+
 ## Neznámá slovíčka
 
 Slovíčka označená v interaktivním režimu `n` se ukládají do `neznama/<tvůj

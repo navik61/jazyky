@@ -2718,6 +2718,15 @@ je prohlížeč přes `Intl.DisplayNames`.
 
 ---
 
+## 60d. Kontrola obsahu (`nastroje/kontrola.py`)
+
+Skript importuje `generuj-claude.py` jako modul (klient, ceny) a přes Batch API
+posílá hotový obsah k posouzení. Odpověď má pevné JSON schéma se seznamem
+nálezů; data se nepřepisují. Ke každé zkontrolované položce se uloží otisk
+(SHA-1 souboru a textu) do `kontrola/hotovo.txt`, takže další spuštění pošle jen
+nové a změněné. Vzorek se nevybírá náhodně při spuštění, ale podle otisku id:
+stejné řádky tak patří do vzorku pokaždé a větší `--vzorek` menší obsahuje.
+
 ## 60. Cvičení k části 5
 
 <details><summary><b>1. Nový jazyk: polština</b></summary>
