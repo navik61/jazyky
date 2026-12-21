@@ -407,10 +407,25 @@ nastroje/kontrola.py --vzorek 100   # all example sentences too (~$13)
 nastroje/zapracuj-nalezy.py         # apply dictionary and sentence findings
 ```
 
+Free alternative through Ollama (`qwen3.5:9b`): `nastroje/kontrola-lokalni.py`
+checks sentences changed since the Opus check (cs–en examples and word order),
+changes no data, writes to `kontrola/nalezy-qwen.tsv`. Most reports are false.
+
 Checks sentence-order files, grammar overviews, dictionary, interface texts and
 example sentences. It never edits the data: findings (reasons in Czech) are
 appended to `kontrola/nalezy.tsv`. Items already checked and unchanged are not
 sent again.
+
+### Query database
+
+    nastroje/databaze.py                                  # build and print counts
+    nastroje/databaze.py "SELECT * FROM nezkontrolovane"  # build and run a query
+
+TSV files remain the source. `databaze/jazyky.db` (SQLite, not in git) is
+rebuilt on every run, so changes made in it are not carried anywhere.
+Tables: `slova`, `vety`, `slovosled`, `kontrola`, `nalezy`; views: `prehled`,
+`nezkontrolovane` (unchecked), `duplicity`, `bez_vety` (no sentence).
+Requires `uv`.
 
 ## Grammar (`gr`)
 

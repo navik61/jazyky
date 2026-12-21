@@ -25,3 +25,4 @@ CLAUDE.md
 
 # Data webové verze (vytváří nastroje/web-data.py, na Pages je staví GitHub Actions)
 web/data/
+databaze/

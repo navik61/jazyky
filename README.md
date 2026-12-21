@@ -580,6 +580,10 @@ nastroje/kontrola.py                # vše + 2 % vzorových vět (~8 USD)
 nastroje/kontrola.py --vzorek 100   # i všechny vzorové věty (~13 USD)
 ```
 
+Zdarma přes Ollamu (`qwen3.5:9b`): `nastroje/kontrola-lokalni.py` projde věty
+změněné od kontroly Opusem (vzorové cs–en a slovosled), data nemění, nálezy
+zapíše do `kontrola/nalezy-qwen.tsv`. Většina hlášení bývá falešná.
+
 Kontroluje slovosled, přehledy, slovník, texty rozhraní a vzorové věty. Data
 nemění: nálezy (s důvodem česky) přidává do `kontrola/nalezy.tsv`. Volby:
 `--cast slovosled prehledy slovnik rozhrani fraze`, `--vzorek` (% vzorových vět,
@@ -593,6 +597,16 @@ doběhnutí se vypíše skutečná spotřeba. Nálezy v `locale/*.tsv` opravuj v
 Nálezy ze slovníku a vzorových vět zapíše `nastroje/zapracuj-nalezy.py`
 (napřed `--nanecisto`); co neprovede (bez návrhu, text nesedí, rozpor se
 slovníkem), uloží do `kontrola/nezapracovano.tsv`.
+
+### Databáze na dotazování
+
+    nastroje/databaze.py                                  # vytvoří a vypíše počty
+    nastroje/databaze.py "SELECT * FROM nezkontrolovane"  # vytvoří a spustí dotaz
+
+Zdrojem dat jsou TSV soubory. `databaze/jazyky.db` (SQLite, není v gitu) se
+při každém spuštění vytvoří znovu, takže změny v ní se nikam nepřenesou.
+Tabulky: `slova`, `vety`, `slovosled`, `kontrola`, `nalezy`; pohledy:
+`prehled`, `nezkontrolovane`, `duplicity`, `bez_vety`. Potřebuje `uv`.
 
 ## Neznámá slovíčka
 
