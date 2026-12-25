@@ -7,8 +7,8 @@
 generuj-claude.py — doplní slovník pojmů a vzorové věty přes Claude Batch API.
 
 Kroky (spouštěj v tomto pořadí, každý doplňuje jen to, co chybí):
-  ./generuj-claude.py slova    # chybějící slova v slovnik/<sada>.tsv (sloupce cs de en it fr es ru hi)
-  ./generuj-claude.py vety     # anglická věta ke každému pojmu + překlady do ostatních 7
+  ./generuj-claude.py slova    # chybějící slova v slovnik/<sada>.tsv (sloupce cs de en it fr es ru hi ko)
+  ./generuj-claude.py vety     # anglická věta ke každému pojmu + překlady do ostatních 8
 
 Volby:
   --sady obecne golf          které sady (výchozí obě)
@@ -142,9 +142,12 @@ def zadani_slova(sada: str, pojmy_vse: list[dict], polozky: list[dict]) -> str:
         "- no explanations, no '—', at most 6 words\n"
         "- keep grammatical gender notes such as (m.) / (f.) only if the Czech meaning has them\n"
         "- Hindi (hi): write in Devanagari script (never romanized), standard Hindi (not Urdu-style "
-        "vocabulary), verbs as infinitives in -ना, nouns without gender notes\n\n"
+        "vocabulary), verbs as infinitives in -ना, nouns without gender notes\n"
+        "- Korean (ko): write in Hangul only (no Hanja, no romanization), standard Seoul usage, verbs and "
+        "adjectives in the dictionary form ending in -다, nouns without particles\n\n"
         'Return JSON {"items": [{"i": <number>, "de": "...", "en": "...", "it": "...", "fr": "...", '
-        '"es": "...", "ru": "...", "hi": "..."}, ...]} with exactly one item per entry, same numbering.\n\nEntries:\n'
+        '"es": "...", "ru": "...", "hi": "...", "ko": "..."}, ...]} with exactly one item per entry, same numbering.'
+        '\n\nEntries:\n'
         + "\n".join(radky)
     )
 
@@ -177,10 +180,12 @@ def zadani_vety(sada: str, cil: str, polozky: list[dict]) -> str:
         "Then translate the sentence into every language listed after TRANSLATE INTO, as a native "
         "speaker would naturally say it (idiomatic, correct spelling and diacritics, verbs agreeing in "
         "person, number and gender; in Czech, Italian, Spanish and Russian omit unstressed subject "
-        "pronouns; Hindi in Devanagari script, never romanized, neutral polite register). "
+        "pronouns; Hindi in Devanagari script, never romanized, neutral polite register; Korean in Hangul only, no Hanja "
+        "or romanization, polite informal style (해요체) unless the context clearly calls for another register). "
         "Return an empty string for every other field.\n\n"
         'Return JSON {"items": [{"i": <number>, "cs": "...", "de": "...", "en": "...", "it": "...", '
-        '"fr": "...", "es": "...", "ru": "...", "hi": "..."}, ...]} with exactly one item per entry, same numbering.'
+        '"fr": "...", "es": "...", "ru": "...", "hi": "...", "ko": "..."}, ...]} with exactly one item per entry, '
+        'same numbering.'
         "\n\nEntries:\n" + "\n".join(radky)
     )
 
