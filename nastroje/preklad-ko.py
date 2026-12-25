@@ -23,6 +23,7 @@ import json
 import re
 import sys
 import time
+import webbrowser
 from pathlib import Path
 
 ADRESAR = Path(__file__).resolve().parent.parent
@@ -294,6 +295,32 @@ def sestav() -> None:
             json.dumps({k: v["ko"] for k, v in ui.items()}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+# ── Placení ──────────────────────────────────────────────────────
+KONZOLE = "https://platform.claude.com/"
+
+
+def stranka_k_limitu(kod: int | None, zprava: str) -> tuple[str, str] | None:
+    """(důvod, stránka), pokud chyba znamená došlý kredit nebo vyčerpaný limit."""
+    z = zprava.lower()
+    if kod == 402 or "credit balance" in z or "billing_error" in z:
+        return "Došel kredit na účtu API: dobij ho.", KONZOLE + "settings/billing"
+    if "specified api usage limits" in z or "specified workspace api usage limits" in z:
+        return ("Vyčerpaný tebou nastavený limit útraty: zvyš ho (dobití kreditu nepomůže).",
+                KONZOLE + "spending/spend-limits")
+    if "enforced_spend_limit_reached" in z or "you have reached your api usage limits" in z:
+        return ("Vyčerpaný měsíční strop tarifu: požádej o vyšší tarif (Request tier increase).",
+                KONZOLE + "spending/rate-limits")
+    return None
+
+
+def otevri_platbu(kod: int | None, zprava: str) -> bool:
+    nalez = stranka_k_limitu(kod, zprava)
+    if nalez:
+        print(f"{nalez[0]}\nOtevírám {nalez[1]}\nPotom spusť skript znovu, doplní jen chybějící.")
+        webbrowser.open(nalez[1])
+    return nalez is not None
+
+
 # ── Dávka ────────────────────────────────────────────────────────
 def cena(ukoly, model) -> float:
     vstup, vystup = gen.CENY_BATCH[model]
@@ -319,10 +346,13 @@ def stahni(klient) -> None:
             break
         time.sleep(60)
     vstup = vystup = chyby = 0
+    limit = ""
     for v in klient.messages.batches.results(stav["batch_id"]):
         if v.result.type != "succeeded":
             chyby += 1
             print(f"  ✗ {v.custom_id}: {v.result}"[:300])
+            if stranka_k_limitu(None, str(v.result)):
+                limit = str(v.result)
             continue
         z = v.result.message
         vstup += z.usage.input_tokens
@@ -341,6 +371,8 @@ def stahni(klient) -> None:
     ci, co = gen.CENY_BATCH[stav["model"]]
     print(f"Tokeny {vstup:,}/{vystup:,}, cena {(vstup * ci + vystup * co) / 1e6:.2f} USD, chyb {chyby}")
     STAV.unlink()
+    if limit and otevri_platbu(None, limit):
+        sys.exit(1)
 
 
 def chybejici(vzorek: bool) -> list[dict]:
@@ -403,4 +435,8 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         sys.exit("\nPřerušeno — dávka běží dál, výsledky stáhne další spuštění.")
     except gen.anthropic.APIStatusError as e:
+        if otevri_platbu(e.status_code, f"{e.message} {e.body}"):
+            sys.exit(1)
+        if e.status_code == 401:
+            sys.exit("Přihlášení neplatí nebo vypršelo: spusť `ant auth login`.")
         sys.exit(f"API odmítlo požadavek: {e.message}")
