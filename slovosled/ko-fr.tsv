@@ -1,0 +1,101 @@
+id	tvar	fr	ko	doslovne
+g001	Particule d'objet 를	Chaque matin, je bois du café.	매일 아침 커피를 마셔요.	chaque-jour matin café.acc (je)-bois
+g002	Particule de lieu de l'action 에서	Ma sœur travaille dans un hôpital.	우리 언니는 병원에서 일해요.	notre grande-sœur.top hôpital.loc travaille
+g003	Particule de thème 은 (vérité générale)	L'eau bout à cent degrés.	물은 백 도에서 끓어요.	eau.top cent degré.loc bout
+g004	Négation courte avec 안	Je n'aime pas le thé sucré.	단 차를 안 좋아해요.	sucré thé.acc ne-pas (j')aime
+g005	Négation d'incapacité avec 못	Il ne parle pas italien.	그 사람은 이탈리아어를 못 해요.	cette personne.top italien.acc ne-peut-pas fait
+g006	Particule de lieu 에 avec le verbe 살다	Tu habites près du centre ?	시내 근처에 살아요?	centre proximité.loc (tu) habites ?
+g007	Particule du sujet 이/가	Quand le film commence-t-il ?	영화가 언제 시작해요?	film.subj quand commence ?
+g008	Forme progressive -고 있다	Je prépare le dîner en ce moment.	지금 저녁을 만들고 있어요.	maintenant dîner.acc en-faisant (je)-suis.
+g009	Particule 에서 pour le lieu de l'action	Cette semaine, je loge chez un ami.	이번 주에는 친구 집에서 지내요.	cette semaine.loc.top ami maison.loc (je) séjourne.
+g010	Particule d'objet 을/를 avec le verbe 만나다	Demain, je retrouve Pierre.	내일 페트르를 만나요.	demain Pierre.acc (je) rencontre.
+g011	Forme progressive -고 있다	Qu'est-ce que tu regardes ?	뭘 보고 있어요?	quoi.acc regardant es-(tu)?
+g012	Particule d'objet 을/를	Hier, nous avons joué au football.	어제 축구를 했어요.	hier football.acc (nous)-fîmes.past
+g013	Particule de temps 에	La semaine dernière, j'ai acheté une voiture neuve.	지난주에 새 차를 샀어요.	semaine-dernière.loc neuve voiture.acc (je)-achetai.past
+g014	Négation avec 못 (impossibilité)	Je ne l'ai pas vu hier.	어제 그 사람을 못 봤어요.	hier cette personne.acc ne-pas-pouvoir (je)-vis.past
+g015	Particule de direction (으)로	Où es-tu parti en vacances ?	휴가 때 어디로 갔어요?	vacances pendant où.loc (tu)-allas.past?
+g016	-았/었을 때 (quand) et passé progressif -고 있었어요	Je cuisinais quand tu as appelé.	전화했을 때 저는 요리하고 있었어요.	appelé.past quand je.top cuisinant étais.past
+g017	-는 동안 (pendant que)	Pendant que j'étudiais, mon frère jouait.	제가 공부하는 동안 남동생은 게임을 하고 있었어요.	je.subj étudiant pendant petit-frère.top jeu.acc jouant était.past
+g018	-아/어 본 적이 있다 (expérience : déjà)	Je suis déjà allé à Londres.	런던에 가 본 적이 있어요.	Londres.loc aller essayé occasion.subj existe
+g019	Particule d'objet 을/를 et passé -아/어 버렸어요	J'ai perdu mes clés.	열쇠를 잃어버렸어요.	clé.acc perdu.past
+g020	-째 et -고 있다 (action qui dure jusqu'à maintenant)	J'habite ici depuis cinq ans.	여기에서 오 년째 살고 있어요.	ici.loc cinq année-consécutive habitant suis
+g021	particule 부터 (depuis) et -고 있다	Je la connais depuis 2015.	저는 2015년부터 그녀를 알고 있어요.	je.top depuis-année-2015 la.acc connaissant suis
+g022	passé -았/었- avec 방금 (à l'instant)	Nous venons d'arriver.	우리는 방금 도착했어요.	nous.top à-l'instant arrivés.past
+g023	négation avec 안 devant le verbe	Je n'ai pas encore déjeuné.	저는 아직 점심을 안 먹었어요.	je.top encore déjeuner.acc ne-pas mangé.past
+g024	forme progressive -고 있다	Il pleut depuis ce matin.	아침 내내 비가 오고 있어요.	matin tout-au-long pluie.subj venant est
+g025	suffixe 째 (depuis) et -고 있다	J'apprends l'anglais depuis deux ans.	저는 2년째 영어를 배우고 있어요.	je.top depuis-2-ans anglais.acc apprenant suis
+g026	-(으)ㄹ 때 « quand »	Quand je suis arrivé, le film avait déjà commencé.	제가 왔을 때 영화는 이미 시작했어요.	je.subj suis-venu.past moment film.top déjà a-commencé.past
+g027	-아/어서 (cause)	Il a échoué parce qu'il n'avait pas étudié.	그는 공부를 안 해서 떨어졌어요.	il.top étude.acc ne-pas fait-parce-que a-échoué.past
+g028	-아/어서 (cause)	Il était fatigué parce qu'il avait travaillé toute la journée.	그는 하루 종일 일해서 피곤했어요.	il.top jour entier travaillé-parce-que était-fatigué.past
+g029	-(으)ㄹ게요 (promesse, offre)	Attends, je vais t'aider.	잠깐만요, 제가 도와줄게요.	instant-seulement-s'il-vous-plaît je.subj (t') aiderai.fut
+g030	-(으)ㄹ 거예요 (futur, prévision)	Demain, il pleuvra.	내일은 비가 올 거예요.	demain.top pluie.subj viendra.fut chose-est
+g031	Négation -지 않다 + futur -(으)ㄹ 거예요	Ça ne durera pas longtemps.	오래 걸리지 않을 거예요.	longtemps durer ne-pas sera
+g032	Futur -(으)ㄹ 거예요 (intention)	L'année prochaine, je vais apprendre l'allemand.	내년에 독일어를 배울 거예요.	année-prochaine.loc allemand.acc apprendre (je)-vais
+g033	Terminaison -겠- (supposition d'après ce qu'on voit)	Regarde ces nuages. Il va pleuvoir.	저 구름 좀 봐요. 비가 오겠어요.	ces nuages un-peu regarde. pluie.subj viendra
+g034	Forme progressive -고 있다 au futur	Demain à huit heures, je dormirai.	내일 여덟 시에는 자고 있을 거예요.	demain huit heure.loc.top dormant être (je)-vais
+g035	Terminaison -(으)ㄹ게요 (promesse) ; particule 까지	D'ici vendredi, je l'aurai terminé.	금요일까지 그걸 끝낼게요.	vendredi-jusqu'à cela.acc (je)-terminerai
+g036	Structure -(으)ㄴ 지 … 되다 (temps écoulé depuis)	En juin, cela fera dix ans que je travaille dans l'entreprise.	유월이면 회사에서 일한 지 십 년이 돼요.	quand-ce-sera-juin entreprise.loc travaillé depuis-que dix an.subj devient
+g037	Voix active à sujet omis au lieu du passif ; particule d'objet 을/를	On fabrique des voitures dans cette usine.	그 공장에서는 자동차를 만들어요.	cette usine.loc.top voiture.acc fabriquent
+g038	Passif avec -아/어지다 au passé	Le pont a été construit en 1900.	그 다리는 천구백 년에 지어졌어요.	ce pont.top mille-neuf-cent année.loc a-été-construit.past
+g039	Suffixe passif -리- (팔다 → 팔리다)	Tous les billets ont déjà été vendus.	표가 벌써 다 팔렸어요.	billet.subj déjà tous ont-été-vendus.past
+g040	Passif avec 되다 et futur -(으)ㄹ 거예요	Les résultats seront annoncés demain.	결과는 내일 발표될 거예요.	résultat.top demain sera-annoncé.fut
+g041	Obligation : -아/어야 하다 (devoir)	Cela doit être fait d'ici vendredi.	이건 금요일까지 끝나야 해요.	ceci.top vendredi-jusqu'à doit-finir [fait]
+g042	Forme progressive -고 있다	On répare la route en ce moment.	지금 도로를 수리하고 있어요.	maintenant route.acc réparant sont
+g043	Particule de thème 은/는 et de sujet 이/가	Ce livre a été écrit par un auteur célèbre.	이 책은 유명한 작가가 썼어요.	ce livre.top célèbre auteur.subj a-écrit.past
+g044	Savoir-faire : -(으)ㄹ 줄 알다 (savoir)	Je sais nager.	저는 수영할 줄 알아요.	moi.top nager manière sais
+g045	Savoir-faire passé : -(으)ㄹ 줄 알았다 ; -(으)ㄹ 때 (quand)	Enfant, je savais jouer du piano.	어렸을 때는 피아노를 칠 줄 알았어요.	étais-petit.past moment.top piano.acc jouer manière savais.past
+g046	Possibilité : -(으)ㄹ 수 있다	Pourrais-tu m'aider ?	저를 도와줄 수 있어요?	moi.acc aider-donner.fut possibilité il-y-a ?
+g047	Permission : -아/어도 되다	Puis-je poser une question ?	뭐 좀 물어봐도 돼요?	quelque-chose un-peu même-si-(je)-demande ça-va ?
+g048	Incertitude : -(으)ㄹ지도 모르다	Je téléphonerai peut-être ce soir.	오늘 저녁에 전화할지도 몰라요.	aujourd'hui soir.loc si-même-(je)-téléphone.fut ne-sais-pas.
+g049	Obligation : -아/어야 하다	Aujourd'hui, je dois travailler.	오늘은 일해야 해요.	aujourd'hui.top seulement-si-travailler (je)-fais.
+g050	Interdiction : -(으)면 안 되다	Ici, il est interdit de se garer.	여기에 주차하면 안 돼요.	ici.loc si-(on)-se-gare pas ça-va.
+g051	Obligation : -아/어야 해요	Demain, je dois me lever tôt.	내일 일찍 일어나야 해요.	demain tôt se-lever-seulement-si (je)-fais
+g052	Absence d'obligation : -지 않아도 돼요	Tu n'as pas besoin d'attendre.	기다리지 않아도 돼요.	attendre même-si-ne-pas c'est-bon
+g053	Conseil : -는 게 좋겠어요	Tu devrais dormir plus.	잠을 더 자는 게 좋겠어요.	sommeil.acc plus dormant chose.subj serait-bien
+g054	Souhait : -고 싶어요	Je voudrais du thé.	차를 마시고 싶어요.	thé.acc boire (je)-veux
+g055	Habitude passée : -곤 했어요	Avant, je jouais au tennis.	예전에는 테니스를 치곤 했어요.	avant.loc.top tennis.acc jouer-souvent (je)-faisais.past
+g056	Structure -(으)ㄹ 수 있다 (pouvoir) avec -겠-	Pourras-tu venir demain ?	내일 올 수 있겠어요?	demain venir.fut possibilité il-y-aura ?
+g057	-던 게 틀림없다 (certitude sur un état passé)	Il a dû être fatigué.	피곤했던 게 틀림없어요.	fatigué-qui-était.past chose.subj est-certaine
+g058	Terminaison -았/었어야지 (aurait dû faire)	Tu aurais dû appeler plus tôt.	더 일찍 전화했어야죠.	plus tôt aurais-dû-appeler.past-quand-même
+g059	-았/었을지도 모르다 (peut-être que, au passé)	Il s'est peut-être trompé.	실수했을지도 몰라요.	a-fait-une-erreur.past-si-même ne-sais-pas
+g060	Terminaison conditionnelle -(으)면 (si, quand)	Si on chauffe la glace, elle fond.	얼음을 가열하면 녹아요.	glace.acc si-on-chauffe fond
+g061	terminaison conditionnelle -(으)면 (si)	S'il pleut, nous resterons à la maison.	비가 오면 집에 있을 거예요.	pluie.subj si-vient maison.loc (nous) resterons.fut
+g062	condition irréelle : -(으)면 … -(으)ㄹ 텐데	Si j'avais plus d'argent, j'achèterais une maison.	돈이 더 많으면 집을 살 텐데요.	argent.subj plus s'il-était-beaucoup maison.acc (je) achèterais
+g063	condition irréelle au passé : -았/었더라면 … -았/었을 거예요	Si tu étais arrivé à l'heure, tu l'aurais vu.	제시간에 왔더라면 그 사람을 봤을 거예요.	bon-moment.loc si-(tu)-étais-venu cette personne.acc (tu) aurais-vu.past
+g064	conditionnel mixte : -았/었더라면 … -(으)ㄹ 텐데	Si j'avais étudié hier, je le saurais aujourd'hui.	어제 공부했더라면 오늘은 알 텐데요.	hier si-(j')-avais-étudié aujourd'hui.top (je) saurais
+g065	expression du souhait : -(으)면 좋겠다	J'aimerais avoir plus de temps.	시간이 더 있으면 좋겠어요.	temps.subj plus s'il-y-avait ce-serait-bien
+g066	Regret : -(으)ㄹ 걸 그랬다	J'aurais aimé avoir appelé.	전화할 걸 그랬어요.	appeler.fut chose.acc (j'aurais-dû)-faire-ainsi.past
+g067	Condition -(으)면 avec négation -지 않다	Si tu ne commences pas tout de suite, tu n'y arriveras pas.	지금 바로 시작하지 않으면 제시간에 못 끝낼 거예요.	maintenant tout-de-suite commencer si-ne-pas à-temps.loc ne-pas-pouvoir finir.fut ce-sera.fut
+g068	Discours indirect : -다고 하다	Il a dit qu'il était fatigué.	그는 피곤하다고 했어요.	il.top fatigué-que dit.past
+g069	Question indirecte : -는지	Elle a demandé où j'habitais.	그녀는 제가 어디에 사는지 물었어요.	elle.top je.subj où.loc habite-si demanda.past
+g070	Ordre indirect : -(으)라고 하다	Elle m'a dit d'attendre.	그녀는 저한테 기다리라고 했어요.	elle.top moi.dat attends-que dit.past
+g071	Interrogatif 누가 (qui + particule sujet 가) et la construction -아/어 주다	Qui t'a dit ça ?	누가 그걸 말해 줬어요?	qui.subj ça.acc disant a-donné.past (à-toi)?
+g072	Particule d'objet 를 avec l'interrogatif 누구 et passé -았/었-	Qui as-tu vu hier ?	어제 누구를 봤어요?	hier qui.acc as-vu.past?
+g073	Terminaison -지요 (-죠) pour demander confirmation (« n'est-ce pas ? »)	C'est difficile, n'est-ce pas ?	그거 어렵죠?	ça est-difficile-n'est-ce-pas?
+g074	Question indirecte avec -는지 devant le verbe 알다	Sais-tu où est la gare ?	기차역이 어디에 있는지 알아요?	gare.subj où.loc est-si sais?
+g075	Construction -아/어 본 적이 없다 (n'avoir jamais fait quelque chose)	Je n'y suis jamais allé.	저는 거기에 한 번도 가 본 적이 없어요.	moi.top là-bas.loc une fois-même allant essayé occasion.subj n'existe-pas
+g076	Demande polie : -아/어 주세요	Ferme la porte, s'il te plaît.	문 좀 닫아 주세요.	porte un-peu en-fermant donnez-s'il-vous-plaît
+g077	Interdiction : -지 마세요	Ne touche pas à ça !	그거 만지지 마세요!	cette-chose toucher abstenez-vous
+g078	Particule 에 (direction) et proposition en -아/어요	Allons au cinéma.	우리 영화관에 가요.	nous au-cinéma.loc allons
+g079	Nominalisation : -는 것 (걸 = 것을)	J'aime cuisiner.	저는 요리하는 걸 좋아해요.	moi.top cuisinant chose.acc aime
+g080	Souhait : -고 싶다	Je veux apprendre à nager.	저는 수영을 배우고 싶어요.	moi.top natation.acc apprendre veux
+g081	Terminaison -(으)러 (but d'un déplacement)	Je suis allé au magasin pour acheter du pain.	빵을 사러 가게에 갔어요.	pain.acc pour-acheter magasin.dat allé.past (je)
+g082	Construction -지 않고 (sans faire)	Il est parti sans rien dire.	그는 아무 말도 하지 않고 떠났어요.	il.top aucun mot-même dire ne-pas-et partit.past
+g083	Particule 보다 (que) dans la comparaison	Cette valise est plus lourde que celle-là.	이 여행 가방은 저것보다 더 무거워요.	ce voyage sac.top que-celui-là plus est-lourd
+g084	Comparaison : 보다 et 더	Le film est plus intéressant que le livre.	그 영화는 책보다 더 재미있어요.	ce film.top que-livre plus est-intéressant
+g085	Superlatif avec 제일 (le plus)	C'est le meilleur restaurant de la ville.	거기가 시내에서 제일 좋은 식당이에요.	cet-endroit.subj centre-ville.loc le-plus bon restaurant-est
+g086	Particule 만큼 (aussi … que)	Il est aussi grand que son père.	그는 아버지만큼 키가 커요.	il.top père-autant-que taille.subj est-grande
+g087	Adverbe 너무 (trop)	C'est trop cher.	그건 너무 비싸요.	cela.top trop est-cher
+g088	Négation -지 않다	Je n'ai pas assez d'argent.	저는 돈이 충분하지 않아요.	moi.top argent.subj suffisant n'est-pas
+g089	Proposition relative : -아/어 있는	L'homme qui se tient là-bas est mon professeur.	저기 서 있는 남자는 제 선생님이에요.	là-bas debout étant homme.top mon professeur-est
+g090	Proposition relative : -고 있는	Le livre que je lis est génial.	제가 읽고 있는 책은 정말 훌륭해요.	je.subj lisant étant livre.top vraiment est-génial
+g091	Particule possessive 의	C'est la voiture de mon frère.	그건 제 형의 차예요.	cela.top mon grand-frère.gen voiture-c'est
+g092	Classificateur 개 avec le verbe 있다	Il y a deux chaises dans la pièce.	방에 의자가 두 개 있어요.	pièce.loc chaise.subj deux unité il-y-a
+g093	Verbe négatif 없다 (ne pas avoir)	Nous n'avons pas de lait.	저희는 우유가 전혀 없어요.	nous.top lait.subj du-tout il-n'y-a-pas
+g094	Interrogatif 몇 avec le classificateur 명	Combien de gens y avait-il ?	거기에 사람이 몇 명 있었어요?	là-bas.loc personne.subj combien personne il-y-avait.past
+g095	Particule 를 et passé -았/었어요	Je me suis fait couper les cheveux.	머리를 잘랐어요.	cheveux.acc ai-coupé.past (je)
+g096	Structure -는 데 익숙하다 (avoir l'habitude de)	J'ai l'habitude de me lever tôt.	저는 일찍 일어나는 데 익숙해요.	moi.top tôt se-levant chose.loc suis-habitué
+g097	Demande polie -아/어 주세요	Éteins la lumière, s'il te plaît.	불 좀 꺼 주세요.	lumière un-peu éteignant donnez
+g098	Particule de temps 에 avec 있다 (avoir lieu)	La réunion est lundi à neuf heures du matin.	회의는 월요일 아침 아홉 시에 있어요.	réunion.top lundi matin neuf heure.loc est
+g099	Particule de temps 에	D'habitude, je me couche à onze heures.	저는 보통 열한 시에 자요.	moi.top d'habitude onze heure.loc dors
+g100	Passé de la copule : 였어요	Elle est toujours à l'heure.	정말 좋은 영화였어요!	vraiment bon film-était.past

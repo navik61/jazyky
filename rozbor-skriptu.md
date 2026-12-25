@@ -2700,7 +2700,7 @@ Ověření bez očí nestačí: okno se spustilo na pozadí a nasnímalo se
 rozhodnutí: **data se nepíšou znovu**, `nastroje/web-data.py` je z
 `slovnik/*.tsv`, `fraze/`, `slovosled/` a `prehledy/*.md` převede do
 `web/data/`. Data jsou **po jazycích, ne po dvojicích**: `slova/<jazyk>.json` a
-`vety/<jazyk>.json`. Soubor pro každou z 56 dvojic by stejné věty opakoval
+`vety/<jazyk>.json`. Soubor pro každou ze 72 dvojic by stejné věty opakoval
 pořád dokola; takhle si je `nactiSlova()` v prohlížeči spojí podle id ze čtyř
 souborů (stáhnou se souběžně přes `Promise.all`). Stejně jako `_nacti_slovnik`
 přeskočí pojmy, které nemají slovo v obou jazycích.
@@ -2744,6 +2744,16 @@ všech jazycích a chybějící hlásí s návrhem nové věty.
 Zdvojená hesla (stejný význam pod dvěma id) se slučují na nižší id; zrušený
 řádek mizí ze `slovnik/` i `fraze/` a dvojice starého a nového id je v
 `nastroje/sloucene-pojmy.tsv`, aby šla přenést i uložená neznámá slovíčka.
+
+## 60g. Nový jazyk dávkovým překladem (`nastroje/preklad-ko.py`)
+
+Korejština vznikla překladem hotových českých dat přes Batch API. Každá odpověď
+se uloží do `nastroje/.preklad-ko/<id>.json` a výstupy se skládají z této cache
+(`--sestav`). Opakované spuštění proto platí jen za to, co chybí, a přerušení
+nevadí: id rozeslané dávky je v `davka.json`. Před odesláním skript vypíše
+odhad ceny a čeká na potvrzení.
+
+---
 
 ## 60. Cvičení k části 5
 

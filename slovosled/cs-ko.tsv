@@ -1,0 +1,107 @@
+id	tvar	ko	cs	doslovne
+c001	현재 시제(přítomný čas) – 1인칭	은행에서 일해요.	Pracuju v bance.	[나] 일하다 에서 은행.loc
+c002	현재 시제 – 3인칭	프라하에 살아요.	Bydlí v Praze.	[그] 살다 에 프라하.loc
+c003	현재 시제 – ne-를 붙인 부정	이해가 안 돼요.	Nerozumím.	[나] 안-이해하다
+c004	현재 시제 – 억양으로 묻는 의문문	체코어 할 줄 알아요?	Mluvíš česky?	[너] 말하다 체코어로
+c005	과거 시제(minulý čas) – 남성	어제 집에 있었어요.	Včera jsem byl doma.	어제 이다 [나] 있었다.past.m 집에
+c006	과거 시제 – 여성	어제 집에 있었어요.	Včera jsem byla doma.	어제 이다 [나] 있었다.past.f 집에
+c007	과거 시제 – 복수	차를 샀어요.	Koupili jsme auto.	[우리] 샀다.past.pl 이다 자동차.acc
+c008	과거 시제 – 조동사 없이 쓰는 3인칭	그 책을 다 읽었어요.	Přečetl tu knihu.	[그] 다-읽었다.past.m 그.acc 책.acc
+c009	미래 시제(budoucí čas) – 불완료상 동사	내일은 집에서 일할 거예요.	Zítra budu pracovat doma.	내일 [나] 할-것이다.fut 일하다 집에서
+c010	미래 시제 – 완료상 동사(현재형 = 미래)	내일 전화할게요.	Zavolám ti zítra.	[나] 전화하다.fut 너.dat 내일
+c011	조건법 (podmiňovací způsob)	커피 한 잔 하고 싶어요.	Dal bych si kávu.	[나] 주다.past.m ~겠 자신에게.dat 커피.acc
+c012	조건법 – kdyby (만약 ~라면)	시간이 있으면 갈 텐데요.	Kdybych měl čas, přišel bych.	만약-~라면 [나] 가지다.past.m 시간.acc, [나] 오다.past.m ~겠
+c013	과거 조건법	그걸 알았더라면 전화했을 거예요.	Kdybych to byl věděl, byl bych zavolal.	만약-~라면 그것.acc ~였.past.m [나] 알다.past.m, ~였.past.m ~겠 [나] 전화하다.past.m
+c014	명령법 (rozkaz) – 친근한 사이의 반말 (ty)	여기서 기다려!	Počkej tady!	[너] 기다리다 여기에서!
+c015	명령법 – 높임말 (vy) 및 복수	어서 안으로 들어오세요.	Pojďte dál, prosím.	[당신] 오다 더-안으로, 부탁해요
+c016	명령법 – 부정 (~하지 마)	무서워하지 마!	Neboj se!	[너] 안-무서워하다 자신을.acc!
+c017	재귀동사 (zvratná slovesa) – se	오늘은 체코어를 공부해요.	Dnes se učím česky.	오늘 자신을.acc [나] 가르치다 체코어로
+c018	재귀동사 – si (여격: 자신에게, 자신을 위해)	새 휴대폰을 사요.	Kupuju si nový telefon.	[나] 사다 자신에게.dat 새.acc.m 전화기.acc
+c019	불완료상 (nedokonavý vid) – 진행 중인 동작	편지를 쓰고 있었어요.	Psal jsem dopis.	[나] 쓰다.past.m ~였 편지.acc
+c020	완료상 (dokonavý vid) – 끝마친 동작	그 편지를 다 썼어요.	Napsal jsem ten dopis.	[나] 다-쓰다.past.m ~였 그.acc.m 편지.acc
+c021	이동 동사 – 정태(한 방향 이동) 동사 (jdu)	학교에 가요.	Jdu do školy.	[나] 가다 에 학교.gen
+c022	이동 동사 – 부정태(반복·여러 방향 이동) 동사 (chodím)	매일 학교에 다녀요.	Chodím do školy každý den.	[나] 다니다 에 학교.gen 매.acc 날.acc
+c023	양태 동사 – muset (~해야 하다)	가야 해요.	Musím jít.	[나] 해야-하다 가다
+c024	양태 동사 – moct (~할 수 있다, ~해도 되다)	들어가도 돼요?	Můžu vstoupit?	[나] 해도-되다 들어가다
+c025	양태 동사 – chtít (~하고 싶다, 원하다)	자고 싶어요.	Chci spát.	[나] 원하다 자다
+c026	양태 동사 – smět (~해도 된다고 허락받다)	여기에서 담배 피우면 안 돼.	Tady nesmíš kouřit.	여기 [너] 해서는-안-되다 담배-피우다
+c027	느낌을 나타내는 여격 – je mi (내 느낌이 ~하다)	추워요.	Je mi zima.	이다 나.dat 춥게
+c028	여격 – líbit se (마음에 들다)	그 영화가 마음에 들어요.	Ten film se mi líbí.	그.m 영화 자신 나.dat 마음에-들다
+c029	여격 – chybět (그립다, 보고 싶다)	네가 보고 싶어.	Chybíš mi.	[너] 부족하다 나.dat
+c030	이중 부정	아무도 아무것도 몰라요.	Nikdo nic neví.	아무도 아무것도.acc 모르다
+c031	수동태 (trpný rod)	그 집은 1990년에 지어졌어요.	Dům byl postaven v roce 1990.	집.subj.m 되었다.past.m 지어진.m 에 년.loc 1990
+c032	재귀 수동태 (zvratné pasivum): 재귀대명사 se를 써서, 행위자를 밝히지 않고 말하는 수동 표현	여기서는 체코어로 말해요.	Tady se mluví česky.	여기서 스스로 [그것] 말하다 체코어로
+c033	주격 (1격, 1. pád)	이 사람은 제 친구예요.	To je můj kamarád.	이것.subj 이다 나의.m 친구.m
+c034	생격 (2격, 2. pád) – bez (~없이)	우유 없는 커피요.	Káva bez mléka.	커피.f 없이 우유.gen.n
+c035	생격 – 수량, 분량	물 한 잔 주세요.	Dal bych si sklenici vody.	[나] 주다.past.m 하겠다 자신.dat 잔.acc.f 물.gen.f
+c036	생격 – 소유	이건 제 형의 차예요.	To je auto mého bratra.	이것.subj 이다 자동차.n 나의.gen.m 형제.gen.m
+c037	생격 – z / do / od (~에서, ~(안)으로 / ~까지, ~에게서 / ~부터)	저는 프라하에서 왔어요.	Jsem z Prahy.	[나] 이다 에서 프라하.gen.f
+c038	여격 (3격, 3. pád) – 누구에게	형에게 책을 줘요.	Dávám knihu bratrovi.	[나] 주다 책.acc.f 형제.dat.m
+c039	여격 – k (~쪽으로, ~에게)	의사 선생님한테 가요.	Jdu k doktorovi.	[나] 가다 에게 의사.dat.m
+c040	대격 (4격, 4. pád) – 활동체(사람·동물)	개가 보여요.	Vidím psa.	[나] 보다 개.acc.m
+c041	대격(목적격) – 무생물	저는 책을 읽어요.	Čtu knihu.	[나] 읽다 책.acc
+c042	대격(목적격) – na / pro (~를 위해)	저는 버스를 기다려요.	Čekám na autobus.	[나] 기다리다 ~를 버스.acc
+c043	호격(5격, 5. pád) – 상대를 부를 때	페트르, 이리 와!	Petře, pojď sem!	페트르.voc, [너] 오다 이리
+c044	호격 – pan (~ 씨, 남성)	안녕하세요, 노바크 씨.	Dobrý den, pane Nováku.	좋은 날.acc, 씨.voc 노바크.voc
+c045	처소격(6격, 6. pád) – v / na (~ 안에 / ~ 위에)	저는 프라하에 살아요.	Bydlím v Praze.	[나] 살다 ~에 프라하.loc
+c046	처소격 – o (~에 대해)	우리는 일에 대해 이야기해요.	Mluvíme o práci.	[우리] 말하다 ~에-대해 일.loc
+c047	조격(7격, 7. pád) – s (~와 함께)	저는 친구와 영화관에 가요.	Jdu do kina s kamarádem.	[나] 가다 ~에 영화관.gen ~와-함께 친구.ins
+c048	조격 – 직업·신분 (~이다 / ~이 되다)	그는 의사가 되고 싶어 해요.	Chce být lékařem.	[그] 원하다 되다 의사.ins
+c049	조격 – 수단, 도구	저는 기차로 다녀요.	Cestuju vlakem.	[나] 이동하다 기차.ins
+c050	조격 – před / za / nad (~ 앞에 / ~ 뒤에 / ~ 위에)	자동차가 집 앞에 서 있어요.	Auto stojí před domem.	자동차 서-있다 ~앞에 집.ins
+c051	수사 2–4	저는 남자 형제가 두 명 있어요.	Mám dva bratry.	[나] 가지다 둘.acc 형제.acc.pl
+c052	수사 5 이상 – 복수 생격	방에 사람이 다섯 명 있어요.	V pokoji je pět lidí.	안에 방.loc 있다 다섯 사람.gen.pl
+c053	수사 jeden(하나) – 명사의 성에 따른 일치	저는 남자 형제 한 명과 여자 형제 한 명이 있어요.	Mám jednoho bratra a jednu sestru.	[나] 가지다 하나.acc.m 형제.acc.m 그리고 하나.acc.f 자매.acc.f
+c054	형용사 – 명사의 성에 따른 일치	좋은 영화, 좋은 책, 좋은 도시.	Dobrý film, dobrá kniha, dobré město.	좋은.m 영화.m, 좋은.f 책.f, 좋은.n 도시.n
+c055	비교급	이 영화는 그 책보다 더 좋아요.	Tento film je lepší než ta kniha.	이.m 영화.m.subj 이다 더-좋은 보다 그.f 책.f
+c056	최상급	그곳은 가장 아름다운 도시예요.	Je to nejkrásnější město.	이다 그것.subj 가장-아름다운.n 도시.n
+c057	재귀 소유대명사 – svůj(자기 자신의)	저는 제 책을 가져가요.	Beru svou knihu.	[나] 가져가다 자기의.acc.f 책.acc.f
+c058	종속절 – že(~라고, ~다는 것)	그는 오겠다고 했어요.	Řekl, že přijde.	[그] 말하다.past.m ~라고 [그] 오다.fut
+c059	종속절 – aby(~하도록, ~하기를)	네가 왔으면 좋겠어.	Chci, abys přišel.	[나] 원하다 ~하기를 [너] 오다.past.m
+c060	종속절 – jestli(~인지, ~라면)	그가 집에 있는지 모르겠어요.	Nevím, jestli je doma.	[나] 모르다 ~인지 [그] 있다 집에
+c061	의문사와 재귀대명사 se	왜 웃어요?	Proč se směješ?	왜 자신.acc [너] 웃다
+c062	재귀대명사 se – 인사말	어떻게 지내요?	Jak se máš?	어떻게 자신.acc [너] 가지다
+c063	비인칭 동사 – 날씨	비가 와요.	Prší.	비-오다
+c064	Mít rád (좋아하다)	저는 커피를 좋아해요.	Mám rád kávu.	[나] 가지다 좋아하는.m.sg 커피.acc.f
+c065	시각 말하기	세 시 반이에요.	Je půl čtvrté.	이다 절반 네-번째.gen.f
+c066	나이 – 여격 (나이의 주인을 주격이 아닌 여격으로 표현)	저는 서른 살이에요.	Je mi třicet let.	이다 나.dat 서른 해.gen.pl
+c067	날짜 – 생격	오늘은 오월 오 일이에요.	Dnes je pátého května.	오늘 이다 다섯-번째.gen.m 오월.gen.m
+c068	요일 – v + 대격	월요일에 일해요.	V pondělí pracuju.	에 월요일.acc [나] 일하다
+c069	불규칙 동사 – být (우리)	우리는 브르노에 있어요.	Jsme v Brně.	[우리] 있다 에 브르노.loc
+c070	불규칙 동사 – být (그들), 부정형	그들은 집에 없어요.	Nejsou doma.	[그들] 없다 집에
+c071	불규칙 동사 – mít (가지다, 있다)	그는 여자 형제가 있어요.	Má sestru.	[그] 가지다 여자-형제.acc
+c072	불규칙 동사 – jít (걸어서 가다), 3인칭 복수 (그들)	그들은 집에 가요.	Jdou domů.	[그들] 가다 집으로
+c073	불규칙 동사 – jíst (먹다)	뭐 먹어요?	Co jíš?	무엇.acc [너] 먹다
+c074	불규칙 동사 – moct (할 수 있다), 부정형	그는 올 수 없어요.	Nemůže přijít.	[그] 할-수-없다 오다
+c075	이동 동사 – jet (탈것을 타고 가다)	우리는 차로 프라하에 가요.	Jedeme do Prahy autem.	[우리] 타고-가다 으로 프라하.gen 자동차.inst
+c076	이동 동사 – 접두사 při- (도착, 옴)	언제 올 거예요?	Kdy přijdeš?	언제 [너] 오다.fut
+c077	이동 동사 – 접두사 ode- (떠남), před + 조격(도구격)	그녀는 한 시간 전에 떠났어요.	Odešla před hodinou.	[그녀] 떠나다.past.f 전에 한-시간.inst
+c078	수사 2–4 – 여성형	고양이 두 마리가 자고 있어요.	Dvě kočky spí.	둘.f 고양이.pl 자다
+c079	수사 – 조격(도구격)	저는 친구 세 명과 함께 살아요.	Bydlím se třemi kamarády.	[나] 살다 함께 셋.inst 친구.inst.pl
+c080	20 이상의 수사 – 복수 생격(소유격) (가격)	그건 이십 코루나예요.	Stojí to dvacet korun.	값이-나가다 그것 이십 코루나.gen.pl
+c081	날짜 – 서수를 생격(2격)으로 써요: třetího června (‘6월 3일에’). 한국어의 ‘에’ 같은 조사나 전치사 없이 서수와 달 이름을 모두 생격으로 바꿔요.	제 생일은 6월 3일이에요.	Mám narozeniny třetího června.	[나] 가지다 생일.pl.acc 셋째.m.gen 6월.m.gen
+c082	시각 – v + 시각: ‘몇 시에’는 전치사 v를 시각 앞에 써요 (v osm hodin ‘8시에’).	영화는 8시에 시작해요.	Film začíná v osm hodin.	영화.m.subj 시작하다 에 여덟.acc 시.pl.gen
+c083	수동태 – 중성 분사: být 동사와 수동 분사를 함께 써요. 주어 okno가 중성이라서 bylo otevřeno처럼 중성형이 돼요.	창문이 열렸어요.	Okno bylo otevřeno.	창문.n.subj 이다.past.n 열린.n
+c084	수동태 – 행위자는 조격(7격): 누가 했는지는 전치사 없이 조격으로 나타내요 (přítelem ‘친구에 의해’).	그 책은 친구가 썼어요.	Kniha byla napsána přítelem.	책.f.subj 이다.past.f 쓰인.f 친구.m.instr
+c085	분사에서 나온 형용사 – 현재 (-cí): ‘~하고 있는’이라는 뜻이에요 (spící ‘자고 있는’). 형용사처럼 명사를 꾸며요.	자고 있는 아이.	Spící dítě.	자고-있는.n 아이.n
+c086	분사에서 나온 형용사 – 수동 (-ný): 어떤 동작을 받은 뒤의 상태를 나타내요 (zavřený ‘닫힌’). 주어의 성에 맞춰 형태가 바뀌어요.	가게는 문을 닫았어요.	Obchod je zavřený.	가게.m.subj 이다 닫힌.m
+c087	관계절 – který (주격): který는 관계절 안에서 주어 역할을 해요. 한국어의 ‘~는’ 꾸밈말과 달리 관계절이 명사 뒤에 와요.	여기에 사는 남자는 제 삼촌이에요.	Muž, který tady bydlí, je můj strýc.	남자.m.subj 어느.m.subj 여기 살다 이다 나의.m 삼촌.m
+c088	관계절 – který (대격): 관계절 안에서 목적어이므로 대격을 써요. 성과 수는 앞의 명사에 맞춰요 (kniha → kterou).	제가 읽고 있는 책은 좋아요.	Kniha, kterou čtu, je dobrá.	책.f.subj 어느.f.acc [나] 읽다 이다 좋은.f
+c089	관계절 – co (~하는 것): co는 ‘~하는 것’이라는 뜻의 절을 이끌어요 (co víš ‘네가 아는 것’).	아는 것을 말해 줘요.	Řekni mi, co víš.	[너] 말하다 나.dat 무엇.acc [너] 알다
+c090	관계절 – kde (~하는 곳): 장소를 나타내는 명사 뒤에서 kde가 관계절을 이끌어요 (město, kde bydlím ‘내가 사는 도시’).	제가 사는 도시는 작아요.	Město, kde bydlím, je malé.	도시.n.subj 어디 [나] 살다 이다 작은.n
+c091	비교급 – starý (나이 든, 오래된)	제 오빠는 저보다 나이가 많아요.	Můj bratr je starší než já.	나의.m 남자-형제.m 이다 더-나이-많은.m 보다 나
+c092	불규칙 비교급 – hodně (많이)	그는 저보다 돈이 더 많아요.	Má víc peněz než já.	[그] 가지다 더-많이 돈.gen 보다 나
+c093	불규칙 비교급 – špatný (나쁜)	오늘은 날씨가 더 나빠요.	Dnes je počasí horší.	오늘 이다 날씨.n 더-나쁜.n
+c094	불규칙 최상급 – dobrý (좋은)	그곳은 가장 좋은 식당이에요.	To je nejlepší restaurace.	그것 이다 가장-좋은.f 식당.f
+c095	전치사 u + 생격	저는 할머니 댁에 있어요.	Jsem u babičky.	[나] 있다 에 할머니.gen
+c096	전치사 od + 생격	그건 아버지가 보낸 편지예요.	To je dopis od otce.	그것 이다 편지 로부터 아버지.gen
+c097	전치사 za + 대격 – 시간	한 시간 뒤에 올게요.	Přijdu za hodinu.	[나] 오다.fut 뒤에 한-시간.acc
+c098	전치사 na + 처소격	책은 탁자 위에 있어요.	Kniha je na stole.	책.f 있다 위에 탁자.loc
+c099	재귀대명사 si – 신체 부위	저는 손을 씻어요.	Myju si ruce.	[나] 씻다 자신에게.dat 손.acc.pl
+c100	재귀대명사 se – 옷 입기	저는 옷을 입어요.	Oblékám se.	[나] 옷-입히다 자신.acc
+c101	부정문 – žádný (어떤 ~도 없는, 전혀 없는)	저는 시간이 전혀 없어요.	Nemám žádný čas.	[나] 안-가지다 아무런 시간.acc
+c102	부정문 – nikdy, nikam (절대 ~않다, 아무 데도 ~않다)	저는 절대 아무 데도 안 가요.	Nikdy nikam nechodím.	절대 아무-데로도 [나] 안-다니다
+c103	양태동사 – umět (~할 줄 알다)	저는 수영할 줄 알아요.	Umím plavat.	[나] 할-줄-알다 수영하다
+c104	양태동사 – mít (~해야 하다, ~하는 게 좋다)	너 좀 쉬는 게 좋겠어.	Měl bys odpočívat.	[너] 해야-하다.past.m ~할-것이다 쉬다
+c105	종속절 – protože (~기 때문에, ~아서/어서)	저는 아파서 집에 있어요.	Zůstávám doma, protože jsem nemocný.	[나] 머무르다 집에, 왜냐하면 [나] 이다 아픈.m
+c106	종속절 – když (~할 때)	비가 오면 저는 집에 있어요.	Když prší, zůstávám doma.	~할-때 비-오다, [나] 머무르다 집에

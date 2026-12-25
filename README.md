@@ -4,18 +4,20 @@
 
 **▶ Webová verze – bez instalace:** <https://navik61.github.io/jazyky/>
 
-Stačí otevřít v prohlížeči (všech 8 jazyků). Čtení nahlas závisí na hlasech
-prohlížeče a systému – podrobnosti v kapitole
-[Webová verze](#webová-verze-web-všech-8-jazyků). Desktopová verze pro Linux se
+Stačí otevřít v prohlížeči (8 jazyků; korejština zatím jen ve větvi
+`korejstina`). Čtení nahlas závisí na hlasech prohlížeče a systému – podrobnosti
+v kapitole
+[Webová verze](#webová-verze-web-všech-9-jazyků). Desktopová verze pro Linux se
 instaluje podle kapitoly [Instalace](#instalace).
 
-Procvičování slovíček **mezi libovolnými dvěma z osmi jazyků**: čeština,
-němčina, angličtina, italština, francouzština, španělština, ruština a hindština
-(písmo dévanágarí), plus golfová terminologie. Zvolíš si svůj (mateřský) jazyk a
-jazyk, který se učíš – Čech se učí španělsky, Němec česky, Rus anglicky…
-Rozhraní je v osmi jazycích (včetně hindštiny – Ind, který se učí anglicky,
-uvidí menu hindsky). Slovíčka se zobrazují v průhledném okně ve stylu poznámek,
-čtou se nahlas (TTS) a ke každému je vzorová věta s překladem do tvého jazyka.
+Procvičování slovíček **mezi libovolnými dvěma z devíti jazyků**: čeština,
+němčina, angličtina, italština, francouzština, španělština, ruština, hindština
+(písmo dévanágarí) a korejština (hangul s romanizací), plus golfová
+terminologie. Zvolíš si svůj (mateřský) jazyk a jazyk, který se učíš – Čech se
+učí španělsky, Němec česky, Rus anglicky… Rozhraní je v devíti jazycích (včetně
+hindštiny – Ind, který se učí anglicky, uvidí menu hindsky). Slovíčka se
+zobrazují v průhledném okně ve stylu poznámek, čtou se nahlas (TTS) a ke každému
+je vzorová věta s překladem do tvého jazyka.
 
 Dva režimy:
 
@@ -284,6 +286,10 @@ o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 | `es` | španělština | Piper `es_ES-davefx-medium` |
 | `ru` | ruština | Piper `ru_RU-irina-medium` |
 | `hi` | hindština | `edge-tts` hi-IN-SwaraNeural (online) |
+| `ko` | korejština | `edge-tts` ko-KR-SunHiNeural (online) |
+
+Korejštinu přeložil z češtiny Claude (`nastroje/preklad-ko.py`, placené Batch
+API, před odesláním se ptá). Nezkontroloval ji rodilý mluvčí.
 
 Hlas Piper stáhni z https://huggingface.co/rhasspy/piper-voices (`.onnx` i
 `.onnx.json`) do `~/.local/share/piper/`. Nový jazyk se přidá v `spolecne.sh`
@@ -724,7 +730,7 @@ dílo (Wikimedia Commons); hudba W. A. Mozart – *Malá noční hudba* (Serená
 dur, K. 525), 1. věta Allegro, prvních 60 s nahrávky Musopen, volné dílo
 (Wikimedia Commons).
 
-## Webová verze (`web/`, všech 8 jazyků)
+## Webová verze (`web/`, všech 9 jazyků)
 
 Statická aplikace bez instalace a bez knihoven – jen prohlížeč (Linux, Windows,
 Chromebook, telefon). Slovíčka, věty, slovosled a gramatiku bere z JSON, který
@@ -738,12 +744,13 @@ nastroje/web-data.py                      # znovu vygeneruje web/data/
 cd web && python3 -m http.server 8000     # pak http://localhost:8000
 ```
 
-- **Jazyky:** libovolná mateřština a libovolný jiný cílový jazyk (56 dvojic).
+- **Jazyky:** libovolná mateřština a libovolný jiný cílový jazyk (72 dvojic).
   Rozhraní je v mateřštině (`web/i18n.js`; jiné než čeština a angličtina
   nezkontroloval rodilý mluvčí).
-- **Co kde chybí:** tlačítka Slovosled a Gramatika se ukážou jen u dvojic,
-  které pro ně mají data (slovosled všechny bez hindštiny, gramatika 8 dvojic).
-- **Data:** po jazycích v `web/data/` (asi 8 MB), prohlížeč stahuje jen
+- **Co kde chybí:** tlačítka Slovosled a Gramatika se ukážou jen u dvojic, které
+  pro ně mají data (slovosled všechny bez hindštiny, gramatika podle souborů v
+  `prehledy/`).
+- **Data:** po jazycích v `web/data/` (asi 9 MB), prohlížeč stahuje jen
   soubory zvolené dvojice.
 - **Režimy:** procvičování (Mezera = překlad, Enter = znám, `n` = neznám, `z` =
   znovu, `x` = chybná věta, `q` = konec; na dotyku velká tlačítka), pasivní

@@ -133,7 +133,10 @@ def ukoly_slovosled():
                        "- tvar: the grammar label rewritten in Korean for a Korean speaker (the original label is "
                        f"written for another learner: keep the names of {N[cil]} forms and {N[cil]} example words, "
                        "replace comparisons with other languages by what matters to a Korean)\n"
-                       "- glosa: literal gloss in Korean. " + GLOSA + "\n\nEntries:\n" + vstup,
+                       "- glosa: literal gloss in Korean. " + GLOSA + " Korean verbs do not show person: when the TARGET "
+                       "verb has no explicit subject word, put the person its form expresses as a Korean pronoun in "
+                       "brackets directly before the verb, e.g. [나] 살다, [너] 살다, [그] 살다, [우리] 살다, [그들] 살다 "
+                       "(choose 그 or 그녀 by the Czech sentence)." + "\n\nEntries:\n" + vstup,
                        schema(["id", "veta", "tvar", "glosa"]), len(davka) * 120)
     jazyky = ", ".join(f"{z} = {N[z]}" for z in ZDROJE)
     pole = ["id", "ko"] + [f"{p}_{z}" for z in ZDROJE for p in ("tvar", "glosa")]
@@ -292,7 +295,7 @@ def sestav() -> None:
     ui = polozky("ui-locale.json")
     if ui:
         (ADRESAR / "nastroje" / "rozhrani-ko.json").write_text(
-            json.dumps({k: v["ko"] for k, v in ui.items()}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            json.dumps({k: v["ko"].replace("\n", "\\n") for k, v in ui.items()}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 # ── Placení ──────────────────────────────────────────────────────

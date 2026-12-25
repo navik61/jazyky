@@ -4,19 +4,20 @@
 
 **▶ Web version – no installation:** <https://navik61.github.io/jazyky/>
 
-Just open it in your browser (all 8 languages). Reading aloud depends on the
-voices of your browser and system – see
-[Web version](#web-version-web-all-8-languages). For the Linux desktop version
+Just open it in your browser (8 languages; Korean is so far only in branch
+`korejstina`). Reading aloud depends on the voices of your browser and system –
+see
+[Web version](#web-version-web-all-9-languages). For the Linux desktop version
 see [Installation](#installation).
 
-Vocabulary practice **between any two of eight languages**: Czech, German,
-English, Italian, French, Spanish, Russian and Hindi (Devanagari script), plus
-golf terminology. You choose your (native) language and the language you are
-learning – a Czech learning Spanish, a German learning Czech, a Russian learning
-English… The interface is available in eight languages (including Hindi – a
-Hindi speaker learning English sees the menus in Hindi). Words are shown in a
-translucent note-style window, read aloud (TTS), and each word comes with an
-example sentence translated into your language.
+Vocabulary practice **between any two of nine languages**: Czech, German,
+English, Italian, French, Spanish, Russian, Hindi (Devanagari script) and Korean
+(Hangul with romanization), plus golf terminology. You choose your (native)
+language and the language you are learning – a Czech learning Spanish, a German
+learning Czech, a Russian learning English… The interface is available in nine
+languages (including Hindi – a Hindi speaker learning English sees the menus in
+Hindi). Words are shown in a translucent note-style window, read aloud (TTS),
+and each word comes with an example sentence translated into your language.
 
 > Command-line options exist in Czech and English (`--pasivni` / `--passive`,
 > `--neznama` / `--unknown`, …). Some file and function names in the code are
@@ -291,6 +292,10 @@ o00177	klíč	der Schlüssel	the key	la chiave	la clé	la llave	ключ
 | `es` | Spanish | Piper `es_ES-davefx-medium` |
 | `ru` | Russian | Piper `ru_RU-irina-medium` |
 | `hi` | Hindi | `edge-tts` hi-IN-SwaraNeural (online) |
+| `ko` | Korean | `edge-tts` ko-KR-SunHiNeural (online) |
+
+Korean was translated from Czech by Claude (`nastroje/preklad-ko.py`, paid
+Batch API, asks before sending). Not checked by a native speaker.
 
 Download Piper voices from https://huggingface.co/rhasspy/piper-voices (both
 `.onnx` and `.onnx.json`) into `~/.local/share/piper/`. A new language is added
@@ -676,7 +681,7 @@ domain (Wikimedia Commons); music W. A. Mozart – *Eine kleine Nachtmusik*
 (Serenade in G major, K. 525), 1st movement Allegro, first 60 s of the Musopen
 recording, public domain (Wikimedia Commons).
 
-## Web version (`web/`, all 8 languages)
+## Web version (`web/`, all 9 languages)
 
 A static app with no installation and no libraries – just a browser (Linux,
 Windows, Chromebook, phone). Words, sentences, word order and grammar come from
@@ -690,12 +695,13 @@ nastroje/web-data.py                      # regenerates web/data/
 cd web && python3 -m http.server 8000     # then http://localhost:8000
 ```
 
-- **Languages:** any native language and any other target (56 pairs). The
+- **Languages:** any native language and any other target (72 pairs). The
   interface is in the native language (`web/i18n.js`; other than Czech and
   English not checked by a native speaker).
 - **Gaps:** the Word order and Grammar buttons appear only for pairs that have
-  data (word order: all without Hindi; grammar: 8 pairs).
-- **Data:** split by language in `web/data/` (about 8 MB); the browser
+  data (word order: all without Hindi; grammar: those with files in
+  `prehledy/`).
+- **Data:** split by language in `web/data/` (about 9 MB); the browser
   downloads only the files of the chosen pair.
 - **Modes:** practice (Space = translation, Enter = I know it, `n` = don't know,
   `z` = again, `x` = wrong sentence, `q` = quit; big buttons on touch screens),

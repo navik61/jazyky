@@ -376,3 +376,25 @@ T.hi = {
   "nap_pas": "Space = रोकें · z = फिर से · q = बंद",
   "exp": "गलत वाक्य निर्यात करें"
 };
+T.ko = {
+    app: "단어장", menu: "메뉴",
+    jaz_ja: "내 모국어",
+    uci: "배우는 언어", sada: "단어 세트", s_obecne: "일반", s_golf: "골프", s_vse: "둘 다",
+    start_i: "단어 연습", start_p: "듣기만 하기", start_n: "모르는 단어만",
+    start_s: "어순", start_g: "문법", poradi: "카드 순서",
+    p_cil: "외국어 먼저", p_zdroj: "모국어 먼저", pocet: "단어 수", pauza: "일시정지 시간(초)",
+    zvuk: "소리", zap: "켜짐", vyp: "꺼짐",
+    ukaz: "뜻 보기", znam: "알아요", neznam: "몰라요", znovu: "다시", chybna: "잘못된 문장",
+    konec: "종료", dalsi: "다음", pauza_b: "일시정지", dal_b: "계속하기",
+    kolo: "라운드", opakovat: "모르는 단어 %s개를 다시 연습할까요?", ano: "예", ne: "아니요",
+    vyborne: "🎉 훌륭해요! 모든 단어를 알고 있어요.", hotovo: "✓ 완료했어요.",
+    nic_neznama: "아직 저장된 모르는 단어가 없어요.", neznamych: "모르는 단어",
+    oznaceno: "잘못된 문장으로 표시했어요.", bez_vety: "이 단어에는 예문이 없어요.",
+    bez_hlasu: "여기에는 %s 음성(Web Speech)이 없어요. 단어 연습은 소리 없이 진행돼요. 다른 브라우저나 운영체제를 사용해 보세요.",
+    nacitam: "불러오는 중…", chyba: "데이터를 불러오지 못했어요.",
+    obsah: "목차", pred: "← 이전", po: "다음 →",
+    sl_tvar: "형태", sl_dosl: "직역", gr_nadpis: "문법", sl_nadpis: "어순",
+    nap_karta: "스페이스바 = 뜻 보기 · Enter = 알아요 · n = 몰라요 · z = 다시 · x = 잘못된 문장 · q = 종료",
+    nap_pas: "스페이스바 = 일시정지 · z = 다시 · q = 종료",
+    exp: "잘못된 문장 내보내기",
+  };

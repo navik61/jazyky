@@ -1,0 +1,120 @@
+id	tvar	ko	fr	doslovne
+g001	현재형 – -er 동사군	저는 프랑스어를 해요.	Je parle français.	나 말하다 프랑스어.acc
+g002	현재형 – -ir 동사군	저는 다섯 시에 끝나요.	Je finis à cinq heures.	나 끝내다 에 다섯 시.pl
+g003	현재형 – -re 동사군	저는 기차를 기다려요.	J'attends le train.	나 기다리다 그.m 기차.acc
+g004	현재형 – être 동사	저는 피곤해요.	Je suis fatigué.	나 이다 피곤한.m
+g005	현재형 – avoir 동사	저는 아이가 둘 있어요.	J'ai deux enfants.	나 가지다 둘 아이.pl.acc
+g006	현재형 – aller 동사	저는 학교에 가요.	Je vais à l'école.	나 가다 에 그 학교
+g007	현재형 – faire 동사	뭐 해요?	Qu'est-ce que tu fais ?	무엇 이다-이것 것.acc 너 하다
+g008	현재형 – vouloir, pouvoir 동사	가고 싶은데 못 가요.	Je veux venir, mais je ne peux pas.	나 원하다 오다 하지만 나 안 할-수-있다 아니
+g009	현재형 – nous (-ons 어미)	우리는 함께 이야기해요.	Nous parlons ensemble.	우리 말하다 함께
+g010	현재형 – on (‘우리’라는 뜻)	우리 오늘 저녁에 놀러 나가요.	On sort ce soir.	우리 나가다 이 저녁
+g011	모음 앞에서의 엘리지옹(élision, 모음 생략)	저는 커피를 좋아해요.	J'aime le café.	나 좋아하다 그.m 커피.m
+g012	정관사 – 일반적인 진술	아이들은 초콜릿을 좋아해요.	Les enfants aiment le chocolat.	그.pl 아이.pl 좋아하다 그.m 초콜릿.m
+g013	부정관사	저는 개 한 마리와 고양이 한 마리를 키워요.	J'ai un chien et un chat.	나 가지다 한.m 개.m 그리고 한.m 고양이.m
+g014	부분관사	저는 물을 마시고 빵을 먹어요.	Je bois de l'eau et je mange du pain.	나 마시다 약간의.f 물.f 그리고 나 먹다 약간의.m 빵.m
+g015	부분관사 – 부정문에서는 de	저는 돈이 없어요.	Je n'ai pas d'argent.	나 안 가지다 않다 조금의 돈.m
+g016	관사의 축약 – à + le = au	저는 영화관에 가요.	Je vais au cinéma.	나 가다 에-그.m 영화관.m
+g017	관사의 축약 – de + le = du	저는 시장에서 돌아와요.	Je reviens du marché.	나 돌아오다 에서-그.m 시장.m
+g018	형용사의 성 일치	그녀는 만족하고, 그는 만족해요.	Elle est contente, il est content.	그녀 이다 만족한.f 그 이다 만족한.m
+g019	명사 앞에 오는 형용사	저는 큰 차가 있어요.	J'ai une grande voiture.	나 가지다 한.f 큰.f 자동차.f
+g020	명사 뒤에 오는 형용사	저는 빨간색 차가 있어요.	J'ai une voiture rouge.	나 가지다 한.f 자동차.f 빨간.f
+g021	복수형	저는 남자 형제 두 명과 여자 형제 세 명이 있어요.	J'ai deux frères et trois sœurs.	나 가지다 둘 남자-형제.m.pl 그리고 셋 여자-형제.f.pl
+g022	소유 형용사	우리 아버지와 어머니는 여기에 사세요.	Mon père et ma mère habitent ici.	나의.m 아버지 그리고 나의.f 어머니 살다.pl 여기
+g023	소유 형용사 – 모음 앞의 mon (여성 명사 앞에서도 ma 대신 mon)	이 사람은 제 친구예요.	C'est mon amie.	이-사람 이다 나의.f 친구.f
+g024	지시 형용사 – ce / cet / cette	그 남자는 키가 커요.	Cet homme est grand.	그.m 남자 이다 키-큰.m
+g025	C'est와 il est의 구별	그는 의사예요.	Il est médecin.	그 이다 의사
+g026	부정문 – ne … pas	저는 독일어를 못해요.	Je ne parle pas allemand.	나 부정 말하다 안 독일어
+g027	부정문 – ne … jamais (결코 ~않다)	저는 커피를 절대 안 마셔요.	Je ne bois jamais de café.	나 부정 마시다 절대-안 의 커피
+g028	부정문 – ne … rien (아무것도 ~않다)	아무것도 안 보여요.	Je ne vois rien.	나 부정 보다 아무것도-안
+g029	부정문 – ne … personne (아무도 ~않다)	아무도 안 보여요.	Je ne vois personne.	나 부정 보다 아무도-안
+g030	부정문 – ne … plus (더 이상 ~않다)	저는 이제 파리에 안 살아요.	Je n'habite plus à Paris.	나 부정 살다 더-이상-안 에 파리
+g031	부정 형태 – ne … que (‘~밖에 …않다’, 즉 ‘오직’)	저는 여자 형제가 한 명밖에 없어요.	Je n'ai qu'une sœur.	나 안-가지다 오직-하나.f 여자-형제.f
+g032	의문문 – 억양 (평서문 어순 그대로 끝을 올림)	프랑스어 해요?	Tu parles français ?	너 말하다 프랑스어.m
+g033	의문문 – est-ce que	어디에 살아요?	Où est-ce que tu habites ?	어디에 이다-그것 ~것 너 살다
+g034	의문문 – 주어·동사 도치 (동사 être)	지금 몇 시예요?	Quelle heure est-il ?	어떤.f 시.f 이다-그것
+g035	의문문 – 주어·동사 도치 (vous)	자녀가 있으세요?	Avez-vous des enfants ?	가지다-당신 몇몇.pl 아이들.pl
+g036	의문문 – 의문사	이름이 뭐예요?	Comment tu t'appelles ?	어떻게 너 너-자신.acc-부르다
+g037	대명동사 (재귀대명사와 함께 쓰는 동사)	저는 매일 아침 일곱 시에 일어나요.	Je me lève à sept heures chaque matin.	나 나-자신.acc 일으키다 ~에 일곱 시.pl 각각의 아침.m
+g038	대명동사 – 상호 용법 (‘서로 ~하다’)	우리는 매주 만나요.	Nous nous voyons chaque semaine.	우리 우리.acc 보다 각각의.f 주.f
+g039	복합과거(passé composé) – 조동사 avoir	어제 빵을 샀어요.	Hier, j'ai acheté du pain.	어제 나-가지다 사다.past 약간의.m 빵.m
+g040	복합과거(passé composé) – 조동사 avoir, 불규칙 과거분사	그 영화 봤어요.	J'ai vu ce film.	나-가지다 보다.past 그.m 영화.m
+g041	복합과거(passé composé) – 조동사 être를 쓰는 이동 동사	어제 저는 파리에 갔어요.	Hier, je suis allé à Paris.	어제, 나 이다 간.past.m 에 파리
+g042	복합과거(passé composé) – 조동사 être, 과거분사가 주어의 성·수에 일치	그녀는 어제 도착했어요.	Elle est arrivée hier.	그녀 이다 도착한.past.f 어제
+g043	복합과거(passé composé) – 대명동사(재귀동사), 조동사 être	저는 일곱 시에 일어났어요.	Je me suis levé à sept heures.	나 나를 이다 일으킨.past.m 에 일곱 시.pl
+g044	복합과거(passé composé) – rester(머무르다), 조동사 être	저는 집에 있었어요.	Je suis resté à la maison.	나 이다 머무른.past.m 에 그.f 집
+g045	복합과거(passé composé) – 직접목적어가 동사 앞에 오면 과거분사가 그 목적어의 성·수에 일치	제가 잃어버렸던 열쇠들은 여기 있어요.	Les clés que j'ai perdues sont ici.	그.pl 열쇠.f.pl 그것들을 나 가지다 잃어버린.past.f.pl 이다.pl 여기
+g046	복합과거(passé composé) – 부정문	저는 아무것도 못 들었어요.	Je n'ai rien entendu.	나 안 가지다 아무것도 들은.past
+g047	반과거(imparfait) – 과거의 습관이나 지속된 상태	예전에 저는 리옹에 살았어요.	Avant, j'habitais à Lyon.	예전에, 나 살다.past 에 리옹
+g048	반과거(imparfait) – 과거의 상황 묘사	날씨가 따뜻했고 해가 빛나고 있었어요.	Il faisait chaud et le soleil brillait.	그것 하다.past 더운 그리고 그.m 해 빛나다.past
+g049	반과거(imparfait) – être(이다)	그때 저는 젊었어요.	J'étais jeune à l'époque.	나 이다.past 젊은 에 그-시절
+g050	반과거(imparfait)와 복합과거(passé composé)의 대비	제가 도착했을 때 비가 오고 있었어요.	Quand je suis arrivé, il pleuvait.	때 나 이다 도착한.past.m, 그것 비-오다.past
+g051	대과거 (Plus-que-parfait)	당신이 전화했을 때 저는 이미 밥을 먹었어요.	J'avais déjà mangé quand tu as appelé.	나 가지고-있었다.past 이미 먹은 ~할-때 너 가졌다.past 전화한
+g052	근접 미래 (Futur proche: aller + 동사원형)	저는 조금 있다가 요리할 거예요.	Je vais cuisiner bientôt.	나 간다 요리하다 곧
+g053	단순 미래 (Futur simple)	저는 내일 일할 거예요.	Je travaillerai demain.	나 일하겠다.fut 내일
+g054	단순 미래 (Futur simple) – 불규칙 동사	저는 다음 주에 파리에 있을 거예요.	Je serai à Paris la semaine prochaine.	나 있겠다.fut ~에 파리 그.f 주.f 다음.f
+g055	단순 미래 (Futur simple) – quand 뒤에서	도착하면 전화할게요.	Je t'appellerai quand j'arriverai.	나 너.acc 부르겠다.fut ~할-때 나 도착하겠다.fut
+g056	단순 미래 (Futur simple) – avoir	우리는 시간이 있을 거예요.	Nous aurons le temps.	우리 가지겠다.fut 그.m 시간.acc.m
+g057	si 뒤의 현재형 (Présent)	비가 오면 저는 집에 있을 거예요.	S'il pleut, je resterai à la maison.	만약-그것 비-오다, 나 머물겠다.fut ~에 그.f 집.f
+g058	조건법 현재 (Conditionnel présent)	커피 한 잔 마시고 싶어요.	Je voudrais un café.	나 원하겠다 하나.m 커피.acc.m
+g059	조건법 (Conditionnel) – si + 반과거 (imparfait)	시간이 있으면 여행을 할 텐데요.	Si j'avais le temps, je voyagerais.	만약 나 가지고-있었다.past 그.m 시간.acc.m, 나 여행하겠다
+g060	조건법 (Conditionnel) – 정중한 부탁	저를 좀 도와주실 수 있으세요?	Pourriez-vous m'aider ?	할-수-있겠습니까 당신 나.acc 돕다
+g061	조건법 과거 (Conditionnel passé)	그걸 알았더라면 저는 왔을 거예요.	Si j'avais su, je serais venu.	만약 나 가졌었다.past 알게-됨, 나 ~였을-것이다 온.m
+g062	명령법 – tu로 말하기 (반말)	이리 와!	Viens ici !	[너] 와 여기
+g063	명령법 – vous로 말하기 (존댓말)	문 좀 닫아 주세요.	Fermez la porte, s'il vous plaît.	[당신] 닫으세요 그.f 문, 만약 그것 당신에게.dat 마음에-든다
+g064	명령법 – nous (‘우리 ~해요’ 청유)	우리 밥 먹어요!	Mangeons !	[우리] 먹자
+g065	명령법 – 부정 (ne … pas)	거기 가지 마!	N'y va pas !	안 거기에 [너] 가 (부정)
+g066	명령법 – 대명사와 함께	그거 나한테 줘!	Donne-le-moi !	[너] 줘 그것을.acc.m 나에게.dat
+g067	대명사 – 직접 목적어 (le, la, les)	저는 그를 매일 봐요.	Je le vois tous les jours.	나 그를.acc 본다 모든.m.pl 그.pl 날들.pl
+g068	대명사 – 간접 목적어 (lui, leur)	저는 그녀에게 책을 줘요.	Je lui donne un livre.	나 그녀에게.dat 준다 하나의.m 책
+g069	대명사 – y	저는 내일 거기에 가요.	J'y vais demain.	나 거기에 간다 내일
+g070	대명사 – en (부분적인 양)	저는 그거 충분히 있어요.	J'en ai assez.	나 그것-중에서 가지고-있다 충분히
+g071	대명사 – en (개수)	두 개 있어요.	J'en ai deux.	나 그것-중에서 가지다 둘
+g072	대명사 – 대명사 두 개	그가 저에게 그것을 줘요.	Il me le donne.	그 나에게.dat 그것.acc.m 주다
+g073	대명사 – 강세형 (moi, toi)	너랑 같이 갈게.	Je viens avec toi.	나 오다 함께 너
+g074	전치사 – à와 de의 비교 (장소)	저는 파리에 살고 리옹 출신이에요.	J'habite à Paris et je viens de Lyon.	나 살다 에 파리 그리고 나 오다 에서 리옹
+g075	전치사 – 나라 이름 앞 (en, au, aux)	저는 프랑스, 일본, 미국에 가요.	Je vais en France, au Japon et aux États-Unis.	나 가다 에 프랑스.f 에 일본.m 그리고 에 미국.pl
+g076	전치사 – à + 사람	친구에게 전화해요.	Je téléphone à un ami.	나 전화하다 에게 한 친구.m
+g077	전치사 – de	도움이 필요해요.	J'ai besoin d'aide.	나 가지다 필요 의 도움
+g078	전치사 – penser à	네 생각을 해.	Je pense à toi.	나 생각하다 에-대해 너
+g079	동사 뒤의 동사원형	자러 가고 싶어요.	Je veux aller dormir.	나 원하다 가다 자다
+g080	동사 + à + 동사원형	수영을 배우고 있어요.	J'apprends à nager.	나 배우다 (하기를) 수영하다
+g081	동사 + de + 동사 원형	담배를 끊었어요.	J'ai arrêté de fumer.	나 그만두다.past ~기를 담배-피우다
+g082	동사 devoir (~해야 하다)	저는 가야 해요.	Je dois partir.	나 ~해야-하다 떠나다
+g083	동사 pouvoir (~할 수 있다)	도와줄까요?	Je peux t'aider ?	나 ~할-수-있다 너.acc-돕다
+g084	savoir와 connaître의 구별 (방법을 알다 × 사람·장소를 알다)	저는 수영할 줄 알고 파리를 잘 알아요.	Je sais nager et je connais Paris.	나 ~할-줄-알다 수영하다 그리고 나 알다 파리
+g085	비인칭 표현 il faut (~해야 한다)	잠을 자야 해요.	Il faut dormir.	~해야-한다 자다
+g086	il y a – 존재 (~이 있다)	도시에 공원이 하나 있어요.	Il y a un parc dans la ville.	있다 하나의.m 공원.sg 안에 그.f 도시
+g087	il y a – 시간 표현 (~ 전에)	저는 두 시간 전에 도착했어요.	Je suis arrivé il y a deux heures.	나 도착하다.past.m ~전에 둘 시간.pl
+g088	depuis (~부터, ~째) – 지금까지 계속되는 일	저는 여기에서 3년째 살고 있어요.	J'habite ici depuis trois ans.	나 살다 여기 ~부터 셋 년.pl
+g089	venir de + 동사 원형 (방금 ~했다)	방금 다 먹었어요.	Je viens de manger.	나 오다 ~에서 먹다
+g090	être en train de (~하는 중이다)	지금 요리하는 중이에요.	Je suis en train de cuisiner.	나 있다 ~에 과정 ~의 요리하다
+g091	제롱디프 (en + 현재분사 -ant: ~하면서)	저는 밥 먹으면서 읽어요.	Je lis en mangeant.	나.subj 읽다 ~하면서 먹는
+g092	비교급 (plus ... que: ~보다 더 …)	파리는 리옹보다 더 커요.	Paris est plus grand que Lyon.	파리 이다 더 큰.m ~보다 리옹
+g093	비교급 – meilleur (bon ‘좋은’의 비교급: 더 좋은)	그 영화가 더 좋아요.	Ce film est meilleur.	그 영화.m.sg 이다 더-좋은.m
+g094	최상급 (정관사 + 비교급: 가장 …한)	거기가 제일 좋은 식당이에요.	C'est le meilleur restaurant.	그것 이다 그.m 가장-좋은.m 식당.m.sg
+g095	동등 비교 – aussi ... que (~만큼 …한)	그는 저만큼 키가 커요.	Il est aussi grand que moi.	그.subj 이다 ~만큼 큰.m ~처럼 나
+g096	-ment으로 끝나는 부사	그는 천천히 말해요.	Il parle lentement.	그.subj 말하다 천천히
+g097	관계절 – qui (관계절의 주어)	옆집에 사는 남자는 의사예요.	L'homme qui habite à côté est médecin.	그-남자.m.sg 관계사.subj 살다 ~에 옆 이다 의사
+g098	관계절 – que (관계절의 목적어)	제가 읽는 책은 좋아요.	Le livre que je lis est bon.	그.m 책.m.sg 관계사.acc 나.subj 읽다 이다 좋은.m
+g099	관계절 – où (장소: ~하는 곳)	제가 사는 도시는 작아요.	La ville où j'habite est petite.	그.f 도시.f.sg 관계사.loc 나.subj-살다 이다 작은.f
+g100	관계절 – dont (de를 대신함: parler de ‘~에 대해 말하다’)	당신이 말하는 영화는 새 영화예요.	Le film dont tu parles est nouveau.	그.m 영화.m.sg 관계사-~에-대해 너.subj 말하다 이다 새로운.m
+g101	접속법 – il faut que	꼭 와야 해요.	Il faut que tu viennes.	그것 필요하다 ~것 너 오다
+g102	접속법 – vouloir que	당신이 오면 좋겠어요.	Je veux que tu viennes.	나 원하다 ~것 너 오다
+g103	접속법 – bien que	그는 피곤한데도 일해요.	Bien qu'il soit fatigué, il travaille.	비록 ~것-그 이다 피곤한.m, 그 일하다
+g104	접속법 – avant que	떠나기 전에 저한테 전화해 주세요.	Appelle-moi avant que tu partes.	[너] 전화해 나.acc 전에 ~것 너 떠나다
+g105	수동태	그 집은 1900년에 지어졌어요.	La maison a été construite en 1900.	그.f 집 했다.past 되다 지어진.f ~에 1900년
+g106	수동태 – 행위자 (par)	그 그림은 모네가 그렸어요.	Ce tableau a été peint par Monet.	이.m 그림 했다.past 되다 그려진.m ~에-의해 모네
+g107	On – 일반 주어 (특정하지 않은 ‘사람들’)	여기서는 프랑스어를 써요.	Ici, on parle français.	여기, 사람들 말하다 프랑스어.acc
+g108	복문 – parce que	아파서 집에 있어요.	Je reste à la maison parce que je suis malade.	나 머물다 ~에 그.f 집 왜냐하면 나 이다 아픈
+g109	복문 – quand	집에 오면 밥을 먹어요.	Quand j'arrive à la maison, je mange.	~할-때 나 도착하다 ~에 그.f 집, 나 먹다
+g110	간접화법	그는 아프다고 말했어요.	Il a dit qu'il était malade.	그 했다.past 말하다 ~고 그 이었다.past 아픈.m
+g111	시각 말하기	일곱 시 반이에요.	Il est sept heures et demie.	그것 이다 일곱 시.pl 그리고 반
+g112	날짜	오늘은 5월 5일이에요.	Nous sommes le cinq mai.	우리 이다 그.m 다섯 5월
+g113	숫자 – 70, 80, 90	그는 아흔 살이에요.	Il a quatre-vingt-dix ans.	그 가지다 넷-스물-열 살.pl
+g114	숫자 – 70	그건 70유로예요.	Ça fait soixante-dix euros.	그것 하다 육십-열 유로.pl
+g115	Avoir – 나이	저는 스무 살이에요.	J'ai vingt ans.	나 가지다 스물 살.pl
+g116	Avoir – 신체 감각과 느낌	배고프고 목말라요.	J'ai faim et soif.	나 가지다 배고픔 그리고 목마름
+g117	날씨 (faire)	오늘은 추워요.	Il fait froid aujourd'hui.	그것 하다 추위 오늘
+g118	Jouer à(운동·놀이) × jouer de(악기 연주)	저는 축구를 하고 피아노를 쳐요.	Je joue au football et je joue du piano.	나 놀다 에-그.m 축구 그리고 나 놀다 의-그.m 피아노
+g119	어순 – 부사	저는 영화관에 자주 가요.	Je vais souvent au cinéma.	나 가다 자주 에-그.m 영화관

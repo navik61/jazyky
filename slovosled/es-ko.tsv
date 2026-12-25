@@ -1,0 +1,131 @@
+id	tvar	ko	es	doslovne
+g001	현재형(Presente) – -ar 동사	저는 스페인어를 해요.	Hablo español.	[나] 말하다 스페인어
+g002	현재형(Presente) – -er 동사	저는 책을 읽어요.	Leo un libro.	[나] 읽다 하나의.m 책
+g003	현재형(Presente) – -ir 동사	저는 마드리드에 살아요.	Vivo en Madrid.	[나] 살다 에 마드리드
+g004	현재형(Presente) – ser 동사	저는 선생님이에요.	Soy profesor.	[나] 이다 선생.m
+g005	현재형(Presente) – estar 동사	저는 피곤해요.	Estoy cansado.	[나] 있다 피곤한.m
+g006	ser와 estar의 구별	그는 키가 크지만 오늘은 슬퍼해요.	Es alto, pero hoy está triste.	[그] 이다 키-큰.m 하지만 오늘 [그] 있다 슬픈
+g007	현재형(Presente) – tener 동사	저는 아이가 두 명 있어요.	Tengo dos hijos.	[나] 가지다 둘 아이.m.pl
+g008	현재형(Presente) – ir 동사	저는 학교에 가요.	Voy a la escuela.	[나] 가다 에 그.f 학교
+g009	현재형(Presente) – hacer 동사	뭐 해요?	¿Qué haces?	무엇 [너] 하다
+g010	현재형(Presente) – 어간 모음 변화 e → ie	저는 커피를 원해요.	Quiero un café.	[나] 원하다 하나의.m 커피
+g011	현재 시제 – 어간 모음 변화 o → ue	제가 도와줄까요?	¿Puedo ayudarte?	[나] 할-수-있다 돕다-너.acc
+g012	현재 시제 – 어간 모음 변화 e → i	저는 커피를 주문해요.	Pido un café.	[나] 주문하다 한.m 커피.acc
+g013	현재 시제 – 1인칭 단수가 -go / -zco로 끝나는 동사	저는 마드리드를 알고, 그것도 알고 있어요.	Conozco Madrid y lo sé.	[나] 알다 마드리드.acc 그리고 그것.acc [나] 알다
+g014	주어 인칭대명사의 생략	우리는 마드리드에 살아요.	Vivimos en Madrid.	[우리] 살다 에서 마드리드
+g015	정관사 – el, la, los, las	아이들이 아이스크림을 먹어요.	Los niños comen el helado.	그.m.pl 아이.m.pl 먹다 그.m 아이스크림.acc
+g016	강세가 있는 a-로 시작하는 여성 명사 앞의 관사 el	물이 차가워요.	El agua está fría.	그.f 물.f 이다 차가운.f
+g017	부정관사	저는 개 한 마리와 고양이 한 마리를 키워요.	Tengo un perro y una gata.	[나] 가지다 한.m 개.m.acc 그리고 한.f 고양이.f.acc
+g018	전치사와 관사의 축약 – al (a + el)	저는 영화관에 가요.	Voy al cine.	[나] 가다 에-그.m 영화관
+g019	전치사와 관사의 축약 – del (de + el)	저는 시장에서 돌아오는 길이에요.	Vuelvo del mercado.	[나] 돌아오다 에서-그.m 시장
+g020	형용사의 성·수 일치	그는 만족해하고, 그녀도 만족해해요.	Él está contento, ella está contenta.	그.m 이다 만족한.m 그녀.f 이다 만족한.f
+g021	복수형	저는 남자 형제 두 명과 여자 형제 세 명이 있어요.	Tengo dos hermanos y tres hermanas.	[나] 가지다 둘 형제.m.pl 그리고 셋 자매.f.pl
+g022	명사 뒤에 오는 형용사	저는 빨간색 차가 있어요.	Tengo un coche rojo.	[나] 가지다 한.m 자동차.m 빨간.m
+g023	형용사 – 단축형 (buen)	그 사람은 좋은 친구예요.	Es un buen amigo.	[그] 이다 한.m 좋은.m 친구.m
+g024	형용사 – 단축형 (gran)	그분은 위대한 사람이에요.	Es un gran hombre.	[그] 이다 한.m 위대한 남자.m
+g025	소유형용사 – 명사 앞	우리 아버지와 어머니는 여기에 사세요.	Mi padre y mi madre viven aquí.	나의 아버지.m 그리고 나의 어머니.f 살다 여기
+g026	소유형용사 – 명사 뒤	그 사람은 제 친구예요.	Es un amigo mío.	[그] 이다 한.m 친구.m 나의.m
+g027	지시사 – este, ese	이 책은 제 거고, 저 책은 그쪽 거예요.	Este libro es mío, ese es tuyo.	이.m 책.m 이다 나의-것.m 그것.m 이다 너의-것.m
+g028	부정문 – no	저는 독일어를 못해요.	No hablo alemán.	안 [나] 말하다 독일어.m
+g029	부정문 – no … nada	아무것도 안 보여요.	No veo nada.	안 [나] 보다 아무것도
+g030	부정문 – no … nunca	저는 커피를 절대 안 마셔요.	No bebo nunca café.	안 [나] 마시다 절대-(안) 커피.m
+g031	부정문 – no … nadie	아무도 안 보여요.	No veo a nadie.	안 [나] 보다 을/를 아무도
+g032	부정문 – 동사 앞에 오는 nadie	아무도 몰라요.	Nadie sabe.	아무도 알다
+g033	사람 목적어 앞에 붙는 전치사 a	페드로가 보여요.	Veo a Pedro.	[나] 보다 을/를 페드로
+g034	의문문 – 억양	스페인어 해요?	¿Hablas español?	[너] 말하다 스페인어
+g035	의문문 – 의문사	어디에 살아요?	¿Dónde vives?	어디 [너] 살다
+g036	의문문 – cuánto	이거 얼마예요?	¿Cuánto cuesta?	얼마 [그것] 값이-나가다
+g037	재귀동사	저는 매일 아침 일곱 시에 일어나요.	Me levanto a las siete cada mañana.	나-자신을 [나] 일으키다 에 그.f.pl 일곱 매 아침
+g038	재귀동사 – llamarse	이름이 뭐예요?	¿Cómo te llamas?	어떻게 너-자신을 [너] 부르다
+g039	Pretérito perfecto (현재완료)	오늘 빵을 샀어요.	Hoy he comprado pan.	오늘 [나] 가지다(조동사) 산(과거분사) 빵
+g040	Pretérito perfecto – 불규칙 과거분사	그 영화를 봤어요.	He visto esa película.	[나] 가지다(조동사) 본(과거분사) 그.f 영화
+g041	Pretérito perfecto – 부정문	아무것도 못 들었어요.	No he oído nada.	안 [나] 해-있다 들은 아무것도
+g042	Pretérito perfecto – 대명사	그건 벌써 했어요.	Ya lo he hecho.	이미 그것.acc [나] 해-있다 한
+g043	Pretérito indefinido – -ar 동사	어제 빵을 샀어요.	Ayer compré pan.	어제 [나] 사다.past 빵.acc
+g044	Pretérito indefinido – -er / -ir 동사	어제 우리는 식당에서 밥을 먹었어요.	Ayer comimos en un restaurante.	어제 [우리] 먹다.past 에서 한 식당
+g045	Pretérito indefinido – ir / ser	어제 영화관에 갔어요.	Ayer fui al cine.	어제 [나] 가다.past 에-그 영화관
+g046	Pretérito indefinido – 불규칙 어간	어제는 일이 많았어요.	Ayer tuve mucho trabajo.	어제 [나] 가지다.past 많은 일.acc
+g047	Pretérito indefinido – 어간 변화	그는 저에게 사실을 말했어요.	Me dijo la verdad.	나.dat [그] 말하다.past 그 진실.acc
+g048	Pretérito imperfecto – 과거의 습관	예전에는 마드리드에 살았어요.	Antes vivía en Madrid.	예전에 [나] 살다.past 에 마드리드
+g049	Pretérito imperfecto – 묘사	날씨가 따뜻했고 해가 비치고 있었어요.	Hacía calor y el sol brillaba.	하다.past 더위 그리고 그 태양 빛나다.past
+g050	Pretérito imperfecto – ser 동사	그때는 저도 젊었어요.	Entonces era joven.	그때 [나] 이다.past 젊은
+g051	Indefinido와 imperfecto의 대비	제가 왔을 때 비가 오고 있었어요.	Cuando llegué, llovía.	때 [나] 도착하다.past, 비-오고-있었다.past
+g052	Pluscuamperfecto (과거의 어느 때보다 먼저 끝난 일)	전화가 왔을 때 저는 이미 밥을 먹은 뒤였어요.	Ya había comido cuando llamaste.	이미 [나] 했었다.past 먹은 때 [너] 전화하다.past
+g053	Futuro simple (단순 미래)	내일 일할 거예요.	Mañana trabajaré.	내일 [나] 일하다.fut
+g054	Futuro simple – 규칙 활용 (estar)	다음 주에는 마드리드에 있을 거예요.	La semana que viene estaré en Madrid.	그.f 주.f 것 오다 [나] 있다.fut 에 마드리드
+g055	Futuro – 현재에 대한 추측	지금은 아마 자고 있을 거예요.	Ahora estará durmiendo.	지금 [그] 있다.fut 자면서
+g056	Ir a + 동사원형	마드리드로 여행을 갈 거예요.	Voy a viajar a Madrid.	[나] 가다 하러 여행하다 에 마드리드
+g057	미래의 일을 나타내는 presente (현재형)	내일 마드리드에 가요.	Mañana voy a Madrid.	내일 [나] 가다 에 마드리드
+g058	Estar + gerundio (진행: ~고 있다)	지금 요리하고 있어요.	Estoy cocinando.	[나] 있다 요리하면서
+g059	Seguir + gerundio (계속 ~하고 있다)	아직도 일하고 있어요.	Sigo trabajando.	[나] 계속하다 일하면서
+g060	Llevar + gerundio (~한 지 얼마가 되다)	벌써 두 시간째 기다리고 있어요.	Llevo dos horas esperando.	[나] 지니고-있다 둘 시간.f.pl 기다리면서
+g061	Condicional simple (단순 조건법)	커피 한 잔 마시고 싶어요.	Querría un café.	[나] 원하겠다 한 커피.m.acc
+g062	Condicional – 공손한 부탁	저 좀 도와주시겠어요?	¿Podría ayudarme?	[당신] 할-수-있겠다 돕다-나를?
+g063	조건문 – si + indicativo (직설법)	비가 오면 집에 있을 거예요.	Si llueve, me quedo en casa.	만약 비-오다, 스스로 [나] 남다 에 집.f
+g064	조건문 – si + subjuntivo imperfecto (접속법 불완료 과거)	시간이 있으면 여행할 텐데요.	Si tuviera tiempo, viajaría.	만약 [나] 가진다면 시간.m.acc, [나] 여행하겠다
+g065	Condicional compuesto (복합 조건법)	그걸 알았더라면 왔을 거예요.	Si lo hubiera sabido, habría venido.	만약 그것.acc [나] 했었더라면.past 알게-된, [나] 했을-것이다 오게-된
+g066	Imperativo (명령법) – tú (너)	이리 와!	¡Ven aquí!	[너] 와라 여기로!
+g067	Imperativo (명령법) – tú (너), 규칙 변화	천천히 말해!	¡Habla despacio!	[너] 말해라 천천히!
+g068	Imperativo (명령법) – usted (당신, 높임)	문 좀 닫아 주세요.	Cierre la puerta, por favor.	[당신] 닫으세요 그.f 문.f.acc, 부탁으로
+g069	Imperativo (명령법) – nosotros (우리, 청유)	우리 같이 먹어요!	¡Comamos!	[우리] 먹자!
+g070	Imperativo (명령법) – 부정 명령	거기 가지 마!	¡No vayas allí!	안 [너] 가라 거기로!
+g071	명령형(Imperativo) – 대명사: 긍정 명령형에서는 대명사를 동사 뒤에 붙여 씀 (간접 목적어 + 직접 목적어 순서, 예: dámelo)	그거 저한테 주세요!	¡Dámelo!	[너] 줘-나에게.dat-그것.acc.m
+g072	대명사 – 직접 목적어 (lo, la 등, '~을/를'에 해당하며 활용된 동사 앞에 위치)	저는 그를 매일 봐요.	Lo veo todos los días.	그.acc.m [나] 보다 모든.m.pl 그.m.pl 날.m.pl
+g073	대명사 – 간접 목적어 (le, les 등, '~에게'에 해당하며 활용된 동사 앞에 위치)	저는 그녀에게 책을 줘요.	Le doy un libro.	그녀.dat [나] 주다 어떤.m 책.acc.m
+g074	대명사 – le → se (le, les는 lo, la, los, las 앞에서 se로 바뀜)	저는 그녀에게 그것을 줘요.	Se lo doy.	그녀.dat 그것.acc.m [나] 주다
+g075	대명사 – 동사 원형(infinitivo) 뒤에 붙여 쓰기 (예: verlo)	그거 보고 싶어요.	Quiero verlo.	[나] 원하다 보다-그것.acc.m
+g076	대명사 – 전치사 뒤에 쓰는 강세형 (예: para mí, para ti; con과 결합하면 conmigo, contigo)	당신과 같이 갈게요.	Voy contigo.	[나] 가다 함께-너
+g077	전치사 – a와 en의 구별 (a: 이동의 목적지, en: 있는 장소. 한국어 '에'는 두 경우에 모두 쓰일 수 있으므로 주의)	저는 마드리드에 살고 로마에 가요.	Vivo en Madrid y voy a Roma.	[나] 살다 ~에서 마드리드 그리고 [나] 가다 ~로 로마
+g078	전치사 – de (여기서는 출발점 '~에서')	저는 마드리드에서 오는 길이에요.	Vengo de Madrid.	[나] 오다 ~에서 마드리드
+g079	전치사 – para (받는 사람·목적 '~을 위해')	선물은 당신을 위한 거예요.	El regalo es para ti.	그.m 선물.m 이다 ~위한 너
+g080	전치사 – por (이유·원인 '~해 줘서, ~ 때문에', 예: gracias por)	도와줘서 고마워요.	Gracias por la ayuda.	감사.f.pl ~에-대해 그.f 도움.f
+g081	동사 + a + 동사원형	저는 수영을 배우고 있어요.	Aprendo a nadar.	[나] 배우다 에 수영하다
+g082	동사 + de + 동사원형	저는 담배를 끊었어요.	He dejado de fumar.	[나] 완료 그만두다.past 의 담배-피우다
+g083	Tener que + 동사원형 (해야 한다: 개인의 의무)	저는 가야 해요.	Tengo que salir.	[나] 가지다 것 나가다
+g084	Hay que + 동사원형 (해야 한다: 주어 없는 일반적인 필요)	잠을 자야 해요.	Hay que dormir.	있다 것 자다
+g085	Deber + 동사원형 (해야 한다: 의무·충고)	좀 쉬는 게 좋겠어요.	Debes descansar.	[너] 해야-하다 쉬다
+g086	Acabar de + 동사원형 (방금 ~했다)	저는 방금 밥을 다 먹었어요.	Acabo de comer.	[나] 끝내다 의 먹다
+g087	Volver a + 동사원형 (다시 ~하다)	그가 또 전화했어요.	Volvió a llamar.	[그] 돌아오다.past 에 전화하다
+g088	Saber와 conocer의 구별 (saber: 지식·할 줄 앎 / conocer: 사람·장소를 겪어서 앎)	저는 수영할 줄 알고 마드리드를 잘 알아요.	Sé nadar y conozco Madrid.	[나] 할-줄-알다 수영하다 그리고 [나] 알다 마드리드
+g089	Gustar – 단수 (좋아하는 대상이 단수일 때: gusta)	저는 그 책이 마음에 들어요.	Me gusta el libro.	나.dat 마음에-들다 그.m.sg 책.m.sg
+g090	Gustar – 복수 (좋아하는 대상이 복수일 때: gustan)	저는 그 영화들이 마음에 들어요.	Me gustan las películas.	나.dat 마음에-들다.pl 그.f.pl 영화.f.pl
+g091	동사 doler (아프다): 아픈 부위가 주어이고, 아픈 사람은 me, te, le 같은 간접 목적 대명사로 나타내요	머리가 아파요.	Me duele la cabeza.	나.dat 아프다 그.f 머리
+g092	표현 echar de menos (그리워하다, 보고 싶어 하다): 그리운 대상이 목적어가 돼요	보고 싶어요.	Te echo de menos.	너.acc [나] 던지다 의 덜
+g093	hay (~이/가 있다): 존재를 나타내는 형태	도시에 공원이 있어요.	Hay un parque en la ciudad.	있다 하나.m 공원 에 그.f 도시
+g094	hay + 복수 명사: 복수여도 hay 형태는 변하지 않아요	탁자 위에 책 두 권이 있어요.	Hay dos libros en la mesa.	있다 둘 책.m.pl 에 그.f 탁자
+g095	desde hace + 기간: ‘~전부터 (지금까지)’, 동사는 현재형을 써요	여기에서 산 지 삼 년 됐어요.	Vivo aquí desde hace tres años.	[나] 살다 여기 부터 되다 셋 해.m.pl
+g096	hace + 기간: ‘~전에’, 동사는 과거형을 써요	두 시간 전에 도착했어요.	Llegué hace dos horas.	[나] 도착하다.past 전에 둘 시간.f.pl
+g097	tener로 나이 말하기: ‘몇 살이다’를 ‘몇 년을 가지다’로 표현해요	저는 스무 살이에요.	Tengo veinte años.	[나] 가지다 스물 해.m.pl
+g098	tener로 신체 느낌 말하기: tener hambre(배고프다), tener sed(목마르다)처럼 ‘tener + 명사’를 써요	배고프고 목말라요.	Tengo hambre y sed.	[나] 가지다 배고픔 그리고 갈증
+g099	날씨 표현 (hacer): hace frío처럼 hacer의 3인칭 단수형을 주어 없이 써요	오늘은 추워요.	Hoy hace frío.	오늘 하다 추위
+g100	날씨를 나타내는 무주어 동사: llover (비가 오다), 3인칭 단수형만 써요	비가 와요.	Llueve.	비-오다
+g101	시계 보기 (시각 말하기)	일곱 시 반이에요.	Son las siete y media.	이다.pl 그.f.pl 일곱 그리고 반.f
+g102	시각 – 한 시 (단수 es la 사용)	한 시예요.	Es la una.	이다 그.f.sg 하나.f
+g103	날짜	오늘은 오월 오일이에요.	Hoy es el cinco de mayo.	오늘 이다 그.m 다섯 의 오월
+g104	비교급	마드리드는 세비야보다 더 커요.	Madrid es más grande que Sevilla.	마드리드 이다 더 큰 보다 세비야
+g105	비교급 – mejor (bueno의 불규칙 비교급)	이 책이 더 좋아요.	Este libro es mejor.	이.m 책.m 이다 더-좋은
+g106	최상급	거기는 가장 좋은 식당이에요.	Es el mejor restaurante.	[그것] 이다 그.m 가장-좋은 식당.m
+g107	절대 최상급 (-ísimo)	아주 훌륭해요.	Es buenísimo.	[그것] 이다 아주-좋은.m
+g108	동등 비교 – tan … como	그는 저만큼 키가 커요.	Es tan alto como yo.	[그] 이다 그만큼 키-큰.m 처럼 나
+g109	-mente로 끝나는 부사	그는 천천히 말해요.	Habla lentamente.	[그] 말하다 느리게
+g110	관계절 – que	제가 읽는 책은 좋아요.	El libro que leo es bueno.	그.m 책.m 것(관계사) [나] 읽다 이다 좋은.m
+g111	관계절 – quien	저와 이야기하고 있는 남자는 의사예요.	El hombre con quien hablo es médico.	그.m.sg 남자 와 누구 [나] 말하다 이다 의사.m
+g112	관계절 – donde	제가 사는 도시는 작아요.	La ciudad donde vivo es pequeña.	그.f.sg 도시 ~하는-곳 [나] 살다 이다 작은.f.sg
+g113	접속법(subjuntivo) – querer que	당신이 오면 좋겠어요.	Quiero que vengas.	[나] 원하다 ~것 [너] 오다.subj
+g114	접속법(subjuntivo) – es necesario que	꼭 와야 해요.	Es necesario que vengas.	이다 필요한 ~것 [너] 오다.subj
+g115	접속법(subjuntivo) – esperar que	마음에 들면 좋겠어요.	Espero que te guste.	[나] 바라다 ~것 너.dat [그것] 마음에-들다.subj
+g116	접속법(subjuntivo) – aunque	그는 피곤해도 일해요.	Aunque esté cansado, trabaja.	비록-~해도 [그] 있다.subj 피곤한.m.sg [그] 일하다
+g117	접속법(subjuntivo) – antes de que	가기 전에 저한테 전화해 주세요.	Llámame antes de que te vayas.	[너] 전화해라-나.acc 전에 (~의) ~것 너-자신 [너] 가다.subj
+g118	접속법(subjuntivo) – cuando (미래의 일)	도착하면 전화할게요.	Te llamaré cuando llegue.	너.acc [나] 전화하다.fut ~할-때 [나] 도착하다.subj
+g119	접속법(subjuntivo) – no creo que	그건 사실이 아닌 것 같아요.	No creo que sea verdad.	아니 [나] 믿다 ~것 [그것] 이다.subj 사실
+g120	수동태 – ser	그 집은 1900년에 지어졌어요.	La casa fue construida en 1900.	그.f.sg 집 되었다.past 지어진.f.sg ~에 1900(년)
+g121	재귀 수동태(Pasiva refleja): se + 3인칭 동사, 동사의 수는 주어에 일치	여기서는 스페인어를 써요.	Aquí se habla español.	여기서 재귀 말하다 스페인어.subj
+g122	비인칭 se(Se impersonal): 일반적인 사람을 뜻하며 동사는 3인칭 단수	여기는 음식이 맛있어요.	Aquí se come bien.	여기서 재귀 먹다 잘
+g123	se – 의도하지 않은 일: se + me 등의 간접 목적 대명사 + 동사	열쇠를 깜빡했어요.	Se me olvidaron las llaves.	재귀 나.dat 잊히다.past.pl 그.f.pl 열쇠.f.pl.subj
+g124	복문 – porque (이유: ‘왜냐하면, ~해서’)	아파서 집에 있어요.	Me quedo en casa porque estoy enfermo.	나-자신 [나] 머물다 에 집 왜냐하면 [나] 상태이다 아픈.m
+g125	복문 – cuando (때: ‘~할 때, ~하면’)	집에 오면 밥을 먹어요.	Cuando llego a casa, como.	때 [나] 도착하다 에 집, [나] 먹다
+g126	간접 화법: dijo que + 과거 시제 (예: estaba)	그는 아프다고 했어요.	Dijo que estaba enfermo.	[그] 말하다.past 고 [그] 상태이다.past 아픈.m
+g127	전치사 뒤의 동사 원형 (예: antes de comer)	밥 먹기 전에 손을 씻어요.	Antes de comer, me lavo las manos.	전에 의 먹다, 나-자신 [나] 씻다 그.f.pl 손.f.pl
+g128	어순 – 부사의 위치 (예: a menudo)	저는 영화관에 자주 가요.	Voy al cine a menudo.	[나] 가다 에-그.m 영화관 에 자주
+g129	존대 표현 – usted (동사는 3인칭 단수)	성함이 어떻게 되세요?	¿Cómo se llama usted?	어떻게 자신 부르다 당신
+g130	반말(tú) – estar	어떻게 지내?	¿Cómo estás?	어떻게 [너] 상태이다

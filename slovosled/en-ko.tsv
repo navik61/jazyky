@@ -1,0 +1,101 @@
+id	tvar	ko	en	doslovne
+g001	단순현재 – 습관, 일과	저는 매일 아침 커피를 마셔요.	I drink coffee every morning.	나 마시다 커피.acc 매 아침
+g002	단순현재 – 3인칭 단수 (-s)	우리 언니는 병원에서 일해요.	My sister works in a hospital.	나의 언니 일하다 안에 한 병원
+g003	단순현재 – 일반적인 진리	물은 100도에서 끓어요.	Water boils at one hundred degrees.	물 끓다 에서 일 백 도.pl
+g004	단순현재 – 부정문 (do not)	저는 단 차를 안 좋아해요.	I do not like sweet tea.	나 (조동사) 안 좋아하다 단 차.acc
+g005	단순현재 – 부정문 (does not)	그는 이탈리아어를 못해요.	He does not speak Italian.	그 (조동사) 안 말하다 이탈리아어.acc
+g006	단순현재 – 의문문 (do)	시내 중심 가까이에 살아요?	Do you live near the centre?	(조동사) 너 살다 가까이 그 중심가
+g007	단순현재 – 의문문 (does)	영화는 언제 시작해요?	When does the film start?	언제 (조동사) 그 영화 시작하다
+g008	현재진행 – 바로 지금 일어나고 있는 일	지금 저녁을 요리하고 있어요.	I am cooking dinner right now.	나 이다 요리하는-중 저녁.acc 바로 지금
+g009	현재진행 – 일시적인 상태	이번 주에는 친구 집에서 지내고 있어요.	I am staying with a friend this week.	나 이다 머무는-중 함께 한 친구 이번 주
+g010	현재진행 – 미래의 계획	내일 페트르를 만나요.	I am meeting Peter tomorrow.	나 이다 만나는-중 페트르.acc 내일
+g011	현재진행형(Present Continuous) – 의문문	뭐 보고 있어요?	What are you looking at?	무엇.acc 있니 너 보고 에
+g012	과거시제(Past Simple) – 규칙동사	어제 우리는 축구를 했어요.	We played football yesterday.	우리 했다.past 축구.acc 어제
+g013	과거시제(Past Simple) – 불규칙동사	지난주에 새 차를 샀어요.	I bought a new car last week.	나 샀다.past 하나의 새 차.acc 지난 주
+g014	과거시제(Past Simple) – 부정문(did not)	어제는 그를 못 봤어요.	I did not see him yesterday.	나 했다.past 안 보다 그.acc 어제
+g015	과거시제(Past Simple) – 의문문(did)	휴가 때 어디에 갔어요?	Where did you go on holiday?	어디 했니.past 너 가다 에 휴가
+g016	과거진행형(Past Continuous) – 중간에 끊긴 동작	전화했을 때 저는 요리하고 있었어요.	I was cooking when you called.	나 있었다.past 요리하는-중 때 너 전화했다.past
+g017	과거진행형(Past Continuous) – 동시에 진행된 두 동작	제가 공부하는 동안 남동생은 게임을 하고 있었어요.	While I was studying, my brother was playing games.	동안 나 있었다.past 공부하는-중 나의 남자-형제 있었다.past 하는-중 게임.acc.pl
+g018	현재완료(Present Perfect) – 경험	저는 런던에 가 본 적이 있어요.	I have been to London.	나 가지다 있었던 에 런던
+g019	현재완료(Present Perfect) – 결과	열쇠를 잃어버렸어요.	I have lost my keys.	나 가지다 잃어버린 나의 열쇠.acc.pl
+g020	현재완료(Present Perfect) – for(~ 동안)	저는 여기에 산 지 5년 됐어요.	I have lived here for five years.	나 가지다 살아온 여기 동안 다섯 년.pl
+g021	Present Perfect(현재완료) – since(~부터)	저는 2015년부터 그녀를 알고 지냈어요.	I have known her since 2015.	나 가지다 알아-온 그녀.acc ~부터 2015
+g022	Present Perfect(현재완료) – just(방금)	우리 방금 도착했어요.	We have just arrived.	우리 가지다 방금 도착한
+g023	Present Perfect(현재완료) – yet(아직)	저는 아직 점심을 안 먹었어요.	I have not had lunch yet.	나 가지다 안 먹은 점심 아직
+g024	Present Perfect Continuous(현재완료진행) – rain(비가 오다)	아침 내내 비가 오고 있어요.	It has been raining all morning.	그것 가지다 있어-온 비-오는-중 내내 아침
+g025	Present Perfect Continuous(현재완료진행) – learning(배우기)	저는 2년째 영어를 배우고 있어요.	I have been learning English for two years.	나 가지다 있어-온 배우는-중 영어 ~동안 둘 해.pl
+g026	Past Perfect(과거완료) – 더 먼저 일어난 일	제가 도착했을 때 영화는 이미 시작했어요.	When I arrived, the film had already started.	~했을-때 나 도착하다.past 그 영화 가지다.past 이미 시작한
+g027	Past Perfect(과거완료) – 원인	그는 공부를 안 해서 실패했어요.	He failed because he had not studied.	그 실패하다.past 왜냐하면 그 가지다.past 안 공부한
+g028	Past Perfect Continuous(과거완료진행) – 과거의 어느 때까지 계속된 동작	그는 하루 종일 일해서 피곤했어요.	He was tired because he had been working all day.	그 이다.past 피곤한 왜냐하면 그 가지다.past 있어-온 일하는-중 내내 하루
+g029	Future(미래) – will(즉석에서 한 결정)	잠깐만요, 제가 도와줄게요.	Wait, I will help you.	기다려 나 ~할-것이다 돕다 너.acc
+g030	Future(미래) – will(예측)	내일은 비가 올 거예요.	It will rain tomorrow.	그것 ~할-것이다 비-오다 내일
+g031	미래 – will (부정문: will not)	오래 걸리지 않을 거예요.	It will not take long.	그것 ~할-것이다.fut 안 걸리다 오래
+g032	미래 – be going to (이미 마음먹은 계획·의도)	저는 내년에 독일어를 배울 거예요.	I am going to learn German next year.	나 이다 ~하려는-중인 ~하기-로 배우다 독일어 다음 해
+g033	미래 – be going to (눈앞의 근거를 보고 하는 예측)	저 구름 좀 보세요. 비가 올 거예요.	Look at those clouds. It is going to rain.	[너] 보다 ~을 저 구름.pl 그것 이다 ~하려는-중인 ~하기-로 비-오다
+g034	Future Continuous – 미래 진행형 (will be + -ing)	저는 내일 여덟 시에 자고 있을 거예요.	I will be sleeping at eight tomorrow.	나 ~할-것이다.fut 있다 자는-중인 ~에 여덟 내일
+g035	Future Perfect – 미래 완료형 (will have + 과거분사)	금요일까지는 그것을 끝낼 거예요.	I will have finished it by Friday.	나 ~할-것이다.fut 완료하다 끝낸 그것 ~까지 금요일
+g036	Future Perfect Continuous – 미래 완료 진행형 (will have been + -ing)	6월이면 제가 그 회사에서 일한 지 10년이 돼요.	In June I will have been working at the company for ten years.	~에 유월 나 ~할-것이다.fut 완료하다 있어-온 일하는-중인 ~에서 그 회사 ~동안 열 해.pl
+g037	수동태 – Present Simple (am/is/are + 과거분사)	그 공장에서는 자동차를 만들어요.	Cars are made in that factory.	자동차.pl 이다.pl 만들어지는 ~에서 저 공장
+g038	수동태 – Past Simple (was/were + 과거분사)	그 다리는 1900년에 지어졌어요.	The bridge was built in 1900.	그 다리 이었다.past 지어진 ~에 1900년
+g039	수동태 – Present Perfect (have/has been + 과거분사)	모든 표가 이미 다 팔렸어요.	All the tickets have already been sold.	모든 그 표.pl 완료하다.pl 이미 있어-온 팔린
+g040	수동태 – 미래 (will be + 과거분사)	결과는 내일 발표될 거예요.	The results will be announced tomorrow.	그 결과.pl ~할-것이다.fut 되다 발표된 내일
+g041	수동태 – 조동사와 함께	이건 금요일까지 끝내야 해요.	This must be done by Friday.	이것 해야-한다 되다 끝내진 까지 금요일
+g042	수동태 – 현재진행형(Present Continuous)	도로는 지금 수리 중이에요.	The road is being repaired right now.	그 도로 있다 되는-중 수리된 바로 지금
+g043	수동태 – 행위자 표시(by)	이 책은 유명한 작가가 썼어요.	This book was written by a famous author.	이 책 되었다.past 쓰인 에-의해 한 유명한 작가
+g044	can – 능력	저는 수영할 수 있어요.	I can swim.	나 할-수-있다 수영하다
+g045	could – 과거의 능력	어렸을 때 저는 피아노를 칠 수 있었어요.	I could play the piano when I was a child.	나 할-수-있었다.past 연주하다 그 피아노 때 나 이었다.past 한 아이
+g046	could – 정중한 부탁	저 좀 도와줄 수 있어요?	Could you help me?	해-줄-수-있겠니 너 돕다 나를
+g047	may – 허락	뭐 좀 물어봐도 돼요?	May I ask a question?	해도-될까 나 묻다 한 질문
+g048	might – 가능성	오늘 저녁에 전화할지도 몰라요.	I might call tonight.	나 할지도-모른다 전화하다 오늘-밤
+g049	must – 의무	저는 오늘 일해야 해요.	I must work today.	나 해야-한다 일하다 오늘
+g050	must not – 금지	여기에 주차하면 안 돼요.	You must not park here.	너 해야-한다 않-(-지) 주차하다 여기에
+g051	have to – 필요, 의무	내일은 일찍 일어나야 해요.	I have to get up early tomorrow.	나 해야-한다 ~하기 되다 일어난-상태로 일찍 내일
+g052	do not have to – 할 필요 없음	기다리지 않아도 돼요.	You do not have to wait.	너 (조동사) 아니 해야-한다 ~하기 기다리다
+g053	should – 조언	잠을 더 자는 게 좋겠어요.	You should sleep more.	너 ~하는-게-좋다 자다 더
+g054	would like – 정중한 바람	차 한 잔 마시고 싶어요.	I would like some tea.	나 ~하겠다 좋아하다 약간의 차.acc
+g055	used to – 과거의 습관	예전에는 테니스를 치곤 했어요.	I used to play tennis.	나 ~하곤-했다.past ~하기 치다 테니스.acc
+g056	be able to – 미래의 능력, 가능	내일 올 수 있어요?	Will you be able to come tomorrow?	~일-것이다.fut 너 ~이다 할-수-있는 ~하기 오다 내일
+g057	must have – 과거에 대한 추측	그는 피곤했던 게 틀림없어요.	He must have been tired.	그 틀림없다 (완료) ~였다 피곤한
+g058	should have – 과거에 대한 아쉬움, 책망	더 일찍 전화했어야죠.	You should have called earlier.	너 ~했어야-한다 (완료) 전화했다.past 더-일찍
+g059	might have – 과거의 일에 대한 약한 추측	그가 실수했을지도 몰라요.	He might have made a mistake.	그 ~일지도-모른다 (완료) 만들었다.past 하나의 실수.acc
+g060	0형 조건문(Conditional 0) – 일반적인 사실	얼음을 가열하면 녹아요.	If you heat ice, it melts.	만약 너 가열하다 얼음.acc 그것 녹다
+g061	제1조건문 – 실현 가능한 미래	비가 오면 우리는 집에 있을 거예요.	If it rains, we will stay at home.	만약 그것 비-오다, 우리 ~할-것이다 머무르다 ~에 집.loc.
+g062	제2조건문 – 현재 사실과 다른 가정	돈이 더 많으면 집을 살 텐데요.	If I had more money, I would buy a house.	만약 나 가지다.past 더-많은 돈.acc, 나 ~할-텐데 사다 하나의 집.acc.
+g063	제3조건문 – 과거 사실과 다른 가정	제시간에 왔더라면 그를 봤을 거예요.	If you had arrived on time, you would have seen him.	만약 너 ~했었다.past 도착했다 ~에 시간, 너 ~할-텐데 ~했다 보았다 그.acc.
+g064	혼합 가정법 – 과거의 조건과 현재의 결과	어제 공부했더라면 오늘은 알 텐데요.	If I had studied yesterday, I would know it today.	만약 나 ~했었다.past 공부했다 어제, 나 ~할-텐데 알다 그것.acc 오늘.
+g065	wish – 현재에 대한 바람	시간이 더 있으면 좋겠어요.	I wish I had more time.	나 바라다 나 가지다.past 더-많은 시간.acc.
+g066	wish – 과거에 대한 후회	전화했으면 좋았을 텐데요.	I wish I had called.	나 바라다 나 ~했었다.past 전화했다.
+g067	unless – ~하지 않으면	지금 시작하지 않으면 제시간에 못 해낼 거예요.	Unless you start now, you will not make it.	~하지-않으면 너 시작하다 지금, 너 ~할-것이다 ~않다 해내다 그것.acc.
+g068	간접화법 – 평서문	그는 피곤하다고 했어요.	He said that he was tired.	그 말했다.past ~라고 그 ~였다.past 피곤한.
+g069	간접화법 – 의문문	그녀는 제가 어디에 사는지 물었어요.	She asked where I lived.	그녀 물었다.past 어디에 나 살았다.past.
+g070	간접화법 – 명령문	그녀는 저에게 기다리라고 했어요.	She told me to wait.	그녀 말했다.past 나.dat ~하라고 기다리다.
+g071	주어를 묻는 의문문 (do 없이)	누가 그걸 말해 줬어요?	Who told you that?	누가.subj 말했다.past 너에게.dat 그것을.acc?
+g072	목적어를 묻는 의문문 (did 사용)	어제 누구를 봤어요?	Who did you see yesterday?	누구를.acc 했다.past 너 보다 어제?
+g073	부가의문문 (question tag) – 문장 끝에 덧붙이는 확인 질문	그거 어렵죠, 그렇죠?	It is difficult, isn't it?	그것은 이다 어려운, 이지-않니 그것은?
+g074	간접의문문	역이 어디에 있는지 알아요?	Do you know where the station is?	하니 너 알다 어디에.loc 그 역이.subj 있다?
+g075	never – 현재완료 (Present Perfect)	저는 거기에 한 번도 가 본 적이 없어요.	I have never been there.	나는.subj 가지다 결코-않 있어-왔다.past 거기에.loc.
+g076	명령문 (Imperative) – 명령, 요청	문 좀 닫아 주세요.	Please close the door.	부디 [너] 닫아라 그 문을.acc.
+g077	명령문 (Imperative) – 부정문	그거 만지지 마세요!	Do not touch that!	[너] 해라 않 만지다 그것을.acc!
+g078	Let's – 제안	우리 영화관에 가요.	Let's go to the cinema.	하자-우리 가다 에 그 영화관.
+g079	동사 뒤의 동명사 (Gerund, -ing형)	저는 요리하는 것을 좋아해요.	I enjoy cooking.	나는.subj 즐기다 요리하기를.acc.
+g080	동사 뒤의 to부정사 (Infinitive)	수영을 배우고 싶어요.	I want to learn to swim.	나는.subj 원하다 것을 배우다 것을 수영하다.
+g081	목적을 나타내는 to부정사	빵을 사러 가게에 갔어요.	I went to the shop to buy bread.	나 갔다.past 에 그 가게 위해 사다 빵
+g082	전치사 뒤의 동명사	그는 아무 말도 없이 떠났어요.	He left without saying anything.	그 떠났다.past 없이 말하기 아무것도
+g083	비교급 – 짧은 형용사	이 여행 가방이 저것보다 더 무거워요.	This suitcase is heavier than that one.	이 여행가방 이다 더-무거운 보다 저 것
+g084	비교급 – 긴 형용사	그 영화는 책보다 더 흥미로워요.	The film is more interesting than the book.	그 영화 이다 더 흥미로운 보다 그 책
+g085	최상급 – 비교의 셋째 단계	그곳은 시내에서 가장 좋은 식당이에요.	It is the best restaurant in town.	그것 이다 그 가장-좋은 식당 에 시내
+g086	as … as – 동등 비교	그는 아버지만큼 키가 커요.	He is as tall as his father.	그 이다 만큼 키-큰 만큼 그의 아버지
+g087	too – 너무, 지나치게	그건 너무 비싸요.	It is too expensive.	그것 이다 너무 비싼
+g088	enough – 충분한, 충분히	저는 돈이 충분히 없어요.	I do not have enough money.	나 하다 안 가지다 충분한 돈
+g089	관계절 – who	저기 서 있는 남자는 저의 선생님이에요.	The man who is standing there is my teacher.	그 남자 그-사람 이다 서-있는-중 거기 이다 나의 선생님
+g090	관계절 – which	제가 읽고 있는 책은 아주 훌륭해요.	The book which I am reading is great.	그 책 그것 나 이다 읽는-중 이다 훌륭한
+g091	소유격 ('s) – ~의	그건 제 남동생 차예요.	It is my brother's car.	그것 이다 나.gen 남동생.gen 차
+g092	There is / there are – 존재, ~이/가 있다	방에 의자가 두 개 있어요.	There are two chairs in the room.	거기 있다 둘 의자.pl 안에 그 방.sg
+g093	some / any – 어떤, 약간, 하나도 (없다)	우유가 하나도 없어요.	We do not have any milk.	우리 하다 않다 가지다 조금도 우유
+g094	many / much – 수와 양 묻기	거기에 사람이 몇 명 있었어요?	How many people were there?	얼마나 많은 사람.pl 있다.past 거기에
+g095	사역 – have + 과거분사 (남에게 ~하게 하다)	저는 머리를 잘랐어요.	I had my hair cut.	나 시키다.past 나.gen 머리카락 잘리게
+g096	be used to + 동명사 – ~에 익숙하다	저는 일찍 일어나는 데 익숙해요.	I am used to getting up early.	나 이다 익숙한 ~에 일어나기 위로 일찍
+g097	구동사 (phrasal verb)	불 좀 꺼 주세요.	Please turn off the light.	제발 [너] 돌리다 꺼지게 그 불
+g098	시간 전치사 – on / at / in	회의는 월요일 아침 아홉 시에 있어요.	The meeting is on Monday at nine in the morning.	그 회의 이다 ~에 월요일 ~에 아홉 ~에 그 아침
+g099	빈도 부사 (always, often…)	저는 보통 열한 시에 자러 가요.	I usually go to bed at eleven.	나 보통 가다 ~로 침대 ~에 열한
+g100	so / such – 그렇게, 그런 (정말 ~한)	정말 좋은 영화였어요!	It was such a good film!	그것 이다.past 그런 하나의 좋은 영화

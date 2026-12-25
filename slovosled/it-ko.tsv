@@ -1,0 +1,118 @@
+id	tvar	ko	it	doslovne
+g001	현재 시제(Presente) – -are 동사 그룹	저는 이탈리아어를 해요.	Parlo italiano.	[나] 말하다 이탈리아어.acc.m.sg
+g002	현재 시제(Presente) – -ere 동사 그룹	저는 책을 읽어요.	Leggo un libro.	[나] 읽다 한.m.sg 책.acc.m.sg
+g003	현재 시제(Presente) – -ire 동사 그룹	저는 여덟 시간 자요.	Dormo otto ore.	[나] 자다 여덟 시간.f.pl
+g004	현재 시제(Presente) – 접미사 -isc-가 붙는 -ire 동사	저는 다섯 시에 끝나요.	Finisco alle cinque.	[나] 끝내다 에-그.f.pl 다섯
+g005	현재 시제(Presente) – essere	저는 피곤해요.	Sono stanco.	[나] 이다 피곤한.m.sg
+g006	현재 시제(Presente) – avere	저는 아이가 둘 있어요.	Ho due figli.	[나] 가지다 둘 자녀.acc.m.pl
+g007	현재 시제(Presente) – andare	저는 학교에 가요.	Vado a scuola.	[나] 가다 에 학교.f.sg
+g008	현재 시제(Presente) – fare	뭐 해요?	Che cosa fai?	무슨 것.acc.f.sg [너] 하다
+g009	현재 시제(Presente) – volere, potere	가고 싶지만 갈 수 없어요.	Voglio venire, ma non posso.	[나] 원하다 오다, 하지만 안 [나] 할-수-있다
+g010	주어 인칭대명사의 생략	우리는 로마에 살아요.	Abitiamo a Roma.	[우리] 살다 에 로마
+g011	정관사 – il, lo, la, l'	남자, 학생, 그리고 여자예요.	L'uomo, lo studente e la donna.	그.m.sg 남자, 그.m.sg 학생 그리고 그.f.sg 여자
+g012	정관사 – 복수형 (i, gli, le)	아이들이 아이스크림을 먹어요.	I bambini mangiano il gelato.	그.m.pl 아이.pl 먹다 그.m.sg 아이스크림
+g013	부정관사	저는 개 한 마리와 고양이 한 마리를 키워요.	Ho un cane e una gatta.	[나] 가지다 한.m 개 그리고 한.f 고양이.f
+g014	부분관사 (정해지지 않은 양: '약간의')	저는 물을 마시고 빵을 먹어요.	Bevo dell'acqua e mangio del pane.	[나] 마시다 약간의 물 그리고 [나] 먹다 약간의 빵
+g015	전치사와 관사의 결합	영화관에 가요.	Vado al cinema.	[나] 가다 에-그.m.sg 영화관
+g016	전치사와 관사의 결합 – nel, sul	책이 탁자 위에 있어요.	Il libro è sul tavolo.	그.m.sg 책 있다 위에-그.m.sg 탁자
+g017	형용사의 성 일치 (-o / -a)	그는 만족하고, 그녀도 만족해요.	Lui è contento, lei è contenta.	그 이다 만족한.m, 그녀 이다 만족한.f
+g018	복수형	저는 남자 형제가 두 명, 여자 형제가 세 명 있어요.	Ho due fratelli e tre sorelle.	[나] 가지다 둘 남자형제.pl 그리고 셋 여자형제.pl
+g019	명사 뒤에 오는 형용사	저는 빨간색 차가 있어요.	Ho una macchina rossa.	[나] 가지다 한.f 자동차 빨간.f
+g020	명사 앞에 오는 형용사	아름다운 집이에요.	È una bella casa.	[그것] 이다 한.f 아름다운.f 집
+g021	소유 형용사 – 관사 없이 (가족: mio padre, mia madre)	저희 아버지와 어머니는 여기에 사세요.	Mio padre e mia madre abitano qui.	나의.m.sg 아버지.m.sg 그리고 나의.f.sg 어머니.f.sg 살다.pl 여기
+g022	소유 형용사 – 관사와 함께 (la mia macchina)	제 차는 새 차예요.	La mia macchina è nuova.	그.f.sg 나의.f.sg 자동차.f.sg 이다 새롭다.f.sg
+g023	지시 대명사 – questo(이것), quello(저것)	이 책은 제 거고, 저건 당신 거예요.	Questo libro è mio, quello è tuo.	이.m.sg 책.m.sg 이다 나의-것.m.sg 저것.m.sg 이다 너의-것.m.sg
+g024	부정문 – non (동사 앞에 위치)	저는 독일어를 못해요.	Non parlo tedesco.	[나] 안 말하다 독일어.m.sg
+g025	부정문 – non … niente (아무것도 … 않다)	아무것도 안 보여요.	Non vedo niente.	[나] 안 보다 아무것도
+g026	부정문 – non … mai (절대/한 번도 … 않다)	저는 커피를 절대 안 마셔요.	Non bevo mai caffè.	[나] 안 마시다 절대 커피.m.sg
+g027	부정문 – non … nessuno (아무도 … 않다)	아무도 안 보여요.	Non vedo nessuno.	[나] 안 보다 아무도
+g028	부정문 – non … più (더 이상 … 않다)	저는 이제 로마에 안 살아요.	Non abito più a Roma.	[나] 안 살다 더-이상 에 로마
+g029	부정문 – 동사 앞의 nessuno (이때는 non을 쓰지 않음)	아무도 몰라요.	Nessuno sa.	아무도 알다
+g030	의문문 – 억양 (어순은 그대로, 끝을 올려 말함)	이탈리아어 할 줄 알아요?	Parli italiano?	[너] 말하다 이탈리아어.m.sg
+g031	의문문 – 의문사	어디에 살아요?	Dove abiti?	어디 [너] 살다?
+g032	의문문 – quanto(얼마)	이거 얼마예요?	Quanto costa?	얼마 [그것] 값이-나가다?
+g033	재귀동사	저는 매일 아침 일곱 시에 일어나요.	Mi alzo alle sette ogni mattina.	나를.acc [나] 일으키다 에-그.f.pl 일곱 매 아침
+g034	passato prossimo(근과거) – 조동사 avere	어제 빵을 샀어요.	Ieri ho comprato il pane.	어제 [나] 가지다 산.past 그.m.sg 빵
+g035	passato prossimo(근과거) – 조동사 essere(이동)	어제 로마에 갔어요.	Ieri sono andato a Roma.	어제 [나] 이다 간.past.m.sg 에 로마
+g036	passato prossimo(근과거) – 조동사 essere, 과거분사의 성·수 일치(그녀)	그녀는 어제 도착했어요.	Lei è arrivata ieri.	그녀 이다 도착한.past.f.sg 어제
+g037	passato prossimo(근과거) – 불규칙 과거분사	그 영화를 봤어요.	Ho visto quel film.	[나] 가지다 본.past 그.m.sg 영화
+g038	passato prossimo(근과거) – 재귀동사	일곱 시에 일어났어요.	Mi sono alzato alle sette.	나를.acc [나] 이다 일으킨.past.m.sg 에-그.f.pl 일곱
+g039	passato prossimo(근과거) – 부정문	아무것도 못 들었어요.	Non ho sentito niente.	안 [나] 가지다 들은.past 아무것도
+g040	passato prossimo(근과거) – 목적격 대명사와 과거분사의 일치	그것들을 샀어요.	Le ho comprate.	그것들을.acc.f.pl [나] 가지다 산.past.f.pl
+g041	Imperfetto(반과거) – 과거의 습관이나 지속된 상태 ‘(예전에) ~하곤 했다, ~하며 지냈다’	예전에는 밀라노에 살았어요.	Abitavo a Milano.	[나] 살다.past 에 밀라노
+g042	Imperfetto(반과거) – 과거의 배경·상황 묘사	날씨가 따뜻했고 해가 빛났어요.	Faceva caldo e il sole splendeva.	하다.past 더위 그리고 그.m.sg 해.m.sg 빛나다.past
+g043	Imperfetto(반과거) – essere(‘이다’)의 불규칙 변화	그때 저는 젊었어요.	Allora ero giovane.	그때 [나] 이다.past 젊은.sg
+g044	Imperfetto(반과거: 진행 중이던 배경) × passato prossimo(근과거: 완료된 사건)	제가 도착했을 때 비가 오고 있었어요.	Quando sono arrivato, pioveva.	때 [나] 이다 도착한.m.sg 비오다.past
+g045	Trapassato prossimo(대과거) – 과거의 어떤 일보다 먼저 끝난 일 (avere/essere의 imperfetto + 과거분사)	전화했을 때 저는 이미 밥을 먹었었어요.	Avevo già mangiato quando hai chiamato.	[나] 가지다.past 이미 먹은 때 [너] 가지다 부른
+g046	Passato remoto(원과거) – 역사적 사실처럼 현재와 단절된 먼 과거, 주로 글에서 씀	콜럼버스는 아메리카를 발견했어요.	Colombo scoprì l'America.	콜럼버스 발견하다.past 그-아메리카.f.sg
+g047	Futuro semplice(단순 미래) – ‘~할 것이다’	내일은 일할 거예요.	Domani lavorerò.	내일 [나] 일하다.fut
+g048	Futuro semplice(단순 미래) – 불규칙 변화 (예: essere → sarò)	다음 주에는 로마에 있을 거예요.	La settimana prossima sarò a Roma.	그.f.sg 주.f.sg 다음.f.sg [나] 있다.fut 에 로마
+g049	Futuro(미래형) – 현재에 대한 추측 ‘(지금) ~하고 있을 것이다’	지금은 아마 자고 있을 거예요.	Ora dormirà.	지금 [그] 자다.fut
+g050	Futuro(미래형) – quando(‘~할 때’) 뒤에서도 앞일은 미래형을 씀 (한국어 ‘도착하면’과 달리 quando arriverò)	도착하면 전화할게요.	Ti chiamerò quando arriverò.	너.acc [나] 부르다.fut 때 [나] 도착하다.fut
+g051	미래 대신 쓰는 Presente(현재형)	내일 로마에 가요.	Domani vado a Roma.	내일 [나] 가다 에 로마
+g052	Stare per + 동사원형: 막 ~하려던 참	지금 막 나가려던 참이에요.	Sto per uscire.	[나] 있다 ~려던-참 나가다
+g053	Stare + gerundio: 지금 ~하고 있다(진행형)	지금 요리하고 있어요.	Sto cucinando.	[나] 있다 요리하면서
+g054	Condizionale presente(조건법 현재)	커피 한 잔 주시면 좋겠어요.	Vorrei un caffè.	[나] 원하겠다 한.m 커피
+g055	Condizionale – 정중한 부탁	저 좀 도와주실 수 있으세요?	Potrebbe aiutarmi?	[당신] 할-수-있겠다 돕다-나를
+g056	조건문 – se + indicativo(직설법)	비가 오면 집에 있을 거예요.	Se piove, resto a casa.	만약 비-오다, [나] 남다 에 집
+g057	조건문 – se + congiuntivo imperfetto(접속법 반과거): 현재 사실과 다른 가정	시간이 있으면 여행할 텐데요.	Se avessi tempo, viaggerei.	만약 [나] 가지다.subj.past 시간, [나] 여행하겠다
+g058	Condizionale passato(조건법 과거): 과거에 이루어지지 않은 일	그걸 알았더라면 왔을 거예요.	Se l'avessi saputo, sarei venuto.	만약 그것을 [나] 가졌다.subj 알게-된.m, [나] 이겠다 온.m
+g059	Imperativo(명령법) – tu(친한 사이의 '너')	이리 와!	Vieni qui!	[너] 와라 여기
+g060	Imperativo(명령법) – Lei(정중한 '당신')	문 좀 닫아 주세요.	Chiuda la porta, per favore.	[당신] 닫으세요 그.f 문, 위해 호의
+g061	Imperativo(명령형) – noi(우리): '~합시다, ~하자'라는 권유	우리 밥 먹어요!	Mangiamo!	[우리] 먹자!
+g062	Imperativo(명령형) – tu(너)의 부정: non + 동사원형	거기 가지 마요!	Non andare lì!	안 [너] 가다 거기!
+g063	Imperativo(명령형) – 대명사 결합: 대명사를 동사 뒤에 붙여 씀	그거 저한테 주세요!	Dammelo!	[너] 주다-나에게.dat-그것.acc.m!
+g064	Imperativo(명령형) – 불규칙 (andare → vai, dire → di')	가서 그에게 그거 말해요!	Vai e diglielo!	[너] 가다 그리고 [너] 말하다-그에게.dat-그것.acc.m!
+g065	대명사 – 직접 목적어 ('~을/를'에 해당)	저는 그를 매일 봐요.	Lo vedo ogni giorno.	그.acc.m [나] 보다 매 날.
+g066	대명사 – 간접 목적어 ('~에게'에 해당)	저는 그녀에게 책을 줘요.	Le do un libro.	그녀에게.dat [나] 주다 한.m 책.acc.m.
+g067	대명사 – 두 대명사의 결합 ('~에게' + '~을/를' 순서, 예: te lo)	그거 당신에게 드릴게요.	Te lo do.	너에게.dat 그것.acc.m [나] 주다.
+g068	대명사 – 동사원형(infinito) 뒤에 붙임	저는 그것을 보고 싶어요.	Voglio vederlo.	[나] 원하다 보다-그것.acc.m.
+g069	대명사 ci ('거기에'라는 뜻)	저는 내일 거기에 가요.	Ci vado domani.	거기에 [나] 가다 내일.
+g070	대명사 ne ('그것 중에서, 그것에 대해'라는 뜻)	저는 그거 충분히 있어요.	Ne ho abbastanza.	그것-중에서 [나] 가지다 충분히.
+g071	대명사 – 강세형 (전치사 뒤: con te)	너랑 같이 갈게.	Vengo con te.	[나] 오다 함께 너
+g072	전치사 – a와 in의 구별 (도시 앞에는 a: a Roma, 나라 앞에는 in: in Italia)	저는 로마에 살고, 이탈리아에 살아요.	Abito a Roma e in Italia.	[나] 살다 에 로마 그리고 에 이탈리아
+g073	전치사 – di (소유 ‘~의’)	그건 제 친구의 차예요.	È la macchina del mio amico.	[그것] 이다 그.f.sg 자동차.f.sg 의-그.m.sg 나의.m.sg 친구.m.sg
+g074	전치사 – da (사람에게 갈 때 ‘~에게’: dal medico)	병원에 가요.	Vado dal medico.	[나] 가다 에게-그.m.sg 의사.m.sg
+g075	전치사 – per (‘~를 위해’)	이 선물은 너를 위한 거야.	Il regalo è per te.	그.m.sg 선물.m.sg 이다 위한 너
+g076	동사 + a + 동사원형 (imparare a)	저는 수영을 배워요.	Imparo a nuotare.	[나] 배우다 에 수영하다
+g077	동사 + di + 동사원형 (smettere di)	저는 담배를 끊었어요.	Ho smesso di fumare.	[나] 그만두다.past 의 담배-피우다
+g078	조동사 – dovere (‘~해야 하다’)	저는 가 봐야 해요.	Devo partire.	[나] 해야-하다 떠나다
+g079	조동사 – potere (‘~할 수 있다, ~해도 되다’)	내가 도와줄까?	Posso aiutarti?	[나] 할-수-있다 돕다-너를
+g080	sapere와 conoscere의 구별 (sapere: 사실을 알거나 ~할 줄 알다, conoscere: 사람·장소를 겪어 알다)	저는 수영할 줄 알고, 로마를 알아요.	So nuotare e conosco Roma.	[나] 할-줄-알다 수영하다 그리고 [나] 알다 로마
+g081	piacere – 단수 (좋아하는 대상이 주어이고, 좋아하는 사람은 mi처럼 ‘~에게’ 형태로 써요. 대상이 하나면 piace)	저는 그 책이 마음에 들어요.	Mi piace il libro.	나.dat 마음에-들다.sg 그.m.sg 책.subj.m.sg
+g082	piacere – 복수 (좋아하는 대상이 주어라서, 대상이 여럿이면 동사도 복수형 piacciono를 써요)	저는 그 영화들이 마음에 들어요.	Mi piacciono i film.	나.dat 마음에-들다.pl 그.m.pl 영화.subj.m.pl
+g083	mancare (그리운 대상이 주어이고, 그리워하는 사람은 mi처럼 ‘~에게’ 형태로 써요)	보고 싶어요.	Mi manchi.	나.dat [너] 그립게-하다
+g084	c'è / ci sono – ‘~이/가 있다’ (하나면 c'è, 여럿이면 ci sono)	도시에 공원이 있어요.	In città c'è un parco.	~에 도시 거기-있다.sg 하나의.m 공원.subj.m.sg
+g085	ci sono – ‘~들이 있다’ (여럿이 있을 때 써요)	탁자 위에 책 두 권이 있어요.	Sul tavolo ci sono due libri.	위에-그.m.sg 탁자 거기 있다.pl 둘 책.subj.m.pl
+g086	da + 기간 (‘~전부터 지금까지’를 뜻하며, 지금도 계속되는 일은 동사를 현재형으로 써요)	저는 여기에서 산 지 3년 됐어요.	Abito qui da tre anni.	[나] 살다 여기 ~부터 셋 년.pl
+g087	fa – ‘~전에’ (기간을 나타내는 말 뒤에 써요)	저는 두 시간 전에 도착했어요.	Sono arrivato due ore fa.	[나] 도착하다.past.m.sg 둘 시간.pl 전에
+g088	avere – 나이 (나이는 ‘가지다’라는 뜻의 avere로 말해요)	저는 스무 살이에요.	Ho vent'anni.	[나] 가지다 스물-해.pl
+g089	avere – 신체 감각과 느낌 (배고픔, 목마름 등은 ‘가지다’라는 뜻의 avere + 명사로 말해요)	배고프고 목말라요.	Ho fame e sete.	[나] 가지다 배고픔 그리고 목마름
+g090	날씨 표현 (fare) – ‘하다’라는 뜻의 fare를 3인칭 단수로 써요	오늘은 추워요.	Oggi fa freddo.	오늘 하다 추위
+g091	날씨 표현 – 주어 없이 쓰는 동사(비인칭 동사). 한국어의 ‘비가 오다’와 달리 ‘비’라는 주어 없이 동사 piovere 하나로 말해요	비가 와요.	Piove.	비-오다
+g092	시계 보고 시간 말하기	일곱 시 반이에요.	Sono le sette e mezza.	이다.pl 그.f.pl 일곱 그리고 반.f
+g093	날짜 말하기 – 관사 il + 기수 + 달 이름 (일이 월보다 앞에 와요)	오늘은 오월 오 일이에요.	Oggi è il cinque maggio.	오늘 이다 그.m.sg 오 오월
+g094	비교급 – di (‘~보다’: 명사나 대명사를 서로 비교할 때)	로마는 밀라노보다 더 커요.	Roma è più grande di Milano.	로마 이다 더 큰 보다 밀라노
+g095	비교급 – che (‘~보다’: 동사원형끼리 비교할 때처럼 di를 쓰지 않는 경우)	마시는 것이 요리하는 것보다 더 쉬워요.	Bere è più facile che cucinare.	마시다 이다 더 쉬운 보다 요리하다
+g096	상대 최상급 (‘~ 중에서 가장 …한’: 관사 + più / miglior)	그곳은 가장 좋은 식당이에요.	È il miglior ristorante.	[그것] 이다 그.m.sg 가장-좋은.m.sg 식당
+g097	절대 최상급 (-issimo: 비교 대상 없이 ‘아주 …한’)	정말 예뻐요.	È bellissimo.	[그것] 이다 아주-예쁜.m.sg
+g098	동등 비교 – come (‘~만큼’)	그는 저만큼 키가 커요.	È alto come me.	[그] 이다 키-큰.m.sg 만큼 나
+g099	-mente로 끝나는 부사 (형용사를 ‘~하게’라는 부사로 만들어요)	천천히 말해요.	Parla lentamente.	[그] 말하다 천천히
+g100	관계절 – che (한국어의 ‘~는’처럼 명사를 꾸미지만, che절은 명사 뒤에 와요)	제가 읽는 책은 좋아요.	Il libro che leggo è buono.	그.m.sg 책 관계사 [나] 읽다 이다 좋은.m.sg
+g101	관계절 – 전치사 뒤에 쓰는 관계대명사 cui (di cui = ~에 대해 …하는)	지금 말하는 그 영화는 새 영화예요.	Il film di cui parli è nuovo.	그.m.sg 영화 에-대해 그것 [너] 말하다 이다 새롭다.m.sg
+g102	접속법(congiuntivo) – bisogna che (~해야 한다) 뒤에 사용	꼭 와야 해요.	Bisogna che tu venga.	필요하다 것 너 오다.subj
+g103	접속법(congiuntivo) – penso che (~라고 생각한다) 뒤에 사용	그 사람 말이 맞는 것 같아요.	Penso che abbia ragione.	[나] 생각하다 것 [그] 가지다.subj 옳음
+g104	접속법(congiuntivo) – volere che (~하기를 원하다): 원하는 사람과 행동하는 사람이 다를 때 사용	와 주면 좋겠어요.	Voglio che tu venga.	[나] 원하다 것 너 오다.subj
+g105	접속법(congiuntivo) – sebbene (비록 ~이지만) 뒤에 사용	그는 피곤한데도 일해요.	Sebbene sia stanco, lavora.	비록-~이지만 [그] 이다.subj 피곤하다.m.sg [그] 일하다
+g106	접속법(congiuntivo) – prima che (~하기 전에) 뒤에 사용: 두 절의 주어가 다를 때	떠나기 전에 저한테 전화해 주세요.	Chiamami prima che tu parta.	[너] 전화하다-나.acc 전에 ~하기 너 떠나다.subj
+g107	수동태 – essere + 과거분사 (과거분사는 주어의 성·수에 일치)	그 집은 1900년에 지어졌어요.	La casa è stata costruita nel 1900.	그.f.sg 집 이다 되다.past.f.sg 짓다.past.f.sg 에-그.m.sg 1900년
+g108	수동태 – venire + 과거분사 (상태가 아니라 동작을 나타냄)	피자는 화덕에서 구워요.	La pizza viene cotta nel forno.	그.f.sg 피자 되다 굽다.past.f.sg 에서-그.m.sg 화덕
+g109	Si passivante (si를 써서 수동의 뜻을 나타내는 구문: 동사는 주어의 수에 일치)	여기에서는 이탈리아어를 써요.	Qui si parla italiano.	여기 저절로 말하다 이탈리아어.m.sg
+g110	Si impersonale (비인칭 si: 특정한 주어 없이 일반 사람들을 가리킴)	여기는 음식이 맛있어요.	Qui si mangia bene.	여기 사람들 먹다 잘
+g111	복문 – perché (이유: ‘~ 때문에, ~아서/어서’)	저는 아파서 집에 있어요.	Resto a casa perché sono malato.	[나] 머물다 에 집 왜냐하면 [나] 이다 아픈.m
+g112	복문 – quando (때: ‘~할 때, ~하면’)	저는 집에 오면 밥을 먹어요.	Quando torno a casa, mangio.	때 [나] 돌아오다 에 집, [나] 먹다
+g113	간접 화법 (주절이 과거이면 종속절의 시제도 과거로 맞춤: era)	그는 아프다고 말했어요.	Ha detto che era malato.	[그] 말하다.past 라고 [그] 이다.past 아픈.m
+g114	Gerundio (제룬디오: 동시 동작 ‘~(으)면서’)	저는 밥을 먹으면서 책을 읽어요.	Leggo mangiando.	[나] 읽다 먹으면서
+g115	공손 표현 – Lei (상대를 높여 부를 때 3인칭 단수형 사용)	성함이 어떻게 되세요?	Come si chiama?	어떻게 자신을 [당신] 부르다?
+g116	재귀동사 – chiamarsi (이름이 ~이다)	이름이 뭐야?	Come ti chiami?	어떻게 너-자신을 [너] 부르다?
+g117	어순 – 부사 (spesso처럼 빈도를 나타내는 부사는 보통 동사 바로 뒤에 옴)	저는 영화관에 자주 가요.	Vado spesso al cinema.	[나] 가다 자주 에 영화관

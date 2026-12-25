@@ -1,0 +1,106 @@
+id	tvar	ko	de	doslovne
+g001	현재형(Präsens) – 규칙 동사	저는 매일 아침 커피를 마셔요.	Ich trinke jeden Morgen Kaffee.	나 마시다 매.acc.m 아침.acc.m 커피.acc.m
+g002	현재형(Präsens) – 3인칭 (-t)	제 언니는 병원에서 일해요.	Meine Schwester arbeitet im Krankenhaus.	나의.f 자매.f 일하다 안에-그.dat.n 병원.dat.n
+g003	현재형(Präsens) – sein	저는 피곤해요.	Ich bin müde.	나 이다 피곤한
+g004	현재형(Präsens) – haben	저는 아이가 둘 있어요.	Ich habe zwei Kinder.	나 가지다 둘 아이.acc.pl
+g005	현재형(Präsens) – 어간 모음 변화 (a → ä)	그녀는 빨리 운전해요.	Sie fährt schnell.	그녀 타고-가다 빠르게
+g006	현재형(Präsens) – 어간 모음 변화 (e → ie)	그녀는 책을 읽어요.	Sie liest ein Buch.	그녀 읽다 한.acc.n 책.acc.n
+g007	현재형(Präsens) – 어간 모음 변화 (e → ie)	그는 개를 봐요.	Er sieht einen Hund.	그 보다 한.acc.m 개.acc.m
+g008	분리 동사 – 평서문(주절)	저는 일곱 시에 일어나요.	Ich stehe um sieben Uhr auf.	나 서다 에 일곱 시 위로
+g009	분리 동사 – 의문문	기차는 언제 도착해요?	Wann kommt der Zug an?	언제 오다 그.m 기차.m 닿게
+g010	비분리 동사	저는 당신 말을 이해해요.	Ich verstehe dich.	나 이해하다 너.acc
+g011	재귀동사 (4격 재귀대명사)	저는 음악에 관심이 있어요.	Ich interessiere mich für Musik.	나 관심-갖게-하다 나를.acc 에-대해 음악.acc.f
+g012	재귀동사 (3격 재귀대명사)	저는 손을 씻어요.	Ich wasche mir die Hände.	나 씻다 나에게.dat 그.acc.pl 손.acc.pl
+g013	어순 – 동사는 두 번째 자리	오늘 저는 영화관에 가요.	Heute gehe ich ins Kino.	오늘 가다 나 안으로-그.acc.n 영화관.acc
+g014	어순 – 부사가 앞에 오면 주어와 동사 도치	어제 우리는 집에 있었어요.	Gestern waren wir zu Hause.	어제 있다.past 우리 에 집.dat.n
+g015	의문사 없는 의문문	독일어 할 줄 알아요?	Sprichst du Deutsch?	말하다 너 독일어
+g016	의문사 있는 의문문	어디에 살아요?	Wo wohnst du?	어디에 살다 너
+g017	부정 – nicht	저는 오늘 일하지 않아요.	Ich arbeite heute nicht.	나 일하다 오늘 안
+g018	부정 – kein	저는 시간이 없어요.	Ich habe keine Zeit.	나 가지다 어떤-것도-아닌.acc.f 시간.acc.f
+g019	복문 – weil (동사가 맨 뒤)	저는 아파서 집에 있어요.	Ich bleibe zu Hause, weil ich krank bin.	나 머무르다 에 집.dat.n 왜냐하면 나 아픈 이다
+g020	복문 – dass	맞는 말씀인 것 같아요.	Ich denke, dass du recht hast.	나 생각하다 라는-것 너 옳음 가지다
+g021	복합문 – wenn (주절에서 주어와 동사 도치)	비가 오면 저는 집에 있어요.	Wenn es regnet, bleibe ich zu Hause.	~면 그것.subj 비-오다, 머물다 나.subj 에 집.dat
+g022	복합문 – obwohl (~에도 불구하고)	비가 와도 저는 밖에 나가요.	Ich gehe raus, obwohl es regnet.	나.subj 가다 밖으로, ~에도-불구하고 그것.subj 비-오다
+g023	복합문 – ob (~인지 아닌지)	그가 올지 모르겠어요.	Ich weiß nicht, ob er kommt.	나.subj 알다 안, ~인지 그.subj 오다
+g024	복합문 – 분리동사가 문장 끝에서 붙어 쓰임	기차가 8시에 출발하는 걸 알아요.	Ich weiß, dass der Zug um acht abfährt.	나.subj 알다, ~라는-것 그.m 기차.subj 에 여덟 출발하다
+g025	복합문 – 종속절이 먼저 오는 경우	저는 집에 오면 밥을 먹어요.	Wenn ich nach Hause komme, esse ich.	~면 나.subj 쪽으로 집 오다, 먹다 나.subj
+g026	zu 부정사	오늘은 일하기 싫어요.	Ich habe keine Lust, heute zu arbeiten.	나.subj 가지다 아닌.acc 의욕.acc, 오늘 ~기 일하다
+g027	부정사 – um ... zu (목적: ~하기 위해)	저는 독일에서 일하려고 독일어를 배워요.	Ich lerne Deutsch, um in Deutschland zu arbeiten.	나.subj 배우다 독일어.acc, ~위해 에서 독일 ~기 일하다
+g028	현재완료(Perfekt) – haben	어제 빵을 샀어요.	Gestern habe ich Brot gekauft.	어제 가지다 나.subj 빵.acc 사다.past
+g029	현재완료(Perfekt) – sein (이동)	어제 베를린에 갔어요.	Gestern bin ich nach Berlin gefahren.	어제 이다 나.subj 으로 베를린 (타고)-가다.past
+g030	현재완료(Perfekt) – sein (상태 변화)	저는 6시에 일어났어요.	Ich bin um sechs Uhr aufgestanden.	나.subj 이다 에 여섯 시 일어나다.past
+g031	Perfekt(현재완료) – 불규칙 동사	어제 그를 봤어요.	Ich habe ihn gestern gesehen.	나 가지다 그.acc 어제 본
+g032	Perfekt(현재완료) – 분리동사	너한테 전화했어.	Ich habe dich angerufen.	나 가지다 너.acc 전화-건
+g033	Perfekt(현재완료) – 비분리동사(ge- 없음)	열쇠를 깜빡했어요.	Ich habe meine Schlüssel vergessen.	나 가지다 나의.pl.acc 열쇠.pl.acc 잊은
+g034	Perfekt(현재완료) – -ieren으로 끝나는 동사	저는 프라하에서 대학을 다녔어요.	Ich habe in Prag studiert.	나 가지다 에서 프라하.dat 대학에서-공부한
+g035	Präteritum(과거형) – sein	어제는 아팠어요.	Gestern war ich krank.	어제 이었다.past 나 아픈
+g036	Präteritum(과거형) – haben	배가 고팠어요.	Ich hatte Hunger.	나 가졌다.past 배고픔.acc
+g037	Präteritum(과거형) – 화법조동사	저는 일해야 했어요.	Ich musste arbeiten.	나 해야-했다.past 일하다
+g038	Präteritum(과거형) – 규칙 동사	그때 우리는 빈에 살았어요.	Damals wohnten wir in Wien.	그때 살았다.past 우리 에 빈.dat
+g039	Präteritum(과거형) – 불규칙 동사	그는 집에 가서 잤어요.	Er ging nach Hause und schlief.	그 갔다.past 으로 집.dat 그리고 [그] 잤다.past
+g040	Plusquamperfekt(과거완료)	제가 왔을 때 영화는 이미 시작했었어요.	Als ich kam, hatte der Film schon begonnen.	~했을-때 나 왔다.past 가졌다.past 그.m 영화 이미 시작한
+g041	Futur I (미래 시제)	내일 일할 거예요.	Morgen werde ich arbeiten.	내일 ~ㄹ-것이다.fut 나.subj 일하다
+g042	Futur I – 추측	지금 아마 자고 있을 거예요.	Er wird jetzt wohl schlafen.	그.subj ~ㄹ-것이다 지금 아마 자다
+g043	미래를 나타내는 Präsens (현재형)	내일 프라하에 가요.	Morgen fahre ich nach Prag.	내일 (타고)-가다 나.subj ~로 프라하
+g044	화법조동사 – können	저는 수영할 줄 알아요.	Ich kann schwimmen.	나.subj ~할-수-있다 수영하다
+g045	화법조동사 – müssen	가야 해요.	Ich muss gehen.	나.subj ~해야-하다 가다
+g046	화법조동사 – dürfen	여기서 담배 피워도 돼요?	Darf ich hier rauchen?	~해도-되다 나.subj 여기 담배-피우다
+g047	화법조동사 – wollen	휴가를 가고 싶어요.	Ich will in den Urlaub fahren.	나.subj ~하기를-원하다 ~로 그.acc.m 휴가.acc (타고)-가다
+g048	화법조동사 – sollen	병원에 가 봐야 해요.	Du sollst zum Arzt gehen.	너.subj ~해야-하다 ~에게-그.dat.m 의사.dat 가다
+g049	화법조동사 – möchte	커피 한 잔 마시고 싶어요.	Ich möchte einen Kaffee.	나.subj ~하고-싶다 하나의.acc.m 커피.acc
+g050	화법조동사 – 부정문	여기에 주차하면 안 돼요.	Du darfst hier nicht parken.	너.subj ~해도-되다 여기 안 주차하다
+g051	명령문 – du(친한 사이의 '너')에게	이리 와!	Komm her!	[너] 오다 이리
+g052	명령문 – du(친한 사이의 '너')에게 (어간 모음 e → i)	소리 내어 읽어!	Lies laut!	[너] 읽다 소리-내어
+g053	명령문 – Sie(존칭 '당신')에게	문 좀 닫아 주세요.	Schließen Sie bitte die Tür.	닫다 당신 부디 그.acc.f 문
+g054	명령문 – ihr(친한 사이의 복수 '너희')에게	빨리들 와!	Kommt schnell!	[너희] 오다 빨리
+g055	1격(Nominativ)	그 남자는 의사예요.	Der Mann ist Arzt.	그.m 남자 이다 의사
+g056	4격(Akkusativ) – 정관사(남성)	그 남자가 보여요.	Ich sehe den Mann.	나 보다 그.acc.m 남자
+g057	4격(Akkusativ) – 부정관사	저는 개를 키워요.	Ich habe einen Hund.	나 가지다 한.acc.m 개
+g058	4격(Akkusativ) – 전치사(für, durch, ohne)	선물은 너를 위한 거야.	Das Geschenk ist für dich.	그.n 선물 이다 위한 너.acc
+g059	4격(Akkusativ) – 시간 표현	저는 하루 종일 일해요.	Ich arbeite den ganzen Tag.	나 일하다 그.acc.m 온.acc 날
+g060	3격(Dativ) – 간접 목적어	아이에게 책을 줘요.	Ich gebe dem Kind ein Buch.	나 주다 그.dat.n 아이 한.acc.n 책
+g061	여격(Dativ, 3격) – 전치사 (mit, bei, nach, von, zu, aus)	친구랑 같이 타고 가요.	Ich fahre mit einem Freund.	나.subj 타고-가다 함께 어떤.dat.m 친구.dat
+g062	여격(Dativ, 3격) – seit	여기에 산 지 삼 년 됐어요.	Ich wohne seit drei Jahren hier.	나.subj 살다 이래로 셋.dat 해.dat.pl 여기
+g063	여격(Dativ, 3격) – 여격을 취하는 동사 (helfen)	그가 저를 도와줘요.	Er hilft mir.	그.subj 돕다 나.dat
+g064	여격(Dativ, 3격) – 여격을 취하는 동사 (gefallen)	저는 그 집이 마음에 들어요.	Das Haus gefällt mir.	그.n 집.subj 마음에-들다 나.dat
+g065	여격(Dativ, 3격) – 안부 인사 Wie geht's?	어떻게 지내?	Wie geht es dir?	어떻게 가다 그것.subj 너.dat
+g066	목적어가 두 개일 때 – 대명사 (4격(Akkusativ)이 3격(Dativ)보다 앞)	너한테 그거 줄게.	Ich gebe es dir.	나.subj 주다 그것.acc.n 너.dat
+g067	3격/4격 지배 전치사 – 어디에? (3격, Dativ)	책이 책상 위에 놓여 있어요.	Das Buch liegt auf dem Tisch.	그.n 책.subj 놓여-있다 위에 그.dat.m 책상.dat
+g068	3격/4격 지배 전치사 – 어디로? (4격, Akkusativ)	책을 책상 위에 놓아요.	Ich lege das Buch auf den Tisch.	나.subj 놓다 그.acc.n 책.acc 위에 그.acc.m 책상.acc
+g069	3격/4격 지배 전치사 – in (어디에?)	저는 학교에 있어요.	Ich bin in der Schule.	나.subj 있다 안에 그.dat.f 학교.dat
+g070	3격/4격 지배 전치사 – in (어디로?)	학교에 가요.	Ich gehe in die Schule.	나.subj 가다 안으로 그.acc.f 학교.acc
+g071	Genitiv(2격) – 소유 표현	그건 저희 아버지의 차예요.	Das ist das Auto meines Vaters.	그것 이다 그.n 자동차 나의.gen.m 아버지.gen
+g072	Genitiv(2격) – wegen(~때문에)	비 때문에 우리는 집에 있어요.	Wegen des Regens bleiben wir zu Hause.	때문에 그.gen.m 비.gen 머물다 우리 에 집
+g073	복수형	저는 자매가 두 명, 남자 형제가 세 명 있어요.	Ich habe zwei Schwestern und drei Brüder.	나 가지다 둘 자매.acc.pl 그리고 셋 남자-형제.acc.pl
+g074	소유대명사(소유관사)	우리 엄마랑 너희 아빠는 집에 있어.	Meine Mutter und dein Vater sind zu Hause.	나의.f 어머니 그리고 너의.m 아버지 있다 에 집
+g075	명사의 성(중성)	그 여자아이는 똑똑해요.	Das Mädchen ist klug.	그.n 소녀 이다 똑똑한
+g076	형용사 – 정관사 뒤	그 나이 든 남자가 보여요.	Ich sehe den alten Mann.	나 보다 그.acc.m 늙은.acc.m 남자.acc
+g077	형용사 – 부정관사 뒤	저는 새 차가 있어요.	Ich habe ein neues Auto.	나 가지다 하나의.acc.n 새로운.acc.n 자동차.acc
+g078	형용사 – 관사 없음	저는 차가운 우유를 즐겨 마셔요.	Ich trinke gern kalte Milch.	나 마시다 즐겨 차가운.acc.f 우유.acc
+g079	형용사 – 서술어(어미 없음)	그 책은 재미있어요.	Das Buch ist interessant.	그.n 책 이다 흥미로운
+g080	Komparativ(비교급)	베를린은 프라하보다 더 커요.	Berlin ist größer als Prag.	베를린 이다 더-큰 보다 프라하
+g081	최상급(Superlativ)	이건 최고의 영화예요.	Das ist der beste Film.	이것 이다 그.m.sg 가장-좋은.m.sg 영화.m.sg
+g082	최상급(Superlativ) – am ...sten 형태	여름에 가장 아름다워요.	Im Sommer ist es am schönsten.	~에-그.dat 여름.dat.m.sg 이다 그것 가장 아름다운
+g083	gern(즐겨) – lieber(더 즐겨) – am liebsten(가장 즐겨)	저는 와인보다 맥주를 즐겨 마셔요.	Ich trinke lieber Bier als Wein.	나 마시다 더-즐겨 맥주.acc 보다 와인.acc
+g084	관계절 – 관계대명사가 주어	옆집에 사는 남자는 의사예요.	Der Mann, der nebenan wohnt, ist Arzt.	그.m.sg 남자.m.sg, 그-사람.m.sg 옆집에 살다, 이다 의사
+g085	관계절 – 관계대명사가 목적어	제가 읽는 책은 좋아요.	Das Buch, das ich lese, ist gut.	그.n.sg 책.n.sg, 그것.acc.n.sg 나 읽다, 이다 좋은
+g086	접속법 2식(Konjunktiv II) – würde + 동사원형	시간이 있으면 영화관에 갈 텐데요.	Wenn ich Zeit hätte, würde ich ins Kino gehen.	만약 나 시간.acc 가지다, [~할-것이다] 나 ~안으로-그.acc 영화관.acc 가다
+g087	접속법 2식(Konjunktiv II) – wäre(sein 동사의 접속법 2식)	제가 부자라면 집을 살 텐데요.	Wenn ich reich wäre, würde ich ein Haus kaufen.	만약 나 부유한 이다, [~할-것이다] 나 하나의.acc.n.sg 집.acc.n.sg 사다
+g088	접속법 2식(Konjunktiv II) – 공손한 부탁	저 좀 도와주실 수 있을까요?	Könnten Sie mir helfen?	~할-수-있을까요 당신 나에게.dat 돕다
+g089	접속법 2식(Konjunktiv II) – 소망	시간이 더 있으면 좋겠어요.	Ich wünschte, ich hätte mehr Zeit.	나 바라다, 나 가지다 더-많은 시간.acc
+g090	간접 화법 – 접속법 1식(Konjunktiv I)	그는 아프다고 말했어요.	Er sagte, er sei krank.	그 말하다.past, 그 이다 아픈
+g091	수동태(Passiv) – 현재 시제	집이 지어지고 있어요.	Das Haus wird gebaut.	그.n.subj 집.subj 되다 지어진
+g092	수동태(Passiv) – 과거 시제(Präteritum)	그 집은 1900년에 지어졌어요.	Das Haus wurde 1900 gebaut.	그.n.subj 집.subj 되었다.past 1900(년에) 지어진
+g093	상태 수동(Zustandspassiv)	가게가 닫혀 있어요.	Das Geschäft ist geschlossen.	그.n.subj 가게.subj 이다 닫힌
+g094	일반 주어 man(‘사람들’, 특정인을 가리키지 않음)	여기서는 독일어를 써요.	Hier spricht man Deutsch.	여기 말하다 사람.subj 독일어.acc
+g095	전치사와 함께 쓰는 동사	버스를 기다리고 있어요.	Ich warte auf den Bus.	나.subj 기다리다 ~위를 그.m.acc 버스.acc
+g096	대명사적 부사(da-)	그게 정말 기대돼요.	Ich freue mich darauf.	나.subj 기뻐하다 나-자신.acc 그것-위를
+g097	Es gibt 구문(‘~이/가 있다’)	시내에 공원이 있어요.	In der Stadt gibt es einen Park.	~안에 그.f.dat 도시.dat 주다 그것.subj 하나의.m.acc 공원.acc
+g098	접속사 denn(‘왜냐하면’, 뒤의 어순이 바뀌지 않음)	아파서 집에 있을 거예요.	Ich bleibe zu Hause, denn ich bin krank.	나.subj 머물다 ~에 집.dat 왜냐하면 나.subj 이다 아픈
+g099	어순 – 시간, 방법, 장소	오늘 차로 베를린에 가요.	Ich fahre heute mit dem Auto nach Berlin.	나.subj (타고)-가다 오늘 ~로 그.n.dat 자동차.dat ~로 베를린
+g100	존칭 – Sie	성함이 어떻게 되세요?	Wie heißen Sie?	어떻게 불리다 당신.subj
+g101	시계 시각 말하기 (halb acht = 일곱 시 반, 다음 시각을 기준으로 ‘여덟 시까지 절반’)	일곱 시 반이에요.	Es ist halb acht.	그것 이다 절반 여덟
+g102	날짜 – 서수 (der fünfte Mai)	오늘은 오월 오 일이에요.	Heute ist der fünfte Mai.	오늘 이다 그.m 다섯째 오월
+g103	숫자 – 21 (einundzwanzig: 일의 자리를 십의 자리보다 먼저 말함)	저는 스물한 살이에요.	Ich bin einundzwanzig Jahre alt.	나 이다 하나-그리고-스물 해.pl 나이-든
+g104	동사 lassen (남에게 시키거나 맡기기)	저는 머리를 자를 거예요.	Ich lasse mir die Haare schneiden.	나 시키다 나.dat 그.acc.pl 머리카락.acc.pl 자르다
+g105	동사 anfangen + zu 부정사	비가 오기 시작해요.	Es fängt an zu regnen.	그것 시작하다 (분리전철) ~기 비-오다
