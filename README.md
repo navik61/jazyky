@@ -4,9 +4,8 @@
 
 **▶ Webová verze – bez instalace:** <https://navik61.github.io/jazyky/>
 
-Stačí otevřít v prohlížeči (8 jazyků; korejština zatím jen ve větvi
-`korejstina`). Čtení nahlas závisí na hlasech prohlížeče a systému – podrobnosti
-v kapitole
+Stačí otevřít v prohlížeči (všech 9 jazyků). Čtení nahlas závisí na hlasech
+prohlížeče a systému – podrobnosti v kapitole
 [Webová verze](#webová-verze-web-všech-9-jazyků). Desktopová verze pro Linux se
 instaluje podle kapitoly [Instalace](#instalace).
 

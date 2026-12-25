@@ -4,9 +4,8 @@
 
 **▶ Web version – no installation:** <https://navik61.github.io/jazyky/>
 
-Just open it in your browser (8 languages; Korean is so far only in branch
-`korejstina`). Reading aloud depends on the voices of your browser and system –
-see
+Just open it in your browser (all 9 languages). Reading aloud depends on the
+voices of your browser and system – see
 [Web version](#web-version-web-all-9-languages). For the Linux desktop version
 see [Installation](#installation).
 
