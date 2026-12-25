@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NALEZY = ROOT / "kontrola" / "nalezy.tsv"
 ZBYTEK = ROOT / "kontrola" / "nezapracovano.tsv"
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi", "ko"]
 CLENY = r"^(to|the|a|an|der|die|das|il|lo|la|le|les|el|los|las|un|une|una) |^l'"
 
 

@@ -2,8 +2,52 @@
 // Webová verze Slovíček (libovolný pár z 8 jazyků). Bez knihoven, funguje offline (sw.js).
 // Data generuje nastroje/web-data.py, texty rozhraní jsou v i18n.js.
 
-const JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"];
-const HLAS = { cs: "cs-CZ", de: "de-DE", en: "en-GB", it: "it-IT", fr: "fr-FR", es: "es-ES", ru: "ru-RU", hi: "hi-IN" };
+const JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi", "ko"];
+const HLAS = { cs: "cs-CZ", de: "de-DE", en: "en-GB", it: "it-IT", fr: "fr-FR", es: "es-ES", ru: "ru-RU", hi: "hi-IN", ko: "ko-KR" };
+
+// ── přepis hangulu (revidovaná romanizace) — stejný algoritmus jako prepis.py ──
+const POCATKY = "g,kk,n,d,tt,r,m,b,pp,s,ss,,j,jj,ch,k,t,p,h".split(",");
+const SAMOHL = "a,ae,ya,yae,eo,e,yeo,ye,o,wa,wae,oe,yo,u,wo,we,wi,yu,eu,ui,i".split(",");
+const KONCE = ",g,kk,gs,n,nj,nh,d,l,lg,lm,lb,ls,lt,lp,lh,m,b,bs,s,ss,ng,j,ch,k,t,p,h".split(",");
+const ZNI = { "": "", g: "k", kk: "k", gs: "k", n: "n", nj: "n", nh: "n", d: "t", l: "l", lg: "k", lm: "m", lb: "l", ls: "l",
+  lt: "l", lp: "p", lh: "l", m: "m", b: "p", bs: "p", s: "t", ss: "t", ng: "ng", j: "t", ch: "t", k: "k", t: "t", p: "p", h: "t" };
+const VAZANI = { g: ["", "g"], kk: ["", "kk"], gs: ["k", "s"], n: ["", "n"], nj: ["n", "j"], nh: ["", "n"], d: ["", "d"],
+  l: ["", "r"], lg: ["l", "g"], lm: ["l", "m"], lb: ["l", "b"], ls: ["l", "s"], lt: ["l", "t"], lp: ["l", "p"], lh: ["", "r"],
+  m: ["", "m"], b: ["", "b"], bs: ["p", "s"], s: ["", "s"], ss: ["", "ss"], ng: ["ng", ""], j: ["", "j"], ch: ["", "ch"],
+  k: ["", "k"], t: ["", "t"], p: ["", "p"], h: ["", ""] };
+const PRIDECH = { g: "k", d: "t", b: "p", j: "ch" };
+function spojSlabiky(konec, pocatek, samohlaska) {
+  if (!konec) return ["", pocatek];
+  if (pocatek === "") {
+    let [zustane, prejde] = VAZANI[konec];
+    if (samohlaska === "i" && (prejde === "d" || prejde === "t")) prejde = prejde === "d" ? "j" : "ch";
+    return [zustane, prejde];
+  }
+  if (["h", "nh", "lh"].includes(konec) && pocatek in PRIDECH) return [{ h: "", nh: "n", lh: "l" }[konec], PRIDECH[pocatek]];
+  const zni = ZNI[konec];
+  if (pocatek === "h" && ["k", "t", "p"].includes(zni)) return ["", zni];
+  if (pocatek === "n" || pocatek === "m") {
+    if (zni === "l" && pocatek === "n") return ["l", "l"];
+    return [{ k: "ng", t: "n", p: "m" }[zni] || zni, pocatek];
+  }
+  if (pocatek === "r") {
+    if (zni === "l" || zni === "n") return ["l", "l"];
+    return [{ k: "ng", p: "m", t: "n" }[zni] || zni, "n"];
+  }
+  return [zni, pocatek];
+}
+const prepis = text => text.replace(/[가-힣]+/g, slovo => {
+  let vysledek = "", konec = "";
+  [...slovo].forEach((znak, i) => {
+    const kod = znak.charCodeAt(0) - 0xAC00;
+    let pocatek = POCATKY[Math.floor(kod / 588)];
+    const samohlaska = SAMOHL[Math.floor(kod % 588 / 28)];
+    if (i) [konec, pocatek] = spojSlabiky(konec, pocatek, samohlaska);
+    vysledek += konec + pocatek + samohlaska;
+    konec = KONCE[kod % 28];
+  });
+  return vysledek + ZNI[konec];
+});
 
 const $ = s => document.querySelector(s);
 const obsah = $("#obsah"), napoveda = $("#napoveda"), titulek = $("#titulek"), pocitadlo = $("#pocitadlo");
@@ -21,6 +65,8 @@ const nazev = (j, v = nast.zdroj) => {
   const n = new Intl.DisplayNames([v], { type: "language" }).of(j);
   return n.charAt(0).toLocaleUpperCase(v) + n.slice(1);
 };
+// text do karty; u korejštiny s přepisem pod hangulem
+const sPrepisem = s => esc(s) + (cil() === "ko" && prepis(s) !== s ? `<span class="prepis">[${esc(prepis(s))}]</span>` : "");
 const par = () => `${cil()}-${nast.zdroj}`;
 const seznamId = klic => new Set(JSON.parse(localStorage.getItem(klic) || "[]"));
 const ulozSeznam = (klic, mnozina) => localStorage.setItem(klic, JSON.stringify([...mnozina]));
@@ -210,9 +256,9 @@ function kolo(slova, cisloKola) {
     obsah.innerHTML = `
       <div class="karta">
         <div class="stitek">${esc(nazev(prvni[1]))}${odhaleno ? " → " + esc(nazev(druhy[1])) : ""}</div>
-        <div class="slovo">${esc(prvni[0])}</div>
-        <div class="preklad ${odhaleno ? "" : "skryto"}">${odhaleno ? esc(druhy[0]) : "…"}</div>
-        ${odhaleno && vCil ? `<div class="veta">${esc(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}
+        <div class="slovo">${sPrepisem(prvni[0])}</div>
+        <div class="preklad ${odhaleno ? "" : "skryto"}">${odhaleno ? sPrepisem(druhy[0]) : "…"}</div>
+        ${odhaleno && vCil ? `<div class="veta">${sPrepisem(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}
       </div>
       <div class="akce">
         ${odhaleno ? `<button class="znam" data-a="znam">${esc(t("znam"))}</button>
@@ -294,8 +340,8 @@ async function pasivni() {
       const [a, ja, b, jb] = prvniCil ? [slCil, cil(), slZdroj, nast.zdroj] : [slZdroj, nast.zdroj, slCil, cil()];
       pocitadlo.textContent = `${i + 1}/${slova.length}`;
       obsah.innerHTML = `<div class="karta"><div class="stitek">${esc(nazev(ja))} → ${esc(nazev(jb))}</div>
-        <div class="slovo">${esc(a)}</div><div class="preklad">${esc(b)}</div>
-        ${vCil ? `<div class="veta">${esc(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}</div>
+        <div class="slovo">${sPrepisem(a)}</div><div class="preklad">${sPrepisem(b)}</div>
+        ${vCil ? `<div class="veta">${sPrepisem(vCil)}</div><div class="veta-pr">${esc(vZdroj)}</div>` : ""}</div>
         <div class="akce"><button id="p-pauza">${esc(t("pauza_b"))}</button>
         <button id="p-znovu">${esc(t("znovu"))}</button><button id="p-konec">${esc(t("konec"))}</button></div>`;
       $("#p-pauza").onclick = prepniPauzu; $("#p-znovu").onclick = zopakuj; $("#p-konec").onclick = menu;
@@ -342,7 +388,7 @@ async function slovosled() {
     pocitadlo.textContent = `${i + 1}/${vety.length}`;
     obsah.innerHTML = `<div class="karta"><div class="stitek">${esc(t("sl_tvar"))}: ${esc(tvar)}</div>
       <div class="slovo">${esc(zdroj)}</div>
-      ${odhaleno ? `<div class="preklad">${esc(veta)}</div><div class="veta-pr">${esc(t("sl_dosl"))}: ${esc(dosl)}</div>`
+      ${odhaleno ? `<div class="preklad">${sPrepisem(veta)}</div><div class="veta-pr">${esc(t("sl_dosl"))}: ${esc(dosl)}</div>`
                  : `<div class="preklad skryto">…</div>`}</div>
       <div class="akce">${odhaleno ? `<button class="znam" data-a="d">${esc(t("dalsi"))}</button>
         <button data-a="z">${esc(t("znovu"))}</button>` : `<button class="hlavni" data-a="u">${esc(t("ukaz"))}</button>`}

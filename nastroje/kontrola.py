@@ -262,7 +262,7 @@ def main() -> None:
     p.add_argument("--cast", nargs="+", default=CASTI, choices=CASTI)
     p.add_argument("--vzorek", type=float, default=2, help="kolik %% vzorových vět zkontrolovat (výchozí 2)")
     p.add_argument("--limit", type=int, default=0, help="max. dotazů na část (zkouška)")
-    p.add_argument("--model", default="claude-opus-5-5", choices=list(gen.CENY_BATCH))
+    p.add_argument("--model", default="claude-opus-5-6", choices=list(gen.CENY_BATCH))
     p.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
     p.add_argument("--nanecisto", action="store_true")
     args = p.parse_args()

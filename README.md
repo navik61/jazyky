@@ -348,7 +348,7 @@ Doplňuje jen to, co chybí – po přidání pojmů stačí spustit znovu. Pou�
 - Ctrl+C dávku nezruší – dalším spuštěním se jen stáhnou výsledky (rozpracovaná
   dávka je v `fraze/.claude-batch.json`). Neplatné výsledky (příliš krátké,
   opsané heslo) odešle další spuštění.
-- Volby: `--model claude-sonnet-5-5 | claude-opus-5-5 | claude-haiku-5-5`
+- Volby: `--model claude-sonnet-5-6 | claude-opus-5-6 | claude-haiku-5-5`
   (výchozí Sonnet), `--effort low | medium | high`, `--davka N` (výchozí 40 slov
   / 8 vět – při větších dávkách model část položek vynechával), `--sady`,
   `--jazyky`, `--limit`.
@@ -607,6 +607,33 @@ Zdrojem dat jsou TSV soubory. `databaze/jazyky.db` (SQLite, není v gitu) se
 při každém spuštění vytvoří znovu, takže změny v ní se nikam nepřenesou.
 Tabulky: `slova`, `vety`, `slovosled`, `kontrola`, `nalezy`; pohledy:
 `prehled`, `nezkontrolovane`, `duplicity`, `bez_vety`. Potřebuje `uv`.
+
+## Slovíčka do mp3
+
+```bash
+nastroje/mp3.py                  # ~/Music/Jazyky/cs-en.mp3 a en-cs.mp3
+nastroje/mp3.py --sady golf      # jen golf
+nastroje/mp3.py --limit 10       # zkouška
+```
+
+`cs-en.mp3` čte česky a po pauze anglicky, `en-cs.mp3` opačně. Volby:
+`--sady obecne golf` (výchozí obě), `--vystup <složka>`, `--limit N`.
+Potřebuje `uv`, `ffmpeg`, internet (český hlas `edge-tts`) a Piper model
+`en_US-lessac-medium`. Klipy zůstávají v `~/.cache/jazyky-mp3/`, další běh
+namluví jen nové; po výpadku sítě stačí spustit znovu.
+
+### Tematické díly
+
+```bash
+nastroje/mp3.py --dily           # ~/Music/Jazyky/dily/{cs-en,en-cs}/
+```
+
+51 dílů pro každý směr (zhruba 6–20 minut), 01–41 obecná slovíčka, 42–51
+golf. Hranice jsou v `nastroje/dily-mp3.tsv` (`od_id` = první pojem dílu,
+`nazev` = jméno souboru). Jdou po pořadí slovníku; díly `smes-…` jsou místa,
+kde jsou témata promíchaná. Po úpravě seznamu spusť příkaz znovu (staré díly se
+smažou, namluvená slova se berou z cache). `--dily` nejde kombinovat s
+`--limit` ani s jedinou sadou.
 
 ## Neznámá slovíčka
 

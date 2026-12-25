@@ -25,7 +25,7 @@ MODEL = "qwen3.5:9b"
 NALEZY = k.VYSTUP / "nalezy-qwen.tsv"
 HOTOVO = k.VYSTUP / "hotovo-qwen.txt"
 JAZYK = {"cs": "Czech", "de": "German", "en": "English", "fr": "French",
-         "it": "Italian", "es": "Spanish", "ru": "Russian", "hi": "Hindi"}
+         "it": "Italian", "es": "Spanish", "ru": "Russian", "hi": "Hindi", "ko": "Korean"}
 
 
 def zeptej(a, veta_a, b, veta_b):

@@ -41,3 +41,6 @@ input[type=number] { width:6rem; font:inherit; padding:8px; border-radius:8px; c
 .text { overflow-wrap:anywhere; }
 .nav { display:flex; justify-content:space-between; gap:10px; margin:16px 0; }
 @media (max-width:520px) { html,body { font-size:16px; } .slovo { font-size:1.6rem; } }
+
+/* přepis hangulu do latinky */
+.prepis { display: block; font-size: .6em; font-weight: normal; font-style: normal; opacity: .7; }

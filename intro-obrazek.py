@@ -48,13 +48,15 @@ MAX_VYSKA_TEXTU = 400      # text se zmenšuje, dokud se nevejde
 
 # Dévanágarí (hindština) latinský Noto Sans nemá → pro takový text se bere Noto Sans Devanagari
 FONT_DEVANAGARI = fc_match("Noto Sans Devanagari:bold", "devanagari")
+# hangul (korejština) umí Noto Sans CJK
+FONT_HANGUL = fc_match("Noto Sans CJK KR:bold", "cjk")
 FONTY_VYBRANE: list[str] = []
 
 
 def nastav_fonty_pro_text(text: str) -> None:
     """Při textu s dévanágarí dá do popředí font, který ho umí."""
     FONTY_VYBRANE[:] = ([FONT_DEVANAGARI] if FONT_DEVANAGARI and any("\u0900" <= z <= "\u097f" for z in text)
-                        else []) + FONTY_TEXT
+                        else []) + ([FONT_HANGUL] if FONT_HANGUL and any("\uac00" <= z <= "\ud7a3" for z in text) else []) + FONTY_TEXT
 
 
 def font_textu(velikost: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:

@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "web" / "data"
 SADY = ["obecne", "golf"]
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi", "ko"]
 
 
 def tsv(path: Path):

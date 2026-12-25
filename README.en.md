@@ -543,7 +543,7 @@ the Claude **Batch API** (processed in the background, usually within an hour,
 - Ctrl+C does not cancel the batch – the next run just downloads the results
   (the pending batch is stored in `fraze/.claude-batch.json`). Invalid results
   (too short, copied entry) are sent again on the next run.
-- Options: `--model claude-sonnet-5-5 | claude-opus-5-5 | claude-haiku-5-5`
+- Options: `--model claude-sonnet-5-6 | claude-opus-5-6 | claude-haiku-5-5`
   (default Sonnet), `--effort low | medium | high`, `--davka N` (items per
   request, default 40 words / 8 sentences – with larger batches the model
   skipped some items), `--sady`, `--jazyky`, `--limit`.
@@ -556,6 +556,33 @@ words, USD 8.47) were converted to concepts; the extension to all 7 languages
 was generated with Claude Sonnet 5.5 for USD 59.04 (18,497 words, ~21,000 new
 sentences, ~248,000 translations). All 6,555 concepts have a word, a sentence
 and translations in all seven languages.
+
+## Vocabulary as MP3
+
+```bash
+nastroje/mp3.py                  # ~/Music/Jazyky/cs-en.mp3 and en-cs.mp3
+nastroje/mp3.py --sady golf      # golf only
+nastroje/mp3.py --limit 10       # trial run
+```
+
+`cs-en.mp3` reads Czech, pauses, then English; `en-cs.mp3` the reverse.
+Options: `--sady obecne golf` (default both), `--vystup <dir>`, `--limit N`.
+Needs `uv`, `ffmpeg`, internet (Czech `edge-tts` voice) and the Piper model
+`en_US-lessac-medium`. Clips stay in `~/.cache/jazyky-mp3/`, so later runs only
+synthesize new words; after a network failure just run it again.
+
+### Topic parts
+
+```bash
+nastroje/mp3.py --dily           # ~/Music/Jazyky/dily/{cs-en,en-cs}/
+```
+
+51 parts per direction (about 6–20 minutes), 01–41 general vocabulary, 42–51
+golf. Boundaries live in `nastroje/dily-mp3.tsv` (`od_id` = first entry of the
+part, `nazev` = file name). Parts follow dictionary order; the `smes-…` ones
+are stretches with mixed topics. Re-run after editing the list (old parts are
+deleted, recorded words come from the cache). `--dily` cannot be combined with
+`--limit` or a single set.
 
 ## Unknown words
 

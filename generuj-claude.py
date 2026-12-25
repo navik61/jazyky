@@ -45,15 +45,15 @@ FRAZE = ADRESAR / "fraze"
 STAV = FRAZE / ".claude-batch.json"
 SOUBOR_KLICE = Path.home() / ".config" / "anthropic" / "api-key"
 
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi", "ko"]
 NAZEV = {"cs": "Czech", "de": "German", "en": "English", "it": "Italian",
-         "fr": "French", "es": "Spanish", "ru": "Russian", "hi": "Hindi"}
+         "fr": "French", "es": "Spanish", "ru": "Russian", "hi": "Hindi", "ko": "Korean"}
 SADY = ["obecne", "golf"]
 
 # Ceny Batch API v USD za milion tokenů (vstup, výstup)
 CENY_BATCH = {
-    "claude-opus-5-5": (2.0, 10.0),
-    "claude-sonnet-5-5": (1.0, 5.0),
+    "claude-opus-5-6": (2.0, 10.0),
+    "claude-sonnet-5-6": (1.0, 5.0),
     "claude-haiku-5-5": (0.05, 0.25),
 }
 
@@ -335,6 +335,9 @@ def vysledky(c, stav):
         zprava = v.result.message
         pocty["in"] += zprava.usage.input_tokens
         pocty["out"] += zprava.usage.output_tokens
+        if zprava.stop_reason != "end_turn":   # např. schema_enforcement_failed
+            pocty["chyby"] += 1
+            continue
         text = next((b.text for b in zprava.content if b.type == "text"), "")
         try:
             polozky = json.loads(text)["items"]
@@ -432,7 +435,7 @@ def main() -> None:
     p.add_argument("--preklady", nargs="+", choices=JAZYKY)
     p.add_argument("--limit", type=int, default=0, help="max. pojmů na sadu (a jazyk)")
     p.add_argument("--davka", type=int, default=0, help="položek v jednom dotazu (výchozí 40 slova / 8 vety)")
-    p.add_argument("--model", default="claude-sonnet-5-5", choices=list(CENY_BATCH))
+    p.add_argument("--model", default="claude-sonnet-5-6", choices=list(CENY_BATCH))
     p.add_argument("--effort", default="low", choices=["low", "medium", "high"])
     p.add_argument("--ano", action="store_true", help="neptat se před odesláním")
     p.add_argument("--stav", action="store_true", help="jen ukázat stav odeslané dávky")

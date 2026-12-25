@@ -62,8 +62,8 @@ unset XDG_ACTIVATION_TOKEN DESKTOP_STARTUP_ID
 # ── Jazyky ──────────────────────────────────────────────────────
 # Každý jazyk může být mateřský (ZDROJ, volba --z) i cílový (co se učíš).
 # Cílový „klíč“ je kód jazyka, u golfové terminologie <kód>_golf.
-readonly JAZYKY=(cs de en it fr es ru hi)
-declare -A VLAJKY=([cs]="🇨🇿" [de]="🇩🇪" [en]="🇬🇧" [it]="🇮🇹" [fr]="🇫🇷" [es]="🇪🇸" [ru]="🇷🇺" [hi]="🇮🇳")
+readonly JAZYKY=(cs de en it fr es ru hi ko)
+declare -A VLAJKY=([cs]="🇨🇿" [de]="🇩🇪" [en]="🇬🇧" [it]="🇮🇹" [fr]="🇫🇷" [es]="🇪🇸" [ru]="🇷🇺" [hi]="🇮🇳" [ko]="🇰🇷")
 declare -A TTS_MODELY=(
     [de]="$PIPER_MODELY/de_DE-thorsten-medium.onnx"
     [en]="$PIPER_MODELY/en_US-lessac-medium.onnx"
@@ -75,9 +75,9 @@ declare -A TTS_MODELY=(
 )
 
 # Jazyky s hlasem edge-tts (přirozenější než Piper, potřebuje internet); bez něj Piper / espeak-ng
-declare -A TTS_EDGE=([cs]="cs-CZ-AntoninNeural" [hi]="hi-IN-SwaraNeural")
+declare -A TTS_EDGE=([cs]="cs-CZ-AntoninNeural" [hi]="hi-IN-SwaraNeural" [ko]="ko-KR-SunHiNeural")
 
-# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru hi), fraze/<sada>-en.tsv (paralelní věty pro všechny dvojice)
+# Data: slovnik/<sada>.tsv (pojmy: id cs de en it fr es ru hi ko), fraze/<sada>-en.tsv (paralelní věty pro všechny dvojice)
 readonly ADRESAR_SLOVNIKU="$CESTA_SLOVNIKU/slovnik"
 readonly ADRESAR_FRAZI="$CESTA_SLOVNIKU/fraze"
 readonly ADRESAR_NEZNAMYCH="$CESTA_SLOVNIKU/neznama"
@@ -279,6 +279,15 @@ _oznac_chybnou() {
     } | sort -u > "$SOUBOR_CHYBNYCH.tmp" && mv -f "$SOUBOR_CHYBNYCH.tmp" "$SOUBOR_CHYBNYCH"
 }
 
+# 1 = cílem je korejština (nastavuje _over_cil)
+PREPIS=0
+# Text s hangulem doplní o druhý řádek s přepisem do latinky; ostatní text vrátí beze změny
+_s_prepisem() {
+    local p
+    p=$(python3 "$CESTA_SLOVNIKU/prepis.py" "$1" 2>/dev/null)
+    if [[ -n "$p" && "$p" != "$1" ]]; then printf '%s\n[%s]' "$1" "$p"; else printf '%s' "$1"; fi
+}
+
 # Vypíše kartu slovíčka tak, aby se vešla do výšky terminálu (záložní režim bez okna;
 # při přetečení by terminál odroloval a titulek s vlajkami zmizel). Poslední řádek je pro nápovědu.
 # Prázdné řádky se vloží jen když je místo; v krajním případě se zkrátí věta (…).
@@ -286,6 +295,9 @@ _oznac_chybnou() {
 _vypis_kartu() {
     local titulek="$1" nazev="$2" prvni="$3" druhy="$4" fraze="$5" fraze_cs="$6"
     local sirka vyska volno
+    if (( PREPIS )); then
+        prvni=$(_s_prepisem "$prvni"); druhy=$(_s_prepisem "$druhy"); fraze=$(_s_prepisem "$fraze")
+    fi
     sirka=$(( $(tput cols 2>/dev/null || echo 80) - 4 ))
     (( sirka < 20 )) && sirka=20
     vyska=$(tput lines 2>/dev/null || echo 24)
@@ -472,7 +484,7 @@ _tts_reci() {
         [[ "$prvni" == "0" ]] && sleep 0.5
         prvni=0
 
-        # edge-tts (čeština, hindština) — přirozenější hlas, potřebuje internet; bez něj Piper / espeak-ng
+        # edge-tts (čeština, hindština, korejština) — přirozenější hlas, potřebuje internet; bez něj Piper / espeak-ng
         if [[ -n "${TTS_EDGE[$jazyk]:-}" ]] && command -v edge-tts &>/dev/null; then
             TMP_MP3=$(mktemp /tmp/tts_XXXXXX.mp3)
             edge-tts --voice "${TTS_EDGE[$jazyk]}" \
@@ -827,4 +839,6 @@ _spolecna_volba() {
 _over_cil() {
     _je_jazyk "$1" || _chyba "$(_t chyba.jazyk "$1" "$(_seznam_jazyku)")"
     [[ "$(_kod "$1")" != "$ZDROJ" ]] || _chyba "$(_t chyba.stejny "$(_nazev_jazyka "$ZDROJ")")"
+    # korejština: pod hangulem ukazovat přepis do latinky (okno i terminál)
+    if [[ "$(_kod "$1")" == "ko" ]]; then PREPIS=1; _view PREPIS; fi
 }

@@ -11,6 +11,7 @@ Použití: slovicka-view.py --rezim znaky|radky -- <skript> [argumenty …]
 Spustí <skript> (slovicka-pasivni.sh / slovicka-interaktivni.sh) s proměnnou SLOVICKA_V_OKNE=2.
 Skript posílá příkazy na deskriptor $SLOVICKA_FD (řádek, pole oddělená tabulátorem):
   KARTA     hlavička  první  druhý  fráze  fráze_cs
+  PREPIS                             (pod hangulem na kartě ukazovat přepis do latinky)
   NAPOVEDA  text                     (*text* = zvýraznit)
   ZPRAVA    nadpis  text  [nápověda]  (\\n v textu = nový řádek)
   INTRO     cesta_k_obrázku  šířka    (dialog s obrázkem; q/Esc/mezera/Enter = přeskočit)
@@ -61,6 +62,9 @@ gi.require_version("Pango", "1.0")
 gi.require_version("PangoCairo", "1.0")
 gi.require_version("GdkPixbuf", "2.0")
 from gi.repository import Gdk, GdkPixbuf, Gio, GLib, Gtk, Pango, PangoCairo  # noqa: E402
+
+sys.dont_write_bytecode = True
+from prepis import prepis  # noqa: E402
 
 CSS = b"window, window.background { background: transparent; box-shadow: none; }"
 KROK = 1.2
@@ -203,6 +207,7 @@ class Karta(Gtk.ApplicationWindow, Styl):
         self.nacti_styl()
         self.obsah, self.napoveda = "", ""
         self.intro = None
+        self.prepis = False
 
         self.plocha = Gtk.DrawingArea()
         self.plocha.set_draw_func(self.kresli)
@@ -250,6 +255,8 @@ class Karta(Gtk.ApplicationWindow, Styl):
         data += [""] * 6
         if druh == "KARTA":
             self.karta(*data[:5])
+        elif druh == "PREPIS":
+            self.prepis = True
         elif druh == "NAPOVEDA":
             self.napoveda = data[0]
             self.prekresli()
@@ -283,15 +290,23 @@ class Karta(Gtk.ApplicationWindow, Styl):
         return False
 
     # ── Obsah ────────────────────────────────────────────────────
+    def s_prepisem(self, text):
+        """Markup textu; u korejštiny pod hangul menší řádek s přepisem."""
+        markup = esc(text)
+        latinkou = prepis(text) if self.prepis else text
+        if latinkou != text:
+            markup += f'\n<span {self.velikost(11)} weight="normal" style="normal" alpha="70%">[{esc(latinkou)}]</span>'
+        return markup
+
     def karta(self, hlavicka, prvni, druhy, fraze, fraze_cs):
         casti = [
             f'<span {self.velikost(10)} alpha="65%">{esc(hlavicka)}</span>',
             "",
-            f'<span {self.velikost(22)} weight="bold" foreground="{self.akcent}">{esc(prvni)}</span>',
-            f'<span {self.velikost(16)}>{esc(druhy)}</span>',
+            f'<span {self.velikost(22)} weight="bold" foreground="{self.akcent}">{self.s_prepisem(prvni)}</span>',
+            f'<span {self.velikost(16)}>{self.s_prepisem(druhy)}</span>',
         ]
         if fraze:
-            casti += ["", f'<span {self.velikost(13)} style="italic" foreground="{self.fraze}">{esc(fraze)}</span>',
+            casti += ["", f'<span {self.velikost(13)} style="italic" foreground="{self.fraze}">{self.s_prepisem(fraze)}</span>',
                       f'<span {self.velikost(12)} alpha="70%">{esc(fraze_cs)}</span>']
         self.obsah, self.napoveda = "\n".join(casti), ""
         self.prekresli()

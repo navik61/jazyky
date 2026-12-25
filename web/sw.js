@@ -1,5 +1,5 @@
 // Offline: aplikace + data se uloží do mezipaměti při první návštěvě.
-const JMENO = "slovicka-v4";
+const JMENO = "slovicka-v5";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(JMENO).then(c => c.addAll(["./", "index.html", "style.css", "i18n.js", "app.js", "data/index.json"])));
   self.skipWaiting();

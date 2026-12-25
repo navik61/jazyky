@@ -7,14 +7,18 @@ Texty jsou tady pohromadě, aby měly všechny jazyky stejné klíče. Po úprav
 Formát locale/<kód>.tsv: klíč TAB text (printf formát: %s = hodnota, \\n = nový řádek).
 Chybějící klíč se vezme z angličtiny.
 """
+import json
 from pathlib import Path
 
-JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi"]
+JAZYKY = ["cs", "de", "en", "it", "fr", "es", "ru", "hi", "ko"]
+# Korejština: přeložil model (nastroje/preklad-ko.py), chybějící klíče se vezmou z angličtiny
+_KO = Path(__file__).with_name("rozhrani-ko.json")
+KO = json.loads(_KO.read_text(encoding="utf-8")) if _KO.exists() else {}
 # Hindština: kompletní překlad rozhraní (ostatní klíče by se vzaly z angličtiny)
 HI = {
     "app": "शब्द", "golf": "गोल्फ",
     "jazyk.cs": "चेक", "jazyk.de": "जर्मन", "jazyk.en": "अंग्रेज़ी", "jazyk.it": "इतालवी",
-    "jazyk.fr": "फ़्रेंच", "jazyk.es": "स्पेनिश", "jazyk.ru": "रूसी", "jazyk.hi": "हिन्दी",
+    "jazyk.fr": "फ़्रेंच", "jazyk.es": "स्पेनिश", "jazyk.ru": "रूसी", "jazyk.hi": "हिन्दी", "jazyk.ko": "कोरियाई",
     "chyba": "त्रुटि: %s",
     "chyba.argument": "अज्ञात तर्क: %s",
     "chyba.jazyk": "अज्ञात भाषा: %s (विकल्प: %s)",
@@ -127,6 +131,7 @@ TEXTY = {
     "jazyk.es": ("Španělština", "Spanisch", "Spanish", "Spagnolo", "Espagnol", "Español", "Испанский"),
     "jazyk.ru": ("Ruština", "Russisch", "Russian", "Russo", "Russe", "Ruso", "Русский"),
     "jazyk.hi": ("Hindština", "Hindi", "Hindi", "Hindi", "Hindi", "Hindi", "Хинди"),
+    "jazyk.ko": ("Korejština", "Koreanisch", "Korean", "Coreano", "Coréen", "Coreano", "Корейский"),
     "golf": ("Golf", "Golf", "Golf", "Golf", "Golf", "Golf", "Гольф"),
 
     "chyba": ("Chyba: %s", "Fehler: %s", "Error: %s", "Errore: %s", "Erreur : %s", "Error: %s", "Ошибка: %s"),
@@ -493,14 +498,19 @@ def main() -> None:
         with (cil / f"{kod}.tsv").open("w", encoding="utf-8") as f:
             f.write(f"# Texty rozhraní ({kod}) — generuje nastroje/texty-rozhrani.py, ruční úpravy dělej tam\n")
             for klic, preklady in TEXTY.items():
-                assert len(preklady) == len(JAZYKY) - 1, klic
+                assert len(preklady) == len(JAZYKY) - 2, klic
                 if kod == "hi":
                     if klic in HI:
                         f.write(f"{klic}\t{HI[klic]}\n")
                     continue
+                if kod == "ko":
+                    if klic in KO:
+                        text = KO[klic].replace("\t", " ").replace("\n", "\\n")
+                        f.write(f"{klic}\t{text}\n")
+                    continue
                 assert "\t" not in preklady[i] and "\n" not in preklady[i], klic
                 f.write(f"{klic}\t{preklady[i]}\n")
-    print(f"{len(TEXTY)} klíčů × {len(JAZYKY)} jazyků (hi jen část) → {cil}")
+    print(f"{len(TEXTY)} klíčů × {len(JAZYKY)} jazyků (hi, ko jen část) → {cil}")
 
 
 if __name__ == "__main__":

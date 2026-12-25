@@ -158,9 +158,11 @@ def stahni(klient) -> None:
     pridano = chyby = 0
     for v in klient.messages.batches.results(stav["batch_id"]):
         try:
+            if v.result.message.stop_reason != "end_turn":   # např. schema_enforcement_failed
+                raise ValueError(v.result.message.stop_reason)
             text = next(x.text for x in v.result.message.content if x.type == "text")
             pridano += zpracuj(v.custom_id, stav["mapa"][v.custom_id], json.loads(text)["items"])
-        except (AttributeError, StopIteration, KeyError, json.JSONDecodeError):
+        except (AttributeError, StopIteration, KeyError, ValueError):
             chyby += 1
     STAV.unlink()
     print(f"✓ Přidáno {pridano} řádků, chybných dotazů {chyby}. Chybějící doplní další spuštění.")
@@ -170,7 +172,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Hindské věty pro jaz sl z hotových vět")
     p.add_argument("--nanecisto", action="store_true")
     p.add_argument("--limit", type=int, default=0, help="max. vět na soubor (zkouška)")
-    p.add_argument("--model", default="claude-sonnet-5-5", choices=list(gen.CENY_BATCH))
+    p.add_argument("--model", default="claude-sonnet-5-6", choices=list(gen.CENY_BATCH))
     p.add_argument("--effort", default="medium", choices=["low", "medium", "high"])
     args = p.parse_args()
 
