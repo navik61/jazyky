@@ -173,6 +173,8 @@ def ukoly_gramatika():
                        "translate their translations into Korean. Replace pronunciation hints and comparisons that "
                        "rely on the original reader's native language with ones useful to a Korean. "
                        + MD_PRAVIDLA + "\n\n" + kap, vystup=int(len(kap) * 0.8))
+    if (PREHLEDY / "ko.md").exists():                    # hotový český základ se negeneruje znovu
+        return
     vzor = "\n".join(l for l in (PREHLEDY / "hi.md").read_text(encoding="utf-8").split("\n")
                      if l.startswith("#"))
     yield ukol("gr-ko-zaklad",
@@ -189,9 +191,10 @@ def ukoly_gramatika():
 def ukoly_gramatika_ze_zakladu():
     """<z>-ko.md: překlad hotového českého ko.md (druhá dávka)."""
     zaklad = CACHE / "gr-ko-zaklad.json"
-    if not zaklad.exists():
-        return
-    (PREHLEDY / "ko.md").write_text(json.loads(zaklad.read_text())["text"].strip() + "\n", encoding="utf-8")
+    if not (PREHLEDY / "ko.md").exists():
+        if not zaklad.exists():
+            return
+        (PREHLEDY / "ko.md").write_text(json.loads(zaklad.read_text())["text"].strip() + "\n", encoding="utf-8")
     for z in ["de", "en", "es", "fr", "it", "ru", "hi"]:
         for i, kap in enumerate(kapitoly(PREHLEDY / "ko.md")):
             yield ukol(f"gr-{z}-{i:03d}",
